@@ -2,6 +2,7 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 const MAX_PER_TOPIC = 30;
+const MAX_PER_SOURCE = 15;
 const OUT_FILE = path.resolve("news.json");
 
 const FEEDS = {
@@ -13,10 +14,12 @@ const FEEDS = {
     { name: "Google News Walluf/Wiesbaden", url: "https://news.google.com/rss/search?q=Wiesbaden+OR+Walluf+OR+Rheingau&hl=de&gl=DE&ceid=DE:de" }
   ],
   "Politik": [
-    { name: "Tagesschau Politik", url: "https://www.tagesschau.de/inland/index~rss2.xml" }
+    { name: "Tagesschau Politik", url: "https://www.tagesschau.de/inland/index~rss2.xml" },
+    { name: "Deutschlandfunk Politik", url: "https://www.deutschlandfunk.de/politik-im-deutschlandfunk-100.rss" }
   ],
   "Wirtschaft": [
-    { name: "Tagesschau Wirtschaft", url: "https://www.tagesschau.de/wirtschaft/index~rss2.xml" }
+    { name: "Tagesschau Wirtschaft", url: "https://www.tagesschau.de/wirtschaft/index~rss2.xml" },
+    { name: "Deutschlandfunk Wirtschaft", url: "https://www.deutschlandfunk.de/wirtschaft-100.rss" }
   ],
   "Rente & Soziales": [
     { name: "Google News Rente", url: "https://news.google.com/rss/search?q=Rente+OR+Aktivrente+OR+Sozialversicherung&hl=de&gl=DE&ceid=DE:de" }
@@ -53,6 +56,8 @@ const FEEDS = {
     { name: "Google News ChatGPT", url: "https://news.google.com/rss/search?q=ChatGPT+OR+OpenAI&hl=de&gl=DE&ceid=DE:de" }
   ]
 };
+
+const BLOCKED_SOURCES = ["news.de"];
 
 const AD_PATTERNS = [
   /\banzeige\b/i,
@@ -145,7 +150,7 @@ async function fetchFeed(topic, source) {
   try {
     const res = await fetch(source.url, {
       signal: controller.signal,
-      headers: { "User-Agent": "MorgennewsBot/0.7 (+github-actions)" }
+      headers: { "User-Agent": "MorgennewsBot/0.8 (+github-actions)" }
     });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const xml = await res.text();
@@ -158,6 +163,11 @@ async function fetchFeed(topic, source) {
   }
 }
 
+function isBlockedItem(item) {
+  const hay = `${item.url || ""} ${item.title || ""}`.toLowerCase();
+  return BLOCKED_SOURCES.some((d) => hay.includes(d));
+}
+
 function canonicalKey(item) {
   const normUrl = (item.url || "")
     .replace(/^https?:\/\/(www\.)?/i, "")
@@ -167,25 +177,64 @@ function canonicalKey(item) {
   return normUrl || normTitle;
 }
 
+function normalizeTitleKey(title = "") {
+  return title
+    .toLowerCase()
+    .replace(/\s+-\s+[a-z0-9äöüß.\s-]+$/i, "")
+    .replace(/[^a-z0-9äöüß]+/g, " ")
+    .trim();
+}
+
+function interleaveBySource(results, maxPerSource = MAX_PER_SOURCE) {
+  const queues = results.map((items) =>
+    items
+      .filter((item) => !isBlockedItem(item))
+      .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
+      .slice(0, maxPerSource)
+  );
+
+  const merged = [];
+  let added = true;
+  while (added) {
+    added = false;
+    for (const q of queues) {
+      if (q.length > 0) {
+        merged.push(q.shift());
+        added = true;
+      }
+    }
+  }
+  return merged;
+}
+
 async function main() {
   const allArticles = [];
 
   for (const [topic, sources] of Object.entries(FEEDS)) {
     const results = await Promise.all(sources.map((s) => fetchFeed(topic, s)));
-    const flat = results.flat();
+    const balanced = interleaveBySource(results);
 
-    const seen = new Set();
+    const seenKeys = new Set();
+    const seenTitles = new Set();
     const deduped = [];
-    for (const item of flat.sort((a, b) => Date.parse(b.date) - Date.parse(a.date))) {
+    const sourceCounts = new Map();
+
+    for (const item of balanced) {
       const key = canonicalKey(item);
-      if (!key || seen.has(key)) continue;
-      seen.add(key);
+      const tKey = normalizeTitleKey(item.title);
+      if (!key || seenKeys.has(key)) continue;
+      if (tKey && seenTitles.has(tKey)) continue;
+
+      seenKeys.add(key);
+      if (tKey) seenTitles.add(tKey);
       deduped.push(item);
+      sourceCounts.set(item.source, (sourceCounts.get(item.source) || 0) + 1);
       if (deduped.length >= MAX_PER_TOPIC) break;
     }
 
     allArticles.push(...deduped);
-    console.log(`[OK] ${topic}: ${deduped.length} Artikel`);
+    const breakdown = [...sourceCounts.entries()].map(([k, v]) => `${k}: ${v}`).join(", ");
+    console.log(`[OK] ${topic}: ${deduped.length} Artikel (${breakdown})`);
   }
 
   const payload = {
