@@ -13,7 +13,9 @@ const MOBIFLIP = feed("mobiFlip","https://www.mobiflip.de/feed/");
 export const FEEDS = {
   "Schlagzeilen": [
     feed("Tagesschau","https://www.tagesschau.de/index~rss2.xml"),
-    feed("Deutschlandfunk","https://www.deutschlandfunk.de/nachrichten-100.rss")
+    feed("Deutschlandfunk","https://www.deutschlandfunk.de/nachrichten-100.rss"),
+    feed("ZDFheute","https://www.zdfheute.de/rss/zdf/nachrichten"),
+    feed("n-tv","https://www.n-tv.de/rss")
   ],
   "Lokales": [
     feed("Stadt Wiesbaden","https://www.wiesbaden.de/pressemitteilungen/?sp%3Aout=rss"),
@@ -26,6 +28,7 @@ export const FEEDS = {
   "Politik": [
     feed("Tagesschau Politik","https://www.tagesschau.de/inland/index~rss2.xml"),
     feed("Deutschlandfunk Politik","https://www.deutschlandfunk.de/politikportal-100.rss"),
+    feed("n-tv Politik","https://www.n-tv.de/politik/rss"),
     feed("NIUS","https://www.nius.de/rss"),
     feed("COMPACT","https://www.compact-online.de/feed/"),
     google("NIUS (Google News)","site:nius.de when:7d"),
@@ -33,7 +36,8 @@ export const FEEDS = {
   ],
   "Wirtschaft": [
     feed("Tagesschau Wirtschaft","https://www.tagesschau.de/wirtschaft/index~rss2.xml"),
-    feed("Deutschlandfunk Wirtschaft","https://www.deutschlandfunk.de/wirtschaft-106.rss")
+    feed("Deutschlandfunk Wirtschaft","https://www.deutschlandfunk.de/wirtschaft-106.rss"),
+    feed("n-tv Wirtschaft","https://www.n-tv.de/wirtschaft/rss")
   ],
   "Rente & Soziales": [feed("Rentenbescheid24","https://rentenbescheid24.de/feed/"),feed("Gegen Hartz","https://www.gegen-hartz.de/feed"),google("Google News Rente","(Rente OR Aktivrente OR Sozialversicherung OR Grundsicherung) when:7d")],
   "Digital": [HEISE,GOLEM],
