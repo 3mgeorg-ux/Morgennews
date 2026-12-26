@@ -26,6 +26,8 @@ export const FEEDS = {
   "Politik": [
     feed("Tagesschau Politik","https://www.tagesschau.de/inland/index~rss2.xml"),
     feed("Deutschlandfunk Politik","https://www.deutschlandfunk.de/politikportal-100.rss"),
+    feed("NIUS","https://www.nius.de/rss"),
+    feed("COMPACT","https://www.compact-online.de/feed/"),
     google("NIUS (Google News)","site:nius.de when:7d"),
     google("COMPACT (Google News)","site:compact-online.de when:7d")
   ],
