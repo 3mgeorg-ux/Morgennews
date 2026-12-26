@@ -1,268 +1,276 @@
 import fs from "node:fs/promises";
 import path from "node:path";
+import { pathToFileURL } from "node:url";
 
-const MAX_PER_TOPIC = 30;
-const MAX_PER_SOURCE = 15;
-const OUT_FILE = path.resolve("news.json");
+export const MAX_PER_TOPIC = 30;
+const DAY = 86400000;
+const google = (name, query) => ({ name, url: "https://news.google.com/rss/search?" + new URLSearchParams({q:query,hl:"de",gl:"DE",ceid:"DE:de"}), google:true });
+const feed = (name,url) => ({name,url});
+const HEISE = feed("heise online","https://www.heise.de/rss/heise-atom.xml");
+const GOLEM = feed("Golem","https://rss.golem.de/rss.php?feed=ATOM2.0");
 
-const FEEDS = {
+export const FEEDS = {
   "Schlagzeilen": [
-    { name: "Tagesschau", url: "https://www.tagesschau.de/index~rss2.xml" },
-    { name: "Deutschlandfunk", url: "https://www.deutschlandfunk.de/nachrichten-100.rss" }
+    feed("Tagesschau","https://www.tagesschau.de/index~rss2.xml"),
+    feed("Deutschlandfunk","https://www.deutschlandfunk.de/nachrichten-100.rss")
   ],
   "Lokales": [
-    { name: "hessenschau", url: "https://www.hessenschau.de/index.rss" },
-    { name: "Google News Walluf/Wiesbaden", url: "https://news.google.com/rss/search?q=Wiesbaden+OR+Walluf+OR+Rheingau&hl=de&gl=DE&ceid=DE:de" }
+    feed("Stadt Wiesbaden","https://www.wiesbaden.de/pressemitteilungen/?sp%3Aout=rss"),
+    feed("Wiesbaden aktuell","https://wiesbadenaktuell.de/feed/"),
+    feed("Merkurist Wiesbaden","https://www.merkurist.de/newsfeed/wiesbaden/"),
+    feed("hessenschau","https://www.hessenschau.de/index.rss"),
+    google("Rheingau und Walluf","(Rheingau OR Walluf OR Eltville OR Geisenheim OR Oestrich-Winkel OR Rüdesheim) when:14d"),
+    google("Wiesbaden","Wiesbaden when:14d")
   ],
   "Politik": [
-    { name: "Tagesschau Politik", url: "https://www.tagesschau.de/inland/index~rss2.xml" },
-    { name: "Deutschlandfunk Politik", url: "https://www.deutschlandfunk.de/politik-im-deutschlandfunk-100.rss" },
-    { name: "NIUS (Google News)", url: "https://news.google.com/rss/search?q=site:nius.de&hl=de&gl=DE&ceid=DE:de" },
-    { name: "COMPACT (Google News)", url: "https://news.google.com/rss/search?q=site:compact-online.de&hl=de&gl=DE&ceid=DE:de" }
+    feed("Tagesschau Politik","https://www.tagesschau.de/inland/index~rss2.xml"),
+    feed("Deutschlandfunk Politik","https://www.deutschlandfunk.de/politikportal-100.rss"),
+    google("NIUS (Google News)","site:nius.de when:7d"),
+    google("COMPACT (Google News)","site:compact-online.de when:7d")
   ],
   "Wirtschaft": [
-    { name: "Tagesschau Wirtschaft", url: "https://www.tagesschau.de/wirtschaft/index~rss2.xml" },
-    { name: "Deutschlandfunk Wirtschaft", url: "https://www.deutschlandfunk.de/wirtschaft-100.rss" }
+    feed("Tagesschau Wirtschaft","https://www.tagesschau.de/wirtschaft/index~rss2.xml"),
+    feed("Deutschlandfunk Wirtschaft","https://www.deutschlandfunk.de/wirtschaft-106.rss")
   ],
-  "Rente & Soziales": [
-    { name: "Google News Rente", url: "https://news.google.com/rss/search?q=Rente+OR+Aktivrente+OR+Sozialversicherung&hl=de&gl=DE&ceid=DE:de" }
-  ],
-  "Digital": [
-    { name: "heise online", url: "https://www.heise.de/rss/heise-atom.xml" },
-    { name: "Golem", url: "https://rss.golem.de/rss.php?feed=ATOM2.0" }
-  ],
-  "Honor Huawei": [
-    { name: "Google News Honor Huawei", url: "https://news.google.com/rss/search?q=Honor+OR+Huawei+Smartphone&hl=de&gl=DE&ceid=DE:de" }
-  ],
-  "E-Bike": [
-    { name: "Google News E-Bike", url: "https://news.google.com/rss/search?q=E-Bike+OR+Pedelec+OR+Brose&hl=de&gl=DE&ceid=DE:de" }
-  ],
-  "Kochen": [
-    { name: "Google News Kochen", url: "https://news.google.com/rss/search?q=Kochen+Rezepte+K%C3%BCche&hl=de&gl=DE&ceid=DE:de" }
-  ],
-  "Brot backen": [
-    { name: "Google News Brot backen", url: "https://news.google.com/rss/search?q=Sauerteig+OR+Brot+backen&hl=de&gl=DE&ceid=DE:de" }
-  ],
+  "Rente & Soziales": [google("Google News Rente","(Rente OR Aktivrente OR Sozialversicherung OR Grundsicherung) when:7d")],
+  "Digital": [HEISE,GOLEM],
+  "Honor Huawei": [feed("Huawei Blog","https://www.huaweiblog.de/feed/"),google("Honor","(Honor Smartphone OR Honor Tablet OR Honor Magic) when:30d"),google("Huawei","(Huawei Smartphone OR Huawei MatePad OR Huawei Watch) when:30d")],
+  "E-Bike": [feed("wattmoves","https://wattmoves.de/feed/"),google("Google News E-Bike","(E-Bike OR Pedelec OR Brose E-Bike) when:14d")],
+  "Kochen": [google("Google News Kochen","(Kochrezept OR Rezepte OR Kochtechnik) when:14d")],
+  "Brot backen": [feed("Plötzblog","https://www.ploetzblog.de/feed"),feed("Brotbackliebe und mehr","https://brotbackliebeundmehr.com/feed/"),google("Google News Brot backen","(Sauerteig OR Brot backen OR Brötchen backen) when:30d")],
   "Ninja Küche": [
-    { name: "Google News Ninja", url: "https://news.google.com/rss/search?q=Ninja+Woodfire+OR+Ninja+Combi+OR+Ninja+Foodi&hl=de&gl=DE&ceid=DE:de" }
+    google("Ninja Combi",'"Ninja Combi" (Rezept OR Tipps OR Anleitung OR Video)'),
+    google("Ninja CREAMi",'"Ninja Creami" (Rezept OR Tipps OR Anleitung OR Video) -Deluxe -"Scoop & Swirl"'),
+    google("Ninja SLUSHi",'"Ninja Slushi" (Rezept OR Tipps OR Anleitung OR Video)'),
+    google("Ninja Pizzaofen",'("Ninja Pizzaofen" OR "Ninja Woodfire Outdoor Ofen" OR "Ninja OO101") (Rezept OR Tipps OR Anleitung OR Video)')
   ],
   "Gastro/Kita": [
-    { name: "Google News Gastro Kita", url: "https://news.google.com/rss/search?q=Gemeinschaftsverpflegung+OR+Kita+K%C3%BCche+OR+DGE&hl=de&gl=DE&ceid=DE:de" }
+    feed("Gourmet Report","https://www.gourmet-report.de/feed/"),
+    feed("Gastro.de","https://www.gastro.de/rss/"),
+    google("Gastro Fachmedien","(site:hogapage.de OR site:hotelier.de OR site:gourmet-report.de OR site:gastro.de OR site:gastronomie.de) when:30d"),
+    google("Kita Verpflegung","(Kita Verpflegung OR Kita Essen OR Gemeinschaftsverpflegung OR Schulverpflegung) when:30d"),
+    google("Kita Fachquellen","(site:fitkid-aktion.de OR site:nqz.de OR site:unser-kitaessen.de OR site:ichkannkochen.de) when:90d")
   ],
-  "Smart Home": [
-    { name: "heise Smart Home", url: "https://www.heise.de/rss/heise-Rubrik-Smart-Home.xml" }
-  ],
-  "Android Auto": [
-    { name: "Google News Android Auto", url: "https://news.google.com/rss/search?q=Android+Auto&hl=de&gl=DE&ceid=DE:de" }
-  ],
-  "ChatGPT": [
-    { name: "Google News ChatGPT", url: "https://news.google.com/rss/search?q=ChatGPT+OR+OpenAI&hl=de&gl=DE&ceid=DE:de" }
-  ]
+  "Smart Home": [HEISE,GOLEM,google("Google News Smart Home",'("Smart Home" OR Matter Smarthome OR Home Assistant) when:14d')],
+  "Android Auto": [feed("GoogleWatchBlog","https://www.googlewatchblog.de/feed/"),google("Google News Android Auto",'"Android Auto" when:14d')],
+  "ChatGPT": [HEISE,GOLEM,google("Google News ChatGPT","(ChatGPT OR OpenAI) when:7d")]
 };
 
-const BLOCKED_SOURCES = [
-  "news.de"
-  // Weitere Domains oder Verlagsnamen in Kleinschreibung ergänzen, z. B. "beispiel.de"
-];
+// Geprüfte, dauerhaft nützliche Links; absichtlich ohne erfundenes Publikationsdatum.
+const NINJA_GUIDES = [
+  ["Combi","Ninja Combi – Hähnchen-Fajitas mit Reis und Bohnen (Rezept)","Ninja Test Kitchen","https://www.sharkninja.de/hahnchen-fajitas-mit-reis-und-bohnen/REC8547EU.html"],
+  ["Combi","Ninja Combi SFP700EU – häufige Fragen und Tipps","SharkNinja Support","https://support.sharkninja.de/de/article/SFP700EU-Serien-Ninja-Combi-12-in-1-Multikocher-Ofen-HeiC39Fluftfritteuse-FAQ-de"],
+  ["CREAMi","Ninja CREAMi NC300EU – Test mit Schokoladeneis-Rezept (2023)","Eisrezepte.net","https://www.eisrezepte.net/ninja-creami-eismaschine.html"],
+  ["CREAMi","Ninja CREAMi – Bananeneis-Rezept","Eisrezepte.net","https://www.eisrezepte.net/eismaschine/bananeneis.html"],
+  ["SLUSHi","Ninja SLUSHi – hausgemachte Limonade (Rezept)","Ninja Test Kitchen","https://www.sharkninja.de/frozen-hausgemachte-limonade-slushi/REC8651EU.html"],
+  ["SLUSHi","Ninja SLUSHi FS301EU – häufige Fragen und Tipps","SharkNinja Support","https://support.sharkninja.de/de/article/FS301EU-Serien-Ninja-SLUSHi-Slush-Eismaschine-FAQ-de"],
+  ["Pizzaofen","Ninja Woodfire Pizzaofen OO101EU – Bedienungsanleitung","SharkNinja Support","https://support.sharkninja.de/de/article/OO101EU-Serien-Ninja-Woodfire-Outdoor-Ofen-Bedienungsanleitung-de"]
+].map(([device,title,source,url])=>({id:("Ninja Küche:"+url).slice(0,180),topic:"Ninja Küche",device,title,source,feed:"Geprüfte Geräte-Ratgeber",date:null,evergreen:true,summary:"",url,image:""}));
 
-const AD_PATTERNS = [
-  /\banzeige\b/i,
-  /\bsponsored\b/i,
-  /\baffiliatelink\b/i,
-  /\bdeal der woche\b/i,
-  /\b\*werbung\*/i
-];
-
-function decodeEntities(str = "") {
-  return str
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
-    .replace(/&amp;/g, "&")
-    .replace(/&lt;/g, "<")
-    .replace(/&gt;/g, ">")
-    .replace(/&quot;/g, '"')
-    .replace(/&#39;/g, "'")
-    .replace(/<[^>]+>/g, " ")
-    .replace(/\s+/g, " ")
-    .trim();
-}
-
-function extractTag(block, names) {
-  for (const name of names) {
-    const re = new RegExp(`<${name}[^>]*>([\\s\\S]*?)</${name}>`, "i");
-    const m = block.match(re);
-    if (m && m[1]) return m[1].trim();
-  }
-  return "";
-}
-
-function extractImage(block) {
-  const candidates = [
-    block.match(/<(?:media:content|media:thumbnail|enclosure)[^>]+url=["']([^"']+)["']/i)?.[1],
-    block.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1]
-  ].filter(Boolean);
-
-  for (const url of candidates) {
-    const clean = url.replace(/&amp;/g, "&");
-    if (/^https?:\/\//i.test(clean) && !/(pixel|tracking|spacer|1x1)/i.test(clean)) {
-      return clean;
-    }
-  }
-  return "";
-}
-
-function parseFeedXml(xml, topic, sourceName) {
-  const items = [];
-  const blocks = [
-    ...(xml.match(/<item\b[\s\S]*?<\/item>/gi) || []),
-    ...(xml.match(/<entry\b[\s\S]*?<\/entry>/gi) || [])
-  ];
-
-  for (const block of blocks) {
-    const title = decodeEntities(extractTag(block, ["title"]));
-    if (!title) continue;
-
-    let url = decodeEntities(extractTag(block, ["link", "guid"]));
-    if (!url) {
-      url = block.match(/<link[^>]+href=["']([^"']+)["']/i)?.[1] || "";
-    }
-
-    const summary = decodeEntities(
-      extractTag(block, ["description", "summary", "content:encoded", "content"])
-    ).slice(0, 260);
-
-    if (AD_PATTERNS.some((re) => re.test(`${title} ${summary}`))) continue;
-
-    const rawDate = extractTag(block, ["pubDate", "published", "updated", "dc:date"]);
-    const parsedDate = Date.parse(rawDate);
-    const date = Number.isNaN(parsedDate) ? new Date().toISOString() : new Date(parsedDate).toISOString();
-
-    items.push({
-      id: `${topic}:${url || title}`.slice(0, 180),
-      topic,
-      title,
-      source: sourceName,
-      date,
-      summary,
-      url,
-      image: extractImage(block)
-    });
-  }
-  return items;
-}
-
-async function fetchFeed(topic, source) {
-  const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 12000);
-  try {
-    const res = await fetch(source.url, {
-      signal: controller.signal,
-      headers: { "User-Agent": "MorgennewsBot/0.8 (+github-actions)" }
-    });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    const xml = await res.text();
-    return parseFeedXml(xml, topic, source.name);
-  } catch (err) {
-    console.warn(`[WARN] ${topic} / ${source.name}: ${err.message}`);
-    return [];
-  } finally {
-    clearTimeout(timer);
-  }
-}
-
-function extractSourceSuffix(title = "") {
-  const m = title.match(/\s+-\s+([^-]+)$/);
-  return m ? m[1].trim().toLowerCase() : "";
-}
-
-function isBlockedItem(item) {
-  const url = (item.url || "").toLowerCase();
-  const title = (item.title || "").toLowerCase();
-  const suffix = extractSourceSuffix(item.title);
-
-  return BLOCKED_SOURCES.some((entry) => {
-    const needle = entry.trim().toLowerCase();
-    return needle && (url.includes(needle) || title.includes(needle) || suffix.includes(needle));
+const AGE_DAYS = {"Schlagzeilen":3,"Lokales":14,"Politik":7,"Wirtschaft":14,"Rente & Soziales":14,"Digital":7,"Honor Huawei":30,"E-Bike":14,"Kochen":14,"Brot backen":30,"Ninja Küche":730,"Gastro/Kita":90,"Smart Home":14,"Android Auto":14,"ChatGPT":7};
+const AD = /\b(?:anzeige|advertorial|sponsored|affiliate(?:link)?|deal der woche|schnäppchen|rabattiert|rabattcode|gutscheincode|black friday|cyber monday|kaufangebot|zinsfrei|finanzierung|bestpreis|jetzt kaufen|tickets gewinnen|tiefstpreis|rekordpreis|rabatt|premium sale)\b|\*werbung\*/i;
+const BLOCKED = ["news.de"];
+const ENTITIES = {amp:"&",lt:"<",gt:">",quot:'"',apos:"'",nbsp:" ",auml:"ä",ouml:"ö",uuml:"ü",Auml:"Ä",Ouml:"Ö",Uuml:"Ü",szlig:"ß",ndash:"–",mdash:"—",hellip:"…",laquo:"«",raquo:"»"};
+function entities(str="") {
+  return String(str).replace(/&(#x[\da-f]+|#\d+|[a-z]+);/gi,(m,k)=>{
+    if(k[0]==="#"){const n=k[1].toLowerCase()==="x"?parseInt(k.slice(2),16):Number(k.slice(1));return n>0&&n<=0x10ffff&&!(n>=0xd800&&n<=0xdfff)?String.fromCodePoint(n):m;}
+    return ENTITIES[k]??m;
   });
 }
-
-function canonicalKey(item) {
-  const normUrl = (item.url || "")
-    .replace(/^https?:\/\/(www\.)?/i, "")
-    .replace(/[?#].*$/, "")
-    .toLowerCase();
-  const normTitle = item.title.toLowerCase().replace(/[^a-z0-9äöüß]+/g, " ").trim();
-  return normUrl || normTitle;
+function cdata(s=""){return s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g,"$1");}
+function plain(s=""){return entities(entities(cdata(s))).replace(/<[^>]+>/g," ").replace(/[\s\u200b\u200c\u200d]+/g," ").trim();}
+function tag(block,names){
+  for(const name of names){const m=block.match(new RegExp("<"+name+"(?:\\s[^>]*)?>([\\s\\S]*?)</"+name+"\\s*>","i"));if(m&&m[1].trim())return m[1].trim();}
+  return "";
 }
-
-function normalizeTitleKey(title = "") {
-  return title
-    .toLowerCase()
-    .replace(/\s+-\s+[a-z0-9äöüß.\s-]+$/i, "")
-    .replace(/[^a-z0-9äöüß]+/g, " ")
-    .trim();
+function attr(element,name){const m=element.match(new RegExp("(?:^|\\s)"+name+"\\s*=\\s*([\"'])([\\s\\S]*?)\\1","i"));return m?entities(m[2]):"";}
+function httpUrl(raw,base){
+  try{const u=new URL(entities(cdata(raw)).trim(),base);return /^https?:$/.test(u.protocol)&&!u.username&&!u.password?u.href:"";}catch{return "";}
 }
-
-function interleaveBySource(results, maxPerSource = MAX_PER_SOURCE) {
-  const queues = results.map((items) =>
-    items
-      .filter((item) => !isBlockedItem(item))
-      .sort((a, b) => Date.parse(b.date) - Date.parse(a.date))
-      .slice(0, maxPerSource)
-  );
-
-  const merged = [];
-  let added = true;
-  while (added) {
-    added = false;
-    for (const q of queues) {
-      if (q.length > 0) {
-        merged.push(q.shift());
-        added = true;
-      }
-    }
+function extractLink(block,base){
+  const links=block.match(/<link\b[^>]*>/gi)||[];
+  for(const l of links){const h=attr(l,"href"), rel=attr(l,"rel");if(h&&(!rel||rel==="alternate")){const u=httpUrl(h,base);if(u)return u;}}
+  const raw=tag(block,["link","guid"]);
+  return raw?httpUrl(raw,base):"";
+}
+function extractImage(block,base){
+  const parts=[...entities(cdata(block)).matchAll(/<(media:content|media:thumbnail|enclosure|img)\b[^>]*>/gi)];
+  for(const m of parts){
+    const type=attr(m[0],"type"), medium=attr(m[0],"medium");
+    if((type&&!type.startsWith("image/"))||(medium&&medium!=="image"))continue;
+    const raw=attr(m[0],m[1].toLowerCase()==="img"?"src":"url");if(!raw)continue;
+    const u=httpUrl(raw,base);
+    if(u&&!/(tracking|spacer|1x1|pixel|\.mp[34](?:\?|$)|\.m4a(?:\?|$))/i.test(u))return u;
   }
-  return merged;
+  return "";
+}
+function publisherTitle(title,publisher){
+  const suffix=" - "+publisher;
+  return publisher&&title.toLowerCase().endsWith(suffix.toLowerCase())?title.slice(0,-suffix.length).trim():title;
+}
+function titleKey(t=""){return t.toLowerCase().normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu," ").trim();}
+function canonicalKey(item){
+  try{const u=new URL(item.url);u.hash="";for(const k of [...u.searchParams.keys()])if(/^utm_|^(oc|gclid|fbclid|ref)$/i.test(k))u.searchParams.delete(k);return u.hostname.replace(/^www\./,"")+u.pathname.replace(/\/$/,"")+u.search;}
+  catch{return titleKey(item.title);}
+}
+function sourceKey(s=""){return s.toLowerCase().replace(/^www\./,"").trim();}
+function badItem(a){const s=sourceKey(a.source);return AD.test(a.title+" "+(a.summary||""))||/\/(?:werbung|anzeige|advertorial|sponsored)(?:[/-]|$)/i.test(a.url)||BLOCKED.some(x=>s===x||s.endsWith("."+x));}
+
+export function relevant(a){
+  const t=(a.title+" "+(a.summary||"")).toLowerCase(), source=a.source||"";
+  switch(a.topic){
+    case "Lokales": return !/tickets.{0,30}gewinnen|kino(?:programm|film)|^vorschau:/i.test(a.title)&&(/wiesbaden|rheingau|walluf|eltville|geisenheim|oestrich|rüdesheim|schlangenbad|kiedrich|lorch|rheingau-taunus/i.test(a.title)||/stadt wiesbaden|wiesbaden aktuell|merkurist wiesbaden/i.test(source+" "+(a.feed||"")));
+    case "Politik": return /politik|regierung|bundeskanzler|minister|bundestag|parlament|koalition|wahl|opposition|partei|europäische union|\beu\b|\bnato\b|diplomat|staatschef|präsident|gesetz|haushalt|afd|\bcdu\b|\bcsu\b|\bspd\b|grüne|linke|\bfdp\b|\bbsw\b/i.test(t);
+    case "Rente & Soziales": return /rente|rentner|sozialversicherung|grundsicherung|bürgergeld|pflegeversicherung|sozialhilfe|sozialleistung/i.test(t);
+    case "Honor Huawei": return /\b(honor|huawei|matepad|matebook|mate\s?\d+)\b/i.test(t)&&/smartphone|handy|tablet|magic|mate|watch|nova|pura|fold|android|harmonyos|technik|mobil/i.test(t);
+    case "E-Bike": return /e[- ]?bike|pedelec|brose.{0,30}(?:motor|rad)|elektrofahrrad/i.test(t)&&!/\b(unfall|diebstahl|gestohlen|verletzte|tödlich)\b/i.test(t);
+    case "Kochen": return /rezept|koch(?:en|technik|tipp)|küchentipp|zubereit|gerichte/i.test(t);
+    case "Brot backen": return (/Plötzblog|Brotbackliebe/i.test(a.feed||"")&&/brot|brötchen|sauerteig|teig|back/i.test(t))||/sauerteig|brot.{0,20}(?:backen|rezept|teig)|(?:backen|rezept|teig).{0,20}brot|brötchen.{0,20}(?:backen|rezept)|brotteig/i.test(t);
+    case "Ninja Küche": return Boolean(ninjaDevice(a))&&!/günstiger|preis|\bangebot\b|\bsale\b|\bspare\b|\bkosten?\b|\bamazon\b|\beuro\b|€|statt\s+ninja|ninjas?\s+slushi\s+twist/i.test(a.title)&&/rezept|tipp|anleitung|zubereit|kochprogramm|programme.{0,30}getestet|frozen cocktails|bedienung|faq/i.test(t);
+    case "Gastro/Kita": return !/\bm\s*\/\s*w\s*\/\s*d\b|\ball gender\b|auszubildende|^ausbildung |karrierechance|stellenangebot|jobangebot/i.test(a.title)&&/gastro|küche|koch|essen|verpflegung|speise|restaurant|hotel|catering|lebensmittel|hygiene|ernährung|dge/i.test(t);
+    case "Smart Home": return !/heimkinotest|filmrezension/i.test(a.title)&&/smart[- ]?home|home assistant|zigbee|matter[- ](?:standard|gerät|smart|update|support)|smarte? (?:steckdose|lampe|thermostat|beleuchtung)|hausautomation|openhab|homematic/i.test(t);
+    case "Android Auto": return /android auto/i.test(t);
+    case "ChatGPT": return /chatgpt|openai|gpt[- ]?[456]/i.test(t);
+    default:return true;
+  }
+}
+function ninjaDevice(a){
+  const t=(a.title+" "+(a.summary||"")).toLowerCase();
+  if(/\bninja\s+combi\b|\bsfp700\b/.test(t))return "Combi";
+  if(/\bninja\s+creami\b|\bnc300\b/.test(t)&&!/deluxe|scoop\s*(?:&|and|und)\s*swirl/i.test(t))return "CREAMi";
+  if(/\bninja\s+slushi\b|\bfs301\b/.test(t))return "SLUSHi";
+  if(/ninja.{0,35}(?:pizzaofen|pizza oven|outdoor[- ]ofen)|\boo101\b/.test(t)&&!/woodfire[- ]grill/i.test(t))return "Pizzaofen";
+  return "";
+}
+export function parseFeedXml(xml,topic,src,now=Date.now()){
+  if(!/<(?:rss|feed|rdf:RDF)\b/i.test(xml)||/<html\b/i.test(xml.slice(0,500)))throw Error("Kein gültiger RSS-/Atom-Feed");
+  const blocks=[...(xml.match(/<item\b[\s\S]*?<\/item\s*>/gi)||[]),...(xml.match(/<entry\b[\s\S]*?<\/entry\s*>/gi)||[])];
+  if(!blocks.length)throw Error("Feed enthält keine Einträge");
+  const articles=[];let validEntries=0;
+  for(const block of blocks){
+    const publisher=src.google?plain(tag(block,["source"]))||src.name:src.name;
+    const title=publisherTitle(plain(tag(block,["title"])),src.google?publisher:"");
+    const url=extractLink(block,src.url);
+    const date=Date.parse(plain(tag(block,["pubDate","published","dc:date","updated"])));
+    if(!title||!url||!Number.isFinite(date)||date>now+5*60000)continue;
+    validEntries++;
+    if(AD.test(plain(tag(block,["category"]))))continue;
+    let summary=plain(tag(block,["description","summary","content:encoded","content"])).slice(0,260);
+    if(src.google&&[titleKey(title),titleKey(title+" "+publisher)].includes(titleKey(summary)))summary="";
+    const item={id:(topic+":"+url).slice(0,180),topic,title,source:publisher,feed:src.name,date:new Date(date).toISOString(),summary,url,image:extractImage(block,src.url)};
+    if(topic==="Ninja Küche")item.device=ninjaDevice(item);
+    if(!badItem(item)&&relevant(item))articles.push(item);
+  }
+  return {articles,entries:blocks.length,validEntries};
+}
+export function decodeXml(bytes,contentType=""){
+  const ascii=new TextDecoder("ascii").decode(bytes.slice(0,400));
+  const charset=contentType.match(/charset\s*=\s*["']?([\w-]+)/i)?.[1]||ascii.match(/encoding\s*=\s*["']([^"']+)/i)?.[1]||"utf-8";
+  try{return new TextDecoder(charset).decode(bytes);}catch{return new TextDecoder("utf-8").decode(bytes);}
+}
+function fresh(a,now){if(a.evergreen&&a.topic==="Ninja Küche")return true;const date=Date.parse(a.date);return Number.isFinite(date)&&date<=now+5*60000&&date>=now-(AGE_DAYS[a.topic]||14)*DAY;}
+function unique(items){
+  const urls=new Set(), titles=new Set(), out=[];
+  for(const a of items){
+    const u=canonicalKey(a),t=titleKey(a.title);
+    if(!u||!t||urls.has(u)||titles.has(t))continue;
+    urls.add(u);titles.add(t);out.push(a);
+  }
+  return out;
+}
+const recentFirst=(a,b)=>(Date.parse(b.date)||0)-(Date.parse(a.date)||0);
+export function pickArticles(items,topic,now=Date.now()){
+  const candidates=unique(items.filter(a=>fresh(a,now)&&!badItem(a)&&relevant(a)).sort(recentFirst));
+  const guides=topic==="Ninja Küche"?candidates.filter(a=>a.evergreen):[];
+  const sorted=candidates.filter(a=>!a.evergreen);
+  const counts=new Map(), selected=[];
+  for(const a of guides)counts.set(ninjaDevice(a),(counts.get(ninjaDevice(a))||0)+1);
+  const max=topic==="Ninja Küche"?10:15;
+  for(const a of sorted){
+    const key=topic==="Ninja Küche"?ninjaDevice(a):sourceKey(a.source);
+    if((counts.get(key)||0)>=max)continue;
+    counts.set(key,(counts.get(key)||0)+1);selected.push(a);
+    if(selected.length>=MAX_PER_TOPIC-guides.length)break;
+  }
+  // Keine künstliche Auffüllung mit veralteten oder irrelevanten Treffern.
+  return [...selected,...guides].slice(0,MAX_PER_TOPIC);
 }
 
-async function main() {
-  const allArticles = [];
-
-  for (const [topic, sources] of Object.entries(FEEDS)) {
-    const results = await Promise.all(sources.map((s) => fetchFeed(topic, s)));
-    const balanced = interleaveBySource(results);
-
-    const seenKeys = new Set();
-    const seenTitles = new Set();
-    const deduped = [];
-    const sourceCounts = new Map();
-
-    for (const item of balanced) {
-      const key = canonicalKey(item);
-      const tKey = normalizeTitleKey(item.title);
-      if (!key || seenKeys.has(key)) continue;
-      if (tKey && seenTitles.has(tKey)) continue;
-
-      seenKeys.add(key);
-      if (tKey) seenTitles.add(tKey);
-      deduped.push(item);
-      sourceCounts.set(item.source, (sourceCounts.get(item.source) || 0) + 1);
-      if (deduped.length >= MAX_PER_TOPIC) break;
-    }
-
-    allArticles.push(...deduped);
-    const breakdown = [...sourceCounts.entries()].map(([k, v]) => `${k}: ${v}`).join(", ");
-    console.log(`[OK] ${topic}: ${deduped.length} Artikel (${breakdown})`);
-  }
-
-  const payload = {
-    generatedAt: new Date().toISOString(),
-    maxPerTopic: MAX_PER_TOPIC,
-    totalArticles: allArticles.length,
-    articles: allArticles
+async function download(src,fetchImpl=fetch){
+  const res=await fetchImpl(src.url,{signal:AbortSignal.timeout(18000),headers:{"User-Agent":"Morgenblick RSS Reader/1.0","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1"}});
+  if(!res.ok){const e=Error("HTTP "+res.status);e.status=res.status;throw e;}
+  const bytes=new Uint8Array(await res.arrayBuffer());
+  if(bytes.length>8000000)throw Error("Feed zu groß");
+  return decodeXml(bytes,res.headers.get("content-type")||"");
+}
+export async function build({previous={},now=Date.now(),fetchImpl=fetch,feeds=FEEDS}={}){
+  const old=Array.isArray(previous.articles)?previous.articles:[];
+  let all=[],status=[],successful=0;
+  const cache=new Map(), paused=new Set();
+  const get=src=>{
+    if(cache.has(src.url))return cache.get(src.url);
+    const host=new URL(src.url).host;
+    if(paused.has(host))throw Error("Pausiert nach HTTP 429; nächster planmäßiger Abruf");
+    const promise=download(src,fetchImpl).catch(e=>{if(e.status===429)paused.add(host);throw e;});
+    cache.set(src.url,promise);
+    return promise;
   };
-
-  await fs.writeFile(OUT_FILE, JSON.stringify(payload, null, 2), "utf8");
-  console.log(`Gespeichert: ${OUT_FILE} (${allArticles.length} Artikel)`);
+  const order=Object.keys(feeds);
+  const priority=["Ninja Küche","Lokales", ...order.filter(t=>!["Ninja Küche","Lokales"].includes(t))].filter(t=>t in feeds);
+  for(const topic of priority){
+    const sources=feeds[topic];
+    const results=[];
+    // Begrenzte Parallelität: insbesondere Google News nicht mit Anfragen überfluten.
+    for(let i=0;i<sources.length;i+=2){
+      results.push(...await Promise.all(sources.slice(i,i+2).map(async src=>{
+        try{
+          const {articles,entries,validEntries}=parseFeedXml(await get(src),topic,src,now);
+          if(!validEntries)throw Error("Keine Einträge mit gültigem Link und Datum");
+          successful++;
+          return {name:src.name,ok:true,entries,articles};
+        }catch(e){return {name:src.name,ok:false,error:String(e.message||e),articles:[]};}
+      })));
+    }
+    const failures=results.filter(r=>!r.ok), names=new Set(failures.map(r=>r.name));
+    const previousTopic=old.filter(a=>a.topic===topic).map(a=>{
+      if(!a.feed&&/Google News/i.test(a.source||"")){const m=a.title?.match(/^(.*) - ([^-]+)$/);if(m)return {...a,feed:a.source,source:m[2].trim(),title:m[1].trim()};}
+      return a;
+    });
+    let pool=results.flatMap(r=>r.articles);
+    if(topic==="Ninja Küche"&&feeds===FEEDS)pool.push(...NINJA_GUIDES);
+    if(failures.length){
+      const backup=previousTopic.filter(a=>failures.length===results.length||names.has(a.feed||a.source)||!a.feed||!sources.some(s=>s.name===a.feed)).map(a=>({...a,cached:true}));
+      pool.push(...backup);
+    }
+    let picked=pickArticles(pool,topic,now);
+    if(failures.length===results.length&&previousTopic.length){
+      // Bei einem vollständigen Rubrikausfall die letzte Ausgabe sichtbar erhalten,
+      // auch wenn sie inzwischen älter ist; nie ein neues Artikeldatum erfinden.
+      picked=unique(previousTopic.filter(a=>!badItem(a)&&relevant(a)&&!a.evergreen).sort(recentFirst)).slice(0,MAX_PER_TOPIC).map(a=>({...a,cached:true}));
+      if(topic==="Ninja Küche"&&feeds===FEEDS)picked=pickArticles([...picked,...NINJA_GUIDES],topic,now);
+    }
+    all.push(...picked);
+    status.push({topic,count:picked.length,failed:failures.length,feeds:results.map(({name,ok,entries,error,articles})=>({name,ok,...(ok?{entries,accepted:articles.length}:{error})}))});
+  }
+  if(successful===0&&!old.length)throw Error("Alle Quellen ausgefallen; keine bisherige Ausgabe vorhanden");
+  // Ein Totalausfall darf weder den Inhalt noch den letzten erfolgreichen Stand ersetzen.
+  if(successful===0){all=old.map(a=>({...a,cached:true}));}
+  if(successful>0){all.sort((a,b)=>order.indexOf(a.topic)-order.indexOf(b.topic)||recentFirst(a,b));status.sort((a,b)=>order.indexOf(a.topic)-order.indexOf(b.topic));}
+  return {generatedAt:successful>0?new Date(now).toISOString():previous.generatedAt||null,checkedAt:new Date(now).toISOString(),maxPerTopic:MAX_PER_TOPIC,totalArticles:all.length,topics:Object.keys(feeds),sourceStatus:status,articles:all};
 }
 
-main();
+async function main(){
+  const out=path.resolve(process.env.MORGENBLICK_OUTPUT||"news.json");
+  let previous={};
+  try{previous=JSON.parse(await fs.readFile(out,"utf8"));}catch(e){if(e.code!=="ENOENT")throw e;}
+  const result=await build({previous});
+  for(const s of result.sourceStatus){
+    for(const f of s.feeds)if(!f.ok)console.warn("[WARN] "+s.topic+" / "+f.name+": "+f.error);
+    console.log("[INFO] "+s.topic+": "+s.count+" Artikel; "+s.failed+" Quellenfehler");
+  }
+  const tmp=out+".tmp";
+  await fs.writeFile(tmp,JSON.stringify(result,null,2)+"\n","utf8");
+  await fs.rename(tmp,out);
+  console.log("Gespeichert: "+out+" ("+result.totalArticles+" Artikel)");
+}
+if(process.argv[1]&&pathToFileURL(path.resolve(process.argv[1])).href===import.meta.url)main().catch(e=>{console.error(e);process.exitCode=1;});

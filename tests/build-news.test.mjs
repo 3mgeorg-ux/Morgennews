@@ -1,0 +1,76 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parseFeedXml,pickArticles,build,decodeXml} from '../scripts/build-news.mjs';
+
+const now=Date.parse('2026-12-26T12:00:00Z');
+const date='Sat, 26 Dec 2026 10:00:00 GMT';
+const src={name:'Quelle',url:'https://example.test/feed'};
+const item=(title,url='https://example.test/1',pubDate=date,extra='')=>`<item><title>${title}</title><link>${url}</link><pubDate>${pubDate}</pubDate>${extra}</item>`;
+const rss=(...items)=>`<?xml version="1.0"?><rss><channel>${items.join('')}</channel></rss>`;
+const response=xml=>new Response(xml,{headers:{'content-type':'application/rss+xml; charset=utf-8'}});
+
+test('RSS: korrekte Daten, Entitäten und nur Bild-Enclosures',()=>{
+ const r=parseFeedXml(rss(item('Brot &amp; Brötchen','https://example.test/a',date,'<description>Text &amp;nbsp; heute</description><enclosure type="audio/mpeg" url="https://example.test/a.mp3"/><media:thumbnail url="https://example.test/a.jpg"/>')), 'Schlagzeilen',src,now);
+ assert.equal(r.articles[0].title,'Brot & Brötchen');
+ assert.equal(r.articles[0].summary,'Text heute');
+ assert.equal(r.articles[0].image,'https://example.test/a.jpg');
+ assert.equal(r.articles[0].date,'2026-12-26T10:00:00.000Z');
+});
+test('Atom: alternate link statt self, published statt updated',()=>{
+ const xml=`<feed><entry><title>News</title><link rel="self" href="https://example.test/api"/><link href="https://example.test/article" rel="alternate"/><published>2026-12-25T10:00:00Z</published><updated>2026-12-26T10:00:00Z</updated></entry></feed>`;
+ const a=parseFeedXml(xml,'Digital',src,now).articles[0];
+ assert.equal(a.url,'https://example.test/article');
+ assert.equal(a.date,'2026-12-25T10:00:00.000Z');
+});
+test('Google News: Originalverlag statt Suchfeed, keine wiederholte Vorschau',()=>{
+ const a=parseFeedXml(rss(item('Ninja Combi Rezept - Verlag','https://news.google.com/rss/articles/a',date,'<description><![CDATA[<a>Ninja Combi Rezept</a>&amp;nbsp; Verlag]]></description><source url="https://verlag.test">Verlag</source>')),'Ninja Küche',{...src,google:true},now).articles[0];
+ assert.equal(a.source,'Verlag');assert.equal(a.title,'Ninja Combi Rezept');assert.equal(a.summary,'');assert.equal(a.device,'Combi');
+});
+test('Fehlerhafte Daten werden nicht als neue Nachrichten erfunden',()=>{
+ const r=parseFeedXml(rss(item('Ohne Datum','https://example.test/a','unbekannt'),item('Zukunft','https://example.test/b','Sat, 26 Dec 2026 15:00:00 GMT'),item('Anzeige jetzt kaufen','https://example.test/c')),'Schlagzeilen',src,now);
+ assert.equal(r.articles.length,0);
+ assert.throws(()=>parseFeedXml('<html>Fehler</html>','Digital',src,now));
+});
+test('ISO-8859-1 aus Golem wird richtig dekodiert',()=>{
+ const bytes=Uint8Array.from(Buffer.from('<?xml encoding="ISO-8859-1"?><rss>könnte</rss>','latin1'));
+ assert.match(decodeXml(bytes,'text/xml; charset=ISO-8859-1'),/könnte/);
+});
+test('Ninja: nur passende Geräte, kein Deluxe und kein Woodfire-Grill',()=>{
+ const r=parseFeedXml(rss(...['Ninja Combi Rezept','Ninja CREAMi Eis Rezept','Ninja CREAMi Deluxe Rezept','Ninja SLUSHi Rezept','Ninja Woodfire Grill Tipps','Ninja Pizzaofen Tipps'].map((t,i)=>item(t,'https://example.test/'+i))),'Ninja Küche',src,now);
+ assert.deepEqual(r.articles.map(a=>a.device),['Combi','CREAMi','SLUSHi','Pizzaofen']);
+});
+test('30 Artikel max, Dubletten vorher, ältere Treffer entfallen, neueste zuerst',()=>{
+ const base={topic:'Schlagzeilen',source:'A',date:'2026-12-26T10:00:00Z',summary:''};
+ const a=Array.from({length:50},(_,i)=>({...base,source:i%2?'A':'B',title:'Artikel '+i,url:'https://example.test/'+i}));
+ a.push({...base,title:'Artikel 0',url:'https://example.test/duplicate'}, {...base,title:'Alt',url:'https://example.test/alt',date:'2026-12-20T10:00:00Z'});
+ const p=pickArticles(a,'Schlagzeilen',now);
+ assert.equal(p.length,30);assert.equal(new Set(p.map(x=>x.title)).size,30);assert.ok(!p.some(x=>x.title==='Alt'));
+ assert.ok(p.every((x,i)=>i===0||Date.parse(p[i-1].date)>=Date.parse(x.date)));
+});
+test('Teilausfall: letzte Ausgabe der fehlgeschlagenen Quelle erhalten',async()=>{
+ const feeds={'Schlagzeilen':[src,{name:'Zweite',url:'https://two.test/feed'}]};
+ const old={id:'old',topic:'Schlagzeilen',title:'Alte Nachricht',source:'Zweite',feed:'Zweite',url:'https://two.test/old',date:'2026-12-25T12:00:00Z'};
+ const r=await build({previous:{generatedAt:old.date,articles:[old]},now,feeds,fetchImpl:async url=>url===src.url?response(rss(item('Neu'))):new Response('',{status:503})});
+ assert.equal(r.articles.length,2);assert.equal(r.articles.find(a=>a.id==='old').cached,true);assert.equal(r.sourceStatus[0].failed,1);
+});
+test('Totalausfall: alter Nachrichtenzeitpunkt und alle bisherigen Artikel bleiben',async()=>{
+ const previous={generatedAt:'2026-12-25T09:00:00Z',articles:[{id:'alt',title:'Alt',topic:'Schlagzeilen',source:'Quelle',url:'https://example.test/alt',date:'2026-12-25T09:00:00Z'}]};
+ const r=await build({previous,now,feeds:{'Schlagzeilen':[src]},fetchImpl:async()=>new Response('',{status:503})});
+ assert.equal(r.generatedAt,previous.generatedAt);assert.equal(r.articles[0].id,'alt');assert.equal(r.sourceStatus[0].failed,1);
+});
+test('429: weitere Quellen desselben Hosts werden pausiert',async()=>{
+ let requests=0;
+ const r=await build({previous:{generatedAt:'2026-12-25T09:00:00Z',articles:[{id:'alt',title:'Alt',topic:'Schlagzeilen',source:'Quelle',url:'https://example.test/alt',date:'2026-12-25T09:00:00Z'}]},now,feeds:{'Schlagzeilen':[src],Digital:[{name:'andere',url:'https://example.test/second'}]},fetchImpl:async()=>{requests++;return new Response('',{status:429});}});
+ assert.equal(requests,1);assert.match(r.sourceStatus[1].feeds[0].error,/Pausiert/);
+});
+test('Ninja-Angebote, Twist und Gastro-Stellenanzeigen werden ausgeschlossen',()=>{
+ const ninja=parseFeedXml(rss(item('Ninja SLUSHi Rezept nur 120 Euro'),item('Ninja SLUSHi Twist Rezept','https://example.test/twist'),item('Ninja Combi Tipps','https://example.test/combi')),'Ninja Küche',src,now);
+ assert.deepEqual(ninja.articles.map(a=>a.device),['Combi']);
+ const gastro=parseFeedXml(rss(item('Ausbildung Koch (m/w/d)'),item('Kita-Küche: neues Verpflegungskonzept','https://example.test/kita')),'Gastro/Kita',src,now);
+ assert.equal(gastro.articles.length,1);
+});
+test('Ninja-Ratgeber ohne Datum bleiben als solche unter den datierten Artikeln',()=>{
+ const a={topic:'Ninja Küche',title:'Ninja Combi Rezept',source:'A',date:null,evergreen:true,url:'https://example.test/guide'};
+ const b={topic:'Ninja Küche',title:'Ninja SLUSHi Rezept',source:'B',date:'2026-12-26T10:00:00Z',url:'https://example.test/news'};
+ assert.deepEqual(pickArticles([a,b],'Ninja Küche',now).map(x=>x.url),[b.url,a.url]);
+});
