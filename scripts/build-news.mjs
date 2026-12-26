@@ -15,13 +15,18 @@ export const FEEDS = {
     feed("Tagesschau","https://www.tagesschau.de/index~rss2.xml"),
     feed("Deutschlandfunk","https://www.deutschlandfunk.de/nachrichten-100.rss"),
     feed("ZDFheute","https://www.zdfheute.de/rss/zdf/nachrichten"),
-    feed("n-tv","https://www.n-tv.de/rss")
+    feed("n-tv","https://www.n-tv.de/rss"),
+    feed("FAZ","https://www.faz.net/rss/aktuell/"),
+    feed("DER SPIEGEL","https://www.spiegel.de/index.rss"),
+    feed("WELT","https://www.welt.de/feeds/latest.rss"),
+    feed("t-online","https://www.t-online.de/nachrichten/feed.rss")
   ],
   "Lokales": [
     feed("Stadt Wiesbaden","https://www.wiesbaden.de/pressemitteilungen/?sp%3Aout=rss"),
     feed("Wiesbaden aktuell","https://wiesbadenaktuell.de/feed/"),
     feed("Merkurist Wiesbaden","https://www.merkurist.de/newsfeed/wiesbaden/"),
     feed("hessenschau","https://www.hessenschau.de/index.rss"),
+    google("FFH Regional","site:ffh.de (Wiesbaden OR Rheingau OR Walluf) when:14d"),
     google("Rheingau und Walluf","(Rheingau OR Walluf OR Eltville OR Geisenheim OR Oestrich-Winkel OR Rüdesheim) when:14d"),
     google("Wiesbaden","Wiesbaden when:14d")
   ],
@@ -37,10 +42,11 @@ export const FEEDS = {
   "Wirtschaft": [
     feed("Tagesschau Wirtschaft","https://www.tagesschau.de/wirtschaft/index~rss2.xml"),
     feed("Deutschlandfunk Wirtschaft","https://www.deutschlandfunk.de/wirtschaft-106.rss"),
-    feed("n-tv Wirtschaft","https://www.n-tv.de/wirtschaft/rss")
+    feed("n-tv Wirtschaft","https://www.n-tv.de/wirtschaft/rss"),
+    feed("t-online Wirtschaft","https://www.t-online.de/finanzen/feed.rss")
   ],
   "Rente & Soziales": [feed("Rentenbescheid24","https://rentenbescheid24.de/feed/"),feed("Gegen Hartz","https://www.gegen-hartz.de/feed"),google("Google News Rente","(Rente OR Aktivrente OR Sozialversicherung OR Grundsicherung) when:7d")],
-  "Digital": [HEISE,GOLEM],
+  "Digital": [HEISE,GOLEM,feed("Teltarif","https://www.teltarif.de/feed/news/20.rss2"),feed("Notebookcheck","https://www.notebookcheck.com/News.37.100.html"),feed("Netzwelt","https://feeds.feedburner.com/netzwelt"),feed("PC-WELT","https://www.pcwelt.de/feed?story_types=news%2Cfeature"),feed("Caschys Blog","https://stadt-bremerhaven.de/feed/"),feed("t-online Digital","https://www.t-online.de/digital/feed.rss")],
   "Honor Huawei": [feed("Huawei Blog","https://www.huaweiblog.de/feed/"),google("Honor","(Honor Smartphone OR Honor Tablet OR Honor Magic) when:30d"),google("Huawei","(Huawei Smartphone OR Huawei MatePad OR Huawei Watch) when:30d")],
   "E-Bike": [feed("wattmoves","https://wattmoves.de/feed/"),feed("E-Bike News","https://ebike-news.de/feed/"),feed("Pedelec & Elektro-Fahrrad","https://www.pedelec-elektro-fahrrad.de/feed/"),google("Google News E-Bike","(E-Bike OR Pedelec OR Brose E-Bike) when:14d")],
   "Kochen": [feed("Gaumenfreundin","https://www.gaumenfreundin.de/feed/"),feed("Einfach Malene","https://www.einfachmalene.de/feed/"),feed("Emmi kocht einfach","https://emmikochteinfach.de/feed/"),google("Google News Kochen","(Kochrezept OR Rezepte OR Kochtechnik) when:14d")],
