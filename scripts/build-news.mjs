@@ -317,6 +317,10 @@ export async function build({previous={},now=Date.now(),fetchImpl=fetch,feeds=FE
     for(let i=0;i<sources.length;i+=2){
       results.push(...await Promise.all(sources.slice(i,i+2).map(async src=>{
         try{
+          // Anbieterbezogene Google-Suche nur bei fehlenden frischen Direktartikeln.
+          const directName=src.google&&src.name.endsWith(" (Google News)")?src.name.slice(0,-14):null;
+          if(directName&&results.some(r=>r.name===directName&&r.ok&&r.articles.some(a=>fresh(a,now))))
+            return {name:src.name,ok:true,entries:0,articles:[],skipped:true};
           const {articles,entries,validEntries}=parseFeedXml(await get(src),topic,src,now);
           if(!validEntries)throw Error("Keine Einträge mit gültigem Link und Datum");
           successful++;
@@ -343,7 +347,7 @@ export async function build({previous={},now=Date.now(),fetchImpl=fetch,feeds=FE
       if(topic==="Ninja Küche"&&feeds===FEEDS)picked=pickArticles([...picked,...NINJA_GUIDES],topic,now);
     }
     all.push(...picked);
-    status.push({topic,count:picked.length,failed:failures.length,feeds:results.map(({name,ok,entries,error,articles})=>({name,ok,...(ok?{entries,accepted:articles.length}:{error})}))});
+    status.push({topic,count:picked.length,failed:failures.length,feeds:results.map(({name,ok,entries,error,articles,skipped})=>({name,ok,...(ok?{entries,accepted:articles.length,...(skipped?{skipped:true}:{})}:{error})}))});
   }
   if(successful===0&&!old.length)throw Error("Alle Quellen ausgefallen; keine bisherige Ausgabe vorhanden");
   // Ein Totalausfall darf weder den Inhalt noch den letzten erfolgreichen Stand ersetzen.
