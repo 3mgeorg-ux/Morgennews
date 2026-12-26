@@ -116,3 +116,16 @@ test('Ein Artikel über ein Firmenlogo darf sein echtes RSS-Bild behalten',async
  assert.equal(r.articles[0].image,a.image);
  assert.equal(extractArticleImage('<meta property="og:image" content="/facebook-profil_version3.png">',a.url),'');
 });
+
+test('Direktfeed hat Vorrang vor anbieterspezifischer Google-Suche',async()=>{
+ const direct={name:'Quelle',url:'https://example.test/feed'};
+ const fallback={name:'Quelle (Google News)',url:'https://news.google.com/rss/search?q=quelle',google:true};
+ const feeds={'Schlagzeilen':[direct,{name:'Andere',url:'https://other.test/feed'},fallback]};
+ let calls=[];
+ const r=await build({now,feeds,fetchImpl:async url=>{calls.push(url);return response(rss(item('Nachricht',url+'/artikel')));}});
+ assert.ok(!calls.includes(fallback.url));
+ assert.equal(r.sourceStatus[0].feeds[2].skipped,true);
+ calls=[];
+ await build({now,feeds,fetchImpl:async url=>{calls.push(url);return url===direct.url?new Response('',{status:503}):response(rss(item('Nachricht',url+'/artikel')));}});
+ assert.ok(calls.includes(fallback.url));
+});
