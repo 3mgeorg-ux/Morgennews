@@ -176,7 +176,7 @@
     }
 
     article.card.read {
-      opacity: 0.65;
+      opacity: 0.6;
     }
 
     .card-media {
@@ -235,3 +235,85 @@
     }
 
     .card-foot {
+      margin-top: auto;
+      padding-top: 0.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+    }
+
+    .card-foot button {
+      padding: 0.25rem 0.55rem;
+      font-size: 0.78rem;
+    }
+
+    .empty {
+      background: var(--paper);
+      border: 1px dashed var(--line);
+      border-radius: var(--radius);
+      padding: 2rem;
+      text-align: center;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-top">
+      <div class="brand">
+        <h1>Morgenblick</h1>
+        <span class="meta" id="todayDate"></span>
+      </div>
+      <div class="actions">
+        <button id="toggleUnreadBtn" type="button">Nur Ungelesene</button>
+        <button id="refreshBtn" class="primary" type="button">Aktualisieren</button>
+      </div>
+    </div>
+    <div class="status-bar" id="statusBar">
+      <span id="statusText">Lade Nachrichten…</span>
+      <span id="countText"></span>
+    </div>
+  </header>
+
+  <nav class="topics" id="topicsNav" aria-label="Rubriken"></nav>
+
+  <main>
+    <div class="toolbar">
+      <input id="searchInput" type="search" placeholder="Artikel durchsuchen…" />
+      <button id="markAllReadBtn" type="button">Sichtbare als gelesen markieren</button>
+    </div>
+    <div id="content"></div>
+  </main>
+
+  <script>
+    const STORAGE_KEY_READ = "morgenblick_read_ids_v1";
+    const STORAGE_KEY_TOPIC = "morgenblick_active_topic_v1";
+
+    let allArticles = [];
+    let activeTopic = localStorage.getItem(STORAGE_KEY_TOPIC) || "Alle";
+    let onlyUnread = false;
+    let searchQuery = "";
+    let readIds = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY_READ) || "[]"));
+
+    const todayDateEl = document.getElementById("todayDate");
+    const statusBarEl = document.getElementById("statusBar");
+    const statusTextEl = document.getElementById("statusText");
+    const countTextEl = document.getElementById("countText");
+    const topicsNavEl = document.getElementById("topicsNav");
+    const contentEl = document.getElementById("content");
+    const searchInputEl = document.getElementById("searchInput");
+    const toggleUnreadBtn = document.getElementById("toggleUnreadBtn");
+    const refreshBtn = document.getElementById("refreshBtn");
+    const markAllReadBtn = document.getElementById("markAllReadBtn");
+
+    todayDateEl.textContent = new Date().toLocaleDateString("de-DE", {
+      weekday: "long",
+      day: "2-digit",
+      month: "long",
+      year: "numeric"
+    });
+
+    function saveReadIds() {
+      localStorage
