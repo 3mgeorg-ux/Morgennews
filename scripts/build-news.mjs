@@ -164,13 +164,25 @@ export async function enrichArticleImages(articles,{previous=[],feeds=FEEDS,fetc
   const allowed=new Map(Object.values(feeds).flat().filter(s=>!s.google).map(s=>[s.name,hostRoot(s.url)]));
   const result=articles.map(a=>({...a,image:imageUrl(a.image||"",a.url)||imageUrl(old.get(canonicalKey(a))||"",a.url)}));
   const requests=new Map(),paused=new Set(),tasks=[];
+  const queues=new Map();
   for(const a of result){
     if(a.image)continue;
     const host=hostRoot(a.url),guide=NINJA_GUIDES.some(g=>g.url===a.url);
-    // Keine Google-Weiterleitungen auflösen; nur die bekannten Originalanbieter abrufen.
     if(!host||host==="google.com"||(!guide&&allowed.get(a.feed||a.source)!==host))continue;
-    if((requests.get(host)||0)>=maxPerHost||tasks.length>=maxRequests)continue;
-    requests.set(host,(requests.get(host)||0)+1);tasks.push({a,host});
+    if(!queues.has(a.topic))queues.set(a.topic,[]);
+    queues.get(a.topic).push({a,host});
+  }
+  // Round-robin across topics; preserve article order within each topic.
+  while(tasks.length<maxRequests&&[...queues.values()].some(q=>q.length)){
+    for(const q of queues.values()){
+      if(tasks.length>=maxRequests)break;
+      while(q.length){
+        const task=q.shift();
+        if((requests.get(task.host)||0)>=maxPerHost)continue;
+        requests.set(task.host,(requests.get(task.host)||0)+1);
+        tasks.push(task);break;
+      }
+    }
   }
   const found=[];
   // Pro Host höchstens eine Anfrage gleichzeitig; Fehler beeinflussen den News-Build nicht.
