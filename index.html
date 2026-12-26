@@ -1,301 +1,19 @@
-<!DOCTYPE html>
-<html lang="de">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#f6f3ec" />
-  <title>Morgenblick – Deine Tageszeitung</title>
-  <style>
-    :root {
-      --bg: #f6f3ec;
-      --paper: #fffdf9;
-      --ink: #1b1b18;
-      --muted: #5c5b54;
-      --line: #dfd9cc;
-      --accent: #1f4e5f;
-      --accent-soft: #e7f0f3;
-      --warn: #8a3b12;
-      --radius: 10px;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.45;
-    }
-
-    header.masthead {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      background: var(--paper);
-      border-bottom: 1px solid var(--line);
-      padding: 0.75rem 1rem;
-    }
-
-    .masthead-top {
-      max-width: 1120px;
-      margin: 0 auto;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-    }
-
-    .brand {
-      display: flex;
-      align-items: baseline;
-      gap: 0.75rem;
-    }
-
-    .brand h1 {
-      margin: 0;
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: 1.65rem;
-      letter-spacing: -0.02em;
-    }
-
-    .meta {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-    }
-
-    button, input, select {
-      font: inherit;
-      border-radius: 8px;
-      border: 1px solid var(--line);
-      background: var(--paper);
-      color: var(--ink);
-      padding: 0.45rem 0.7rem;
-      cursor: pointer;
-    }
-
-    button.primary {
-      background: var(--accent);
-      color: #fff;
-      border-color: var(--accent);
-    }
-
-    button.active {
-      background: var(--accent-soft);
-      border-color: var(--accent);
-      color: var(--accent);
-      font-weight: 600;
-    }
-
-    .status-bar {
-      max-width: 1120px;
-      margin: 0.5rem auto 0;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.5rem;
-      font-size: 0.82rem;
-      color: var(--muted);
-    }
-
-    .status-bar.offline {
-      color: var(--warn);
-      font-weight: 600;
-    }
-
-    nav.topics {
-      max-width: 1120px;
-      margin: 0.75rem auto 0;
-      padding: 0 1rem;
-      display: flex;
-      gap: 0.4rem;
-      overflow-x: auto;
-      scrollbar-width: thin;
-    }
-
-    nav.topics button {
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    main {
-      max-width: 1120px;
-      margin: 1rem auto 3rem;
-      padding: 0 1rem;
-    }
-
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      align-items: center;
-      margin-bottom: 1rem;
-    }
-
-    .toolbar input[type="search"] {
-      flex: 1 1 220px;
-      cursor: text;
-    }
-
-    .section-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      border-bottom: 2px solid var(--ink);
-      padding-bottom: 0.35rem;
-      margin: 1.5rem 0 0.85rem;
-    }
-
-    .section-head h2 {
-      margin: 0;
-      font-family: Georgia, serif;
-      font-size: 1.25rem;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
-      gap: 0.9rem;
-    }
-
-    article.card {
-      background: var(--paper);
-      border: 1px solid var(--line);
-      border-radius: var(--radius);
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-    }
-
-    article.card.read {
-      opacity: 0.6;
-    }
-
-    .card-media {
-      aspect-ratio: 16 / 9;
-      background: #ece7dc;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--muted);
-      font-size: 0.8rem;
-      overflow: hidden;
-    }
-
-    .card-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .card-body {
-      padding: 0.8rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.45rem;
-      flex: 1;
-    }
-
-    .card-meta {
-      display: flex;
-      justify-content: space-between;
-      gap: 0.5rem;
-      font-size: 0.78rem;
-      color: var(--muted);
-    }
-
-    .card h3 {
-      margin: 0;
-      font-size: 1rem;
-      line-height: 1.3;
-    }
-
-    .card h3 a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .card h3 a:hover {
-      text-decoration: underline;
-    }
-
-    .card p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .card-foot {
-      margin-top: auto;
-      padding-top: 0.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.8rem;
-    }
-
-    .card-foot button {
-      padding: 0.25rem 0.55rem;
-      font-size: 0.78rem;
-    }
-
-    .empty {
-      background: var(--paper);
-      border: 1px dashed var(--line);
-      border-radius: var(--radius);
-      padding: 2rem;
-      text-align: center;
-      color: var(--muted);
-    }
-  </style>
-</head>
-<body>
-  <header class="masthead">
-    <div class="masthead-top">
-      <div class="brand">
-        <h1>Morgenblick</h1>
-        <span class="meta" id="todayDate"></span>
-      </div>
-      <div class="actions">
-        <button id="toggleUnreadBtn" type="button">Nur Ungelesene</button>
-        <button id="refreshBtn" class="primary" type="button">Aktualisieren</button>
-      </div>
-    </div>
-    <div class="status-bar" id="statusBar">
-      <span id="statusText">Lade Nachrichten…</span>
-      <span id="countText"></span>
-    </div>
-  </header>
-
-  <nav class="topics" id="topicsNav" aria-label="Rubriken"></nav>
-
-  <main>
-    <div class="toolbar">
-      <input id="searchInput" type="search" placeholder="Artikel durchsuchen…" />
-      <button id="markAllReadBtn" type="button">Sichtbare als gelesen markieren</button>
-    </div>
-    <div id="content"></div>
-  </main>
-
-  <script>
+<script>
     const STORAGE_KEY_READ = "morgenblick_read_ids_v1";
     const STORAGE_KEY_TOPIC = "morgenblick_active_topic_v1";
 
     let allArticles = [];
-    let activeTopic = localStorage.getItem(STORAGE_KEY_TOPIC) || "Alle";
+    let activeTopic = "Alle";
     let onlyUnread = false;
     let searchQuery = "";
-    let readIds = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY_READ) || "[]"));
+    let readIds = new Set();
+
+    try {
+      activeTopic = localStorage.getItem(STORAGE_KEY_TOPIC) || "Alle";
+      readIds = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY_READ) || "[]"));
+    } catch {
+      readIds = new Set();
+    }
 
     const todayDateEl = document.getElementById("todayDate");
     const statusBarEl = document.getElementById("statusBar");
@@ -316,4 +34,175 @@
     });
 
     function saveReadIds() {
-      localStorage
+      try {
+        localStorage.setItem(STORAGE_KEY_READ, JSON.stringify([...readIds].slice(-1000)));
+      } catch {}
+    }
+
+    function escapeHtml(str = "") {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    function formatTime(iso) {
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return "";
+      return d.toLocaleString("de-DE", {
+        day: "2-digit",
+        month: "2-digit",
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+    }
+
+    function getFilteredArticles() {
+      const q = searchQuery.trim().toLowerCase();
+      return allArticles.filter((a) => {
+        if (!a) return false;
+        if (activeTopic !== "Alle" && a.topic !== activeTopic) return false;
+        if (onlyUnread && readIds.has(a.id)) return false;
+        if (q) {
+          const hay = `${a.title || ""} ${a.summary || ""} ${a.source || ""} ${a.topic || ""}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+    }
+
+    function renderTopics() {
+      const topics = ["Alle", ...new Set(allArticles.map((a) => a.topic || "Allgemein"))];
+      if (!topics.includes(activeTopic)) activeTopic = "Alle";
+
+      topicsNavEl.innerHTML = topics
+        .map((t) => {
+          const activeClass = t === activeTopic ? "active" : "";
+          return `<button type="button" class="${activeClass}" data-topic="${escapeHtml(t)}">${escapeHtml(t)}</button>`;
+        })
+        .join("");
+
+      topicsNavEl.querySelectorAll("button").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          activeTopic = btn.dataset.topic;
+          try { localStorage.setItem(STORAGE_KEY_TOPIC, activeTopic); } catch {}
+          renderTopics();
+          renderArticles();
+        });
+      });
+    }
+
+    function renderArticles() {
+      const filtered = getFilteredArticles();
+      countTextEl.textContent = `${filtered.length} von ${allArticles.length} Artikeln`;
+
+      if (!filtered.length) {
+        contentEl.innerHTML = `<div class="empty">Keine Artikel gefunden.</div>`;
+        return;
+      }
+
+      const grouped = new Map();
+      for (const a of filtered) {
+        const topic = a.topic || "Allgemein";
+        if (!grouped.has(topic)) grouped.set(topic, []);
+        grouped.get(topic).push(a);
+      }
+
+      let html = "";
+      for (const [topic, items] of grouped.entries()) {
+        html += `<section>`;
+        html += `<div class="section-head"><h2>${escapeHtml(topic)}</h2><span class="meta">${items.length}</span></div>`;
+        html += `<div class="grid">`;
+        for (const a of items) {
+          const isRead = readIds.has(a.id);
+          const media = a.image
+            ? `<img src="${escapeHtml(a.image)}" alt="" loading="lazy" onerror="this.parentElement.remove()">`
+            : "";
+          html += `
+            <article class="card ${isRead ? "read" : ""}" data-id="${escapeHtml(a.id)}">
+              ${media ? `<div class="card-media">${media}</div>` : ""}
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>${escapeHtml(a.source || "")}</span>
+                  <span>${formatTime(a.date)}</span>
+                </div>
+                <h3><a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title || "")}</a></h3>
+                ${a.summary ? `<p>${escapeHtml(a.summary)}</p>` : ""}
+                <div class="card-foot">
+                  <button type="button" class="toggle-read">${isRead ? "Als ungelesen" : "Gelesen"}</button>
+                  <a href="${escapeHtml(a.url)}" target="_blank" rel="noopener noreferrer">Lesen →</a>
+                </div>
+              </div>
+            </article>`;
+        }
+        html += `</div></section>`;
+      }
+
+      contentEl.innerHTML = html;
+
+      contentEl.querySelectorAll(".toggle-read").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const card = btn.closest("article.card");
+          const id = card.dataset.id;
+          if (readIds.has(id)) readIds.delete(id);
+          else readIds.add(id);
+          saveReadIds();
+          renderArticles();
+        });
+      });
+
+      contentEl.querySelectorAll("article.card a").forEach((link) => {
+        link.addEventListener("click", () => {
+          const card = link.closest("article.card");
+          if (card) {
+            readIds.add(card.dataset.id);
+            saveReadIds();
+            card.classList.add("read");
+          }
+        });
+      });
+    }
+
+    async function loadNews() {
+      statusBarEl.classList.remove("offline");
+      statusTextEl.textContent = "Lade Nachrichten…";
+      try {
+        const res = await fetch(`./news.json?t=${Date.now()}`, { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        const data = await res.json();
+        allArticles = Array.isArray(data.articles) ? data.articles : [];
+        const updated = data.generatedAt ? formatTime(data.generatedAt) : "unbekannt";
+        statusTextEl.textContent = `Stand: ${updated}`;
+        renderTopics();
+        renderArticles();
+      } catch (err) {
+        statusBarEl.classList.add("offline");
+        statusTextEl.textContent = `Fehler: ${err.message}`;
+        countTextEl.textContent = "";
+        contentEl.innerHTML = `<div class="empty">Fehler beim Laden von news.json: ${escapeHtml(err.message)}</div>`;
+      }
+    }
+
+    searchInputEl.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderArticles();
+    });
+
+    toggleUnreadBtn.addEventListener("click", () => {
+      onlyUnread = !onlyUnread;
+      toggleUnreadBtn.classList.toggle("active", onlyUnread);
+      renderArticles();
+    });
+
+    markAllReadBtn.addEventListener("click", () => {
+      for (const a of getFilteredArticles()) readIds.add(a.id);
+      saveReadIds();
+      renderArticles();
+    });
+
+    refreshBtn.addEventListener("click", loadNews);
+
+    loadNews();
+  </script>
