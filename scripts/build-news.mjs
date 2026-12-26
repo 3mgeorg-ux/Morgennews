@@ -11,11 +11,14 @@ const FEEDS = {
     { name: "Deutschlandfunk", url: "https://www.deutschlandfunk.de/nachrichten-100.rss" }
   ],
   "Lokales": [
+    { name: "hessenschau", url: "https://www.hessenschau.de/index.rss" },
     { name: "Google News Walluf/Wiesbaden", url: "https://news.google.com/rss/search?q=Wiesbaden+OR+Walluf+OR+Rheingau&hl=de&gl=DE&ceid=DE:de" }
   ],
   "Politik": [
     { name: "Tagesschau Politik", url: "https://www.tagesschau.de/inland/index~rss2.xml" },
-    { name: "Deutschlandfunk Politik", url: "https://www.deutschlandfunk.de/politik-im-deutschlandfunk-100.rss" }
+    { name: "Deutschlandfunk Politik", url: "https://www.deutschlandfunk.de/politik-im-deutschlandfunk-100.rss" },
+    { name: "NIUS (Google News)", url: "https://news.google.com/rss/search?q=site:nius.de&hl=de&gl=DE&ceid=DE:de" },
+    { name: "COMPACT (Google News)", url: "https://news.google.com/rss/search?q=site:compact-online.de&hl=de&gl=DE&ceid=DE:de" }
   ],
   "Wirtschaft": [
     { name: "Tagesschau Wirtschaft", url: "https://www.tagesschau.de/wirtschaft/index~rss2.xml" },
@@ -57,7 +60,10 @@ const FEEDS = {
   ]
 };
 
-const BLOCKED_SOURCES = ["news.de"];
+const BLOCKED_SOURCES = [
+  "news.de"
+  // Weitere Domains oder Verlagsnamen in Kleinschreibung ergänzen, z. B. "beispiel.de"
+];
 
 const AD_PATTERNS = [
   /\banzeige\b/i,
@@ -163,9 +169,20 @@ async function fetchFeed(topic, source) {
   }
 }
 
+function extractSourceSuffix(title = "") {
+  const m = title.match(/\s+-\s+([^-]+)$/);
+  return m ? m[1].trim().toLowerCase() : "";
+}
+
 function isBlockedItem(item) {
-  const hay = `${item.url || ""} ${item.title || ""}`.toLowerCase();
-  return BLOCKED_SOURCES.some((d) => hay.includes(d));
+  const url = (item.url || "").toLowerCase();
+  const title = (item.title || "").toLowerCase();
+  const suffix = extractSourceSuffix(item.title);
+
+  return BLOCKED_SOURCES.some((entry) => {
+    const needle = entry.trim().toLowerCase();
+    return needle && (url.includes(needle) || title.includes(needle) || suffix.includes(needle));
+  });
 }
 
 function canonicalKey(item) {
