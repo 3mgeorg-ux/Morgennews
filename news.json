@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T13:27:01.142Z",
-  "checkedAt": "2026-12-26T13:27:01.142Z",
+  "generatedAt": "2026-12-26T13:27:19.707Z",
+  "checkedAt": "2026-12-26T13:27:19.707Z",
   "maxPerTopic": 30,
-  "totalArticles": 418,
+  "totalArticles": 417,
   "topics": [
     "Schlagzeilen",
     "Lokales",
@@ -79,7 +79,7 @@
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 87
+          "accepted": 91
         }
       ]
     },
@@ -99,6 +99,18 @@
           "ok": true,
           "entries": 21,
           "accepted": 14
+        },
+        {
+          "name": "NIUS",
+          "ok": true,
+          "entries": 50,
+          "accepted": 17
+        },
+        {
+          "name": "COMPACT",
+          "ok": true,
+          "entries": 10,
+          "accepted": 4
         },
         {
           "name": "NIUS (Google News)",
@@ -135,7 +147,7 @@
     {
       "topic": "Rente & Soziales",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "Rentenbescheid24",
@@ -145,8 +157,9 @@
         },
         {
           "name": "Gegen Hartz",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 24,
+          "accepted": 13
         },
         {
           "name": "Google News Rente",
@@ -203,17 +216,19 @@
     {
       "topic": "E-Bike",
       "count": 30,
-      "failed": 2,
+      "failed": 0,
       "feeds": [
         {
           "name": "wattmoves",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 10,
+          "accepted": 4
         },
         {
           "name": "E-Bike News",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 10,
+          "accepted": 4
         },
         {
           "name": "Pedelec & Elektro-Fahrrad",
@@ -232,7 +247,7 @@
     {
       "topic": "Kochen",
       "count": 30,
-      "failed": 2,
+      "failed": 0,
       "feeds": [
         {
           "name": "Gaumenfreundin",
@@ -242,13 +257,15 @@
         },
         {
           "name": "Einfach Malene",
-          "ok": false,
-          "error": "HTTP 415"
+          "ok": true,
+          "entries": 10,
+          "accepted": 2
         },
         {
           "name": "Emmi kocht einfach",
-          "ok": false,
-          "error": "HTTP 415"
+          "ok": true,
+          "entries": 10,
+          "accepted": 2
         },
         {
           "name": "Google News Kochen",
@@ -260,7 +277,7 @@
     },
     {
       "topic": "Brot backen",
-      "count": 29,
+      "count": 28,
       "failed": 0,
       "feeds": [
         {
@@ -278,8 +295,8 @@
         {
           "name": "Google News Brot backen",
           "ok": true,
-          "entries": 35,
-          "accepted": 14
+          "entries": 34,
+          "accepted": 13
         }
       ]
     },
@@ -303,7 +320,7 @@
         {
           "name": "Ninja SLUSHi",
           "ok": true,
-          "entries": 24,
+          "entries": 25,
           "accepted": 2
         },
         {
@@ -335,7 +352,7 @@
           "name": "Gastro Fachmedien",
           "ok": true,
           "entries": 100,
-          "accepted": 12
+          "accepted": 13
         },
         {
           "name": "Kita Verpflegung",
@@ -831,28 +848,6 @@
       "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Buendelchestag_Wiesbaden-Naurod_Logo_01.jpg"
     },
     {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2EyVTExTjBtamYzNVRzeENyT3pxYVpQOENfSnh3MUxvcXBGVzVEcTZfeGdhSUY1LXpmdmpocGY5UU5fRngxcjFHR0xYUUd1ZVRCd1VaRjZvQkNyN1hrZGZ",
-      "topic": "Lokales",
-      "title": "SV Wehen Wiesbaden verzichtet auf Wintertrainingslager",
-      "source": "Liga 3 News",
-      "feed": "Wiesbaden",
-      "date": "2026-12-25T17:12:20.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2EyVTExTjBtamYzNVRzeENyT3pxYVpQOENfSnh3MUxvcXBGVzVEcTZfeGdhSUY1LXpmdmpocGY5UU5fRngxcjFHR0xYUUd1ZVRCd1VaRjZvQkNyN1hrZGZ5YXlLZzJ3Wmp6cVMxdG05X2Nqa2ctS2d1S2tNVUNSbDJHSzNrQdIBiwFBVV95cUxOY3FyUWhnUkc2SkluRHk3Sk1ael9fT2VjZjdzY3dXaTZiU2lQN2RxWjZnTVZVOEt5djNLU1lUMUhxOXE5WENWT3liZDhHRFlsb2VuTkk0aVV5azJjYzdVTmlZZUItaG5xZWZGWUttc1BnTElZWE9kT2xkc1VQY3d3eWdqX0hUSlRRNE9B?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oRWJkQ2NaNGFtUmEtRFVmc1hPa1ZOQUZMU2JsUFV0REJteHdfTV9mTHl0TVBiLVJmLWkxU0l3dGxBUkR6Z2cweV9PeGVaRERQcEZyTng5cEg?oc=5",
-      "topic": "Lokales",
-      "title": "FEHLFARBEN am 07.10.2027 in Wiesbaden",
-      "source": "Rausgegangen",
-      "feed": "Wiesbaden",
-      "date": "2026-12-25T17:04:28.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oRWJkQ2NaNGFtUmEtRFVmc1hPa1ZOQUZMU2JsUFV0REJteHdfTV9mTHl0TVBiLVJmLWkxU0l3dGxBUkR6Z2cweV9PeGVaRERQcEZyTng5cEg?oc=5",
-      "image": ""
-    },
-    {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/25/wallauer-chor-soundwerk-begeistert-mit-musikalischem-weihnachtszauber/",
       "topic": "Lokales",
       "title": "Wallauer Chor Soundwerk begeistert mit musikalischem Weihnachtszauber",
@@ -1095,6 +1090,28 @@
       "image": ""
     },
     {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkxfRHh4dllJX2hHWndDZTBscExENTlxUzI3a29tWEZmeFZ0angyUFhSOXFuZGhwUm0tQnZyaldZM1k5ZUsza3dwOG1pX0s5TzQxejhTS2pVdlhYVEFUYzJ",
+      "topic": "Lokales",
+      "title": "Rheingau-Loreley-Express ist gestartet: Die Loreley fährt im Namen mit!",
+      "source": "BEN-Kurier",
+      "feed": "Rheingau und Walluf",
+      "date": "2026-12-23T12:36:26.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkxfRHh4dllJX2hHWndDZTBscExENTlxUzI3a29tWEZmeFZ0angyUFhSOXFuZGhwUm0tQnZyaldZM1k5ZUsza3dwOG1pX0s5TzQxejhTS2pVdlhYVEFUYzJJUkpPM04wSFFNNVoyUDZTVmVGcHhJMTFxSUV6bVNPVzlySm5sZEoyTXdfcUlTSEw1QXZIMHZLUA?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Lokales:https://www.merkurist.de/wiesbaden/gastronomie/wiesbadener-riesenrad-und-winterstubb-bleiben-bis-2032-art-29860",
+      "topic": "Lokales",
+      "title": "Wiesbadener Riesenrad und WinterStubb bleiben bis 2032",
+      "source": "Merkurist Wiesbaden",
+      "feed": "Merkurist Wiesbaden",
+      "date": "2026-12-23T11:32:00.000Z",
+      "summary": "Das Riesenrad und die hessische WinterStubb bleiben fester Bestandteil der Wiesbadener Innenstadt. Für die kommenden Jahre plant der Betreiber einige Neuerungen.",
+      "url": "https://www.merkurist.de/wiesbaden/gastronomie/wiesbadener-riesenrad-und-winterstubb-bleiben-bis-2032-art-29860",
+      "image": "https://www.merkurist.de/storage/image/9/3/3/3/63339_riesenrad-und-winterstubb-am-mauritiusplatz_teaser-zweier_1HaX4-_QEijwY.jpg"
+    },
+    {
       "id": "Politik:https://www.deutschlandfunk.de/interview-tobias-bilz-bischof-ev-luth-landeskirche-sachsen-stvtr-ekd-rv-100.html",
       "topic": "Politik",
       "title": "Stellvertretender EKD-Ratsvorsitzender Bilz – \"AfD: Das riecht wie DDR\"",
@@ -1117,6 +1134,17 @@
       "image": "https://bilder.deutschlandfunk.de/65/36/77/fc/653677fc-5ec2-4095-86ef-e451ee03d468/serbien-praesidentschaftswahl-100-1920x1920.jpg"
     },
     {
+      "id": "Politik:https://www.compact-online.de/wegen-afd-richterbund-warnt-vor-politischer-einflussnahme/",
+      "topic": "Politik",
+      "title": "Wegen AfD: Richter warnen vor politischer Einflussnahme",
+      "source": "COMPACT",
+      "feed": "COMPACT",
+      "date": "2026-12-26T10:10:43.000Z",
+      "summary": "Es klingt wie ein schlechter Scherz: Während quer durch die Republik politische Urteile gegen Dissidenten gesprochen werden, warnt der – natürlich ganz unabhängige – Deutsche Richterbund nach Regierungsübernahme der AfD in Sachsen-Anhalt vor „politisch gelenkt",
+      "url": "https://www.compact-online.de/wegen-afd-richterbund-warnt-vor-politischer-einflussnahme/",
+      "image": "https://www.compact-online.de/wp-content/uploads/2018/03/Recht-Justiz-Gericht-Urteil-Justizia.jpg"
+    },
+    {
       "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
       "topic": "Politik",
       "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
@@ -1128,15 +1156,37 @@
       "image": "https://images.tagesschau.de/image/fc713915-273c-41b9-8971-2b65213589a8/AAABorEC1E0/AAABnSSvrFg/16x9-big/karsten-wildberger-112.jpg?width=1920"
     },
     {
-      "id": "Politik:https://news.google.com/rss/articles/CBMif0FVX3lxTE9oNHJkcUN5MlZjNW4tS2ZYMHYxZFZmQVdZYmZxbHN5d2QxU3ZUdE5LMDZNdjFkTVMzR1EyWks3Y0ZEUk00dmxBb3hKNHlTZFFKNjVlR2pfZ3czVDdUWkJBOXl",
+      "id": "Politik:https://nius.de/nachrichten/jens-spahn-zieht-strafantrag-gegen-rapper-ski-aggu-zurueck",
+      "topic": "Politik",
+      "title": "Jens Spahn zieht Strafantrag gegen Rapper Ski Aggu zurück",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-25T23:16:01.000Z",
+      "summary": "CDU-Politiker Jens Spahn hat seinen Strafantrag wegen Verleumdung gegen den Berliner Rapper Ski Aggu zurückgezogen.",
+      "url": "https://nius.de/nachrichten/jens-spahn-zieht-strafantrag-gegen-rapper-ski-aggu-zurueck",
+      "image": "https://api.nius.de/api/assets/office-hr/7147266b-d930-46a0-a23b-a70369b68aa6?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
+      "id": "Politik:https://nius.de/interview/chaim-noll-interview-antisemitismus-afd-siegmund",
       "topic": "Politik",
       "title": "Schriftsteller Chaim Noll: „Die eigentliche Gefahr für Juden in Deutschland geht nicht von der AfD aus“",
       "source": "NIUS",
-      "feed": "NIUS (Google News)",
+      "feed": "NIUS",
       "date": "2026-12-25T23:06:14.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oNHJkcUN5MlZjNW4tS2ZYMHYxZFZmQVdZYmZxbHN5d2QxU3ZUdE5LMDZNdjFkTVMzR1EyWks3Y0ZEUk00dmxBb3hKNHlTZFFKNjVlR2pfZ3czVDdUWkJBOXlHTk1OelpPd3BuUURfU3FhZFdaeHF1aWJOM01EcVE?oc=5",
-      "image": ""
+      "summary": "Im Gespräch mit NIUS kritisiert Chaim Noll den Umgang mit der AfD, warnt vor wachsendem Antisemitismus in Deutschland und spricht über die Bedrohung durch das iranische Regime.",
+      "url": "https://nius.de/interview/chaim-noll-interview-antisemitismus-afd-siegmund",
+      "image": "https://api.nius.de/api/assets/office-hr/1fdab7da-e030-47ab-85f8-fbff3fda402a?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
+      "id": "Politik:https://www.compact-online.de/flavio-von-witzleben-die-luft-in-berlin-wird-duenner/",
+      "topic": "Politik",
+      "title": "Flavio von Witzleben: «Die Luft in Berlin wird dünner!»",
+      "source": "COMPACT",
+      "feed": "COMPACT",
+      "date": "2026-12-25T17:00:02.000Z",
+      "summary": "Wie kaputt sind die Altparteien nach dem AfD-Sieg von Magdeburg? Welche Herausforderungen kommen auf die Weidel-Partei zu? Der Podcaster Flavio von Witzleben wirft mit Chefredakteur Jürgen Elsässer einen Blick voraus. Passend dazu: Unsere Silbermedaille „Reich",
+      "url": "https://www.compact-online.de/flavio-von-witzleben-die-luft-in-berlin-wird-duenner/",
+      "image": "https://www.compact-online.de/wp-content/uploads/2026/12/Thumb25122027.jpg"
     },
     {
       "id": "Politik:https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ1M2Z09FSi1FYjYzY0RTVlB2aEs4Tmp2RHN6X2J0UVJXUWJDUkxYcHVVLS1IQzJvczhMUTc5SE5tT1l0eVRKaVZjUVNTZlBuWGtiRFBsT3NWbkJjODZaa3d",
@@ -1148,6 +1198,17 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ1M2Z09FSi1FYjYzY0RTVlB2aEs4Tmp2RHN6X2J0UVJXUWJDUkxYcHVVLS1IQzJvczhMUTc5SE5tT1l0eVRKaVZjUVNTZlBuWGtiRFBsT3NWbkJjODZaa3dlTVNtdUlwT29qQjlUMkxJM010NGNyVW11QTh3Q1g4dDl3V3pkUW13dVh3Z3BDYXRLWEtVTmYzamFhWng?oc=5",
       "image": ""
+    },
+    {
+      "id": "Politik:https://nius.de/berlin/eralp-berlin-steuern-gebuehren",
+      "topic": "Politik",
+      "title": "Linken-Politikerin Eralp stellt Berliner auf höhere Steuern und Gebühren ein",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-25T12:27:38.000Z",
+      "summary": "Noch steht die neue rot-grün-rote Landesregierung in Berlin nicht, da stellt die mögliche Regierende Bürgermeisterin Elif Eralp (Linke) die Hauptstädter bereits auf höhere Steuern und Gebühren ein.",
+      "url": "https://nius.de/berlin/eralp-berlin-steuern-gebuehren",
+      "image": "https://api.nius.de/api/assets/office-hr/558b593c-aa9b-411b-9878-46334c7a611a?width=1400&height=1000&mode=CropUpsize"
     },
     {
       "id": "Politik:https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwVWNJYnliaDZISDZzVmhmMnlhWHdmWThFT28tclZnY2w0MmZqcTN2X3BUbjhiRU1OTXdqVmpGd0I5SDR6NTNLcGtIYi05cUk4WTZzdzVEYkI0YVB5V3lqYjh",
@@ -1183,6 +1244,28 @@
       "image": "https://images.tagesschau.de/image/6d47d418-bda5-4ceb-b210-22f821d91833/AAABoqiBNeQ/AAABnSSvrFg/16x9-big/klingbeil-merz-174.jpg?width=1920"
     },
     {
+      "id": "Politik:https://www.compact-online.de/heiligabend-siegmund-besucht-feuerwehr-klinikum/",
+      "topic": "Politik",
+      "title": "Heiligabend: Siegmund besucht Feuerwehr & Klinikum",
+      "source": "COMPACT",
+      "feed": "COMPACT",
+      "date": "2026-12-25T08:17:53.000Z",
+      "summary": "Ulrich Siegmund ist ein echter Ministerpräsident des Volkes. Das unterstrich der AfD-Politiker auch an Heiligabend, wo er eine Feuerwache und ein Klinikum besuchte, um den Mitarbeitern für ihren wichtigen Dienst zu danken. Passend dazu: Die Silbermedaille von ",
+      "url": "https://www.compact-online.de/heiligabend-siegmund-besucht-feuerwehr-klinikum/",
+      "image": "https://www.compact-online.de/wp-content/uploads/2026/12/Ulrich_Siegmund_Heiligabend_Feuerwehr.jpg"
+    },
+    {
+      "id": "Politik:https://nius.de/politik/afd-aussagen-islam-verfassungsfeindlich-eingeordnet",
+      "topic": "Politik",
+      "title": "Islamismus-Expertin Sigrid Herrmann kritisiert Gutachten über die AfD",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-25T08:01:29.000Z",
+      "summary": "Islam-Expertin Sigrid Herrmann hat das neue Gutachten des Verfassungsschutzes zur Einstufung der AfD scharf kritisiert.",
+      "url": "https://nius.de/politik/afd-aussagen-islam-verfassungsfeindlich-eingeordnet",
+      "image": "https://api.nius.de/api/assets/office-hr/20745e18-1a2a-4e4a-a8b1-fc477daabb1c?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
       "id": "Politik:https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0cxOUw0WVdvUkRuQVNMdHlNM2FQZjJEdjB4aWozLWtFTVI4N2ZOQTd5TjR0cFhiTkUtal9oMlJhYkFsM1A1a082VkR0WnIzZ2xDeTd5eHpIVmJVZlNUTU4",
       "topic": "Politik",
       "title": "„Kritik wird verunmöglicht“: Islam-Expertin Sigrid Herrmann kritisiert AfD-Gutachten",
@@ -1192,6 +1275,17 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY0cxOUw0WVdvUkRuQVNMdHlNM2FQZjJEdjB4aWozLWtFTVI4N2ZOQTd5TjR0cFhiTkUtal9oMlJhYkFsM1A1a082VkR0WnIzZ2xDeTd5eHpIVmJVZlNUTU40cDg1VWplQUZ0UFJjQUtmWW1RVFJXRmpTLVFCNENnQw?oc=5",
       "image": ""
+    },
+    {
+      "id": "Politik:https://www.compact-online.de/ilses-maerchenstunde/",
+      "topic": "Politik",
+      "title": "Ilses Märchenstunde",
+      "source": "COMPACT",
+      "feed": "COMPACT",
+      "date": "2026-12-25T08:00:09.000Z",
+      "summary": "Zitat des Tages: «Sie werfen sich den Autokraten und Kriegstreibern an den Hals. Finden Sündenböcke – in Minderheiten. Und entwerfen rassistische Pläne, um Millionen Menschen irgendwie loszuwerden.» (Ilse Aigner über die AfD, Bild) «Die AfD ist Fleisch vom Fle",
+      "url": "https://www.compact-online.de/ilses-maerchenstunde/",
+      "image": "https://www.compact-online.de/wp-content/uploads/2026/12/Ilse_Aigner_CSU_2018.jpg"
     },
     {
       "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
@@ -1205,15 +1299,26 @@
       "image": "https://images.tagesschau.de/image/c6815c1d-b78c-4d66-b80c-2376fc945090/AAABoqdSc3A/AAABnSSvrFg/16x9-big/sendungsbild-1847372.jpg?width=1920"
     },
     {
-      "id": "Politik:https://news.google.com/rss/articles/CBMixAFBVV95cUxNdW5XX0pDYW4zNW5xTVNrRk50MHYxY1Voc05aRjg1VW1zZUdkczk2YkJGMzN2UFltRDJyRlB6Z05hVUtuc1pQVXBoQWttUFdXNzFEVFctYkRRZm9McGVZd1J",
+      "id": "Politik:https://nius.de/corona/corona-hilfen-netto-rueckforderungen-bereits-viermal-so-hoch-wie-von-habecks-ministerium-prognostiziert",
       "topic": "Politik",
-      "title": "Corona-Hilfen: Netto- Rückforderungen bereits viermal so hoch wie von Habecks Ministerium prognostiziert",
+      "title": "Corona-Hilfen: Netto-Rückforderungen bereits viermal so hoch wie von Habecks Ministerium prognostiziert",
       "source": "NIUS",
-      "feed": "NIUS (Google News)",
+      "feed": "NIUS",
       "date": "2026-12-24T13:52:35.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdW5XX0pDYW4zNW5xTVNrRk50MHYxY1Voc05aRjg1VW1zZUdkczk2YkJGMzN2UFltRDJyRlB6Z05hVUtuc1pQVXBoQWttUFdXNzFEVFctYkRRZm9McGVZd1J4NXl1ckxUb05haUJOUnpQVXd1REFKelFTRDZBLWpoWFB1NkJwMTItNFlUR2RBTmNSUVFDaFVvOXN1bkprMElvQ0JuamtXdmdmRmlFYUFwMnhNVUdhbWZyTEpYMHdfODVvT0VY?oc=5",
-      "image": ""
+      "summary": "Unternehmen und Selbstständige sehen sich mit milliardenschweren Rückforderungen aus der Corona-Zeit konfrontiert.",
+      "url": "https://nius.de/corona/corona-hilfen-netto-rueckforderungen-bereits-viermal-so-hoch-wie-von-habecks-ministerium-prognostiziert",
+      "image": "https://api.nius.de/api/assets/office-hr/fb001357-8759-46ad-bea9-179f84e611bb?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
+      "id": "Politik:https://nius.de/gesellschaft/evangelische-bischoefe-warnen-vor-der-afd-und-ziehen-grenzen-fuer-kirchliche-ehrenaemter",
+      "topic": "Politik",
+      "title": "Evangelische Bischöfe warnen vor der AfD und ziehen Grenzen für kirchliche Ehrenämter",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-24T13:24:47.000Z",
+      "summary": "Die erste AfD-geführte Landesregierung bereitet Bischof Christian Stäblein Sorgen um die liberale Demokratie.",
+      "url": "https://nius.de/gesellschaft/evangelische-bischoefe-warnen-vor-der-afd-und-ziehen-grenzen-fuer-kirchliche-ehrenaemter",
+      "image": "https://api.nius.de/api/assets/office-hr/7c48d1af-d879-492c-ae3a-7abf92a41634?width=1400&height=1000&mode=CropUpsize"
     },
     {
       "id": "Politik:https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0RIMkhzNDNTVi1DQlVidDRYdm9zT0dWeEk1UjI1dDU1dXFiYk40OUl3Mmc0MGhXVXpDWUlWNVlWcXlldURTNGtfb3BuTVQ4QVMyZVdYempFQml1TU8tODN",
@@ -1260,15 +1365,26 @@
       "image": ""
     },
     {
-      "id": "Politik:https://news.google.com/rss/articles/CBMivwFBVV95cUxNNXFqNEhHZHVPaHp2MUZmYUFOUHZvTlhUYktlekhQbkVmcTNRTnFJR1lXSi1YUkRUY0R6LUVkRW4yMTZVc0wwYXhlX1hKSGM0czkwTVljb0I5NjN0eUpuZHV",
+      "id": "Politik:https://nius.de/politik/millionen-fuer-linke-wunschprojekte-cdu-abgeordneter-pohle-rechnet-mit-sachsens-staatsregierung-ab",
       "topic": "Politik",
       "title": "Millionen für linke Wunschprojekte: CDU-Abgeordneter Pohle rechnet mit Sachsens Staatsregierung ab",
       "source": "NIUS",
-      "feed": "NIUS (Google News)",
+      "feed": "NIUS",
       "date": "2026-12-23T17:29:29.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNXFqNEhHZHVPaHp2MUZmYUFOUHZvTlhUYktlekhQbkVmcTNRTnFJR1lXSi1YUkRUY0R6LUVkRW4yMTZVc0wwYXhlX1hKSGM0czkwTVljb0I5NjN0eUpuZHVGLVAzT1c1RUM0bkd5RXgzVGZkdzloLUktRWttOFRBZGpZYUY3bzlHSm03ekV4VmRKTTNrcFBLcXFGeDR5cDZoRi1VLU9fQXBqRkd2MTREYWx3WU1FdG05TmNENFAwWQ?oc=5",
-      "image": ""
+      "summary": "54 Milliarden Euro Etat, knapp 1,5 Milliarden Euro neue Schulden und Zugeständnisse in Höhe von 300 Millionen Euro an Linke und Grüne: Sachsens CDU sichert sich eine Haushaltsmehrheit. Wie tief der Riss in den eigenen Reihen inzwischen geht, zeigt die Abrechnu",
+      "url": "https://nius.de/politik/millionen-fuer-linke-wunschprojekte-cdu-abgeordneter-pohle-rechnet-mit-sachsens-staatsregierung-ab",
+      "image": "https://api.nius.de/api/assets/office-hr/7641cab9-09a4-4aa0-808f-b3b1497b1a85?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
+      "id": "Politik:https://nius.de/politik/es-wurde-viel-geredet-aber-wenig-getan-seehofer-rechnet-mit-merz-ab",
+      "topic": "Politik",
+      "title": "„Es wurde viel geredet, aber wenig getan“: Seehofer rechnet mit Merz ab",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-23T17:02:29.000Z",
+      "summary": "Gebrochene Wahlversprechen, leere Reformankündigungen und eine Politik, die sich immer weiter von den Bürgern entfernt: Der frühere bayerische Ministerpräsident und CSU-Chef Horst Seehofer (77) geht mit Bundeskanzler Friedrich Merz (CDU) hart ins Gericht. Ausg",
+      "url": "https://nius.de/politik/es-wurde-viel-geredet-aber-wenig-getan-seehofer-rechnet-mit-merz-ab",
+      "image": "https://api.nius.de/api/assets/office-hr/23129818-a1cf-400a-a342-12d70c44c549?width=1400&height=1000&mode=CropUpsize"
     },
     {
       "id": "Politik:https://news.google.com/rss/articles/CBMiS0FVX3lxTFB0c2Y4OVJKZndVZFFzX2lPUnlOOWFfVkhQVkJLU1prc3Bxc1pGb25xU2twdTBVbnJXRzFCTDl6aDhYWUxFbjZRc3B1SQ?oc=5",
@@ -1293,15 +1409,15 @@
       "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg"
     },
     {
-      "id": "Politik:https://news.google.com/rss/articles/CBMia0FVX3lxTE5rZ21wSjZ6SGM0UmN4OGVRckU2NWdyWUNEZUNYcXZkU1V2SE5iS3ZSY0ZiOHo5QTRqQ3JzN0JELTJJN18wLXE0LVA5WVVjVVRhbHhCTWNJR1NUS2s0aUpVZzV",
+      "id": "Politik:https://nius.de/politik/clan-chef-issa-remmo-politik",
       "topic": "Politik",
-      "title": "Neue SPIEGEL-Umfrage: Wähler sehen hohe Kompetenzwerte bei der AfD",
+      "title": "Auch das noch! Clan-Chef Issa Remmo will in die Politik",
       "source": "NIUS",
-      "feed": "NIUS (Google News)",
-      "date": "2026-12-23T12:41:58.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rZ21wSjZ6SGM0UmN4OGVRckU2NWdyWUNEZUNYcXZkU1V2SE5iS3ZSY0ZiOHo5QTRqQ3JzN0JELTJJN18wLXE0LVA5WVVjVVRhbHhCTWNJR1NUS2s0aUpVZzVrVjUtV1h3elRV?oc=5",
-      "image": ""
+      "feed": "NIUS",
+      "date": "2026-12-23T15:12:50.000Z",
+      "summary": "Der umstrittene Clan-Chef will sich wählen lassen",
+      "url": "https://nius.de/politik/clan-chef-issa-remmo-politik",
+      "image": "https://api.nius.de/api/assets/office-hr/190a7a08-4abd-482d-96b4-12f00b2f61fc?width=1400&height=1000&mode=CropUpsize"
     },
     {
       "id": "Politik:https://www.deutschlandfunk.de/verfassung-aenderungen-laender-bund-afd-sachsen-anhalt-demokratie-schutz-100.html",
@@ -1315,17 +1431,6 @@
       "image": "https://bilder.deutschlandfunk.de/16/ed/3e/0b/16ed3e0b-207d-4e20-8b3a-370a740eb6bb/siegmund-ministerpraesidentenwahl-sachsen-anhalt-102-1920x1920.jpg"
     },
     {
-      "id": "Politik:https://news.google.com/rss/articles/CBMijgFBVV95cUxPelozWkVCZ3M1ZHJ1ck1YV0FxVzVRM21ibHZCZWNuYnpCeEFad1NSSzNsU3hPWlg4cnhMZXJmVlF2TTd5WGpsQ0xlaC0zY3lvYjRvTWlnZ2lJZlJTbEp6WEp",
-      "topic": "Politik",
-      "title": "Zerbricht die Bundesregierung an der Debatte um eine AfD-Verbot?",
-      "source": "NIUS",
-      "feed": "NIUS (Google News)",
-      "date": "2026-12-23T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelozWkVCZ3M1ZHJ1ck1YV0FxVzVRM21ibHZCZWNuYnpCeEFad1NSSzNsU3hPWlg4cnhMZXJmVlF2TTd5WGpsQ0xlaC0zY3lvYjRvTWlnZ2lJZlJTbEp6WEpMZ09yc2VzUFNObFJqWGtCTDd1LWhHUmdtUGhaYU80M05WeklEaFNKMngtbjBR?oc=5",
-      "image": ""
-    },
-    {
       "id": "Politik:https://www.deutschlandfunk.de/interview-stefanie-babst-ehem-nato-analystin-zu-wieviel-frieden-will-moskau-100.html",
       "topic": "Politik",
       "title": "Hybride Angriffe - Sicherheitsexpertin fordert verstärkte Maßnahmen",
@@ -1335,94 +1440,6 @@
       "summary": "Ein Sabotageakt konnte in Deutschland vereitelt werden. Um sich vor solchen Angriffen zu schützen, reiche ein Lagezentrum nicht aus, sagt Sicherheitsexpertin Stefanie Babst. EU und NATO müssen eng zusammenarbeiten, um sich gegen Russland zu schützen. Klein, Be",
       "url": "https://www.deutschlandfunk.de/interview-stefanie-babst-ehem-nato-analystin-zu-wieviel-frieden-will-moskau-100.html",
       "image": "https://bilder.deutschlandfunk.de/73/e7/ce/d6/73e7ced6-4fea-4506-a54f-d9b8aff37c07/babst-104-1920x1920.jpg"
-    },
-    {
-      "id": "Politik:https://www.deutschlandfunk.de/interview-metin-hakverdi-spd-transatlantikkoordinator-zu-trump-eu-und-israel-100.html",
-      "topic": "Politik",
-      "title": "Eisenkot bei Trump - Hoffnung auf bessere Beziehungen",
-      "source": "Deutschlandfunk Politik",
-      "feed": "Deutschlandfunk Politik",
-      "date": "2026-12-23T06:19:00.000Z",
-      "summary": "Das Verhältnis USA - Israel hat zuletzt gelitten. Mit Gadi Eisenkot als neuem israelischen Regierungschef seien die Hoffnungen groß, dass sich eine neue Dynamik in den Beziehungen der Länder entfaltet, sagt SPD-Politiker Metin Hakverdi. Klein, Betina",
-      "url": "https://www.deutschlandfunk.de/interview-metin-hakverdi-spd-transatlantikkoordinator-zu-trump-eu-und-israel-100.html",
-      "image": "https://bilder.deutschlandfunk.de/48/0a/3b/22/480a3b22-0e29-4f4d-8395-965a21986756/trump-298-768x768.jpg"
-    },
-    {
-      "id": "Politik:https://news.google.com/rss/articles/CBMivwFBVV95cUxOcFZEeGp4b2ozd0xhaGEyVWd2TV9WMUpBSkMyNFAxMVVENklpeW9FTDVtdHhxOW9iYU12SjJadEtDZ0RSRmZ5Q2dUWHhaLWRhaVc3TjFad1V2ck9UN2xHanJ",
-      "topic": "Politik",
-      "title": "„Angst und Unsicherheit“: Schulen reagieren mit Halbmastbeflaggung auf Siegmund-Wahl",
-      "source": "NIUS",
-      "feed": "NIUS (Google News)",
-      "date": "2026-12-23T00:00:50.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcFZEeGp4b2ozd0xhaGEyVWd2TV9WMUpBSkMyNFAxMVVENklpeW9FTDVtdHhxOW9iYU12SjJadEtDZ0RSRmZ5Q2dUWHhaLWRhaVc3TjFad1V2ck9UN2xHanJ4WGt3OVhKTlhzcWp3ejUySEF5RUpLZ2FvZVNLUEhJM3J6NVljV0RYajV1N3gyWm92NjNURHRSYUdTVGJjR2tOT2p2ZXRFZEZpbFFncmdYUVg0TmF3ZVR1a1dQQl9ZZw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Politik:https://news.google.com/rss/articles/CBMiaEFVX3lxTE03REdHa0dPaE9paTRMR1BlaU0wZ0JGQnEycTZkTHZPUjRIYnRoeUVORXo3ZUNqcXdMMzJXN1RId0dDTUlmdVBkLTJZS19UcFUzYW82M253UjhJbUJLaS1EemZ",
-      "topic": "Politik",
-      "title": "Merz drängt auf Sparreformen – SPD wirft dem Kanzleramt „Blockade“ vor",
-      "source": "NIUS",
-      "feed": "NIUS (Google News)",
-      "date": "2026-12-22T20:50:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03REdHa0dPaE9paTRMR1BlaU0wZ0JGQnEycTZkTHZPUjRIYnRoeUVORXo3ZUNqcXdMMzJXN1RId0dDTUlmdVBkLTJZS19UcFUzYW82M253UjhJbUJLaS1EemZhVDROcnlm?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Politik:https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VTcUYybnluU1dsMl80cVJLeVNLMnN5dUVZZkhqV0lHajUyUVNHc1pHV09kZndITUI0eWJIUzVvUW1SRWNKXzVDODRodVg0TVZCRmtLM19VUlFNcjBmQWd",
-      "topic": "Politik",
-      "title": "Wie der VS mit seinem AfD-Gutachten die Grundrechte angreift",
-      "source": "NIUS",
-      "feed": "NIUS (Google News)",
-      "date": "2026-12-22T19:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQV2VTcUYybnluU1dsMl80cVJLeVNLMnN5dUVZZkhqV0lHajUyUVNHc1pHV09kZndITUI0eWJIUzVvUW1SRWNKXzVDODRodVg0TVZCRmtLM19VUlFNcjBmQWdQbjczZUczOFNEdFJLRU5lNC1VaGZWNXMwdm9XT1NBVw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-      "topic": "Politik",
-      "title": "Kosten für Pflege: Kommunen müssen weiter einspringen",
-      "source": "Tagesschau Politik",
-      "feed": "Tagesschau Politik",
-      "date": "2026-12-22T18:54:11.000Z",
-      "summary": "2020 beschloss der Bund ein Gesetz, das Angehörige von Pflegebedürftigen finanziell entlastet. Die Kosten tragen die Kommunen. Aus NRW klagten sieben von ihnen vor dem Bundesverfassungsgericht - ohne Erfolg. Von Nikolai Vack.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bundesverfassungsgericht-elternunterhalt-100.html",
-      "image": "https://images.tagesschau.de/image/234d7672-d2a4-4a7c-97dd-e686becbeecb/AAABop6Nycc/AAABnSSvrFg/16x9-big/pflege-876.jpg?width=1920"
-    },
-    {
-      "id": "Politik:https://news.google.com/rss/articles/CBMingFBVV95cUxOMXFzclRidXBkWWctWlhJVHpnWWozekVjblhDTUZlZEdkV291VExaeTVuOFE2YUlWNFpsbzMzbWFnQi03MXk3N0hGamJfRXBvQlo0SzVrV201TUZiblZVMGN",
-      "topic": "Politik",
-      "title": "🎙️AfD bereitet sich auf Neuwahlen 2027 vor I NIUS Live am Abend 22.12.2026",
-      "source": "NIUS",
-      "feed": "NIUS (Google News)",
-      "date": "2026-12-22T18:39:11.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMXFzclRidXBkWWctWlhJVHpnWWozekVjblhDTUZlZEdkV291VExaeTVuOFE2YUlWNFpsbzMzbWFnQi03MXk3N0hGamJfRXBvQlo0SzVrV201TUZiblZVMGN6bHo4MDV0SlY0VmJqZnpyRmdYcGtOOGRtb0dyVzdfY2RfaVozVE0tVDdhUkdXLVBKZGQzUk5fNUlOb1pFZw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
-      "topic": "Politik",
-      "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-      "source": "Tagesschau Politik",
-      "feed": "Tagesschau Politik",
-      "date": "2026-12-22T17:55:17.000Z",
-      "summary": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html",
-      "image": "https://images.tagesschau.de/image/f2cfdf3c-601c-4787-a3d4-4321462ed377/AAABop5Jzk0/AAABnSSvrFg/16x9-big/flagge-afd-100.jpg?width=1920"
-    },
-    {
-      "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
-      "topic": "Politik",
-      "title": "Absage an Bund-Länder-Gruppe: Ist ein AfD-Verbotsantrag jetzt vom Tisch?",
-      "source": "Tagesschau Politik",
-      "feed": "Tagesschau Politik",
-      "date": "2026-12-22T16:39:52.000Z",
-      "summary": "Kanzler Merz und Innenminister Dobrindt stellen sich gegen die Einsetzung einer Bund-Länder-Arbeitsgruppe zur AfD. Wie es jetzt weitergehen könnte, welche Rolle die Länder spielen und wie belastbar die bisherigen Erkenntnisse sind.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-bund-laender-100.html",
-      "image": "https://images.tagesschau.de/image/17cc448b-fb6c-4490-8d2f-872f96a18cd6/AAABoojgQak/AAABnSSvrFg/16x9-big/bundesrat-506.jpg?width=1920"
     },
     {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
@@ -1645,6 +1662,17 @@
       "image": "https://bilder.deutschlandfunk.de/52/63/fb/48/5263fb48-7626-4e08-9dfa-3b18b91f9db5/mietwohnungen-102-1920x1920.jpg"
     },
     {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rentenversicherung-kuerzt-auch-die-rente-von-bestandsrentnern",
+      "topic": "Rente & Soziales",
+      "title": "Rentenversicherung kürzt auch die Rente von Bestandsrentnern",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-26T13:24:54.000Z",
+      "summary": "Jahrelang überweist die Deutsche Rentenversicherung denselben Betrag, dann steht plötzlich weniger Rente zur Verfügung. Selbst Menschen, … „Rentenversicherung kürzt auch die Rente von Bestandsrentnern“ weiterlesen Der Beitrag Rentenversicherung kürzt auch die ",
+      "url": "https://www.gegen-hartz.de/news/rentenversicherung-kuerzt-auch-die-rente-von-bestandsrentnern",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentenkuerzung-drv-dr-utz-anhalt.jpeg"
+    },
+    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/rentner-sieht-luecken-im-rentenkonto-vor-gericht-scheitert-er-trotzdem",
       "topic": "Rente & Soziales",
       "title": "Rentner sieht Lücken im Rentenkonto – Vor Gericht scheitert er trotzdem",
@@ -1653,8 +1681,7 @@
       "date": "2026-12-26T13:06:45.000Z",
       "summary": "Fehlende Versicherungszeiten im Rentenkonto können die Höhe der Altersrente erheblich beeinflussen. Ein Rentner wollte deshalb nachträglich … „Rentner sieht Lücken im Rentenkonto – Vor Gericht scheitert er trotzdem“ weiterlesen Der Beitrag Rentner sieht Lücken",
       "url": "https://www.gegen-hartz.de/urteile/rentner-sieht-luecken-im-rentenkonto-vor-gericht-scheitert-er-trotzdem",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/altersrenter-entenkonto.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/altersrenter-entenkonto.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/pflegegrad-1-2-oder-3-so-viel-pflegegeld-steht-einem-alleinstehenden-rentner-ab-2027-zu",
@@ -1665,8 +1692,7 @@
       "date": "2026-12-26T12:58:49.000Z",
       "summary": "Morgens ist es oft am schwierigsten. Der Kaffee ist schnell aufgesetzt, aber seit dem Sturz geht … „Pflegegrad 1, 2, oder 3: So viel Pflegegeld steht einem alleinstehenden Rentner ab 2027 zu“ weiterlesen Der Beitrag Pflegegrad 1, 2, oder 3: So viel Pflegegeld ",
       "url": "https://www.gegen-hartz.de/news/pflegegrad-1-2-oder-3-so-viel-pflegegeld-steht-einem-alleinstehenden-rentner-ab-2027-zu",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/alleinstehende-rentner-pflegegrad-2027.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/alleinstehende-rentner-pflegegrad-2027.jpeg"
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/em-rente-durch-gericht-abgelehnt-700-meter-zur-kita-spielten-eine-rolle/",
@@ -1699,8 +1725,7 @@
       "date": "2026-12-26T11:12:53.000Z",
       "summary": "Wer getrennt von seinen Kindern lebt und Bürgergeld bezieht, soll ab April 2027 eine neue finanzielle … „Bürgergeld: Neuer Mehrbedarf bis 95,71 Euro für getrennte Eltern – doch einigen droht eine Kürzung“ weiterlesen Der Beitrag Bürgergeld: Neuer Mehrbedarf bi",
       "url": "https://www.gegen-hartz.de/news/buergergeld-neuer-mehrbedarf-bis-9571-euro-fuer-getrennte-eltern-doch-einigen-droht-eine-kuerzung",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/mehrbedarf-getrennte-Eltern-grundsicherung.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/mehrbedarf-getrennte-Eltern-grundsicherung.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/neue-chancen-auf-em-rente-bei-haeufigen-arbeitspausen",
@@ -1711,8 +1736,7 @@
       "date": "2026-12-26T11:00:53.000Z",
       "summary": "Wer morgens noch eine Stunde arbeiten kann, sich danach aber hinlegen muss, kennt das Problem: Nach … „Neue Chancen auf EM-Rente bei häufigen Arbeitspausen“ weiterlesen Der Beitrag Neue Chancen auf EM-Rente bei häufigen Arbeitspausen erschien zuerst auf Gegen-",
       "url": "https://www.gegen-hartz.de/news/neue-chancen-auf-em-rente-bei-haeufigen-arbeitspausen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erwerbsminderung-haeufige-pausen.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erwerbsminderung-haeufige-pausen.jpeg"
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMirgFBVV95cUxPVUJzcjBybWFDZ1JNZHlqcXpILUEyaTBYc3EwVng3WVVfdXNOOE5iTjlFaHBuWFhDZnBzcC1EaHlzd19rbDExbFliUlViLU0tZDFWbmJfa2VSVk",
@@ -1726,26 +1750,26 @@
       "image": ""
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMigwFBVV95cUxQZjB6ajZtVVNSbXVaN1BzR3M3VDhuRmh3S2pxZE1NN3Fic09sVEtFTnZXSjVhV3J3M3diSGFIZGF2X1ZPYnZDeTZEQ012MEhnNVBYZDRZb1FpRW",
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/so-viel-rente-mehr-gibt-es-2027-fuer-2-kinder",
       "topic": "Rente & Soziales",
       "title": "So viel Rente mehr gibt es 2027 für 2 Kinder",
-      "source": "Gegen-Hartz",
-      "feed": "Google News Rente",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
       "date": "2026-12-26T09:07:48.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZjB6ajZtVVNSbXVaN1BzR3M3VDhuRmh3S2pxZE1NN3Fic09sVEtFTnZXSjVhV3J3M3diSGFIZGF2X1ZPYnZDeTZEQ012MEhnNVBYZDRZb1FpRWFhbkN2aWtNUFdpQ1VaRWRoYzBkZTlWNnJpbGE2cEdJbmgyTGx0X2tHVQ?oc=5",
-      "image": ""
+      "summary": "Wer zwei Kinder großgezogen hat und heute von einer eher kleinen Rente lebt, könnte durch die … „So viel Rente mehr gibt es 2027 für 2 Kinder“ weiterlesen Der Beitrag So viel Rente mehr gibt es 2027 für 2 Kinder erschien zuerst auf Gegen-Hartz – Nachrichtenpor",
+      "url": "https://www.gegen-hartz.de/news/so-viel-rente-mehr-gibt-es-2027-fuer-2-kinder",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/mehr-rente-2-kinder-2027.jpeg"
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMirAFBVV95cUxPaG1yN0NBY2k5dm9qSXFLSDZCQVlvUENmUFZpNzVhR3FpNDBIYkxVMjdpTEVTZmtUM20wYU9RUlV3SzVWdmNZLVBzM3NZRWY2MnRZNl9idkwwYj",
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/witwenrente-wie-hoch-darf-die-eigene-rente-2027-sein-ohne-dass-gekuerzt-wird",
       "topic": "Rente & Soziales",
       "title": "Witwenrente: Wie hoch darf die eigene Rente 2027 sein, ohne dass gekürzt wird?",
-      "source": "Gegen-Hartz",
-      "feed": "Google News Rente",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
       "date": "2026-12-26T08:30:37.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPaG1yN0NBY2k5dm9qSXFLSDZCQVlvUENmUFZpNzVhR3FpNDBIYkxVMjdpTEVTZmtUM20wYU9RUlV3SzVWdmNZLVBzM3NZRWY2MnRZNl9idkwwYjdDbHpCenNuUUgwZUd2U0J2VXJyMzBFejhRTVloNzdMNlJoa0E5OTF0Q2MzdDIwRWZIYUpicGpzNnRDWlljNGg2TEZYUEYyVGdFcmJmUFQtNHZC?oc=5",
-      "image": ""
+      "summary": "Wer eine eigene Altersrente von 1.300 Euro brutto erhält, kann seine Witwenrente Anfang 2027 unter bestimmten … „Witwenrente: Wie hoch darf die eigene Rente 2027 sein, ohne dass gekürzt wird?“ weiterlesen Der Beitrag Witwenrente: Wie hoch darf die eigene Rente",
+      "url": "https://www.gegen-hartz.de/news/witwenrente-wie-hoch-darf-die-eigene-rente-2027-sein-ohne-dass-gekuerzt-wird",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/witwenrente-2027-mit-eigener-rente.jpeg"
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/keine-steuererklaerung-mehr-wann-rentner-davon-befreit-werden-koennen/",
@@ -1767,8 +1791,7 @@
       "date": "2026-12-26T08:00:29.000Z",
       "summary": "Wer 2025 Bürgergeld bekommen und nebenbei gearbeitet hat, sollte noch vor dem Jahreswechsel in seine alten … „Bürgergeld: Wer diesen Satz im Jobcenter-Bescheid findet, muss bis Silvester handeln“ weiterlesen Der Beitrag Bürgergeld: Wer diesen Satz im Jobcenter",
       "url": "https://www.gegen-hartz.de/news/buergergeld-wer-diesen-satz-im-jobcenter-bescheid-findet-muss-bis-silvester-handeln",
-      "image": "",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/buergergeld-bescheid-silvester.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/kleine-rente-darf-das-sozialamt-verena-weihnachtsgeschenke-ihrer-tochter-anrechnen",
@@ -1779,8 +1802,7 @@
       "date": "2026-12-26T07:29:48.000Z",
       "summary": "300 Euro zu Weihnachten – mit diesem Geschenk möchte Rosina ihrer Mutter Verena aus Donaueschingen im … „Kleine Rente: Darf das Sozialamt Verena Weihnachtsgeschenke ihrer Tochter anrechnen?“ weiterlesen Der Beitrag Kleine Rente: Darf das Sozialamt Verena Weihn",
       "url": "https://www.gegen-hartz.de/news/kleine-rente-darf-das-sozialamt-verena-weihnachtsgeschenke-ihrer-tochter-anrechnen",
-      "image": "",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/grundsicherung-rentner-sozialhilfe.jpeg"
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY25UX3JPMy1QMUl1OTVGdDlPVVpmWkpIOU5sUnRHVWhRbWg5NjV4R0lZTnhrWkJKbFZNWkFfazBKYUxiMEEwZkhoQ3U3cU5PTEsxekFLQUgxdW",
@@ -1967,17 +1989,6 @@
       "date": "2026-12-26T04:08:10.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcWNIUy0yMFZWb2Nnb2lROWRiWUpfU29hSFE2cGNOckNPV2NmOVZNRG1sUTVxRHkzMUJMV2NEakFfb0pCV01tUExuVWNQcTM3dFQzRDhCTU1qRTNfbXRLclRBbHlNRklKbzg5djBpVGhSYVJPVDdieldPb0N5YlBMN0tLLTlGYVprVzY4dnBBRmdlTHRZamRpODFOdnBxdktOWGNpaXJvUzRMQWZ0RFcwd0VrSVppMzQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMitgFBVV95cUxPMnVYeGNjMFlHeXp2QlRWckVsS2NZX0ZnS2txSkJxVE5hZUxsdTZqWVFUb19rSlpmTHlmWF9JUjV0cjdNclZkODNGYXhtSHl1LXJPdENjWUFpSW",
-      "topic": "Rente & Soziales",
-      "title": "Rente in Italien: Bekommen Rentner dort mehr als in Deutschland?",
-      "source": "Main-Post",
-      "feed": "Google News Rente",
-      "date": "2026-12-26T04:04:10.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMnVYeGNjMFlHeXp2QlRWckVsS2NZX0ZnS2txSkJxVE5hZUxsdTZqWVFUb19rSlpmTHlmWF9JUjV0cjdNclZkODNGYXhtSHl1LXJPdENjWUFpSWhKN1pCejZqekhSQlMzQVZPUlhiMXVyYnNoaTNXMjUxdHNteEpZeGtmRkdteUZ3bC1tWFZoMEM4NHJZaFFBd1llbzRjWmxRZnlubUpOeV9aYThweEZzRFk5dlZtdw?oc=5",
       "image": ""
     },
     {
@@ -3133,8 +3144,7 @@
       "date": "2026-12-23T13:25:22.000Z",
       "summary": "Mein Sonntagsbrötchen-Rezept sorgt für herrlichen Brötchenduft und ein leckeres Frühstück – ganz gemütlich zu Hause. The post Sonntagsbrötchen selber backen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/sonntagsbroetchen/",
-      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg",
-      "cached": true
+      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg"
     },
     {
       "id": "Kochen:https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3ZRRVNleUhmazJvOVNJbnlfOS1MeXhCT09Bbkp4dEhqWWs1UUtjcXZBYVFOMUY4YXNDOWszTXlMdjZGVTV5OThuWjl0eklkYzcxVVVOTWxzTWJTcFp4OTQ1",
@@ -3313,17 +3323,6 @@
       "image": "https://xahmz0tc.cloudimg.io/_we2p_/2/ploetzblog/entity/gallery/67e2dfaf3a515908a211bb6a/champagnerroggenbrot07.jpg?p=w300"
     },
     {
-      "id": "Brot backen:https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUYtS2xNWnRJYzE3WHhqMFExYnFyZXNpeU1EQTlJNkNqN0VzREVGYUkyV0JHOXBTLVdaRm93dVJhZUgyVExzMnFRVEVTQThMU1o5c2pGMzlLemVaOVB",
-      "topic": "Brot backen",
-      "title": "Winterliches Brotbacken in „Alten Mühle Cobbenrode“",
-      "source": "SauerlandKurier",
-      "feed": "Google News Brot backen",
-      "date": "2026-12-22T17:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUYtS2xNWnRJYzE3WHhqMFExYnFyZXNpeU1EQTlJNkNqN0VzREVGYUkyV0JHOXBTLVdaRm93dVJhZUgyVExzMnFRVEVTQThMU1o5c2pGMzlLemVaOVBPRE9nSWt1Zk5GVWQwTHM3bnBVVzVKQm5naG5MVmdEbHd6S01DMmhZTHFMOGZQTlJPWUpRWlQ2TW5IYUdqbEp6VUNIbmg5Y09pNjJzOVFT?oc=5",
-      "image": ""
-    },
-    {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/sauerteig-rohrnudeln/id=67d84eed3a515908a211b7a3",
       "topic": "Brot backen",
       "title": "Sauerteig-Rohrnudeln",
@@ -3456,17 +3455,6 @@
       "image": ""
     },
     {
-      "id": "Brot backen:https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDZwRnpENEI1OHUwRFJZZXNrN3JRNXBaamVRdlR0V3dBZVlNWnNCb2hmRnN3Zmt4VHdZM1JfektiejJlc04wRU43QXMxM3huTG1ndGJrN1R0MGpnd2V",
-      "topic": "Brot backen",
-      "title": "Explosion in Ehingen: Gas nach Brotbacken nicht abgedreht",
-      "source": "Wochenblatt Reporter",
-      "feed": "Google News Brot backen",
-      "date": "2026-12-09T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDZwRnpENEI1OHUwRFJZZXNrN3JRNXBaamVRdlR0V3dBZVlNWnNCb2hmRnN3Zmt4VHdZM1JfektiejJlc04wRU43QXMxM3huTG1ndGJrN1R0MGpnd2VJdUJTUktUN2FnaFFqclY4UVJoTlVlRmRMM3ZpZ2RfNFhIN0NCYzdSZEdZeUI5b0w0WDBHZGtGY0MzNU9Oc2ZnU1FFVXJwWVlxU1NZeHBCYm9GUFFn?oc=5",
-      "image": ""
-    },
-    {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMiywFBVV95cUxNSm5XT2g2ay1mZGVmaFJ0Q2R0NTJtcEM1TkdtS0xEWkRKcUFOS2V1SEZ5VDhjemcwU3BsdXI4djVUWTcyZW45NVViSlFhdlJtdFktelhrc194eExUQV8",
       "topic": "Brot backen",
       "title": "Explosion in Ehingen nach dem Brotbacken: Frau vergisst Gasflasche zuzudrehen",
@@ -3475,6 +3463,17 @@
       "date": "2026-12-09T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSm5XT2g2ay1mZGVmaFJ0Q2R0NTJtcEM1TkdtS0xEWkRKcUFOS2V1SEZ5VDhjemcwU3BsdXI4djVUWTcyZW45NVViSlFhdlJtdFktelhrc194eExUQV8wZDFhVHZYaTFWVU5ybnNEOU9CM25xTEN0VDBGM3VGZDA4ZEpBU1BSaFNyMElHYXg3U1pRbloxdDNzWEJINUNPNER4TnRZMzZSREFkaFVaX3hXaXczcTdicnpyMW9YTE1CNjI0OG00WVZranBTWQ?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Brot backen:https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDZwRnpENEI1OHUwRFJZZXNrN3JRNXBaamVRdlR0V3dBZVlNWnNCb2hmRnN3Zmt4VHdZM1JfektiejJlc04wRU43QXMxM3huTG1ndGJrN1R0MGpnd2V",
+      "topic": "Brot backen",
+      "title": "Explosion in Ehingen: Gas nach Brotbacken nicht abgedreht",
+      "source": "Wochenblatt Reporter",
+      "feed": "Google News Brot backen",
+      "date": "2026-12-09T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDZwRnpENEI1OHUwRFJZZXNrN3JRNXBaamVRdlR0V3dBZVlNWnNCb2hmRnN3Zmt4VHdZM1JfektiejJlc04wRU43QXMxM3huTG1ndGJrN1R0MGpnd2VJdUJTUktUN2FnaFFqclY4UVJoTlVlRmRMM3ZpZ2RfNFhIN0NCYzdSZEdZeUI5b0w0WDBHZGtGY0MzNU9Oc2ZnU1FFVXJwWVlxU1NZeHBCYm9GUFFn?oc=5",
       "image": ""
     },
     {
@@ -3791,6 +3790,17 @@
       "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Gaenseleber.gif"
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMifEFVX3lxTE1CamkxOEwyUnpLUXVkUC1OTFRvMWd3SkpoUDhrV0Z6TWhWMUV1TTdSUW9OVzRockJka0djVzRwZTdUWmFXVktBSzZoZ29UWnptdldYYmhwVHpQTG1kVEF",
+      "topic": "Gastro/Kita",
+      "title": "Rezeptionist (uvGE*) Tagungshotel Haus Sankt Ulrich",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-23T14:28:29.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1CamkxOEwyUnpLUXVkUC1OTFRvMWd3SkpoUDhrV0Z6TWhWMUV1TTdSUW9OVzRockJka0djVzRwZTdUWmFXVktBSzZoZ29UWnptdldYYmhwVHpQTG1kVEFFOVZPYlZIcUJqbE0zSzRCZ2lnTER5d1dmN1gzOEI?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/422298/katja-baum-uebernimmt-gastropatenschaft-im-clash-kitchens-bar-in-berlin-koepenick/",
       "topic": "Gastro/Kita",
       "title": "Katja Baum übernimmt Gastropatenschaft im Clash KITCHENS & BAR in Berlin-Köpenick",
@@ -4052,17 +4062,6 @@
       "date": "2026-12-17T09:04:01.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMzlHZ284bGUtb2xSdjdyWEkybGFyVDJyYmlNZ2dMNFdNU3pQeHpkb0UtVDZXMU00ZkotVHpwNEpyb2U2eWZMTnhyZDctUGJUcFdQT0ZLdWQxUWFrN0VlcTd5X1lHbHdsOGRIQVhucTQ1SHA2Rjg2VklfRmIweDNGeWJwVi1RRmdTTkxoLWsyMEY4SmtmakpKaGllWlA0QWRQaXUzQU5BTURzVDZ4SXAxNjRrQ3V1RlBTak9RMTdkUUQ2RF81?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFvaDZtV2J2TmcxUjFGNnhkTjJESnowNDRSb2M3U3lTZ0xDMDhOaHlVOS1JUlNFNGY5eTlRNVpxR1gzTG9TZm5yU01XekhpdFdSTUFiQ09iLTFLcEQ",
-      "topic": "Gastro/Kita",
-      "title": "WhatsApp-Betrug bei Hotelbuchungen",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-17T08:00:28.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFvaDZtV2J2TmcxUjFGNnhkTjJESnowNDRSb2M3U3lTZ0xDMDhOaHlVOS1JUlNFNGY5eTlRNVpxR1gzTG9TZm5yU01XekhpdFdSTUFiQ09iLTFLcEQ4Z1l3TVBNeDlWTS1zTV9RMHo1TTdZVzlSQ09IY3k0cTJfeGZYc2pZLTB6QmtKcE9oVHF4Wk03MHd1MWVnaHZNLUMxZW1yekUzajM0b1FNdWdNMTNVanFxOHFYTTBVSjB3?oc=5",
       "image": ""
     },
     {
@@ -4594,17 +4593,6 @@
       "image": ""
     },
     {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZmlzTklGNGlBN2lxSzEzYWF1ZGpjR05wQllJSHZOSC1PVzRkTXpTbjg3Q093endnc05rdTRMM2NzbkZxc3VXVWx1WHVCS1VkVWNfZ0JvZndLejRWUk",
-      "topic": "Android Auto",
-      "title": "Lamtto RC38 im Test: Babykamera mit Wireless-Adapter für Carplay & Android Auto",
-      "source": "heise online",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-21T11:31:01.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZmlzTklGNGlBN2lxSzEzYWF1ZGpjR05wQllJSHZOSC1PVzRkTXpTbjg3Q093endnc05rdTRMM2NzbkZxc3VXVWx1WHVCS1VkVWNfZ0JvZndLejRWUklkcnI0Ui1QNGpocFQxc3Y4bFBQcjlqcTVuQWpBTHRYNEt4TGJqaXFVNzB0dnlsVWVsSFBsdGFwRFRIQnFQQ3BkU3NJcnRkaldYQ005eVVsdVZoZURfQjhIVzJWanFELUtDcTdRQlFRN0lYY1FCYzdWaTAyLUhnSTBBTzMwZHExZUZuenhQaVBkcUJiTDA4M3JSY3laaFY5S3NXdjZlQnFqYTJMTzNLMjY2VDd1X1FEdVRkUHQzUmE2bnRKRHc5eGFZNldkX25hYmN3LWxn?oc=5",
-      "image": ""
-    },
-    {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMitwFBVV95cUxPMUhSaEozZ0pUdXZXajRzUHZTdnVObHNhd05XNk9WM2N3dl9laEE5b21hSDdWdTRremtGaVoyS2tTY1ptTUMyRXRHZVBmWkdYanAxU3V0dklMT2x2Z2",
       "topic": "Android Auto",
       "title": "Android Auto und One UI 9: Google behebt Ruckler auf Galaxy-Geräten",
@@ -4712,6 +4700,17 @@
       "date": "2026-12-18T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcGw2cjY0T1ZlWUNzQTZFVk9ncjQ2VUg4YnlNZVlkb2cxVXJZSTZ2LXJkSlBQUkdBd0lrVGdXZGhNVkpFMHcwU2txTmUta1pna2phVnkwaWllUGhZWDhucS1kVzFhYmpJd3JyRXduNkZzZWlPZlczcVpoSFFUdTY5SXB5cWhBdHAwME1TRjc1Q3F0VVVpd0RELW5BZzQxMnFGX0gxOVk2UHN1MTROb09ZdWxQT2NxMWItVF8xejlsQXNyeHRtVE83dm90SWpNb1dLZ0gzMGV1Z3o?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Android Auto:https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVh3aXViSDJ6aC1DbU1uZWFuOG9BZy1nVGRIS2pzTDV6VTcyblVyOFJKbWNTLW51UjJDV3lFWllQRUR4dG5VSzI4NURIRVRjQzNmT2lPUzBYQ0x6Mj",
+      "topic": "Android Auto",
+      "title": "Android Auto: Neues Design startet in der Beta – Touchscreen ist Pflicht",
+      "source": "BornCity",
+      "feed": "Google News Android Auto",
+      "date": "2026-12-17T19:04:06.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVVh3aXViSDJ6aC1DbU1uZWFuOG9BZy1nVGRIS2pzTDV6VTcyblVyOFJKbWNTLW51UjJDV3lFWllQRUR4dG5VSzI4NURIRVRjQzNmT2lPUzBYQ0x6MjRQNlZkcDg4bG5FbHBVanhuVFQ4WWQ5ZERwS3h2M1AtLTdfUzg4V3Rha1lwUmd2Nk9vX2tpYkowTTJLdlg1WkM?oc=5",
       "image": ""
     },
     {
