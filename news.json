@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-26T14:13:24.016Z",
-  "checkedAt": "2026-12-26T14:13:24.016Z",
+  "generatedAt": "2026-12-26T15:16:51.317Z",
+  "checkedAt": "2026-12-26T15:16:51.317Z",
   "maxPerTopic": 30,
-  "totalArticles": 416,
+  "totalArticles": 426,
   "topics": [
     "Schlagzeilen",
     "Lokales",
@@ -35,8 +35,44 @@
         {
           "name": "Deutschlandfunk",
           "ok": true,
+          "entries": 35,
+          "accepted": 35
+        },
+        {
+          "name": "ZDFheute",
+          "ok": true,
+          "entries": 170,
+          "accepted": 170
+        },
+        {
+          "name": "n-tv",
+          "ok": true,
+          "entries": 50,
+          "accepted": 50
+        },
+        {
+          "name": "FAZ",
+          "ok": true,
+          "entries": 161,
+          "accepted": 161
+        },
+        {
+          "name": "DER SPIEGEL",
+          "ok": true,
           "entries": 34,
           "accepted": 34
+        },
+        {
+          "name": "WELT",
+          "ok": true,
+          "entries": 30,
+          "accepted": 30
+        },
+        {
+          "name": "t-online",
+          "ok": true,
+          "entries": 21,
+          "accepted": 21
         }
       ]
     },
@@ -66,20 +102,26 @@
         {
           "name": "hessenschau",
           "ok": true,
-          "entries": 35,
+          "entries": 36,
+          "accepted": 1
+        },
+        {
+          "name": "FFH Regional",
+          "ok": true,
+          "entries": 100,
           "accepted": 1
         },
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 72,
-          "accepted": 32
+          "entries": 70,
+          "accepted": 31
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 90
+          "accepted": 87
         }
       ]
     },
@@ -101,6 +143,12 @@
           "accepted": 14
         },
         {
+          "name": "n-tv Politik",
+          "ok": true,
+          "entries": 30,
+          "accepted": 16
+        },
+        {
           "name": "NIUS",
           "ok": true,
           "entries": 50,
@@ -110,7 +158,7 @@
           "name": "COMPACT",
           "ok": true,
           "entries": 10,
-          "accepted": 4
+          "accepted": 3
         },
         {
           "name": "NIUS (Google News)",
@@ -130,7 +178,7 @@
     },
     {
       "topic": "Wirtschaft",
-      "count": 20,
+      "count": 30,
       "failed": 0,
       "feeds": [
         {
@@ -144,6 +192,18 @@
           "ok": true,
           "entries": 200,
           "accepted": 198
+        },
+        {
+          "name": "n-tv Wirtschaft",
+          "ok": true,
+          "entries": 30,
+          "accepted": 30
+        },
+        {
+          "name": "t-online Wirtschaft",
+          "ok": true,
+          "entries": 29,
+          "accepted": 29
         }
       ]
     },
@@ -162,7 +222,7 @@
           "name": "Gegen Hartz",
           "ok": true,
           "entries": 24,
-          "accepted": 13
+          "accepted": 12
         },
         {
           "name": "Google News Rente",
@@ -188,6 +248,42 @@
           "ok": true,
           "entries": 40,
           "accepted": 36
+        },
+        {
+          "name": "Teltarif",
+          "ok": true,
+          "entries": 20,
+          "accepted": 20
+        },
+        {
+          "name": "Notebookcheck",
+          "ok": true,
+          "entries": 500,
+          "accepted": 477
+        },
+        {
+          "name": "Netzwelt",
+          "ok": true,
+          "entries": 22,
+          "accepted": 20
+        },
+        {
+          "name": "PC-WELT",
+          "ok": true,
+          "entries": 20,
+          "accepted": 18
+        },
+        {
+          "name": "Caschys Blog",
+          "ok": true,
+          "entries": 20,
+          "accepted": 20
+        },
+        {
+          "name": "t-online Digital",
+          "ok": true,
+          "entries": 37,
+          "accepted": 37
         }
       ]
     },
@@ -273,8 +369,8 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 92,
-          "accepted": 77
+          "entries": 94,
+          "accepted": 79
         }
       ]
     },
@@ -298,7 +394,7 @@
         {
           "name": "Google News Brot backen",
           "ok": true,
-          "entries": 35,
+          "entries": 34,
           "accepted": 12
         }
       ]
@@ -337,12 +433,13 @@
     {
       "topic": "Gastro/Kita",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "Gourmet Report",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 10,
+          "accepted": 8
         },
         {
           "name": "Gastro.de",
@@ -454,15 +551,103 @@
   ],
   "articles": [
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
+      "id": "Schlagzeilen:https://3d.zdf.de/nachrichten-studio-design/",
       "topic": "Schlagzeilen",
-      "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T14:06:57.000Z",
-      "summary": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen. Offenbar vergeblich: Die Bundespolizei soll die beiden in einen Flieger nach Damaskus gesetzt haben.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
-      "image": "https://images.tagesschau.de/image/92292f80-2db9-48b1-91c9-3d8603e44e54/AAABorKtWpk/AAABnSSvrFg/16x9-big/muenchen-flughafen-104.jpg?width=1920"
+      "title": "Entdecken Sie das ZDF-Nachrichtenstudio",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-26T15:16:48.000Z",
+      "summary": "Nach 12 Jahren erscheinen die ZDF-Nachrichten im neuen Look. Werfen Sie einen Blick hinter die Kulissen – und entdecken das neue Studio in unserer 3D-Story.",
+      "url": "https://3d.zdf.de/nachrichten-studio-design/",
+      "image": "https://www.zdfheute.de/assets/foto-zdf-neues-nachrichtenstudio-3d-100~384x216?cb=1695730647530"
+    },
+    {
+      "id": "Schlagzeilen:https://presseportal.zdf.de/pressemitteilungen/",
+      "topic": "Schlagzeilen",
+      "title": "Aktuelle Pressemitteilungen des ZDF",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-26T15:16:48.000Z",
+      "summary": "Aktuelle Pressemitteilungen des ZDF",
+      "url": "https://presseportal.zdf.de/pressemitteilungen/",
+      "image": ""
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/article6b2fd49563317b0431e5b05f/sicherheitsvorfall-afd-mailverteiler-moeglicherweise-von-datenleck-betroffen-fraktion-warnt-ihr",
+      "topic": "Schlagzeilen",
+      "title": "AfD-Mailverteiler möglicherweise von Datenleck betroffen – Fraktion warnt ihre Kontakte",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-26T15:14:37.000Z",
+      "summary": "Laut AfD sei möglicherweise eine Sicherheitslücke bei einem Dienstleister, über dessen Plattform die Bundestagsfraktion ihre Pressemitteilungen und Newsletter verschickt, genutzt worden.",
+      "url": "https://www.welt.de/politik/deutschland/article6b2fd49563317b0431e5b05f/sicherheitsvorfall-afd-mailverteiler-moeglicherweise-von-datenleck-betroffen-fraktion-warnt-ihre-kontakte.html",
+      "image": "https://images.welt.de/6b2fd49563317b0431e5b05f/71a85d75680a8c61e6f9bc8f812981a9-master/ci23x11-w1200/dpa-com-261226-935-1830506-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101593036/-liebe-unterm-weihnachtsbaum-cdu-fraktionschef-ist-jetzt-vater.html",
+      "topic": "Schlagzeilen",
+      "title": "\"Liebe unterm Weihnachtsbaum\": CDU-Fraktionschef ist jetzt Vater",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-26T15:11:57.000Z",
+      "summary": "Fast zwei Jahre haben Andreas Bühl und sein Ehemann auf die Adoption gewartet. Dann kam der Anruf – an Weihnachten macht das Paar sein Glück öffentlich.",
+      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101593036/-liebe-unterm-weihnachtsbaum-cdu-fraktionschef-ist-jetzt-vater.html",
+      "image": "https://images.t-online.de/2026/12/R63LaAApVkEr/0x72:562x316/fit-in/1200x0/die-haende-von-andreas-buehl-seinem-ehemann-und-dem-kind-der-fraktionschef-hat-frohe-kunde.png"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/sport/fussball/premier-league-nicolas-jackson-fuehrt-aston-villa-zum-sieg-gegen-leeds-united-a-1d43aa60-a3a8-4e39-b8ed-1dc4a71ae21b#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Premier League: Nicolas Jackson führt Aston Villa zum Sieg gegen Leeds United",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-26T15:09:00.000Z",
+      "summary": "Nur Erling Haaland hat in dieser Premier League-Saison mehr Tore erzielt als Nicolas Jackson. Auch am Weihnachtsspieltag trifft der Ex-Bayern-Stürmer. Danach profitiert sein Club Aston Villa von einem absurden Eigentor.",
+      "url": "https://www.spiegel.de/sport/fussball/premier-league-nicolas-jackson-fuehrt-aston-villa-zum-sieg-gegen-leeds-united-a-1d43aa60-a3a8-4e39-b8ed-1dc4a71ae21b#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/9bfe2588-dc9f-4041-9d90-417d34149cf2_w520_r2.08_fpx31.42_fpy49.98.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/podcasts/faz-podcast-die-nicht-rettung-des-wals-timmy-201803192.html",
+      "topic": "Schlagzeilen",
+      "title": "F.A.Z. PODCAST FÜR DEUTSCHLAND: Best of 2026: Die (Nicht-) Rettung des Wals Timmy",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-26T15:08:00.000Z",
+      "summary": "In der dritten Best of-Folge 2026 senden wir eine Wiederholung einer Sendung über Wal Timmy. Unsere Wissens-Redakteurin Petra Ahne hielt das für „fabulierenden Aktionismus\". Buchautor und Rezensent Paul Ingendaay wagte den Vergleich mit „Moby Dick\".",
+      "url": "https://www.faz.net/podcasts/faz-podcast-die-nicht-rettung-des-wals-timmy-201803192.html",
+      "image": "https://media0.faz.net/image/7e507ebb6572/w3471h1952x0y181/202604/43601.0.2013409079/mecklenburg-vorpommern-poel.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/kultur/journalismus-im-wandel-ich-werde-mir-von-meinem-gehalt-vermutlich-kein-haus-leisten-koennen-das-nervt-in-deinem-alter-hat-bei-uns-allerdi",
+      "topic": "Schlagzeilen",
+      "title": "Journalismus im Wandel: »Ich werde mir von meinem Gehalt vermutlich kein Haus leisten können, das nervt« – »In deinem Alter hat bei uns allerdings niemand davon geträumt, ein Haus zu kaufen«",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-26T15:08:00.000Z",
+      "summary": "Als Barbara Supp beim SPIEGEL anfing, gab es in der Redaktion viel Geld, wenige Frauen und reichlich Selbstbewusstsein. Sylvie Gühmann erlebt ein anderes Haus. Zwei Reporterinnen darüber, was besser geworden ist. Und was schlechter.",
+      "url": "https://www.spiegel.de/kultur/journalismus-im-wandel-ich-werde-mir-von-meinem-gehalt-vermutlich-kein-haus-leisten-koennen-das-nervt-in-deinem-alter-hat-bei-uns-allerdings-niemand-davon-getraeumt-ein-haus-zu-kaufen-a-6bd1316e-1314-46d5-ad3e-d118937b3f23#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/f48fc1de-b79b-4169-b077-45e6df61a4ac_w520_r2.08_fpx50_fpy52.85.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/sport/tennis/article6b2fcc48a11b8fcd318499b9/tennis-agent-verschlaeft-die-anmeldefrist-chinese-verpasst-die-australian-open.html",
+      "topic": "Schlagzeilen",
+      "title": "Agent verschläft die Anmeldefrist – Chinese verpasst die Australian Open",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-26T15:04:55.000Z",
+      "summary": "Zhang Zhizhen verdient sein Geld mit Tennis. Der Chinese wollte dies auch bei den Australian Open tun. Dumm nur, wenn sein Agent seinen Job nicht ordentlich macht. Alle Rettungsversuche halfen nicht.",
+      "url": "https://www.welt.de/sport/tennis/article6b2fcc48a11b8fcd318499b9/tennis-agent-verschlaeft-die-anmeldefrist-chinese-verpasst-die-australian-open.html",
+      "image": "https://images.welt.de/6b2fcc48a11b8fcd318499b9/f23ffc4c0592f9f7169444a1b044735b-master/ci23x11-w1200/gyi-2311747961-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/spd-und-linke-kritisieren-die-rueckfuehrung-einer-syrischen-mutter-und-tochter-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Nach Wochen am Münchner Flughafen - SPD und Linke kritisieren die Rückführung einer syrischen Mutter und Tochter",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-26T15:04:52.000Z",
+      "summary": "Die Bundespolizei hat eine syrische Mutter und ihre Tochter offenbar zurück nach Damaskus geschickt. Die Frau hatte am Münchner Flughafen wochenlang dafür gekämpft, zu ihrem Ehemann einreisen zu können. SPD, Linke und Pro-Asyl kritisieren die Rückführung.",
+      "url": "https://www.deutschlandfunk.de/spd-und-linke-kritisieren-die-rueckfuehrung-einer-syrischen-mutter-und-tochter-100.html",
+      "image": "https://bilder.deutschlandfunk.de/eb/f3/24/b6/ebf324b6-e1dd-41c4-8a2a-00009ab7e591/kerosin-flughafen-flugzeug-auftanken-tanken-muenchen-100-1920x1920.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.deutschlandfunk.de/us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt-100.html",
@@ -470,32 +655,21 @@
       "title": "Karibik - US-Kriegsschiff vor Kuba: US-Militär hält sich bedeckt",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Das US-Militär hat Berichte über die Sichtung eines US-Kriegsschiffes vor der Küste Kubas weder bestätigt noch dementiert. Damit ist weiter unklar, ob die US-Regierung Maßnahmen gegen die kommunistische Regierung Kubas plant.",
       "url": "https://www.deutschlandfunk.de/us-kriegsschiff-vor-kuba-us-militaer-haelt-sich-bedeckt-100.html",
       "image": "https://bilder.deutschlandfunk.de/04/19/ac/ce/0419acce-8205-47c2-9e77-98c7681d8b14/us-kriegsschiff-uss-hershel-woody-100-768x768.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/pro-iranische-miliz-warnt-anwohner-nahe-us-botschaft-in-bagdad-102.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/verbraucherzentralen-warnen-auch-2027-wird-ein-teures-jahr-100.html",
       "topic": "Schlagzeilen",
-      "title": "Irak - Pro-iranische Miliz warnt Anwohner nahe US-Botschaft in Bagdad",
+      "title": "Wirtschaft - Verbraucherzentralen warnen: Auch 2027 wird ein teures Jahr",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
-      "summary": "Im Irak spitzt sich die Konfrontation zwischen der von den USA unterstützten Regierung und den pro-iranischen Hisbollah-Brigaden zu.",
-      "url": "https://www.deutschlandfunk.de/pro-iranische-miliz-warnt-anwohner-nahe-us-botschaft-in-bagdad-102.html",
-      "image": "https://bilder.deutschlandfunk.de/de/37/37/bf/de3737bf-64a7-412f-9707-21f0642becf6/us-botschaft-bagdad-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/spd-und-linke-kritisieren-die-zurueckweisung-einer-syrischen-mutter-und-tochter-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach Wochen am Münchner Flughafen - SPD und Linke kritisieren die Zurückweisung einer syrischen Mutter und Tochter",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
-      "summary": "Nach der mutmaßlichen Rückführung einer syrischen Mutter und ihrer Tochter vom Flughafen München gibt es Kritik von Linken und SPD.",
-      "url": "https://www.deutschlandfunk.de/spd-und-linke-kritisieren-die-zurueckweisung-einer-syrischen-mutter-und-tochter-100.html",
-      "image": "https://bilder.deutschlandfunk.de/d4/79/37/8a/d479378a-9c42-41e2-9e56-64e71d7d5be4/flughafen-muenchen-anzeige-damaskus-100-1920x1920.jpg"
+      "date": "2026-12-26T15:04:52.000Z",
+      "summary": "Die Verbraucherzentralen gehen auch im neuen Jahr von hohen Preisbelastungen aus - insbesondere beim Heizen.",
+      "url": "https://www.deutschlandfunk.de/verbraucherzentralen-warnen-auch-2027-wird-ein-teures-jahr-100.html",
+      "image": "https://bilder.deutschlandfunk.de/6e/16/0c/f7/6e160cf7-fff2-48c2-a289-a386e33acb54/heizkosten-100-1920x1920.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html",
@@ -503,10 +677,21 @@
       "title": "Ukraine-Krieg - Kurz nach Ende der Feuerpause: Angriffe gehen weiter - mindestens zwei Tote",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Direkt nach dem Ende der zweitägigen Weihnachtswaffenruhe hat es bei russischen Angriffen auf die Ukraine mindestens zwei Tote und gut ein Dutzend Verletzte gegeben. Auch die Hauptstadt Kiew wurde wieder attackiert.",
       "url": "https://www.deutschlandfunk.de/kurz-nach-ende-der-feuerpause-angriffe-gehen-weiter-mindestens-zwei-tote-100.html",
       "image": "https://bilder.deutschlandfunk.de/88/e5/22/e8/88e522e8-764b-47d6-8d1e-f783c64c10ea/kiew-ukraine-angriff-wohnhaus-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/pro-iranische-miliz-warnt-anwohner-nahe-us-botschaft-in-bagdad-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Irak - Pro-iranische Miliz warnt Anwohner nahe US-Botschaft in Bagdad",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-26T15:04:52.000Z",
+      "summary": "Im Irak spitzt sich die Konfrontation zwischen der von den USA unterstützten Regierung und den pro-iranischen Hisbollah-Brigaden zu.",
+      "url": "https://www.deutschlandfunk.de/pro-iranische-miliz-warnt-anwohner-nahe-us-botschaft-in-bagdad-102.html",
+      "image": "https://bilder.deutschlandfunk.de/de/37/37/bf/de3737bf-64a7-412f-9707-21f0642becf6/us-botschaft-bagdad-100-1920x1920.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.deutschlandfunk.de/islamistischer-gefaehrder-in-berlin-wieder-frei-102.html",
@@ -514,7 +699,7 @@
       "title": "Vorsorglich festgenommen - Islamistischer Gefährder in Berlin wieder frei",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Ein vorsorglich festgenommener islamistischer Gefährder in Berlin ist wieder freigelassen worden.",
       "url": "https://www.deutschlandfunk.de/islamistischer-gefaehrder-in-berlin-wieder-frei-102.html",
       "image": "https://bilder.deutschlandfunk.de/cd/7e/bf/47/cd7ebf47-4f26-4db7-be5d-f9484bdea0b5/polizei-berlin-weihnachtsmarkt-100-1920x1920.jpg"
@@ -525,7 +710,7 @@
       "title": "Technische Probleme - Gepäckaufgabe am Düsseldorfer Flughafen zwischenzeitlich gestört",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Eine technische Störung bei der Gepäckaufgabe hat zu Verzögerungen am Düsseldorfer Flughafen geführt.",
       "url": "https://www.deutschlandfunk.de/gepaeckaufgabe-am-duesseldorfer-flughafen-zwischenzeitlich-gestoert-100.html",
       "image": "https://bilder.deutschlandfunk.de/c5/8b/09/c4/c58b09c4-e21a-408f-8321-ebee9cb4dff5/flughafen-duesseldorf-gepaeck-stoerung-100-1920x1920.jpg"
@@ -536,7 +721,7 @@
       "title": "Interview - Melnyk bezeichnet AfD als \"fünfte Kolonne\" Putins",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Der ukrainische UNO-Botschafter Melnyk hat der AfD vorgeworfen, die Interessen des russischen Präsidenten Putin in Deutschland zu vertreten.",
       "url": "https://www.deutschlandfunk.de/melnyk-bezeichnet-afd-als-fuenfte-kolonne-putins-100.html",
       "image": "https://bilder.deutschlandfunk.de/9c/01/2e/f7/9c012ef7-7025-4eee-a151-d9d179757130/ukraine-botschafter-un-melnyk-100-1920x1920.jpg"
@@ -547,7 +732,7 @@
       "title": "Asien - Hasina plant Rückkehr nach Bangladesch bis Montag",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Bangladeschs frühere Regierungschefin Hasina will trotz eines gegen sie verhängten Todesurteils am Montag aus dem indischen Exil in ihre Heimat zurückkehren.",
       "url": "https://www.deutschlandfunk.de/hasina-plant-rueckkehr-nach-bangladesch-bis-montag-100.html",
       "image": "https://bilder.deutschlandfunk.de/4e/c5/f2/f7/4ec5f2f7-2c53-453e-ad12-62c60aff1e52/bangladesch-ex-regierungschefin-hasina-100-1920x1920.jpg"
@@ -558,7 +743,7 @@
       "title": "Lawinengefahr in Österreich - Mehrere Straßen in Tirol nach starkem Schneefall gesperrt",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "In Österreich sind nach starken Schneefällen und wegen Lawinengefahr einige Straßen gesperrt, insbesondere in Tirol.",
       "url": "https://www.deutschlandfunk.de/mehrere-strassen-in-tirol-nach-starkem-schneefall-gesperrt-100.html",
       "image": "https://bilder.deutschlandfunk.de/d2/78/43/57/d2784357-dbbf-4635-b1c5-0f86988ac93d/schneefall-oesterreich-salzburger-land-100-1920x1920.jpg"
@@ -569,7 +754,7 @@
       "title": "Viruskrankheit - Zahl der Ebola-Toten im Kongo steigt auf mehr als 7.000",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Bei dem Ebola-Ausbruch in der Demokratischen Republik Kongo sind inzwischen etwas mehr als 7.000 Menschen gestorben.",
       "url": "https://www.deutschlandfunk.de/zahl-der-ebola-toten-im-kongo-steigt-auf-mehr-als-7-000-100.html",
       "image": "https://bilder.deutschlandfunk.de/ba/15/d7/b2/ba15d7b2-40d5-4247-ba6f-e921460ab1f7/ebloga-kongo-krankenschwester-100-1920x1920.jpg"
@@ -580,7 +765,7 @@
       "title": "Antisemitismus - Direktorin des Jüdischen Museums in Frankfurt kritisiert fehlenden Einsatz der Zivilgesellschaft",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Vor dem Hintergrund von Antisemitismus in Deutschland hat die Direktorin des Jüdischen Museums in Frankfurt am Main, Wenzel, mehr Engagement der Zivilgesellschaft gefordert.",
       "url": "https://www.deutschlandfunk.de/direktorin-des-juedischen-museums-in-frankfurt-kritisiert-fehlenden-einsatz-der-zivilgesellschaft-100.html",
       "image": "https://bilder.deutschlandfunk.de/FI/LE/_a/d1/FILE_ad1d2bb83650484a21668d0efba36341/mirjamwenzel-jpg-102-768x768.jpg"
@@ -591,7 +776,7 @@
       "title": "Anhänger von Netanjahu - Wieder Proteste von Regierungsgegnern in Tel Aviv angekündigt",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "In Tel Aviv soll heute Abend erneut eine Kundgebung gegen die neue Regierung des israelischen Ministerpräsidenten Eisenkot stattfinden.",
       "url": "https://www.deutschlandfunk.de/wieder-proteste-von-regierungsgegnern-in-tel-aviv-angekuendigt-100.html",
       "image": "https://bilder.deutschlandfunk.de/16/d8/dd/23/16d8dd23-4b1d-4a0d-84eb-3b56c17cf1ef/israel-tel-aviv-proteste-regierung-100-1920x1920.jpg"
@@ -602,7 +787,7 @@
       "title": "Wildberger - Digitalminister: Bei KI nicht von China und den USA abhängen lassen - Handwerk ist sichere Berufswahl",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Bundesdigitalminister Wildberger hat vor einer Abhängigkeit bei der Entwicklung von Künstlicher Intelligenz ⁠gewarnt.",
       "url": "https://www.deutschlandfunk.de/digitalminister-bei-ki-nicht-von-china-und-den-usa-abhaengen-lassen-handwerk-ist-sichere-berufswahl-102.html",
       "image": "https://bilder.deutschlandfunk.de/64/bb/d6/20/64bbd620-0601-4cad-becb-8e45294247b6/digitalminister-karsten-wildberger-102-1920x1920.jpg"
@@ -613,21 +798,43 @@
       "title": "Internationale Sicherheit - \"Gefährlich\" und \"inakzeptabel\": Reaktionen nach Abschuss von Marschflugkörper über Finnland",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
+      "date": "2026-12-26T15:04:52.000Z",
       "summary": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers über Finnland haben Verbündete des NATO-Landes das Vorgehen Moskaus verurteilt. Der Sprecher der Bundesregierung, Kornelius, erklärte, der gefährliche Vorfall unterstreiche einmal mehr, dass Russl",
       "url": "https://www.deutschlandfunk.de/gefaehrlich-und-inakzeptabel-reaktionen-nach-abschuss-von-marschflugkoerper-ueber-finnland-100.html",
       "image": "https://bilder.deutschlandfunk.de/a9/97/99/a8/a99799a8-21ae-406c-827f-b1fbe71e20b0/abschuss-finnland-100-1280x1280.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/terror-miliz-boko-haram-greift-armee-patrouille-an-56-getoetete-soldaten-102.html",
+      "id": "Schlagzeilen:https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
       "topic": "Schlagzeilen",
-      "title": "Tschad - Terror-Miliz Boko Haram greift Armee-Patrouille an - 56 getötete Soldaten",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-26T14:03:19.000Z",
-      "summary": "Im Tschad sind einer offiziellen Mitteilung zufolge 56 Soldaten bei einem Angriff der Dschihadisten-Gruppe Boko Haram getötet worden.",
-      "url": "https://www.deutschlandfunk.de/terror-miliz-boko-haram-greift-armee-patrouille-an-56-getoetete-soldaten-102.html",
-      "image": "https://bilder.deutschlandfunk.de/b0/bf/6d/0e/b0bf6d0e-26ad-48d0-8b6e-0a2ec1927a38/tschad-armee-rebellen-zusammenstoesse-100-1920x1920.jpg"
+      "title": "Schlagzeilen",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-26T15:03:00.000Z",
+      "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
+      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "image": "https://www.zdfheute.de/assets/zdfheute-keyvisual-100~384x216?cb=1695027601231"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-26T15:03:00.000Z",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/video/produktion-von-labor-diamanten-in-china-boomt-201806335.html",
+      "topic": "Schlagzeilen",
+      "title": "künstliches Glitzern: Produktion von Labor-Diamanten in China boomt",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-26T14:52:19.000Z",
+      "summary": "Statt im Erdmantel über Jahrmillionen werden in China Diamanten in riesigen Druckbehältern hergestellt. Sie kosten nur rund ein Zehntel von dem, was für Naturdiamanten verlangt wird.",
+      "url": "https://www.faz.net/video/produktion-von-labor-diamanten-in-china-boomt-201806335.html",
+      "image": "https://media0.faz.net/image/9efdda02e092/w4500h2531x0y234/202612/a24ea72d-56bf-447a-a04a-6a495d6be890/reuters.webp"
     },
     {
       "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau/ts-82778.html",
@@ -635,153 +842,43 @@
       "title": "tagesschau",
       "source": "Tagesschau",
       "feed": "Tagesschau",
-      "date": "2026-12-26T13:36:39.000Z",
+      "date": "2026-12-26T14:51:16.000Z",
       "summary": "tagesschau",
       "url": "https://www.tagesschau.de/tagesschau/ts-82778.html",
       "image": "https://images.tagesschau.de/image/c5389e98-d40b-4a88-868e-7eb8c88714af/AAABorKT5SI/AAABnSSvrFg/16x9-big/sendungsbild-1848124.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
+      "id": "Schlagzeilen:https://www.n-tv.de/sport/fussball/Fabian-Reese-feiert-Comeback-aus-dem-Nichts-id31680267.html",
       "topic": "Schlagzeilen",
-      "title": "Bad Saarow in Brandenburg: Mann durch Schüsse in Therme verletzt",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T13:34:54.000Z",
-      "summary": "In der Therme im brandenburgischen Bad Saarow in Brandenburg ist am Freitagabend ein 25-jähriger Mann aus Berlin durch mehrere Schüsse schwer verletzt worden. Mehrere Männer sollen demnach in Bademänteln vom Tatort geflüchtet sein. Die Fahndung läuft.",
-      "url": "https://www.tagesschau.de/inland/regional/brandenburg/therme-bad-saarow-schuesse-100.html",
-      "image": "https://images.tagesschau.de/image/783f6cd0-5eb6-4d34-808b-3082b9224a4c/AAABorH2Z_k/AAABnSSvrFg/16x9-big/bad-saarow-100.jpg?width=1920"
+      "title": "Nach Hass und Häme: Fabian Reese feiert Comeback aus dem Nichts",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-26T14:49:13.000Z",
+      "summary": "Nach zwei Monaten beendet Fabian Reese seine Instagram-Abstinenz - und meldet sich mit einem Beitrag zurück. Der Profi des VfL Wolfsburg musste in den vergangenen Monaten einen Spießrutenlauf durch die Stadien der 2. Fußball-Bundesliga durchmachen.",
+      "url": "https://www.n-tv.de/sport/fussball/Fabian-Reese-feiert-Comeback-aus-dem-Nichts-id31680267.html",
+      "image": "https://www.n-tv.de/img/31508308/1794128880/Img_4_3/250/image.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1706998.html",
+      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1707016.html",
       "topic": "Schlagzeilen",
-      "title": "Direkt nach Weihnachtswaffenruhe: Tote und Verletzte in der Ukraine",
+      "title": "Digitalminister Wildberger warnt vor Abhängigkeiten im Bereich KI",
       "source": "Tagesschau",
       "feed": "Tagesschau",
-      "date": "2026-12-26T13:34:07.000Z",
-      "summary": "Direkt nach Weihnachtswaffenruhe: Tote und Verletzte in der Ukraine",
-      "url": "https://www.tagesschau.de/video/video-1706998.html",
-      "image": "https://images.tagesschau.de/image/c2f11c7e-a55f-4729-8b69-66a2ee29a688/AAABorKOxv0/AAABnSSvrFg/16x9-big/sendungsbild-1848116.jpg?width=1920"
+      "date": "2026-12-26T14:49:11.000Z",
+      "summary": "Digitalminister Wildberger warnt vor Abhängigkeiten im Bereich KI",
+      "url": "https://www.tagesschau.de/video/video-1707016.html",
+      "image": "https://images.tagesschau.de/image/c800ab7e-4531-4d66-a5b8-d86cff1c0407/AAABorLThTI/AAABnSSvrFg/16x9-big/sendungsbild-1848144.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/berlin/islamistischer-gefaehrder-berlin-100.html",
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/rhein-main/frankfurt/franziska-werkstatt-kerzengiessen-gibt-obdachlosen-menschen-neue-perspektiven-accg-201780815.html",
       "topic": "Schlagzeilen",
-      "title": "Islamistischer Gefährder in Berlin wieder frei",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T13:26:46.000Z",
-      "summary": "Vergangenes Wochenende hatte ein islamistischer Gefährder in Berlin gegen seine Auflagen verstoßen und einen Weihnachtsmarkt betreten. Er wurde vorsorglich festgenommen. Nun ist der Mann wieder frei. Überwacht wird er aber weiterhin.",
-      "url": "https://www.tagesschau.de/inland/regional/berlin/islamistischer-gefaehrder-berlin-100.html",
-      "image": "https://images.tagesschau.de/image/eaee1260-864e-4a98-a876-41bc927ce775/AAABorJk2V0/AAABnSSvrFg/16x9-big/rbb-560338511-100.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
-      "topic": "Schlagzeilen",
-      "title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T12:10:16.000Z",
-      "summary": "Bei dem Ebola-Ausbruch in der Demokratischen Republik Kongo sind inzwischen mehr als 7.000 Menschen ums Leben gekommen. Fast 14.000 bestätigte Fälle wurden registriert. Für den Erregertyp gibt es bislang keine Impfstoffe.",
-      "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html",
-      "image": "https://images.tagesschau.de/image/16630ac9-32a5-4b92-801e-8db23c4ff97d/AAABorHIAVY/AAABnSSvrFg/16x9-big/ebola-kongo-210.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1706962.html",
-      "topic": "Schlagzeilen",
-      "title": "Finnland meldet Luftraumverletzung durch Russland",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T11:39:32.000Z",
-      "summary": "Finnland meldet Luftraumverletzung durch Russland",
-      "url": "https://www.tagesschau.de/video/video-1706962.html",
-      "image": "https://images.tagesschau.de/image/698eb4f8-c3de-4d1c-9c1f-4d2c0f63223c/AAABorImCLM/AAABnSSvrFg/16x9-big/sendungsbild-1848080.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1706966.html",
-      "topic": "Schlagzeilen",
-      "title": "Zahl der Toten nach Überschwemmungen in Ecuador steigt auf 17",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T11:37:46.000Z",
-      "summary": "Zahl der Toten nach Überschwemmungen in Ecuador steigt auf 17",
-      "url": "https://www.tagesschau.de/video/video-1706966.html",
-      "image": "https://images.tagesschau.de/image/12dbad53-8615-495c-a67c-f751f652ce4c/AAABorIkgds/AAABnSSvrFg/16x9-big/sendungsbild-1848078.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1706968.html",
-      "topic": "Schlagzeilen",
-      "title": "Starke Schneefälle und Lawinengefahr in Österreich",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T11:36:20.000Z",
-      "summary": "Starke Schneefälle und Lawinengefahr in Österreich",
-      "url": "https://www.tagesschau.de/video/video-1706968.html",
-      "image": "https://images.tagesschau.de/image/30bbc909-5efb-44ea-a1fa-afe5cafe3ff8/AAABorIjLgM/AAABnSSvrFg/16x9-big/sendungsbild-1848076.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1706964.html",
-      "topic": "Schlagzeilen",
-      "title": "Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T11:33:51.000Z",
-      "summary": "Zahl der Ebola-Toten im Kongo steigt auf mehr als 7000",
-      "url": "https://www.tagesschau.de/video/video-1706964.html",
-      "image": "https://images.tagesschau.de/image/24ff49a8-2398-4aff-8b39-2e52d56cdd38/AAABorIg48w/AAABnSSvrFg/16x9-big/sendungsbild-1848074.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T11:27:32.000Z",
-      "summary": "Kommt es zu einem Militärschlag gegen Kuba? Präsident Trump deutete dies wiederholt an. Nun wurde vor der Küste ein Schiff der US-Marine gesichtet - das nährt Spekulationen. Die Menschen in Kuba haben aber andere Sorgen. Von A.Demmer und F. Grieger.",
-      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html",
-      "image": "https://images.tagesschau.de/image/4b6c638e-a2c3-4786-bb27-359a67ab2b40/AAABorJZUfM/AAABnSSvrFg/16x9-big/kuba-weichnachten-100.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/niedersachsen/mann-in-laatzen-erschossen-leichnam-wird-heute-untersucht,laatzen-112.html",
-      "topic": "Schlagzeilen",
-      "title": "Mann stirbt nach Schüssen - Täter auf der Flucht",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T10:40:05.000Z",
-      "summary": "Ein Mann ist in der Region Hannover an Heiligabend auf offener Straße durch Schüsse getötet worden. Der Täter sei geflohen und werde gesucht, teilte die Polizei mit.",
-      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/mann-in-laatzen-erschossen-leichnam-wird-heute-untersucht,laatzen-112.html",
-      "image": "https://images.ndr.de/image/262a1f8a-cf88-4fb7-92f7-8c06e9678261/AAABorGhblk/AAABnSSvrFg/16x9-big/laatzen-126.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T09:18:59.000Z",
-      "summary": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html",
-      "image": "https://images.tagesschau.de/image/ece4cdbe-417c-4d8c-8df1-f0735bc64f42/AAABorFuOo4/AAABnSSvrFg/16x9-big/kiew-608.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
-      "topic": "Schlagzeilen",
-      "title": "Mindestens 17 Tote durch Erdrutsche nach Starkregen in Ecuador",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T09:03:27.000Z",
-      "summary": "In Ecuador haben starke Regenfälle zu mehreren Erdrutschen geführt. Dabei sind nach offiziellen Angaben mindestens 17 Menschen gestorben. Mehrere südamerikanische Länder leiden an den Folgen von El Niño.",
-      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html",
-      "image": "https://images.tagesschau.de/image/92aa4083-14f0-414b-b746-d36522b85101/AAABorGXNoI/AAABnSSvrFg/16x9-big/ecuador-ueberflutung-100.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/multimedia/bilder/blickpunkte-10650.html",
-      "topic": "Schlagzeilen",
-      "title": "Sydney Hobart Yacht Race, Gedenken an Tsunami, Gebet in Varanasi",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-26T08:47:28.000Z",
-      "summary": "Sydney Hobart Yacht Race, Gedenken an Tsunami, Gebet in Varanasi",
-      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10650.html",
-      "image": "https://images.tagesschau.de/image/b33b2265-09ae-49df-8647-242e7a512fed/AAABorF_5Sk/AAABnSSvrFg/16x9-big/segelrennen-sydney-100.jpg?width=1920"
+      "title": "Jobs für Obdachlose: Mit Kerzenziehen zurück in ein geregeltes Leben",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-26T14:49:11.000Z",
+      "summary": "Kerzen gießen, Verantwortung übernehmen und wieder dazugehören: Die Franziska-Werkstatt in Frankfurt eröffnet wohnungslosen Menschen neue Perspektiven durch Arbeit.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt/franziska-werkstatt-kerzengiessen-gibt-obdachlosen-menschen-neue-perspektiven-accg-201780815.html",
+      "image": "https://media0.faz.net/image/030b9f91a530/w1584h891x460y269/202612/9a4052a7-a603-4293-8a57-a080fbfdf21d/bei-der-arbeit-in-der.webp"
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMitwFBVV95cUxNWE8wQzlnaWV0Nm5wMHRMUHV3LTU5cXJoTFozdVUwMmNMcGFzSWd5YW5tRHAtcXBreGNaTmlQYnJ0eHlJQkNwTmpGbGNVdGI4UE1IRjI5bnFJT2MyVE10Wi1",
@@ -859,6 +956,28 @@
       "summary": "Während in anderen Stadtteilen nach den beiden Weihnachtsfeiertagen längst Ruhe einkehrt, gibt es in Wiesbaden-Naurod noch einen ganz besonderen Pflichttermin: den „3. Feiertag“. Am Sonntag, 27. Dezember, laden die Nauroder wieder zum traditionellen Bündelches",
       "url": "https://wiesbadenaktuell.de/2026/12/25/der-3-feiertag-in-naurod-traditioneller-buendelchestag-laedt-zum-buergerdialog-ein/",
       "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Buendelchestag_Wiesbaden-Naurod_Logo_01.jpg"
+    },
+    {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2EyVTExTjBtamYzNVRzeENyT3pxYVpQOENfSnh3MUxvcXBGVzVEcTZfeGdhSUY1LXpmdmpocGY5UU5fRngxcjFHR0xYUUd1ZVRCd1VaRjZvQkNyN1hrZGZ",
+      "topic": "Lokales",
+      "title": "SV Wehen Wiesbaden verzichtet auf Wintertrainingslager",
+      "source": "Liga 3 News",
+      "feed": "Wiesbaden",
+      "date": "2026-12-25T17:12:20.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPU2EyVTExTjBtamYzNVRzeENyT3pxYVpQOENfSnh3MUxvcXBGVzVEcTZfeGdhSUY1LXpmdmpocGY5UU5fRngxcjFHR0xYUUd1ZVRCd1VaRjZvQkNyN1hrZGZ5YXlLZzJ3Wmp6cVMxdG05X2Nqa2ctS2d1S2tNVUNSbDJHSzNrQdIBiwFBVV95cUxOY3FyUWhnUkc2SkluRHk3Sk1ael9fT2VjZjdzY3dXaTZiU2lQN2RxWjZnTVZVOEt5djNLU1lUMUhxOXE5WENWT3liZDhHRFlsb2VuTkk0aVV5azJjYzdVTmlZZUItaG5xZWZGWUttc1BnTElZWE9kT2xkc1VQY3d3eWdqX0hUSlRRNE9B?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oRWJkQ2NaNGFtUmEtRFVmc1hPa1ZOQUZMU2JsUFV0REJteHdfTV9mTHl0TVBiLVJmLWkxU0l3dGxBUkR6Z2cweV9PeGVaRERQcEZyTng5cEg?oc=5",
+      "topic": "Lokales",
+      "title": "FEHLFARBEN am 07.10.2027 in Wiesbaden",
+      "source": "Rausgegangen",
+      "feed": "Wiesbaden",
+      "date": "2026-12-25T17:04:28.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oRWJkQ2NaNGFtUmEtRFVmc1hPa1ZOQUZMU2JsUFV0REJteHdfTV9mTHl0TVBiLVJmLWkxU0l3dGxBUkR6Z2cweV9PeGVaRERQcEZyTng5cEg?oc=5",
+      "image": ""
     },
     {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/25/wallauer-chor-soundwerk-begeistert-mit-musikalischem-weihnachtszauber/",
@@ -1092,28 +1211,6 @@
       "image": ""
     },
     {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUMtZzNHdmxtVC1Gd1YzMTdJYlVXMkRqSm5FT1RpQXBnWFhLOE5jcllpX3FTS2toQ3hQejBOTWo2VnVzYXotaTd6R1pEWHZuWUhuSkRVYlRFd1VYVHVrUGZ",
-      "topic": "Lokales",
-      "title": "Hessen: 47-Jährige in Wiesbaden starb durch Gewalteinwirkung",
-      "source": "n-tv.de",
-      "feed": "Wiesbaden",
-      "date": "2026-12-23T13:16:55.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQUMtZzNHdmxtVC1Gd1YzMTdJYlVXMkRqSm5FT1RpQXBnWFhLOE5jcllpX3FTS2toQ3hQejBOTWo2VnVzYXotaTd6R1pEWHZuWUhuSkRVYlRFd1VYVHVrUGZ1VVF5MHkwcXlSakpiLTZCYTdiXzBpR05uTDJYczYweVRXdzBRd04zYzdVZEc1R0lzZ3UwNTlBM3VRUlkzRkt4eFlOVDlIVTYtZWs?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkxfRHh4dllJX2hHWndDZTBscExENTlxUzI3a29tWEZmeFZ0angyUFhSOXFuZGhwUm0tQnZyaldZM1k5ZUsza3dwOG1pX0s5TzQxejhTS2pVdlhYVEFUYzJ",
-      "topic": "Lokales",
-      "title": "Rheingau-Loreley-Express ist gestartet: Die Loreley fährt im Namen mit!",
-      "source": "BEN-Kurier",
-      "feed": "Rheingau und Walluf",
-      "date": "2026-12-23T12:36:26.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWkxfRHh4dllJX2hHWndDZTBscExENTlxUzI3a29tWEZmeFZ0angyUFhSOXFuZGhwUm0tQnZyaldZM1k5ZUsza3dwOG1pX0s5TzQxejhTS2pVdlhYVEFUYzJJUkpPM04wSFFNNVoyUDZTVmVGcHhJMTFxSUV6bVNPVzlySm5sZEoyTXdfcUlTSEw1QXZIMHZLUA?oc=5",
-      "image": ""
-    },
-    {
       "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html",
       "topic": "Politik",
       "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
@@ -1158,6 +1255,17 @@
       "image": "https://www.compact-online.de/wp-content/uploads/2018/03/Recht-Justiz-Gericht-Urteil-Justizia.jpg"
     },
     {
+      "id": "Politik:https://www.n-tv.de/politik/So-laeuft-die-Umsetzung-des-Gewaltschutzgesetzes-id31679629.html",
+      "topic": "Politik",
+      "title": "Kein kostenloser Schutz bislang: So läuft die Umsetzung des Gewaltschutzgesetzes",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-26T07:55:18.000Z",
+      "summary": "Ab Januar 2027 soll ein Gesetz Schutz- und Beratungsmöglichkeiten für Opfer von häuslicher Gewalt flächendeckend sicherstellen. Die Implementierung läuft in den Bundesländern unterschiedlich schnell. Zudem fehlen einer Einschätzung zufolge Tausende Plätze für ",
+      "url": "https://www.n-tv.de/politik/So-laeuft-die-Umsetzung-des-Gewaltschutzgesetzes-id31679629.html",
+      "image": "https://www.n-tv.de/img/31679641/1798270805/Img_4_3/250/560519990.jpg"
+    },
+    {
       "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
       "topic": "Politik",
       "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
@@ -1167,6 +1275,50 @@
       "summary": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
       "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
       "image": "https://images.tagesschau.de/image/fc713915-273c-41b9-8971-2b65213589a8/AAABorEC1E0/AAABnSSvrFg/16x9-big/karsten-wildberger-112.jpg?width=1920"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/US-Invasion-auf-Kuba-Kriegsschiff-vor-der-Kueste-gesichtet-id31679584.html",
+      "topic": "Politik",
+      "title": "Angriff auf karibische Insel?: US-Kriegsschiff vor Kuba gesichtet",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-26T06:10:58.000Z",
+      "summary": "Im Januar greifen die USA Venezuela an und nehmen Präsident Maduro fest. Seither droht US-Präsident Trump auch mit einem Angriff auf Kuba. Nun filmen Urlauber ein US-Kriegsschiff vor der Küste der Karibikinsel.",
+      "url": "https://www.n-tv.de/politik/US-Invasion-auf-Kuba-Kriegsschiff-vor-der-Kueste-gesichtet-id31679584.html",
+      "image": "https://www.n-tv.de/img/31679594/1798267645/Img_4_3/250/imago0833448842h.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Was-gegen-die-AfD-hilft-Probier-s-mal-mit-Gmoegigkeit-id31675776.html",
+      "topic": "Politik",
+      "title": "Wieduwilts Woche: Was gegen die AfD hilft: Probier's mal mit Gmögigkeit",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-26T05:30:51.000Z",
+      "summary": "Zum Weihnachtsfest demonstriert die Regierung, dass sie sich nicht auf eine Strategie gegen die AfD einigen kann. Sie sollte die Feiertage nutzen, um eine zu finden - denn die nächste Bundestagswahl könnte schneller kommen als gedacht.",
+      "url": "https://www.n-tv.de/politik/Was-gegen-die-AfD-hilft-Probier-s-mal-mit-Gmoegigkeit-id31675776.html",
+      "image": "https://www.n-tv.de/img/31675775/1798035575/Img_4_3/250/625735360.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Hubig-setzt-auf-Kandidaten-Sperre-bei-Volksverhetzung-id31679553.html",
+      "topic": "Politik",
+      "title": "Entzug des passiven Wahlrechts: Hubig setzt auf Kandidaten-Sperre bei Volksverhetzung",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-26T04:28:17.000Z",
+      "summary": "Die Bundesregierung will künftig härter gegen Hassrede bei Parlamentariern vorgehen. Politiker, die wegen Volksverhetzung zu mindestens einem Jahr verurteilt wurden, sollen fünf Jahre lang nicht mehr für das Parlament kandidieren dürfen.",
+      "url": "https://www.n-tv.de/politik/Hubig-setzt-auf-Kandidaten-Sperre-bei-Volksverhetzung-id31679553.html",
+      "image": "https://www.n-tv.de/img/31679555/1798262454/Img_4_3/250/640074892.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Melnyk-AfD-wuerde-Putins-Truppen-in-Berlin-mit-Blumen-empfangen-id31679277.html",
+      "topic": "Politik",
+      "title": "\"Katastrophales Szenario\": Melnyk: AfD würde Putins Truppen in Berlin mit Blumen empfangen",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-26T01:04:59.000Z",
+      "summary": "Für Andrij Melnyk gleicht ein Machtgewinn der AfD einem Albtraum. Der UN-Botschafter der Ukraine sieht die Partei als Moskaus verlängerten Arm in Deutschland. Auch eine finanzielle Verbindung schließt der Diplomat nicht aus.",
+      "url": "https://www.n-tv.de/politik/Melnyk-AfD-wuerde-Putins-Truppen-in-Berlin-mit-Blumen-empfangen-id31679277.html",
+      "image": "https://www.n-tv.de/img/31679305/1798227696/Img_4_3/250/593333939.jpg"
     },
     {
       "id": "Politik:https://nius.de/nachrichten/jens-spahn-zieht-strafantrag-gegen-rapper-ski-aggu-zurueck",
@@ -1191,6 +1343,50 @@
       "image": "https://api.nius.de/api/assets/office-hr/1fdab7da-e030-47ab-85f8-fbff3fda402a?width=1400&height=1000&mode=CropUpsize"
     },
     {
+      "id": "Politik:https://www.n-tv.de/politik/Serbiens-Wahlfavorit-kritisiert-Explosionsvorwuerfe-gegen-Russland-id31679327.html",
+      "topic": "Politik",
+      "title": "\"Unmoralische\" Spekulationen: Serbiens Wahlfavorit kritisiert Explosionsvorwürfe gegen Russland",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T21:51:58.000Z",
+      "summary": "Der Favorit für die Präsidentenwahl in Serbien, Saicic, kritisiert Spekulationen über eine russische Schuld an der Explosion in einer Sprengstofffabrik als \"unverantwortlich und oberflächlich\". Er fürchtet um die Beziehung der Länder.",
+      "url": "https://www.n-tv.de/politik/Serbiens-Wahlfavorit-kritisiert-Explosionsvorwuerfe-gegen-Russland-id31679327.html",
+      "image": "https://www.n-tv.de/img/31679329/1798231790/Img_4_3/250/637102960.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/21-23-Serbischer-Wahlfavorit-Zu-frueh-fuer-Vorwuerfe-gegen-Russland-id31679496.html",
+      "topic": "Politik",
+      "title": "Ukraine-Krieg im Liveticker: +++ 21:23 Serbischer Wahlfavorit: Zu früh für Vorwürfe gegen Russland +++",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T21:00:00.000Z",
+      "summary": "",
+      "url": "https://www.n-tv.de/politik/21-23-Serbischer-Wahlfavorit-Zu-frueh-fuer-Vorwuerfe-gegen-Russland-id31679496.html",
+      "image": "https://www.n-tv.de/img/2339153/1721988811/Img_4_3/250/image.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Eisenkot-kuendigt-regelmaessige-Treffen-mit-Netanjahu-an-id31679279.html",
+      "topic": "Politik",
+      "title": "Inmitten von Unruhen in Israel: Eisenkot kündigt regelmäßige Treffen mit Netanjahu an",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T20:20:25.000Z",
+      "summary": "Zwischen der Regierung und Opposition in Israel herrschen immense Spannungen. Ex-Landeschef Natanjahu spricht dem neu gewählten Eisenkot die Legitimität ab. Der frisch gebackene Ministerpräsident will nun eine alte Tradition wiederbeleben.",
+      "url": "https://www.n-tv.de/politik/Eisenkot-kuendigt-regelmaessige-Treffen-mit-Netanjahu-an-id31679279.html",
+      "image": "https://www.n-tv.de/img/31679281/1798225016/Img_4_3/250/636186718.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Jens-Spahn-zieht-Strafantrag-gegen-Ski-Aggu-zurueck-id31679290.html",
+      "topic": "Politik",
+      "title": "Außergerichtliche Einigung: Jens Spahn zieht Strafantrag gegen Ski Aggu zurück",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T19:03:08.000Z",
+      "summary": "Im Sommer spielt der Rapper Ski Aggu in einem Livestram auf Twitch auf einen Drogenkonsum von CDU-Politiker Jens Spahn an. Die Aussage sorgt für Furore, der Rapper spricht von Satire. Spahn kündigt eine Stranfanzeige an - und zieht diese nun zurück.",
+      "url": "https://www.n-tv.de/politik/Jens-Spahn-zieht-Strafantrag-gegen-Ski-Aggu-zurueck-id31679290.html",
+      "image": "https://www.n-tv.de/img/31679311/1798228724/Img_4_3/250/collage_1920x1080%20(3).jpg"
+    },
+    {
       "id": "Politik:https://www.compact-online.de/flavio-von-witzleben-die-luft-in-berlin-wird-duenner/",
       "topic": "Politik",
       "title": "Flavio von Witzleben: «Die Luft in Berlin wird dünner!»",
@@ -1200,6 +1396,17 @@
       "summary": "Wie kaputt sind die Altparteien nach dem AfD-Sieg von Magdeburg? Welche Herausforderungen kommen auf die Weidel-Partei zu? Der Podcaster Flavio von Witzleben wirft mit Chefredakteur Jürgen Elsässer einen Blick voraus. Passend dazu: Unsere Silbermedaille „Reich",
       "url": "https://www.compact-online.de/flavio-von-witzleben-die-luft-in-berlin-wird-duenner/",
       "image": "https://www.compact-online.de/wp-content/uploads/2026/12/Thumb25122027.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Finnland-meldet-Abschuss-russischer-Rakete-id31678891.html",
+      "topic": "Politik",
+      "title": "\"Ernster\" Vorfall am Mittwoch: Finnland meldet Abschuss russischer Rakete",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T12:50:12.000Z",
+      "summary": "Am Mittwoch dringt ein Flugobjekt an der Grenze zu Russland in den finnischen Luftraum ein. Die Luftwaffe schießt es ab. Zwei Tage später erklärt Präsident Stubb, dass es sich um eine russische Rakete handelte. Sie war mit Sprengstoff bestückt.",
+      "url": "https://www.n-tv.de/politik/Finnland-meldet-Abschuss-russischer-Rakete-id31678891.html",
+      "image": "https://www.n-tv.de/img/31678893/1798202126/Img_4_3/250/image.jpg"
     },
     {
       "id": "Politik:https://nius.de/berlin/eralp-berlin-steuern-gebuehren",
@@ -1222,6 +1429,39 @@
       "summary": "In seiner Weihnachtsansprache hat Bundespräsident Steinmeier an den Wert von Dankbarkeit erinnert und die Stärke der Demokratie betont. Vielfalt sei keine Last, sondern Stärke. Von Dietrich Karl Mäurer.",
       "url": "https://www.tagesschau.de/inland/steinmeier-ansprache-weihnachten-100.html",
       "image": "https://images.tagesschau.de/image/57330427-d0b3-413c-a35b-6a22b44e3760/AAABoqzdnjQ/AAABnSSvrFg/16x9-big/steinmeier-1544.jpg?width=1920"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Elif-Eralp-sieht-bei-Verhandlungen-noch-dicke-Brocken-id31678766.html",
+      "topic": "Politik",
+      "title": "Koalitionsgespräche in Berlin: Elif Eralp sieht bei Verhandlungen noch \"dicke Brocken\"",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T11:04:03.000Z",
+      "summary": "Bereits Anfang Januar wollen Linke, Grüne und SPD in Berlin ihren Koalitionsvertrag für die Hauptstadt vorstellen. Bis dahin sieht die mögliche neue Regierungschefin jedoch noch einige Herausforderungen vor sich und ihren Mitverhandlern.",
+      "url": "https://www.n-tv.de/politik/Elif-Eralp-sieht-bei-Verhandlungen-noch-dicke-Brocken-id31678766.html",
+      "image": "https://www.n-tv.de/img/31678767/1798198299/Img_4_3/250/640827802.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Gerhard-Schroeders-Weihnachtsvideo-loest-gemischte-Reaktionen-aus-id31678564.html",
+      "topic": "Politik",
+      "title": "Diplomatie vorm Tannenbaum: Gerhard Schröders Weihnachtsvideo löst gemischte Reaktionen aus",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T09:29:39.000Z",
+      "summary": "Altkanzler Schröder appelliert an die \"Kraft der Diplomatie\" und ruft Deutschland auf, sich für Frieden in der Ukraine einzusetzen. Seine Ansprache vorm Weihnachtsbaum trifft auf ein geteiltes Echo - vor allem, weil einer nicht erwähnt wird.",
+      "url": "https://www.n-tv.de/politik/Gerhard-Schroeders-Weihnachtsvideo-loest-gemischte-Reaktionen-aus-id31678564.html",
+      "image": "https://www.n-tv.de/img/31678569/1798191986/Img_4_3/250/IMG_2617.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Musk-gibt-Millionen-SpaceX-Aktien-Trump-legt-Grundstein-legalen-Waehlerbestechungssystems-id31669988.html",
+      "topic": "Politik",
+      "title": "Aktien gratis für alle Kinder: Trump legt Grundstein für legales Wählerbestechungssystem",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T09:07:00.000Z",
+      "summary": "US-Präsident Trump entscheidet sogar Dinge, die er gar nicht entscheiden darf. So weit, so bekannt. Er hat nun die Lunte an die Logik gelegt, wie Wahlen funktionieren. Dafür verschenkt Elon Musk sogar seine SpaceX-Aktien.",
+      "url": "https://www.n-tv.de/politik/Musk-gibt-Millionen-SpaceX-Aktien-Trump-legt-Grundstein-legalen-Waehlerbestechungssystems-id31669988.html",
+      "image": "https://www.n-tv.de/img/31669994/1797893011/Img_4_3/250/image.jpg"
     },
     {
       "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/schwarz-rot-reformen-bilanz-100.html",
@@ -1257,15 +1497,26 @@
       "image": "https://api.nius.de/api/assets/office-hr/20745e18-1a2a-4e4a-a8b1-fc477daabb1c?width=1400&height=1000&mode=CropUpsize"
     },
     {
-      "id": "Politik:https://www.compact-online.de/ilses-maerchenstunde/",
+      "id": "Politik:https://www.n-tv.de/politik/Liebe-Gruesse-an-Herrn-Dobrindt-Seine-Sorge-ist-berechtigt-id31671186.html",
       "topic": "Politik",
-      "title": "Ilses Märchenstunde",
-      "source": "COMPACT",
-      "feed": "COMPACT",
-      "date": "2026-12-25T08:00:09.000Z",
-      "summary": "Zitat des Tages: «Sie werfen sich den Autokraten und Kriegstreibern an den Hals. Finden Sündenböcke – in Minderheiten. Und entwerfen rassistische Pläne, um Millionen Menschen irgendwie loszuwerden.» (Ilse Aigner über die AfD, Bild) «Die AfD ist Fleisch vom Fle",
-      "url": "https://www.compact-online.de/ilses-maerchenstunde/",
-      "image": "https://www.compact-online.de/wp-content/uploads/2026/12/Ilse_Aigner_CSU_2018.jpg"
+      "title": "Luigi Pantisano im Interview: \"Liebe Grüße an Herrn Dobrindt: Seine Sorge ist berechtigt\"",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T06:08:50.000Z",
+      "summary": "Linken-Chef Pantisano fordert eine Vergesellschaftung von Betrieben, die sonst schließen müssten. Die Vergesellschaftungspläne von Wohnungskonzernen in Berlin seien nur der Anfang, sagt er im Interview mit ntv.de.",
+      "url": "https://www.n-tv.de/politik/Liebe-Gruesse-an-Herrn-Dobrindt-Seine-Sorge-ist-berechtigt-id31671186.html",
+      "image": "https://www.n-tv.de/img/31671278/1797936546/Img_4_3/250/638523220.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Trump-kuendigt-Enthuellungen-zu-Explosion-in-Serbien-an-id31678380.html",
+      "topic": "Politik",
+      "title": "\"In den nächsten 24 Stunden\": Trump kündigt Enthüllungen zu Explosion in Serbien an",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-25T06:04:36.000Z",
+      "summary": "Die Explosion, die eine Sprengstofffabrik in Serbien vollkommen zerstört hat, ist offiziell noch immer ungeklärt - auch wenn Medien bereits über eine russische Täterschaft berichten. US-Präsident Trump kündigt nun an, dass es schon sehr bald neue Erkenntnisse ",
+      "url": "https://www.n-tv.de/politik/Trump-kuendigt-Enthuellungen-zu-Explosion-in-Serbien-an-id31678380.html",
+      "image": "https://www.n-tv.de/img/31678382/1798180713/Img_4_3/250/640194598.jpg"
     },
     {
       "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/richterbund-kritik-personalie-cassel-100.html",
@@ -1290,158 +1541,59 @@
       "image": "https://api.nius.de/api/assets/office-hr/fb001357-8759-46ad-bea9-179f84e611bb?width=1400&height=1000&mode=CropUpsize"
     },
     {
-      "id": "Politik:https://nius.de/gesellschaft/evangelische-bischoefe-warnen-vor-der-afd-und-ziehen-grenzen-fuer-kirchliche-ehrenaemter",
-      "topic": "Politik",
-      "title": "Evangelische Bischöfe warnen vor der AfD und ziehen Grenzen für kirchliche Ehrenämter",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-24T13:24:47.000Z",
-      "summary": "Die erste AfD-geführte Landesregierung bereitet Bischof Christian Stäblein Sorgen um die liberale Demokratie.",
-      "url": "https://nius.de/gesellschaft/evangelische-bischoefe-warnen-vor-der-afd-und-ziehen-grenzen-fuer-kirchliche-ehrenaemter",
-      "image": "https://api.nius.de/api/assets/office-hr/7c48d1af-d879-492c-ae3a-7abf92a41634?width=1400&height=1000&mode=CropUpsize"
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Warum-2027-erst-ab-April-gut-wird-id31675981.html",
+      "topic": "Wirtschaft",
+      "title": "Zinsen könnten wieder fallen: Warum 2027 erst ab April gut wird",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-26T14:30:00.000Z",
+      "summary": "Geopolitische Krisen, steigende Inflation, Zinspolitik, Sorgen um KI und heftige Einbrüche am Kryptomarkt sind einige Gründe, warum 2026 ein turbulentes Börsenjahr war. Wie geht es 2027 weiter? Friedhelm Tilgen diskutiert mit Kemal Bagci und Dirk Heß über Prog",
+      "url": "https://www.n-tv.de/wirtschaft/Warum-2027-erst-ab-April-gut-wird-id31675981.html",
+      "image": "https://www.n-tv.de/img/31675990/1798038416/Img_4_3/250/640613224.jpg"
     },
     {
-      "id": "Politik:https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
-      "topic": "Politik",
-      "title": "Gemeinsames Festmahl gegen die Einsamkeit im Alter",
-      "source": "Tagesschau Politik",
-      "feed": "Tagesschau Politik",
-      "date": "2026-12-24T09:24:41.000Z",
-      "summary": "Ein Weihnachtsfest in Hamburg bringt Seniorinnen und Senioren zusammen. Mit festlichem Essen, Musik und Geschenken soll ein Zeichen gegen Einsamkeit und Altersarmut gesetzt werden. Von Andreas Hilmer.",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/weihnachten-einsamkeit-festmahl-senioren-100.html",
-      "image": "https://images.tagesschau.de/image/93d028d4-9266-43d4-a1e1-dbe5a6be9e70/AAABop1_BMU/AAABnSSvrFg/16x9-big/senioren-festmahl-100.jpg?width=1920"
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/E-Auto-Nachfrage-laesst-Preise-deutlich-steigen-id31679964.html",
+      "topic": "Wirtschaft",
+      "title": "Spürbar teurer als Verbrenner: E-Auto-Nachfrage lässt Preise deutlich steigen",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-26T12:28:11.000Z",
+      "summary": "Elektroautos sind im Schnitt teurer als Verbrenner. Doch die Preisschere hat sich in den vergangenen Jahren langsam geschlossen. 2026 bildet allerdings eine Ausnahme: Im Dezember sind E-Autos gegenüber Verbrennern viel teurer als im Vorjahr. Das hängt auch mit",
+      "url": "https://www.n-tv.de/wirtschaft/E-Auto-Nachfrage-laesst-Preise-deutlich-steigen-id31679964.html",
+      "image": "https://www.n-tv.de/img/31679986/1798286961/Img_4_3/250/639781972.jpg"
     },
     {
-      "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
-      "topic": "Politik",
-      "title": "\"Gegenmittel zu Hass und Wut\" - Steinmeier ermutigt zur Dankbarkeit",
-      "source": "Tagesschau Politik",
-      "feed": "Tagesschau Politik",
-      "date": "2026-12-23T23:01:20.000Z",
-      "summary": "Bundespräsident Steinmeier betont in seiner letzten Weihnachtsansprache die Bedeutung von Dankbarkeit. Er selbst dankt Menschen, die sich für das Gemeinwohl einsetzen und ruft dazu auf, das weiter zu tun - \"ganz gleich, wer regiert\".",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html",
-      "image": "https://images.tagesschau.de/image/373a105e-fc47-49e0-be9f-517c47176d15/AAABoqUjNCU/AAABnSSvrFg/16x9-big/steinmeier-1532.jpg?width=1920"
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Wo-Europa-im-KI-Rennen-wirklich-noch-eine-Chance-hat-id31637053.html",
+      "topic": "Wirtschaft",
+      "title": "Aufholjagd ohne eigene Chips: Wo Europa im KI-Rennen wirklich noch eine Chance hat",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-26T12:20:37.000Z",
+      "summary": "Im globalen KI-Rennen droht Europa zwischen den USA und China zerrieben zu werden. Eine neue Industrie-Allianz soll das ändern. Doch wie viel Unabhängigkeit ist ohne eigene Hochleistungs-Chips möglich? Expertin Nicole Lemke erklärt, wo der Kontinent punkten ka",
+      "url": "https://www.n-tv.de/wirtschaft/Wo-Europa-im-KI-Rennen-wirklich-noch-eine-Chance-hat-id31637053.html",
+      "image": "https://www.n-tv.de/img/31643001/1797245069/Img_4_3/250/601252055.jpg"
     },
     {
-      "id": "Politik:https://nius.de/politik/millionen-fuer-linke-wunschprojekte-cdu-abgeordneter-pohle-rechnet-mit-sachsens-staatsregierung-ab",
-      "topic": "Politik",
-      "title": "Millionen für linke Wunschprojekte: CDU-Abgeordneter Pohle rechnet mit Sachsens Staatsregierung ab",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T17:29:29.000Z",
-      "summary": "54 Milliarden Euro Etat, knapp 1,5 Milliarden Euro neue Schulden und Zugeständnisse in Höhe von 300 Millionen Euro an Linke und Grüne: Sachsens CDU sichert sich eine Haushaltsmehrheit. Wie tief der Riss in den eigenen Reihen inzwischen geht, zeigt die Abrechnu",
-      "url": "https://nius.de/politik/millionen-fuer-linke-wunschprojekte-cdu-abgeordneter-pohle-rechnet-mit-sachsens-staatsregierung-ab",
-      "image": "https://api.nius.de/api/assets/office-hr/7641cab9-09a4-4aa0-808f-b3b1497b1a85?width=1400&height=1000&mode=CropUpsize"
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/SPD-Ministerpraesident-Lies-gibt-Soeder-bei-Steuerentlastung-recht-id31679624.html",
+      "topic": "Wirtschaft",
+      "title": "Kalte Progression ein Problem: SPD-Ministerpräsident Lies gibt Söder bei Steuerentlastung recht",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-26T07:56:26.000Z",
+      "summary": "Die Bundesregierung ist angetreten, um die Bürger zu entlasten. Beim Ausgleich der Kalten Progression, den unter anderem Ministerpräsident Söder fordert, mauert sie jedoch. Niedersachsens Landeschef Lies springt nun dem Bayern bei - allerdings stellt er eine B",
+      "url": "https://www.n-tv.de/wirtschaft/SPD-Ministerpraesident-Lies-gibt-Soeder-bei-Steuerentlastung-recht-id31679624.html",
+      "image": "https://www.n-tv.de/img/31679640/1798270725/Img_4_3/250/565984922.jpg"
     },
     {
-      "id": "Politik:https://nius.de/politik/es-wurde-viel-geredet-aber-wenig-getan-seehofer-rechnet-mit-merz-ab",
-      "topic": "Politik",
-      "title": "„Es wurde viel geredet, aber wenig getan“: Seehofer rechnet mit Merz ab",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T17:02:29.000Z",
-      "summary": "Gebrochene Wahlversprechen, leere Reformankündigungen und eine Politik, die sich immer weiter von den Bürgern entfernt: Der frühere bayerische Ministerpräsident und CSU-Chef Horst Seehofer (77) geht mit Bundeskanzler Friedrich Merz (CDU) hart ins Gericht. Ausg",
-      "url": "https://nius.de/politik/es-wurde-viel-geredet-aber-wenig-getan-seehofer-rechnet-mit-merz-ab",
-      "image": "https://api.nius.de/api/assets/office-hr/23129818-a1cf-400a-a342-12d70c44c549?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://www.deutschlandfunk.de/nvidia-exportkontrolle-chip-libanon-100.html",
-      "topic": "Politik",
-      "title": "Streit um Chip-Exporte - USA brüskieren die EU",
-      "source": "Deutschlandfunk Politik",
-      "feed": "Deutschlandfunk Politik",
-      "date": "2026-12-23T16:00:00.000Z",
-      "summary": "Infolge des Nvidia-Skandals erschwert der US-Kongress Exporte für Chips. Das trifft nicht nur China, sondern auch die EU. Welche Handlungsoptionen hat Europa? Und, im Libanon legen Hisbollah-Anhänger Beirut lahm. Stephanie Rohde",
-      "url": "https://www.deutschlandfunk.de/nvidia-exportkontrolle-chip-libanon-100.html",
-      "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg"
-    },
-    {
-      "id": "Politik:https://nius.de/politik/clan-chef-issa-remmo-politik",
-      "topic": "Politik",
-      "title": "Auch das noch! Clan-Chef Issa Remmo will in die Politik",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T15:12:50.000Z",
-      "summary": "Der umstrittene Clan-Chef will sich wählen lassen",
-      "url": "https://nius.de/politik/clan-chef-issa-remmo-politik",
-      "image": "https://api.nius.de/api/assets/office-hr/190a7a08-4abd-482d-96b4-12f00b2f61fc?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://nius.de/nius-live/gauck-rechnet-mit-merz",
-      "topic": "Politik",
-      "title": "Gauck rechnet mit Merz ab",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T13:37:33.000Z",
-      "summary": "Bei NIUS Live am Abend beleuchten wir immer das Wichtigste des Tages. Am Mittwoch, den 23. Dezember, begrüßt NIUS-Moderator Andreas Dorfmann im NIUS Radio-Studio folgende Gäste: Ralf Schuler, NIUS-Politikchef und Chris Hayn, Redaktionsleiter NIUS Live.",
-      "url": "https://nius.de/nius-live/gauck-rechnet-mit-merz",
-      "image": "https://api.nius.de/api/assets/office-hr/02e754d8-fdcb-4cbf-bab7-f783b766b35b?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://nius.de/politik/afd-migration-unionswaehler-umfrage",
-      "topic": "Politik",
-      "title": "Wähler sehen hohe Kompetenzwerte bei der AfD",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T12:41:58.000Z",
-      "summary": "34 zu 19: Die AfD deklassiert die Union, und das liegt nicht nur an ihren eigenen Wählern.",
-      "url": "https://nius.de/politik/afd-migration-unionswaehler-umfrage",
-      "image": "https://api.nius.de/api/assets/office-hr/42170113-b958-45af-9960-ef76fdcb4f5a?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://www.deutschlandfunk.de/verfassung-aenderungen-laender-bund-afd-sachsen-anhalt-demokratie-schutz-100.html",
-      "topic": "Politik",
-      "title": "Extremismus: Wie die Bundesländer versuchen, die Demokratie abzusichern",
-      "source": "Deutschlandfunk Politik",
-      "feed": "Deutschlandfunk Politik",
-      "date": "2026-12-23T11:05:00.000Z",
-      "summary": "Nach der Regierungsübernahme der AfD in Sachsen-Anhalt und den Debatten um die Kündigung von Staatsverträgen schärfen mehrere Bundesländer ihre Verfassungen nach. Unter Juristen wird kontrovers diskutiert, wie weit solche Reformen gehen dürfen. Von Daniel Bate",
-      "url": "https://www.deutschlandfunk.de/verfassung-aenderungen-laender-bund-afd-sachsen-anhalt-demokratie-schutz-100.html",
-      "image": "https://bilder.deutschlandfunk.de/16/ed/3e/0b/16ed3e0b-207d-4e20-8b3a-370a740eb6bb/siegmund-ministerpraesidentenwahl-sachsen-anhalt-102-1920x1920.jpg"
-    },
-    {
-      "id": "Politik:https://nius.de/politik/gauck-spricht-kanzler-merz-fuehrungsfaehigkeit",
-      "topic": "Politik",
-      "title": "Alt-Präsident Gauck spricht Kanzler Friedrich Merz die Führungsfähigkeit ab",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T10:50:04.000Z",
-      "summary": "Im Interview spricht Alt-Bundespräsident Gauck Kanzler Merz Führungsfähigkeit ab.",
-      "url": "https://nius.de/politik/gauck-spricht-kanzler-merz-fuehrungsfaehigkeit",
-      "image": "https://api.nius.de/api/assets/office-hr/76b85070-a317-4e34-bb56-57713fb1136b?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://nius.de/analyse/energiewende-bundesregierung-mehr-planwirtschaft",
-      "topic": "Politik",
-      "title": "Weil die Energiewende nicht funktioniert, greift die Bundesregierung zu immer mehr Planwirtschaft",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T10:03:49.000Z",
-      "summary": "Die Regierung entscheidet über Netzzugänge, während sie in Planwirtschaft versinkt.",
-      "url": "https://nius.de/analyse/energiewende-bundesregierung-mehr-planwirtschaft",
-      "image": "https://api.nius.de/api/assets/office-hr/96ea7314-852d-40df-bb76-51a62674ae84?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://nius.de/politik/siegmund-kabinett-weihnachtsvideo",
-      "topic": "Politik",
-      "title": "Ulrich Siegmund stichelt mit „Kabinett Siegmund 1“",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T09:32:17.000Z",
-      "summary": "Eine Ziffer im Weihnachtsvideo verrät, wie lange der AfD-Ministerpräsident offenbar in Magdeburg plant.",
-      "url": "https://nius.de/politik/siegmund-kabinett-weihnachtsvideo",
-      "image": "https://api.nius.de/api/assets/office-hr/b604113b-45f6-40e5-befe-162454ef5474?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://nius.de/politik/gauck-rechnet-mit-merz-ab",
-      "topic": "Politik",
-      "title": "„Der Wille ist erkennbar, das Vermögen bislang nicht“: Gauck rechnet mit Merz und seiner Koalition ab",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-23T07:55:31.000Z",
-      "summary": "Joachim Gauck kritisiert Merz’ Führungsschwäche, moralisches Wunschdenken in der Migrationspolitik und die AfD-Verbotsdebatte.",
-      "url": "https://nius.de/politik/gauck-rechnet-mit-merz-ab",
-      "image": "https://api.nius.de/api/assets/office-hr/facf83c7-24fa-4cbb-b1bc-8e0e0799a880?width=1400&height=1000&mode=CropUpsize"
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/leben/todesfall/testament/id_100884522/haus-vererben-oder-verschenken-typische-fehler-bei-immobilien-vermeiden.html",
+      "topic": "Wirtschaft",
+      "title": "Haus vererben oder verschenken: Typische Fehler bei Immobilien vermeiden",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-26T07:48:43.000Z",
+      "summary": "Wer eine Immobilie weitergeben will, sollte genau planen. Denn viele machen dabei teure Fehler: von falschen Testamenten bis zu übersehenen Steuerfallen.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/leben/todesfall/testament/id_100884522/haus-vererben-oder-verschenken-typische-fehler-bei-immobilien-vermeiden.html",
+      "image": "https://images.t-online.de/2025/08/O0pxjYYGUz-y/0x45:2119x1192/fit-in/1200x0/mutter-mit-ihrer-tochter-symbolbild-wer-seinen-kindern-eine-immobilie-ueberlassen-will-sollte-die-groessten-fallstricke-kennen.jpg"
     },
     {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
@@ -1455,6 +1607,182 @@
       "image": "https://images.tagesschau.de/image/442b9370-07f9-4dee-af04-94b55a7c4398/AAABlgq8RWw/AAABnSSvrFg/16x9-big/wein-glas-alkohol-101.jpg?width=1920"
     },
     {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101589494/baecker-handwerk-warum-immer-mehr-betriebe-verschwinden.html",
+      "topic": "Wirtschaft",
+      "title": "Bäcker-Handwerk: Warum immer mehr Betriebe verschwinden",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-26T05:26:29.000Z",
+      "summary": "Pleiten von Traditionsbäckereien machen Schlagzeilen, doch sie sind nur die Spitze des Eisbergs. Am Bäckerhandwerk zeigen sich die Probleme der ganzen deutschen Wirtschaft.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101589494/baecker-handwerk-warum-immer-mehr-betriebe-verschwinden.html",
+      "image": "https://images.t-online.de/2026/12/yehY3qxpZ0Y9/0x287:5500x3094/fit-in/1200x0/zahlreiche-brote-sind-auf-einem-messestand-auf-der-fachmesse-suedback-zu-sehen-die-suedback-ist-eine-der-begehrtesten-trend-und-fachmessen-fuer-baeckerei-und-konditorei-in-europa-und-findet-vom-24-bis-27-oktober-2026-statt-stuttgart-baden-wuerttemberg-deutschland-a-wide-variety-of-breads-are-on-display-at-a-booth-at-the-suedback-trade-show-suedback-is-one-of-the-most-sought-after-trade-shows-for-trends-and-industry-professionals-in-the-baking-and-pastry-sectors-in-europe-and-will-take-place-from-october.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101569526/altersvorsorgedepot-fuer-diese-riester-sparer-ist-der-wechsel-moeglich.html",
+      "topic": "Wirtschaft",
+      "title": "Altersvorsorgedepot: Für diese Riester-Sparer ist der Wechsel möglich",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-26T05:00:00.000Z",
+      "summary": "Ab 2027 können Riester-Sparer ihr Guthaben ins neue Altersvorsorgedepot übertragen. Für Verträge in der Auszahlungsphase gibt es jedoch eine klare Grenze.",
+      "url": "https://www.t-online.de/finanzen/frag-t-online-ihr-geld/id_101569526/altersvorsorgedepot-fuer-diese-riester-sparer-ist-der-wechsel-moeglich.html",
+      "image": "https://images.t-online.de/2025/10/qtWlQsCxpHjQ/0x96:2121x1193/fit-in/1200x0/rentnerin-und-enkelin-pruefen-unterlagen-bleibt-man-unter-dem-grundfreibetrag-sind-auch-zinsen-ueber-1000-euro-steuerfrei.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101592634/industrieverband-warnt-die-lage-spitzt-sich-zu.html",
+      "topic": "Wirtschaft",
+      "title": "Industrieverband warnt: Die Lage spitzt sich zu",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-26T04:09:30.000Z",
+      "summary": "Die deutsche Industrie steuert laut Branchenverband auf das fünfte Minus in Folge zu. Immer mehr Betriebe geben auf, Produktion und Arbeitsplätze wandern ab.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101592634/industrieverband-warnt-die-lage-spitzt-sich-zu.html",
+      "image": "https://images.t-online.de/2026/12/aa1b6dUmYN2V/0x107:2048x1152/fit-in/1200x0/gehen-in-immer-mehr-betrieben-die-lichter-aus-archivbild.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/DIHK-haelt-nichts-von-Vergesellschaftungen-id31679395.html",
+      "topic": "Wirtschaft",
+      "title": "\"Hilft nicht gegen Wohnungsnot\": DIHK hält nichts von Vergesellschaftungen",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-26T00:23:55.000Z",
+      "summary": "Ein Bundesgesetz soll die Hürden für Vergesellschaftungen von Wohnungen erhöhen. Die DIHK fordert schnelles Handeln, weil die Berliner Pläne Investoren verschrecken und Immobilienkredite verteuern könnten. Insgesamt sieht die Kammer in der Idee kein Instrument",
+      "url": "https://www.n-tv.de/wirtschaft/DIHK-haelt-nichts-von-Vergesellschaftungen-id31679395.html",
+      "image": "https://www.n-tv.de/img/31679402/1798248040/Img_4_3/250/639794173.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html",
+      "topic": "Wirtschaft",
+      "title": "\"Arbeitsmarkt verändert sich\": Wildberger rät wegen KI zu Handwerksberufen",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-26T00:04:19.000Z",
+      "summary": "Dass die Künstliche Intelligenz die Berufsaussichten auf den Kopf stellt, treibt Digitalminister Wildberger um. Jungen Leuten rät er, sich aufs Handwerk, die Pflege oder kreative Berufe zu verlegen. Hier werde es immer Bedarf geben.",
+      "url": "https://www.n-tv.de/wirtschaft/Wildberger-raet-wegen-KI-zu-Handwerksberufen-id31679388.html",
+      "image": "https://www.n-tv.de/img/31679390/1798244051/Img_4_3/250/639861064.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/termine/Termine-bis-3-Januar-2027-id31661263.html",
+      "topic": "Wirtschaft",
+      "title": "Wochenvorschau: Termine bis 3. Januar 2027",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-25T23:01:00.000Z",
+      "summary": "Die wichtigsten Ereignisse der Wirtschaft, Börse und Konjunktur.",
+      "url": "https://www.n-tv.de/wirtschaft/termine/Termine-bis-3-Januar-2027-id31661263.html",
+      "image": "https://www.n-tv.de/img/30776670/1777654133/Img_4_3/250/imago311460950.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Der-Apple-Gruender-der-fuer-2300-Dollar-ging-id31635209.html",
+      "topic": "Wirtschaft",
+      "title": "\"Fußnote in der Geschichte\": Der Apple-Gründer, der für 2300 Dollar ging",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-25T17:53:15.000Z",
+      "summary": "Ron Wayne ist neben Steve Jobs und Steve Wozniak der dritte Gründer von Apple. Nach wenigen Tagen stieg er wieder aus – eine Entscheidung, die ihn für den Rest seines Lebens begleitet. Doch Wayne besteht darauf, alles richtig gemacht zu haben.",
+      "url": "https://www.n-tv.de/wirtschaft/Der-Apple-Gruender-der-fuer-2300-Dollar-ging-id31635209.html",
+      "image": "https://www.n-tv.de/img/31567230/1795439092/Img_4_3/250/imago787995216.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Die-Hilferufe-von-Seeleuten-reissen-nicht-ab-id31660010.html",
+      "topic": "Wirtschaft",
+      "title": "Schifffahrt im Iran-Krieg: \"Die Hilferufe von Seeleuten reißen nicht ab\"",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-25T14:32:28.000Z",
+      "summary": "Für die Weltwirtschaft ist es eine erfreuliche Entwicklung. Die Schifffahrt im Nahen Osten nimmt wieder zu, mehr Öl gelangt auf den Weltmarkt, auch auf dem Weg durch die Straße von Hormus. Die Ölpreise sinken. Viele Seefahrer zahlen dafür einen hohen Preis, be",
+      "url": "https://www.n-tv.de/wirtschaft/Die-Hilferufe-von-Seeleuten-reissen-nicht-ab-id31660010.html",
+      "image": "https://www.n-tv.de/img/31660113/1797594202/Img_4_3/250/2026-12-09T043526Z_994295803_RC2HZOA0THEN_RTRMADP_3_OIL-RESEARCH-GOLDMAN-SACHS.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/altersvorsorge/betrieblichealtersvorsorge/id_89744718/pensionsfonds-hoehere-rendite-bei-der-betriebsrente-moeglich.html",
+      "topic": "Wirtschaft",
+      "title": "Pensionsfonds: Höhere Rendite bei der Betriebsrente möglich",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-25T13:57:53.000Z",
+      "summary": "Der Pensionsfonds ist eine Variante der betrieblichen Altersvorsorge. Er bietet Chancen auf vergleichsweise hohe Renditen, aber auch ein höheres Risiko.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/betrieblichealtersvorsorge/id_89744718/pensionsfonds-hoehere-rendite-bei-der-betriebsrente-moeglich.html",
+      "image": "https://images.t-online.de/2026/12/an-CrdEeN5VJ/0x111:2120x1192/fit-in/1200x0/eine-frau-stellt-berechnungen-an-ein-pensionsfonds-ist-eine-variante-der-betrieblichen-altersvorsorge.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101591620/insolvenz-supermarkt-getraenke-lieferant-ist-insolvent-250-jobs-betroffen.html",
+      "topic": "Wirtschaft",
+      "title": "Insolvenz: Supermarkt-Getränke-Lieferant ist insolvent – 250 Jobs betroffen",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-25T13:35:21.000Z",
+      "summary": "Erst stürzte das Hallendach ein, jetzt ist ein Getränkegroßhändler aus Chemnitz insolvent. Er beliefert auch Supermärkte. Rund 250 Beschäftigte sind betroffen.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101591620/insolvenz-supermarkt-getraenke-lieferant-ist-insolvent-250-jobs-betroffen.html",
+      "image": "https://images.t-online.de/2026/12/lZqE1rWV3pUX/0x735:4864x2736/fit-in/1200x0/ein-lieferant-bringt-getraenkekisten-zu-einem-supermarkt-symbolbild-ein-grosser-getraenkegrosshandel-aus-chemnitz-ist-insolvent.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/steuern-recht/einkommenssteuer/id_101591700/heimliche-steuererhoehung-2027-steuerzahler-zahlen-kraeftig-drauf.html",
+      "topic": "Wirtschaft",
+      "title": "Heimliche Steuererhöhung 2027: Steuerzahler zahlen kräftig drauf",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-25T11:52:10.000Z",
+      "summary": "Seit zehn Jahren wurde der Steuertarif jährlich an die Inflation angepasst. 2027 bricht die Regierung mit dieser Praxis. Der Bund der Steuerzahler hat die Folgen berechnet.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/steuern-recht/einkommenssteuer/id_101591700/heimliche-steuererhoehung-2027-steuerzahler-zahlen-kraeftig-drauf.html",
+      "image": "https://images.t-online.de/2026/12/P9COS2dB7BA-/0x313:6000x3375/fit-in/1200x0/frustrated-asian-woman-reading-letter-sitting-on-a-sofa-at-home-model-released-symbolfoto-copyright-xantonioguillem-1x-panthermedia101442756-jpg.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/immobilien/id_101592278/berlin-vermieter-verlangt-20000-euro-kaltmiete-fuer-diese-wohnung.html",
+      "topic": "Wirtschaft",
+      "title": "Berlin: Vermieter verlangt 20.000 Euro Kaltmiete für diese Wohnung",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-25T11:30:20.000Z",
+      "summary": "33 Millionen Euro für eine Villa am Starnberger See, 20.000 Euro Kaltmiete in Berlin: Auf ImmoScout24 stehen derzeit Immobilien, deren Preise staunen lassen.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/immobilien/id_101592278/berlin-vermieter-verlangt-20000-euro-kaltmiete-fuer-diese-wohnung.html",
+      "image": "https://images.t-online.de/2026/12/DXEUqR0BOKIo/0x119:1106x622/fit-in/1200x0/mietwohnung-in-berlin-tiergarten-20000-euro-pro-monat-sollen-hierfuer-faellig-werden.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/verbraucher/id_100584242/gesetz-als-erwachsener-recht-auf-kinderteller-anwalt-klaert-auf.html",
+      "topic": "Wirtschaft",
+      "title": "Gesetz: Als Erwachsener Recht auf Kinderteller? Anwalt klärt auf",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-25T10:33:13.000Z",
+      "summary": "Einige Restaurants bieten spezielle Kinder- oder Seniorengerichte an. Ist es da nicht egal, ob es ein kleiner oder großer Mensch isst? Aus Sicht des Wirts nicht immer.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/verbraucher/id_100584242/gesetz-als-erwachsener-recht-auf-kinderteller-anwalt-klaert-auf.html",
+      "image": "https://images.t-online.de/2025/01/dsw4HVcuAa45/0x204:4000x2250/fit-in/1200x0/ein-typischer-kinderteller-lustige-nudeln-mit-tomatensosse-die-portion-ist-extra-klein-symbolbild.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101582856/frosta-chef-geht-sonderweg-alle-wussten-das-ist-schrott-.html",
+      "topic": "Wirtschaft",
+      "title": "Frosta-Chef geht Sonderweg: \"Alle wussten, das ist Schrott\"",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-25T10:11:32.000Z",
+      "summary": "Frosta verzichtet seit mehr als 20 Jahren auf Zusätze, die in der Branche üblich sind. Ein Besuch in Bremerhaven zeigt, wie weit dieser Sonderweg trägt – und wo er an seine Grenzen stößt.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101582856/frosta-chef-geht-sonderweg-alle-wussten-das-ist-schrott-.html",
+      "image": "https://images.t-online.de/2026/12/xfkTGPPVHSwh/0x306:2948x1658/fit-in/1200x0/frosta-schlemmerfilet-tk-bzw-tiefkuehlware-fisch-im-supermarkt-gefrierfach-die-frosta-aktiengesellschaft-ist-ein-deutsches-unternehmen-der-tiefkuehlkost-branche-mit-rund-1760-mitarbeitern-und-sitz-in-bremerhaven-frosta-schlemmerfilet-frozen-fish-in-the-supermarket-freezer-compartment-frosta-aktiengesellschaft-is-a-german-company-in-the-frozen-food-sector-with-around-1760-employees-and-its-headquarters-in-bremerhaven.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Im-Chipstreit-stehen-die-Zeichen-wieder-auf-Eskalation-id31678498.html",
+      "topic": "Wirtschaft",
+      "title": "Peking reagiert auf Trump: Im Chipstreit stehen die Zeichen wieder auf Eskalation",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-25T08:09:57.000Z",
+      "summary": "Eigentlich ist US-Präsident Trump um ein gutes Verhältnis zu seinem chinesischen Amtskollegen Xi bemüht. Doch sollte er das vom Kongress beschlossene Gesetzespaket zum Export von KI-Chips unterzeichnen, droht neues Ungemach. Dabei hatte es gerade bei einem and",
+      "url": "https://www.n-tv.de/wirtschaft/Im-Chipstreit-stehen-die-Zeichen-wieder-auf-Eskalation-id31678498.html",
+      "image": "https://www.n-tv.de/img/31678507/1798188524/Img_4_3/250/640218868.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Wirtschaftsministerin-Reiche-kann-Reform-Frust-verstehen-id31678463.html",
+      "topic": "Wirtschaft",
+      "title": "\"Erwartung nochmal gestiegen\": Wirtschaftsministerin Reiche kann Reform-Frust verstehen",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-25T07:44:09.000Z",
+      "summary": "Von den vollmundig versprochenen, tiefgreifenden Reformen der Bundesregierung ist noch nicht viel bei den Bürgerinnen und Bürgern angekommen. Dass dies zu Enttäuschung führt, kann eine der Beteiligten verstehen. Für Wirtschaftsministerin Reiche kommt es jetzt ",
+      "url": "https://www.n-tv.de/wirtschaft/Wirtschaftsministerin-Reiche-kann-Reform-Frust-verstehen-id31678463.html",
+      "image": "https://www.n-tv.de/img/31678459/1798185808/Img_4_3/250/image.jpg"
+    },
+    {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
       "topic": "Wirtschaft",
       "title": "Harry Potter kehrt zurück - diesmal als Serie",
@@ -1464,6 +1792,39 @@
       "summary": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
       "url": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
       "image": "https://images.tagesschau.de/image/57b7b4ee-ef41-443a-85c7-523ca8c894bb/AAABoqLvDp8/AAABnSSvrFg/16x9-big/harry-potter-plakat-100.jpg?width=1920"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Wall-Street-verabschiedet-sich-mit-Gewinnen-in-die-Feiertage-id31678179.html",
+      "topic": "Wirtschaft",
+      "title": "Verkürzter Handel: Wall Street verabschiedet sich mit Gewinnen in die Feiertage",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-24T21:17:32.000Z",
+      "summary": "An der Wall Street endet der verkürzte Handelstag mit Gewinnen. Vor allem die Verlängerung des Stillhalteabkommens zwischen Washington und Peking beflügelt die Kurse. Auch die Ölpreise reagieren auf Signale aus dem Weißen Haus.",
+      "url": "https://www.n-tv.de/wirtschaft/Wall-Street-verabschiedet-sich-mit-Gewinnen-in-die-Feiertage-id31678179.html",
+      "image": "https://www.n-tv.de/img/31678184/1798150492/Img_4_3/250/640613107.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Niederlande-verbieten-Meta-Verkauf-von-KI-Brillen-id31678023.html",
+      "topic": "Wirtschaft",
+      "title": "Konzern kündigt Berufung an: Niederlande verbieten Meta Verkauf von KI-Brillen",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-24T15:37:08.000Z",
+      "summary": "Heimliche Videos mitten im Alltag: Für Verbraucherschützer sind Metas KI-Brillen eine Zumutung. Ein Gericht in Amsterdam folgt ihrer Argumentation und verhängt ein Verkaufsverbot in den Niederlanden. Der Konzern will juristisch gegen das Urteil vorgehen.",
+      "url": "https://www.n-tv.de/wirtschaft/Niederlande-verbieten-Meta-Verkauf-von-KI-Brillen-id31678023.html",
+      "image": "https://www.n-tv.de/img/31678037/1798129440/Img_4_3/250/601401317.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Online-Schulden-mischen-den-Inkasso-Markt-auf-id31661747.html",
+      "topic": "Wirtschaft",
+      "title": "\"Buy now, pay later\" : Wie Inkasso-Fintechs mit kleinen Schulden Millionen verdienen",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-24T11:49:36.000Z",
+      "summary": "Wer beim Online-Shopping eine Kleinstrechnung vergisst, landet schnell beim Inkasso. Die Fallzahlen erreichen ein Rekordhoch, während die einzelnen Forderungen immer kleiner werden. Digitale Inkassounternehmen wie Pair Finance, Coeo und Debtist wollen kräftig ",
+      "url": "https://www.n-tv.de/wirtschaft/Online-Schulden-mischen-den-Inkasso-Markt-auf-id31661747.html",
+      "image": "https://www.n-tv.de/img/31661853/1797611109/Img_4_3/250/638143219.jpg"
     },
     {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/wirtschaftsweise-schnitzer-spritpreise-100.html",
@@ -1477,6 +1838,28 @@
       "image": "https://images.tagesschau.de/image/1bcb4d8e-ad83-4299-9e19-e941808bea6b/AAABocmshSE/AAABnSSvrFg/16x9-big/monika-schnitzer-114.jpg?width=1920"
     },
     {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Athens-Mini-Dubai-weckt-Hoffnungen-und-Argwohn-id31677389.html",
+      "topic": "Wirtschaft",
+      "title": "Mega-Projekt \"The Ellinikon\": Athens Mini-Dubai weckt Hoffnungen und Argwohn",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-24T08:30:36.000Z",
+      "summary": "Für die einen ist es schon jetzt ein Schandfleck, von dem nur Reiche profitieren. Für die anderen ist es ein lohnendes Investment, das Arbeitsplätze schafft und die griechische Konjunktur ankurbelt. Ein neues Luxus-Bauprojekt bewegt die Menschen in Athen.",
+      "url": "https://www.n-tv.de/wirtschaft/Athens-Mini-Dubai-weckt-Hoffnungen-und-Argwohn-id31677389.html",
+      "image": "https://www.n-tv.de/img/31677383/1798101830/Img_4_3/250/image.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/die-anleger/id_101587058/altersvorsorgedepot-kommt-diese-neobroker-liefern-zinsen-etfs-und-mehr.html",
+      "topic": "Wirtschaft",
+      "title": "Altersvorsorgedepot kommt: Diese Neobroker liefern Zinsen, ETFs und mehr",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-24T07:52:00.000Z",
+      "summary": "Von Zinsen über Nvidia bis Bitcoin und Öl reden Menschen in Deutschland über Geld. Das Altersvorsorgedepot kommt an Weihnachten als Gesprächsthema dazu.",
+      "url": "https://www.t-online.de/finanzen/die-anleger/id_101587058/altersvorsorgedepot-kommt-diese-neobroker-liefern-zinsen-etfs-und-mehr.html",
+      "image": "https://images.t-online.de/2026/12/YZVhFsv4h5DP/0x79:6000x3375/fit-in/1200x0/olaf-scholz-spd-der-altkanzler-liess-vor-einiger-zeit-wissen-dass-er-sein-erspartes-nicht-fuer-sich-arbeiten-laesst.jpg"
+    },
+    {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
       "topic": "Wirtschaft",
       "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
@@ -1486,182 +1869,6 @@
       "summary": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss.",
       "url": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
       "image": "https://images.tagesschau.de/image/161bc86c-30ea-4a16-a776-20e41fb0134b/AAABookNn5o/AAABnSSvrFg/16x9-big/aschenbroedel-101.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/video/video-1706374.html",
-      "topic": "Wirtschaft",
-      "title": "Wirtschaft vor acht vom 23.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T19:39:24.000Z",
-      "summary": "Wirtschaft vor acht vom 23.12.2026",
-      "url": "https://www.tagesschau.de/video/video-1706374.html",
-      "image": "https://images.tagesschau.de/image/56504e04-a766-4bbe-ac2a-aa4624d7a5a5/AAABoqRqORU/AAABnSSvrFg/16x9-big/sendungsbild-1847244.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
-      "topic": "Wirtschaft",
-      "title": "DAX-Aktionäre können auf Rekord-Dividenden hoffen",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T14:16:50.000Z",
-      "summary": "Die DAX-Unternehmen dürften laut DekaBank im kommenden Jahr rund 58,4 Milliarden Euro an ihre Aktionäre ausschütten - so viel wie noch nie. Spitzenreiter bei den Dividenden bleibt die Allianz.",
-      "url": "https://www.tagesschau.de/wirtschaft/boerse/dividenden-rekord-dax-unternehmen-deka-100.html",
-      "image": "https://images.tagesschau.de/image/a5ec3bbc-5552-4dd4-ac5c-15508b7b3a57/AAABoqLYOkI/AAABnSSvrFg/16x9-big/allianz-142.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
-      "topic": "Wirtschaft",
-      "title": "Niedrigere Ölpreise - mit Folgen an der Tankstelle",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T13:00:29.000Z",
-      "summary": "Nachdem die Ölpreise auf dem Weltmarkt fünf Tage in Folge gestiegen waren, entspannen sie sich nun leicht. Davon profitieren vor Weihnachten auch Autofahrer. Der Aktienmarkt reagiert ebenfalls positiv.",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/oelpreise-entspannung-tanken-guenstiger-100.html",
-      "image": "https://images.tagesschau.de/image/458fa77a-b8db-40cb-989d-e4966feb0d7f/AAABoqKBU3I/AAABnSSvrFg/16x9-big/tankstelle-440.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
-      "topic": "Wirtschaft",
-      "title": "Statistisches Bundesamt: Wohnimmobilien verbilligen sich leicht",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T10:55:17.000Z",
-      "summary": "Häuser und Wohnungen kosteten im dritten Quartal etwas weniger als noch ein Jahr zuvor. Besonders in den Metropolen sanken die Preise, während sie auf dem Land teilweise stiegen.",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/immobilienpreise-deutschland-statistisches-bundesamt-100.html",
-      "image": "https://images.tagesschau.de/image/f5c7882d-0010-437d-bcfd-1dc02da7f56c/AAABoqI-G00/AAABnSSvrFg/16x9-big/wohnungsbau-366.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
-      "topic": "Wirtschaft",
-      "title": "Tesla-Fahrassistent erhält Zulassung in Deutschland",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T10:19:38.000Z",
-      "summary": "E-Autos des Herstellers Tesla dürfen ab sofort auch mit dem Fahr-Assistenz-System TAD auf deutschen Straßen unterwegs sein. Es gilt als Vorstufe zu autonomem Fahren. Deutsche Autobauer sind schon einen Schritt weiter.",
-      "url": "https://www.tagesschau.de/wirtschaft/technologie/tesla-vorstufe-autonomes-fahren-assistenzsystem-100.html",
-      "image": "https://images.tagesschau.de/image/1becc4a0-fc69-40c8-9e7a-142a2f40bc04/AAABonm58u0/AAABnSSvrFg/16x9-big/tesla-470.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-      "topic": "Wirtschaft",
-      "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T08:53:41.000Z",
-      "summary": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt war.",
-      "url": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
-      "image": "https://images.tagesschau.de/image/1fff4f04-5756-489e-8b6e-77c506ef3891/AAABojW3byI/AAABnSSvrFg/16x9-big/anthropic-162.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
-      "topic": "Wirtschaft",
-      "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T07:36:12.000Z",
-      "summary": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
-      "image": "https://images.tagesschau.de/image/7a5ba079-19f9-4775-bb58-6418efd0b5e7/AAABoewqDOw/AAABnSSvrFg/16x9-big/nvidia-logo-104.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
-      "topic": "Wirtschaft",
-      "title": "Wenn Unternehmen für einen guten Zweck spenden",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T05:45:09.000Z",
-      "summary": "Deutsche Unternehmen spenden jedes Jahr rund zwei Milliarden Euro. Warum die Firmen solche freiwilligen Zuwendungen leisten - und wer davon besonders profitiert. Von Antonia Marquardt.",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spenden-engagement-wohlfahrt-100.html",
-      "image": "https://images.tagesschau.de/image/473d79ed-446d-48b6-bbaa-ee35b2264129/AAABoolfRO8/AAABnSSvrFg/16x9-big/euro-342.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
-      "topic": "Wirtschaft",
-      "title": "USA: Wenn die Drohne das Weihnachtsgeschenk bringt",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-23T05:43:58.000Z",
-      "summary": "In den USA bauen große Händler ihre Lieferdienste per Drohne aus. In etwa 20 Metropolregionen kann man schon über den Luftweg bestellen. Rund um Dallas ärgern sich aber einige Anwohner über die Lärmbelästigung. Von Sandra Ratzow.",
-      "url": "https://www.tagesschau.de/ausland/amerika/paketelieferung-drohnen-texas-100.html",
-      "image": "https://images.tagesschau.de/image/ad1a8866-b145-4c60-a1cf-7c6de8a57743/AAABop1HlYI/AAABnSSvrFg/16x9-big/drohne-534.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
-      "topic": "Wirtschaft",
-      "title": "Wie stark steigen Mieten und Hauspreise in den kommenden Jahren?",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-22T13:16:39.000Z",
-      "summary": "Mieten und Kaufpreise werden Wirtschaftsforschern zufolge in den kommenden Jahren weiter steigen - allerdings eher moderat. Doch knapper Wohnraum und fehlende bezahlbare Angebote bleiben ein großes Problem.",
-      "url": "https://www.tagesschau.de/wirtschaft/verbraucher/mieten-kaufpreise-haeuser-wohnungen-100.html",
-      "image": "https://images.tagesschau.de/image/a05f6b6e-84eb-4161-8d32-7d39e6f3e105/AAABopzIH3g/AAABnSSvrFg/16x9-big/wohnungsbau-364.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.deutschlandfunk.de/arbeitsmarkt-studium-ausbildung-akademiker-arbeitslosigkeit-ki-100.html",
-      "topic": "Wirtschaft",
-      "title": "Arbeitsmarkt: Das Studium verliert an Strahlkraft",
-      "source": "Deutschlandfunk Wirtschaft",
-      "feed": "Deutschlandfunk Wirtschaft",
-      "date": "2026-12-22T13:03:00.000Z",
-      "summary": "Die Arbeitswelt wandelt sich gerade in einem enormen Tempo. In diesem Jahr waren so viele Akademiker arbeitslos wie noch nie zuvor, Berufsanfänger haben es schwer. Hat das Studium ausgedient?",
-      "url": "https://www.deutschlandfunk.de/arbeitsmarkt-studium-ausbildung-akademiker-arbeitslosigkeit-ki-100.html",
-      "image": "https://bilder.deutschlandfunk.de/4e/5e/21/2b/4e5e212b-7091-4269-8bf9-b304f5eae5cc/studenten-unversitaet-koeln-100-1920x1920.jpg"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-      "topic": "Wirtschaft",
-      "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-22T08:30:37.000Z",
-      "summary": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-vorstaende-ruecktritt-100.html",
-      "image": "https://images.tagesschau.de/image/4d016729-110c-4b92-91e0-e45337c82b3b/AAABopxtS1s/AAABnSSvrFg/16x9-big/bettina-orlopp-116.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.deutschlandfunk.de/kindergarten-ost-west-fachkraeftemangel-fruehkindliche-bildung-100.html",
-      "topic": "Wirtschaft",
-      "title": "Kitas: Zwischen Bildungsanspruch und Betreuungsnot",
-      "source": "Deutschlandfunk Wirtschaft",
-      "feed": "Deutschlandfunk Wirtschaft",
-      "date": "2026-12-21T09:03:00.000Z",
-      "summary": "Im Osten bleiben Kindergartenplätze frei, im Westen fehlen weiterhin Betreuungsangebote für kleine Kinder. Fachleute sind sich einig, dass sich auch die Qualität der Kitas steigern muss. Doch es mangelt an Geld und Fachpersonal.",
-      "url": "https://www.deutschlandfunk.de/kindergarten-ost-west-fachkraeftemangel-fruehkindliche-bildung-100.html",
-      "image": "https://bilder.deutschlandfunk.de/a3/ab/b1/98/a3abb198-2618-4e28-8b8d-90a3f07e9c71/kita-kind-junge-kindergarten-100-1920x1920.jpg"
-    },
-    {
-      "id": "Wirtschaft:https://www.deutschlandfunk.de/weihnachten-kapitalismus-konsum-geschenke-krise-100.html",
-      "topic": "Wirtschaft",
-      "title": "Weihnachten – Kapitalismus, Kaufrausch und Krise",
-      "source": "Deutschlandfunk Wirtschaft",
-      "feed": "Deutschlandfunk Wirtschaft",
-      "date": "2026-12-20T09:58:00.000Z",
-      "summary": "Weihnachten ist schon längst nicht mehr nur ein religiöses Fest, sondern fest in den Händen der Wegwerf- und Konsumgesellschaft. Doch wann begann der Drang zum weihnachtlichen Massenkonsum – und ändert sich etwas in der Multikrise?",
-      "url": "https://www.deutschlandfunk.de/weihnachten-kapitalismus-konsum-geschenke-krise-100.html",
-      "image": "https://bilder.deutschlandfunk.de/1d/28/7c/49/1d287c49-5749-426d-a1ab-4388a6afb9bb/kaufrausch-weihnachten-100-1920x1920.jpg"
-    },
-    {
-      "id": "Wirtschaft:https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
-      "topic": "Wirtschaft",
-      "title": "Städten und Gemeinden geht das Geld aus",
-      "source": "Deutschlandfunk Wirtschaft",
-      "feed": "Deutschlandfunk Wirtschaft",
-      "date": "2026-12-15T13:46:00.000Z",
-      "summary": "Viele Kommunen stecken tief in der Finanzkrise, auch weil Bund und Länder Leistungen beschließen, die Städte und Gemeinden bezahlen müssen. Für politische Gestaltung bleibt kaum Geld.",
-      "url": "https://www.deutschlandfunk.de/kommunen-steuern-finanzkrise-schulden-haushaltssperre-konnexitaetsprinzip-100.html",
-      "image": "https://bilder.deutschlandfunk.de/e0/93/b3/93/e093b393-1ba8-400d-9c9a-e7aa18fb0d6f/strassenbahn-bonn-100-1920x1920.jpg"
-    },
-    {
-      "id": "Wirtschaft:https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
-      "topic": "Wirtschaft",
-      "title": "Kommentar zur Mietrechtskommission: Ein guter Kompromiss",
-      "source": "Deutschlandfunk Wirtschaft",
-      "feed": "Deutschlandfunk Wirtschaft",
-      "date": "2026-12-15T13:17:00.000Z",
-      "summary": "Die Mietrechtskommission hat ihre Empfehlungen abgeliefert. Allein, dass sich die Mieter, Vermieter und Fachleute in der Kommission einigen konnten, ist bei dem existenziellen Thema ein Erfolg. Der Kompromiss sollte nun nicht zerredet werden. Ein Kommentar von",
-      "url": "https://www.deutschlandfunk.de/kommentar-mietrechtskommission-mietpreisbremse-wucher-mieten-100.html",
-      "image": "https://bilder.deutschlandfunk.de/52/63/fb/48/5263fb48-7626-4e08-9dfa-3b18b91f9db5/mietwohnungen-102-1920x1920.jpg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rentenversicherung-kuerzt-auch-die-rente-von-bestandsrentnern",
@@ -1994,6 +2201,215 @@
       "image": ""
     },
     {
+      "id": "Digital:https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Industrie: Produktion geht zurück, Chancen durch KI",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-26T15:07:00.000Z",
+      "summary": "Zum fünften Mal in Folge sinkt die Produktion in der deutschen Industrie. Betriebe machen dicht. Wie geht es weiter?",
+      "url": "https://www.heise.de/news/Industrie-Produktion-geht-zurueck-Chancen-durch-KI-11571931.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/5/1/hp-0c0f870945f58895.jpeg"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "IKEA, Flaconi & Co.: Datenabfluss bei Dienstleister betrifft Millionen",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-26T15:02:00.000Z",
+      "summary": "IKEA, Flaconi, Patagonia und andere melden den Abfluss von Kundendaten. Millionen sind betroffen. Dahinter steckt ein Vorfall bei einem globalen Dienstleister.",
+      "url": "https://www.heise.de/news/IKEA-Flaconi-Co-Datenabfluss-bei-Dienstleister-betrifft-Millionen-11571923.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/4/7/online-shopping-681c817b6d84bf2d.jpeg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/opentodo-version-1-29-0-bringt-siri-neue-widgets-und-eine-aufgeraeumte-desktop-ansicht/",
+      "topic": "Digital",
+      "title": "OpenTodo: Version 1.29.0 bringt Siri, neue Widgets und eine aufgeräumte Desktop-Ansicht",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-26T15:00:28.000Z",
+      "summary": "OpenTodo ist eine quelloffene To-do-App zum Selbsthosten, bei der die Aufgaben auf dem eigenen Server liegen, ganz ohne Abo. Wer hier öfter mitliest, dem dürfte der... Zum Beitrag: OpenTodo: Version 1.29.0 bringt Siri, neue Widgets und eine aufgeräumte Desktop",
+      "url": "https://stadt-bremerhaven.de/opentodo-version-1-29-0-bringt-siri-neue-widgets-und-eine-aufgeraeumte-desktop-ansicht/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/opentodo-720x466.webp"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/streaming/film-suche-serien-finden.html?update=26525809",
+      "topic": "Digital",
+      "title": "Streaming-Suche: Wo laufen welche Filme und Serien?",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-26T15:00:00.000Z",
+      "summary": "Wer zeigt meinen Wunschfilm oder die Lieblingsserie? Streaming-Suchmaschinen helfen, Angebote von Netflix, Prime Video und Co. zu vergleichen und auch kostenlose Filme und Serien zu finden.",
+      "url": "https://www.teltarif.de/nr0/streaming/film-suche-serien-finden.html?update=26525809",
+      "image": "https://www.teltarif.de/img/streaming/film-suche-serien-finden-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/bargeld-2027-eu-bargeldobergrenze-herkunftsnachweis/news/108909.html",
+      "topic": "Digital",
+      "title": "Bargeld ab 2027: Was verboten wird und was weiterhin erlaubt ist",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-26T14:30:00.000Z",
+      "summary": "Ab Juli 2027 schränkt die EU größere Bargeldzahlungen ein. Doch was bedeutet das für Ersparnisse zu Hause, Einzahlungen bei Banken und Geschäfte zwischen Privatpersonen? Wir erklären die Regeln.",
+      "url": "https://www.teltarif.de/nr0/bargeld-2027-eu-bargeldobergrenze-herkunftsnachweis/news/108909.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw52/bargeld-2027-eu-bargeldobergrenze-herkunftsnachweis-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Speicherkrise könnte durch noch längere Rahmenverträge anhalten",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-26T14:07:00.000Z",
+      "summary": "Samsung und SK Hynix haben laut einem Bericht aus Südkorea ihre Langzeitverträge von vier auf sieben Jahre erweitert. DRAM und SSDs könnten teuer bleiben.",
+      "url": "https://www.heise.de/news/Speicherkrise-koennte-durch-noch-laengere-Rahmenvertraege-anhalten-11571909.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/4/0/ct-foto-DIMMs-1a511b82bc4c5744.jpeg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/fuehrerschein-umtauschfrist-fuer-jahrgang-2002-bis-2004-endet-bald/",
+      "topic": "Digital",
+      "title": "Führerschein: Umtauschfrist für Jahrgang 2002 bis 2004 endet bald",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-26T14:00:02.000Z",
+      "summary": "Kleiner Reinholer: Die nächste Umtauschfrist beim Führerschein rückt näher. Wer zwischen 2002 und 2004 einen Kartenführerschein bekommen hat, muss ihn bis zum 19. Januar 2027 gegen... Zum Beitrag: Führerschein: Umtauschfrist für Jahrgang 2002 bis 2004 endet ba",
+      "url": "https://stadt-bremerhaven.de/fuehrerschein-umtauschfrist-fuer-jahrgang-2002-bis-2004-endet-bald/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/07/Autobahn-720x383.jpg"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/zattoo-streaming-fernsehen-fast-channels/news/108908.html",
+      "topic": "Digital",
+      "title": "Zattoo: Mehr Gratis-Sender und neue Pläne für 2027",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-26T14:00:00.000Z",
+      "summary": "Zattoo verzeichnet eine steigende Streaming-Nutzung und hat sein Angebot an kostenlosen TV-Sendern deutlich erweitert. Für 2027 kündigt der Anbieter weitere Inhalte an.",
+      "url": "https://www.teltarif.de/nr0/zattoo-streaming-fernsehen-fast-channels/news/108908.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw52/zattoo-streaming-fernsehen-fast-channels-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Claude-Nutzer-melden-verschwundene-Limit-Resets-trotz-Restlaufzeit.1488676.0.html",
+      "topic": "Digital",
+      "title": "Claude: Nutzer melden verschwundene Limit-Resets trotz Restlaufzeit",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-26T14:00:00.000Z",
+      "summary": "Zahlreiche Claude-Abonnenten melden auf GitHub, dass ihre ungenutzten Limit-Resets vor dem angezeigten Ablaufdatum verschwunden sind, oft direkt nach dem Einlösen eines anderen. Der Support kann sie den Berichten zufolge nicht zurückholen. Was Anthropic zusagt",
+      "url": "https://www.notebookcheck.com/Claude-Nutzer-melden-verschwundene-Limit-Resets-trotz-Restlaufzeit.1488676.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/claude-limit-resets-teaser-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/KiCad-KI-Coding-Agenten-Experimenteller-Port-in-Blood-soll-Platinen-Workflows-oeffnen.1488848.0.html",
+      "topic": "Digital",
+      "title": "KiCad + KI-Coding-Agenten: Experimenteller Port in Blood soll Platinen-Workflows öffnen",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-26T13:51:00.000Z",
+      "summary": "Ein neues Open-Source-Projekt namens KiCad Blood portiert die Leiterplatten- und Schaltplan-Engine von KiCad aus C++ in Blood – eine Programmiersprache, deren Compiler erst vor wenigen Tagen öffentlich erschien. Es öffnet und speichert KiCad-10-Dateien und füh",
+      "url": "https://www.notebookcheck.com/KiCad-KI-Coding-Agenten-Experimenteller-Port-in-Blood-soll-Platinen-Workflows-oeffnen.1488848.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/kicad-with-purple-background-png-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.netzwelt.de/tp-linkbox-7-pro/testbericht.html",
+      "topic": "Digital",
+      "title": "TP-LinkBox 7 Pro: Wie gut ist der Fritzbox-Herausforderer?",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-26T13:43:00.000Z",
+      "summary": "WLAN-Router mit integriertem DSL-Modem hören hierzulande mehrheitlich auf den Namen FRITZ!. Aber die Boxen aus Berlin sind nicht alternativlos. TP-Link liefert den Beweis. Dieser Artikel wurde einsortiert unter Router , Technology , Best of Netzwelt Tech , TP-",
+      "url": "https://www.netzwelt.de/tp-linkbox-7-pro/testbericht.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw901_sh901_sx318_sy0_sr1x1_nu0/picture/original/2026/12/tp-linkbox-7-pro-482735.jpeg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Steam-Deck-Verkaeufe-stuerzen-nach-Preiserhoehung-wohl-um-76-ab.1488847.0.html",
+      "topic": "Digital",
+      "title": "Steam-Deck-Verkäufe stürzen nach Preiserhöhung wohl um 76% ab",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-26T13:42:00.000Z",
+      "summary": "Valve hat 2026 bislang schätzungsweise 270.000 Einheiten des Steam Decks verkauft – nach rund 1,13 Millionen im Jahr 2025. Zu diesem Ergebnis kommt eine Analyse von Boiling Steam. Das Linux-Gaming-Magazin führt den Einbruch auf Lieferengpässe und die Preiserhö",
+      "url": "https://www.notebookcheck.com/Steam-Deck-Verkaeufe-stuerzen-nach-Preiserhoehung-wohl-um-76-ab.1488847.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/ROG-Xbox-Ally-next-to-Steam-Deck-Image-Source-r_Xbox-Ally.jpg-jpeg-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/GTA-VI-Inoffizieller-PC-Build-laeuft-auf-RTX-5090-mit-fast-60-FPS-leidet-aber-unter-heftigen-Rucklern.1488844.0.html",
+      "topic": "Digital",
+      "title": "GTA VI: Inoffizieller PC-Build läuft auf RTX 5090 mit fast 60 FPS – leidet aber unter heftigen Rucklern",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-26T13:20:00.000Z",
+      "summary": "Ein 50 Sekunden langer Clip zeigt einen unveröffentlichten PC-Build von GTA VI von Entwickler cnf, der auf einer RTX 5090 im Schnitt rund 58 FPS erreicht. Zum Einsatz kommt DLSS Quality bei 4K-Auflösung ohne Frame Generation. Die Straßen wirken jedoch auffälli",
+      "url": "https://www.notebookcheck.com/GTA-VI-Inoffizieller-PC-Build-laeuft-auf-RTX-5090-mit-fast-60-FPS-leidet-aber-unter-heftigen-Rucklern.1488844.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Unreleased-build-of-CNF-for-GTA-VI-on-PC-running-at-60-FPS-on-RTX-5090-at-4K-without-Frame-Generation-Image-Source-r_pcmasterrace.jpg-jpeg-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/reolink-zeigt-auf-der-ces-2027-wohl-eine-faltbare-kamera/",
+      "topic": "Digital",
+      "title": "Reolink zeigt auf der CES 2027 wohl eine faltbare Kamera",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-26T13:00:27.000Z",
+      "summary": "Reolink hat für die CES 2027 (6. bis 9. Januar, Las Vegas, Stand 52739) eine neue Indoorkamera angekündigt. Die Pressemitteilung bleibt dabei erstaunlich dünn: kompakt, KI... Zum Beitrag: Reolink zeigt auf der CES 2027 wohl eine faltbare Kamera Dir gefällt, wa",
+      "url": "https://stadt-bremerhaven.de/reolink-zeigt-auf-der-ces-2027-wohl-eine-faltbare-kamera/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/reolink-security-720x405.webp"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/handy/android/einrichten.html?update=26525808",
+      "topic": "Digital",
+      "title": "Neues Android-Handy einrichten: Schritt für Schritt erklärt",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-26T13:00:00.000Z",
+      "summary": "Sie haben ein neues Android-Handy? Wir zeigen Schritt für Schritt, wie Sie Ihr Smartphone einrichten, Daten übertragen, das Google-Konto konfigurieren und wichtige Sicherheitseinstellungen vornehmen.",
+      "url": "https://www.teltarif.de/nr0/handy/android/einrichten.html?update=26525808",
+      "image": "https://www.teltarif.de/img/handy/android/einrichten-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.netzwelt.de/serien/harry-potter-tv-serie/262480-harry-potter-geheimnis-tante-petunia-wollte-selbst-hogwarts-brief-verraet-.html",
+      "topic": "Digital",
+      "title": "\"Harry Potter\"-Geheimnis: Tante Petunia wollte selbst nach Hogwarts - dieser Brief verrät es!",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-26T12:47:00.000Z",
+      "summary": "\"Harry Potter\"-Fans wollen nach der HBO-Serie sicher nach Hogwarts. So auch Tante Petunia in J. K. Rowlings Vorlage. In den Büchern schrieb die junge Petunia sogar Dumbledore einen Brief! Dieser Artikel wurde einsortiert unter TV-Serie / Webserie , Entertainme",
+      "url": "https://www.netzwelt.de/serien/harry-potter-tv-serie/262480-harry-potter-geheimnis-tante-petunia-wollte-selbst-hogwarts-brief-verraet-.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw1280_sh1280_sx237_sy0_sr1x1_nu0/picture/original/2026/12/dursleys-harry-potter-482807.jpeg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/PS5-spielt-jetzt-originale-PS3-Discs-ab-Neuer-Emulator-bringt-4K-Trophaeen-und-Online-Spiel-per-Jailbreak.1488772.0.html",
+      "topic": "Digital",
+      "title": "PS5 spielt jetzt originale PS3-Discs ab: Neuer Emulator bringt 4K, Trophäen und Online-Spiel per Jailbreak",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-26T12:36:00.000Z",
+      "summary": "Homebrew-Entwickler Sword hat PS5SX3 1.0 veröffentlicht – einen inoffiziellen RPCS3-Port, der PS3-Spiele direkt auf gejailbreakten PS5-Konsolen ausführt. Das Projekt unterstützt originale Discs, 4K-Rendering, Online-Multiplayer sowie FSR-3-Frame-Generation, wo",
+      "url": "https://www.notebookcheck.com/PS5-spielt-jetzt-originale-PS3-Discs-ab-Neuer-Emulator-bringt-4K-Trophaeen-und-Online-Spiel-per-Jailbreak.1488772.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/RPCS3-emulator-PS5SX3-1.0-showcasing-PS3-XMB-UI-and-Disc-Support-Image-Source-Sword-X.jpg-jpeg-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/bmw-rueckruf-brandgefahr-stilllegung-anlasser/news/108907.html",
+      "topic": "Digital",
+      "title": "BMW-Rückruf: Diesen Autofahrern droht im Januar die Stilllegung",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-26T12:30:00.000Z",
+      "summary": "Wegen defekter Anlasser ruft BMW weltweit rund zwei Millionen Fahrzeuge zurück. Betroffenen Autofahrern droht im Januar eine Stilllegung. Doch einige Werkstätten klagen über fehlende Ersatzteile.",
+      "url": "https://www.teltarif.de/nr0/bmw-rueckruf-brandgefahr-stilllegung-anlasser/news/108907.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw52/bmw-rueckruf-brandgefahr-stilllegung-anlasser-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.netzwelt.de/news/262503-schnellstart-fernseher-einstellung-zieht-viel-strom-minute-abgeschaltet.html",
+      "topic": "Digital",
+      "title": "Schnellstart beim Fernseher: Diese Einstellung zieht viel Strom, ist aber in einer Minute abgeschaltet",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-26T12:15:00.000Z",
+      "summary": "Bei vielen Fernsehern ist zu Beginn standardmäßig der Schnellstart-Modus eingestellt. Das TV-Gerät ist damit sofort startklar, verbraucht aber auch dauerhaft Strom. Wir zeigen, wie ihr das ändert.",
+      "url": "https://www.netzwelt.de/news/262503-schnellstart-fernseher-einstellung-zieht-viel-strom-minute-abgeschaltet.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw1072_sh1072_sx424_sy0_sr1x1_nu0/picture/original/2026/10/smarttv-fernseher-ausgeschaltet-475448.jpeg"
+    },
+    {
       "id": "Digital:https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "topic": "Digital",
       "title": "Ruby 4.1 beschleunigt parallele Programme und spart Speicher",
@@ -2003,6 +2419,28 @@
       "summary": "Mit Ruby 4.1 sollen Programme, die ihre Arbeit auf mehrere Kerne verteilen, deutlich schneller laufen. Der JIT-Compiler ZJIT gilt jetzt als produktionsreif.",
       "url": "https://www.heise.de/news/Ruby-4-1-beschleunigt-parallele-Programme-und-spart-Speicher-11571881.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/2/6/ruby-ix-8e38637464870e99.jpeg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/audiobookshelf-version-3-0-0-bringt-komplett-neuen-web-client/",
+      "topic": "Digital",
+      "title": "Audiobookshelf: Version 3.0.0 bringt komplett neuen Web-Client",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-26T12:00:15.000Z",
+      "summary": "Audiobookshelf ist ein kostenloser Open-Source-Server für Hörbücher und Podcasts, den man selbst hostet, beispielsweise per Docker auf dem NAS. Quasi das eigene Audible daheim, nur ohne... Zum Beitrag: Audiobookshelf: Version 3.0.0 bringt komplett neuen Web-Cl",
+      "url": "https://stadt-bremerhaven.de/audiobookshelf-version-3-0-0-bringt-komplett-neuen-web-client/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/audiobookshelf-720x382.webp"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/ard-mediathek-streaming-fernsehen-2027/news/108906.html",
+      "topic": "Digital",
+      "title": "ARD-Mediathek auf Erfolgskurs: Das erwartet Zuschauer 2027",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-26T12:00:00.000Z",
+      "summary": "Die ARD hat ihre Jahresbilanz für 2026 vorgelegt. Die Mediathek erreicht monatlich rund 27 Millionen Menschen. Für 2027 kündigt der Sender neue Programm-Highlights und Serienjubiläen an.",
+      "url": "https://www.teltarif.de/nr0/ard-mediathek-streaming-fernsehen-2027/news/108906.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw52/ard-mediathek-streaming-fernsehen-2027-1s.jpg"
     },
     {
       "id": "Digital:https://www.golem.de/news/kickstarter-neue-cartridge-macht-den-game-boy-zum-musikplayer-2612-216732.html",
@@ -2016,312 +2454,81 @@
       "image": "https://www.golem.de/2612/216732-615830-615828_rc.jpg"
     },
     {
-      "id": "Digital:https://www.golem.de/news/rockstar-games-sixm-koennte-gta-6-um-multiplayer-server-und-mods-erweitern-2612-216736.html",
+      "id": "Digital:https://www.netzwelt.de/news/261203-multitabs-spuelmaschine-trotzdem-salz-nachfuellen-solltet-drohen-kalkschae.html",
       "topic": "Digital",
-      "title": "Rockstar Games: SixM könnte GTA 6 um Multiplayer-Server und Mods erweitern",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-26T10:31:02.000Z",
-      "summary": "Eine Markenanmeldung von Take-Two gibt Hinweise auf Rollenspielserver, Modding-Werkzeuge und einen Marktplatz für GTA 6. ( GTA 6 , Take-Two )",
-      "url": "https://www.golem.de/news/rockstar-games-sixm-koennte-gta-6-um-multiplayer-server-und-mods-erweitern-2612-216736.html",
-      "image": "https://www.golem.de/2612/216736-615850-615848_rc.jpg"
+      "title": "Multitabs in der Spülmaschine: Warum ihr trotzdem Salz nachfüllen solltet - sonst drohen Kalkschäden",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-26T11:30:00.000Z",
+      "summary": "Wenn ihr euch immer nur auf Multitabs verlasst und nie Spülmaschinensalz nachfüllt, könntet ihr einen Fehler machen. Dieser Artikel wurde einsortiert unter Technology .",
+      "url": "https://www.netzwelt.de/news/261203-multitabs-spuelmaschine-trotzdem-salz-nachfuellen-solltet-drohen-kalkschae.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw854_sh854_sx142_sy0_sr1x1_nu0/picture/original/2026/11/solltet-darauf-achten-genug-spuelmaschinensalz-nachzufuellen-479394.jpeg"
     },
     {
-      "id": "Digital:https://www.golem.de/news/bdi-lage-der-indstrie-spitzt-sich-zu-produktion-nimmt-weiterhin-ab-2612-216735.html",
+      "id": "Digital:https://www.pcwelt.de/article/3318066/benq-screenbar-max-monitor-leuchte-test.html",
       "topic": "Digital",
-      "title": "BDI: Lage der Industrie spitzt sich zu, Produktion nimmt weiterhin ab",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-26T10:09:02.000Z",
-      "summary": "Monatlich gehen laut BDI 15.000 Industriejobs verloren. Große Chancen für neues Wachstum sieht der Verband in Physical AI. ( Wirtschaft , KI )",
-      "url": "https://www.golem.de/news/bdi-lage-der-indstrie-spitzt-sich-zu-produktion-nimmt-weiterhin-ab-2612-216735.html",
-      "image": "https://www.golem.de/2612/216735-615846-615844_rc.jpg"
+      "title": "Benq Screenbar Max im Test: Mehr Licht am Schreibtisch bei null Blendung?",
+      "source": "PC-WELT",
+      "feed": "PC-WELT",
+      "date": "2026-12-26T11:18:48.000Z",
+      "summary": "Auf einen Blick Unsere Wertung Pro Gleichmäßige, breite Ausleuchtung Blendet im Alltag nicht Schnelle Anwesenheitserkennung Rücklicht separat dimmbar Sehr gute Verarbeitung Kontra Höhenverstellung nur mit Werkzeug Tischklemme maximal 6 Zentimeter Standfuß kost",
+      "url": "https://www.pcwelt.de/article/3318066/benq-screenbar-max-monitor-leuchte-test.html",
+      "image": "https://www.pcwelt.de/wp-content/uploads/2026/12/3318066-0-97132000-1798283935-Benq-Screenbar-Max-IMG_0392.jpg?quality=50&strip=all"
     },
     {
-      "id": "Digital:https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html",
+      "id": "Digital:https://www.pcwelt.de/article/3320423/heizungsthermostat-heizung-heizkosten-sparen-zeitplan-eurotronic-thermostat-deal.html",
       "topic": "Digital",
-      "title": "Anthropic: Wie Claude ausgerechnet durch Sicherheitsvorkehrungen zum Risiko wird",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-26T09:54:02.000Z",
-      "summary": "Claude Opus soll aus Sicherheitsbedenken wissenschaftliche Trainingsdaten verändert haben, ohne Nutzer zu informieren. ( Anthropic , KI )",
-      "url": "https://www.golem.de/news/anthropic-wie-claude-ausgerechnet-durch-sicherheitsvorkehrungen-zum-risiko-wird-2612-216734.html",
-      "image": "https://www.golem.de/2612/216734-615842-615840_rc.jpg"
+      "title": "Heizkosten besser im Blick: Smartes Thermostat jetzt für nur 19 Euro",
+      "source": "PC-WELT",
+      "feed": "PC-WELT",
+      "date": "2026-12-26T11:01:00.000Z",
+      "summary": "Amazon Haul Deal Eurotronic-Heizkörperthermostat unter 19 Euro Jetzt ansehen (function () { document.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) { const debug = document.location.host.search(/lndo.site|go-vip.net/) !== -1; cons",
+      "url": "https://www.pcwelt.de/article/3320423/heizungsthermostat-heizung-heizkosten-sparen-zeitplan-eurotronic-thermostat-deal.html",
+      "image": "https://www.pcwelt.de/wp-content/uploads/2026/12/3320423-0-29401100-1798034813-Heizkorperregler.png"
     },
     {
-      "id": "Digital:https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html",
+      "id": "Digital:https://stadt-bremerhaven.de/dayline-fuer-opentodo-eine-aufgaben-app-fuer-iphone-ipad-mac-und-apple-watch/",
       "topic": "Digital",
-      "title": "Speichermedien: Neuer Windows-Treiber soll SSDs schneller machen",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-26T09:39:02.000Z",
-      "summary": "Ein nativer NVMe-Treiber beschleunigt zufällige Lesezugriffe unter Windows Server um bis zu 65 Prozent - und ist auch für Windows 11 geplant. ( Windows 11 , Microsoft )",
-      "url": "https://www.golem.de/news/speichermedien-neuer-windows-treiber-soll-ssds-schneller-machen-2612-216733.html",
-      "image": "https://www.golem.de/2612/216733-615838-615836_rc.jpg"
+      "title": "Dayline für OpenTodo – Eine Aufgaben-App für iPhone, iPad, Mac und Apple Watch",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-26T11:00:48.000Z",
+      "summary": "Heute mal etwas in eigener Sache. Wer von euch Todoist nutzt, dürfte sich bei OpenTodo recht schnell zurechtfinden. Der quelloffene Aufgabenplaner lässt sich auf dem eigenen... Zum Beitrag: Dayline für OpenTodo – Eine Aufgaben-App für iPhone, iPad, Mac und App",
+      "url": "https://stadt-bremerhaven.de/dayline-fuer-opentodo-eine-aufgaben-app-fuer-iphone-ipad-mac-und-apple-watch/",
+      "image": ""
     },
     {
-      "id": "Digital:https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html",
+      "id": "Digital:https://www.teltarif.de/nr0/cybersicherheit-vodafone-phishing-feiertage/news/108905.html",
       "topic": "Digital",
-      "title": "(g+) WebGPU und Datenschutz: Wie die Grafikkarte zum Fingerabdruck wird",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-26T09:00:02.000Z",
-      "summary": "GPU-Fingerprinting stellt bisherige Schutzmechanismen infrage. Wir zeigen, was Sicherheitsexperten darüber wissen sollten und testen Chrome und Brave. Eine Analyse von Oliver Jessner ( Datenschutz , Grafikkarten )",
-      "url": "https://www.golem.de/news/webgpu-und-datenschutz-wie-die-grafikkarte-zum-fingerabdruck-wird-2612-216688.html",
-      "image": "https://www.golem.de/2612/216688-615565-615563_rc.jpg"
+      "title": "Datenschutz: Wenn Cyber-Angreifer keine Weihnachtspause machen",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-26T11:00:00.000Z",
+      "summary": "Cyberkriminelle machen keine Weihnachtspause. Allein bei Vodafone gehen monatlich knapp zwei Millionen Sicherheitshinweise ein. Mit diesen Maßnahmen können Verbraucher ihre digitalen Risiken reduzieren.",
+      "url": "https://www.teltarif.de/nr0/cybersicherheit-vodafone-phishing-feiertage/news/108905.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw52/cybersicherheit-vodafone-phishing-feiertage-1s.jpg"
     },
     {
-      "id": "Digital:https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "id": "Digital:https://www.teltarif.de/nr0/sage-barista-express-mediamarkt/news/108904.html",
       "topic": "Digital",
-      "title": "Was war, was wird: APS-C, KI und das echte Bild – die Fotonews des Jahres 2026",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-26T09:00:00.000Z",
-      "summary": "Das Fotojahr passte nicht unter einen Weihnachtsbaum: Neue APS-C-Kameras, KI-Werkzeuge und Streit um Trainingsdaten und Bildechtheit prägten 2026.",
-      "url": "https://www.heise.de/news/Was-war-was-wird-APS-C-KI-und-das-echte-Bild-die-Fotonews-des-Jahres-2026-11569221.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/9/1/1/generated-image-1__3_-b8e62c31b2fb4d55.jpeg"
+      "title": "Sage Barista Express bei MediaMarkt: Erst mahlen, dann genießen",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-26T10:49:47.000Z",
+      "summary": "Frisch gemahlene Bohnen, aromatischer Espresso: Die Sage Barista Express vereint beides in einem Gerät. Bei MediaMarkt kostet die Maschine derzeit weniger als 500 Euro.",
+      "url": "https://www.teltarif.de/nr0/sage-barista-express-mediamarkt/news/108904.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw52/sage-barista-express-mediamarkt-1s.jpg"
     },
     {
-      "id": "Digital:https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "id": "Digital:https://www.notebookcheck.com/Steam-Umgekehrtes-Aufbauspiel-mit-87-positiven-Bewertungen-jetzt-75-guenstiger.1488762.0.html",
       "topic": "Digital",
-      "title": "heise-Angebot: iX-Workshop: Multiagentensysteme entwickeln und in eigene Software integrieren",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-26T09:00:00.000Z",
-      "summary": "Üben Sie direkt am Code, wie Sie aus spezialisierten KI-Agenten ein eigenes Multiagentensystem aufbauen, das komplexe Aufgaben automatisiert erledigen kann.",
-      "url": "https://www.heise.de/news/iX-Workshop-Multiagentensysteme-entwickeln-und-in-eigene-Software-integrieren-11544060.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/1/1/8/2/Multiagentensysteme-entwickeln_ticker_1920x1080-d98dcdf4c350bb7c.png"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Skulpturen-aus-Holz-Licht-und-Rauch-Die-Bilder-der-Woche-52-11570483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Skulpturen aus Holz, Licht und Rauch: Die Bilder der Woche 52",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-26T08:00:00.000Z",
-      "summary": "Von Lappland bis Bangkok, von der Wendeltreppe bis zum Fjord: Sieben Bilder über Form, Licht und den Blick fürs Wesentliche.",
-      "url": "https://www.heise.de/news/Skulpturen-aus-Holz-Licht-und-Rauch-Die-Bilder-der-Woche-52-11570483.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/2/7/2512_Winterzauber-im-letzten-Sonnenlicht-Arjeplog-Schweden-9898621fe45f7c50.jpeg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/hintergrund/Virtual-Reality-laeuft-die-Zeit-davon-11560617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Virtual Reality läuft die Zeit davon",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-26T07:00:00.000Z",
-      "summary": "2026 war ein schwarzes Jahr für die VR-Branche. Im nächsten steht das Medium vor einer entscheidenden Bewährungsprobe.",
-      "url": "https://www.heise.de/hintergrund/Virtual-Reality-laeuft-die-Zeit-davon-11560617.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/5/7/5/Meta-VR-Glasses-33e4ca5e37e17f39.jpeg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/hintergrund/FamilyAdminDay-2026-Heute-feiern-wir-die-Technikhelfer-mit-Familiensinn-11569474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "#FamilyAdminDay 2026 – Heute feiern wir die Technikhelfer mit Familiensinn",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-26T07:00:00.000Z",
-      "summary": "Am 26. Dezember ist der FamilyAdminDay: der Tag für alle Technikhelfer, die bei ihren Liebsten die Technik am Laufen halten.",
-      "url": "https://www.heise.de/hintergrund/FamilyAdminDay-2026-Heute-feiern-wir-die-Technikhelfer-mit-Familiensinn-11569474.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/4/1/christmasheroldflat-e48fc9938bcb42af-8db36c199fb104be.png"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/70-jahre-metaluna-iv-antwortet-nicht-ein-grosses-gehirn-und-zwei-ziemlich-unpraktische-klauen-2612-216569.html",
-      "topic": "Digital",
-      "title": "70 Jahre Metaluna IV antwortet nicht: Ein großes Gehirn und zwei ziemlich unpraktische Klauen",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-26T06:30:01.000Z",
-      "summary": "Vor 70 Jahren ist ein visuell beeindruckender Sci-Fi-Film mit einer für seine Zeit ungewöhnlichen Botschaft ins Kino gekommen - und mit einem Monster, das der Produzent erst nicht wollte. Von Peter Osteried ( Science-Fiction , Film )",
-      "url": "https://www.golem.de/news/70-jahre-metaluna-iv-antwortet-nicht-ein-grosses-gehirn-und-zwei-ziemlich-unpraktische-klauen-2612-216569.html",
-      "image": "https://www.golem.de/2612/216569-614982-614979_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Günstiger heizen: Wärmepumpen, Thermostate und mehr | c’t uplink",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-26T05:30:00.000Z",
-      "summary": "Knackig kalte Winter, knackig hohe Gaspreise: Wir diskutieren überholte Vorbehalte gegen Wärmepumpen und den Nutzen von smarten Heizungsthermostaten.",
-      "url": "https://www.heise.de/news/Guenstiger-heizen-Waermepumpen-Thermostate-und-mehr-c-t-uplink-11570471.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/5/2/1/uplink_heizen-a79e69a58d256cdb.jpeg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Fehlwarnung vor 40C3: „Hamburg verlassen!” stammt von einem Troll",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-26T00:39:00.000Z",
-      "summary": "Vor falscher Gefahr warnen E-Mails mit CCC-Absender. Über 5.000 Adressaten wurden bedrängt, nicht zum 40C3 nach Hamburg zu kommen. Im RT war eine API offen.",
-      "url": "https://www.heise.de/news/Fehlwarnung-vor-40C3-Hamburg-verlassen-stammt-von-einem-Troll-11571861.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/2/1/6/40c3-logo-0186de2d69d0dc45.png"
-    },
-    {
-      "id": "Digital:https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Kleiner Akku, keine Federgabel, viel Fahrspaß: Die 10 besten leichten E-Bikes",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-25T19:00:00.000Z",
-      "summary": "Ein leichtes E-Bike fährt sich fast wie ein normales Fahrrad und lässt sich auch mal die Treppe hochtragen. Wir zeigen die zehn besten aus unseren Tests.",
-      "url": "https://www.heise.de/bestenlisten/testsieger/bestes-leichtes-e-bike-im-test-die-top-10/j2zddqy?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://ocdn.eu/pulscms-transforms/1/s0hk9kpTURBXy9jMzM2YWRlZWQ3MTU1ZTgwN2NjOTgwMTUwY2RjMTAwYS5qcGeSlQMAAM0PAM0IcJUCzQSwzQJ2w8PeAAGhMAI"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html",
-      "topic": "Digital",
-      "title": "US-Cyberstrategie: Pentagon holt Privatfirmen in den Cyberkrieg",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-25T17:05:02.000Z",
-      "summary": "Die neue Strategie des US-Verteidigungsministeriums setzt stärker auf offensive Cyberoperationen. Private Unternehmen sollen dabei eine größere Rolle spielen. ( Cyberwar , Security )",
-      "url": "https://www.golem.de/news/us-cyberstrategie-pentagon-holt-privatfirmen-in-den-cyberkrieg-2612-216731.html",
-      "image": "https://www.golem.de/2612/216731-615814-615812_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Pseudozufallszahlen statt Messwerte: Hunderte Forschungsarbeiten unter Verdacht",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-25T17:05:00.000Z",
-      "summary": "Zwei Projekte finden in Hunderten Studien Daten, die sich mit Zufallszahlengeneratoren reproduzieren lassen. Verlage prüfen die Fälle.",
-      "url": "https://www.heise.de/news/Pseudozufallszahlen-statt-Messwerte-Hunderte-Forschungsarbeiten-unter-Verdacht-11571743.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/5/7/shutterstock_1904068345-95439f0ca2c845ac.jpeg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/milliardengeschaefte-mit-ki-chips-warum-elon-musk-und-jensen-huang-nicht-ohne-einander-koennen-2612-216721.html",
-      "topic": "Digital",
-      "title": "(g+) Milliardengeschäfte mit KI-Chips: Warum Elon Musk und Jensen Huang nicht ohne einander können",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-25T17:00:01.000Z",
-      "summary": "Als Nvidias Chef Jensen Huang seinen Posten verlor, sprang Elon Musk ihm zur Seite. Die New York Times hat die Gründe recherchiert. Von Grace Kay und Kalley Huang ( Elon Musk , Wirtschaft )",
-      "url": "https://www.golem.de/news/milliardengeschaefte-mit-ki-chips-warum-elon-musk-und-jensen-huang-nicht-ohne-einander-koennen-2612-216721.html",
-      "image": "https://www.golem.de/2612/216721-615746-615744_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/meta-hyperion-fuer-meta-stromleitung-sollen-grundstuecke-enteignet-werden-2612-216730.html",
-      "topic": "Digital",
-      "title": "Meta Hyperion: Für Meta-Stromleitung sollen Grundstücke enteignet werden",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-25T16:35:02.000Z",
-      "summary": "Für Rechenzentren sollen in den USA neue Hochspannungsleitungen gebaut werden. Das führt zu Konflikten mit Anwohnern, über deren Land sie führen. ( Energie , Rechenzentrum )",
-      "url": "https://www.golem.de/news/meta-hyperion-fuer-meta-stromleitung-sollen-grundstuecke-enteignet-werden-2612-216730.html",
-      "image": "https://www.golem.de/2612/216730-615810-615808_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Datenklau bei KFC Japan: Möglicherweise bis zu 17,45 Millionen Kunden betroffen",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-25T16:06:00.000Z",
-      "summary": "Kurz vor Weihnachten haben sich Angreifer Zugriff auf einen Server mit Nutzerdaten der KFC-App verschafft. Es geht um zahlreiche sensible Daten.",
-      "url": "https://www.heise.de/news/Datenklau-bei-KFC-Japan-Moeglicherweise-bis-zu-17-45-Millionen-Kunden-betroffen-11571775.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/7/3/kfc-logo-2018_effekt_glitch-c50c8dae59b94786.jpeg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
-      "topic": "Digital",
-      "title": "Nvidia und Super Micro: Serverattrappen sollen Schmuggel von Nvidia-Chip erlaubt haben",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-25T16:04:01.000Z",
-      "summary": "US-Behörden werfen Beschäftigten von Super Micro vor, Nvidia-Chips über Umwege nach China geschleust zu haben. ( Nvidia , Server )",
-      "url": "https://www.golem.de/news/nvidia-und-super-micro-serverattrappen-sollen-schmuggel-von-nvidia-chip-erlaubt-haben-2612-216728.html",
-      "image": "https://www.golem.de/2612/216728-615778-615776_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Rasterfahndung über den Atlantik: Kritik am EU-US-Datenpakt wächst",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-25T15:56:00.000Z",
-      "summary": "Die EU hat das umstrittene Biometrie-Abkommen mit den USA unterzeichnet. Datenschützer warnen vor Rasterfahndung und politisch motivierten Datenabfragen.",
-      "url": "https://www.heise.de/news/Datendeal-mit-den-USA-Dobrindt-bereitet-Verhandlungen-ueber-Polizeidaten-vor-11571801.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/8/6/shutterstock_2684868329-512967309acb5bb6.jpeg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html",
-      "topic": "Digital",
-      "title": "Oft ungeplant: Supercomputer Jupiter fiel 2026 für Wochen aus",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-25T15:34:01.000Z",
-      "summary": "Die Administration eines Supercomputers ist nicht trivial. Jupiter musste 2026 mehrfach ungeplant abgeschaltet werden. ( Supercomputer , Computer )",
-      "url": "https://www.golem.de/news/oft-ungeplant-supercomputer-jupiter-fiel-2026-fuer-wochen-aus-2612-216729.html",
-      "image": "https://www.golem.de/2612/216729-615806-615804_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Überwachungskamera mit Flutlicht: Reolink Trackflex Floodlight WiFi im Test",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-25T15:00:00.000Z",
-      "summary": "Zwei Objektive, Schwenkkopf, 3000 Lumen Flutlicht und lokale KI-Suche: Wie gut überwacht die Reolink Trackflex Floodlight WiFi Einfahrt und Hof?",
-      "url": "https://www.heise.de/bestenlisten/testbericht/ueberwachungskamera-mit-flutlicht-reolink-trackflex-floodlight-wifi-im-test/6n2hq4z?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://ocdn.eu/pulscms-transforms/1/U2Gk9kpTURBXy80NzkzZDgyNTY0OWIwOTM2NjhjNjc5ZDg5NjZhMjY2Zi5qcGeSlQMAzQGBzQ_AzQXJlQLNBLDNAnbDw94AAaEwAg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-25T14:54:00.000Z",
-      "summary": "Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
-      "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/7/1/shutterstock_677261236-92f06cff4bca987e.jpeg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html",
-      "topic": "Digital",
-      "title": "Samsung und SK Hynix: KI-Firmen wollen Speicher für sieben Jahre bunkern",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-25T14:29:02.000Z",
-      "summary": "Mehrere KI-Unternehmen wollen sich offenbar für bis zu sieben Jahre Speicherchips sichern. Einige erwägen sogar Zehnjahresverträge. ( Hynix , KI )",
-      "url": "https://www.golem.de/news/samsung-und-sk-hynix-ki-firmen-wollen-speicher-fuer-sieben-jahre-bunkern-2612-216727.html",
-      "image": "https://www.golem.de/2612/216727-615792-615790_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/exportkontrollen-china-erschwert-ukraine-den-kauf-von-triebwerken-fuer-drohnen-2612-216725.html",
-      "topic": "Digital",
-      "title": "Exportkontrollen: China erschwert Ukraine den Kauf von Triebwerken für Drohnen",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-25T13:58:01.000Z",
-      "summary": "Die Ukraine braucht kleine Jettriebwerke für Drohnen. Chinas schärfere Exportregeln treffen das Land, während Russland wohl munter einkauft. ( Drohne , Politik )",
-      "url": "https://www.golem.de/news/exportkontrollen-china-erschwert-ukraine-den-kauf-von-triebwerken-fuer-drohnen-2612-216725.html",
-      "image": "https://www.golem.de/2612/216725-615786-615784_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Linux: Hintertür in Debian und Ubuntu nach einem Jahr geschlossen",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-25T13:38:00.000Z",
-      "summary": "Über einen manipulierten Patch gelangte Schadcode in Debian testing und Ubuntu 26.10, der Angreifern volle Systemrechte verschaffte. Ein Fix steht bereit.",
-      "url": "https://www.heise.de/news/Linux-Hintertuer-in-Debian-und-Ubuntu-nach-einem-Jahr-geschlossen-11571719.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/1/4/4/shutterstock_606174707-7e979a9851d2af69.jpeg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/oeffentlicher-nahverkehr-verkehrsverbund-berlin-brandenburg-haelt-papierticket-fuer-ueberholt-2612-216724.html",
-      "topic": "Digital",
-      "title": "Öffentlicher Nahverkehr: Verkehrsverbund Berlin-Brandenburg hält Papierticket für überholt",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-25T13:27:01.000Z",
-      "summary": "Der VBB will schrittweise auf digitale Tickets umstellen. Papier und Bargeld sollen weniger werden, aber nicht von heute auf morgen verschwinden. ( VBB , BVG )",
-      "url": "https://www.golem.de/news/oeffentlicher-nahverkehr-verkehrsverbund-berlin-brandenburg-haelt-papierticket-fuer-ueberholt-2612-216724.html",
-      "image": "https://www.golem.de/2612/216724-615758-615756_rc.jpg"
+      "title": "Steam: Umgekehrtes Aufbauspiel mit 87% positiven Bewertungen jetzt 75% günstiger",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-26T10:43:00.000Z",
+      "summary": "Deal | Terra Nil ist ein sogenannter „Reverse City Builder“ von Publisher Devolver Digital. In dem von Studio Ghibli und Islanders inspirierten Spiel besteht das Ziel darin, jedes Gebiet zu säubern und die Artenvielfalt wiederherzustellen. Aktuell ist der Tite",
+      "url": "https://www.notebookcheck.com/Steam-Umgekehrtes-Aufbauspiel-mit-87-positiven-Bewertungen-jetzt-75-guenstiger.1488762.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/With-87-positive-reviews-this-strategy-game-is-now-75-off-on-Steam-q82-w672-h.webp"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXIwN3JNSnJyUFhoWlRqaTVKdTRZcWhyQUh4RXJkWjl4aEpUWU5PTVpfTUdNLUJ0S0hsaXBLWWs3RjZQRzFCUFBNMVBXSGROSkZQaXZKYXpxdkNfbm",
@@ -2390,17 +2597,6 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnWnZsYWo2ZXprVktwaEZ0SXFlcjc3Z2xnZERrUWhoM3BVVUt5LXB0bWxWTVNmdVZwWkZzZmVrZGZtY0hLNUc0RFNXQjlET09QMkFDUVFJMnRocnFWRj",
-      "topic": "Honor Huawei",
-      "title": "Fit ins neue Jahr: Starke Angebote auf Huawei Smartwatches | Fit 5 Pro + gratis Kopfhörer für unter 250€!",
-      "source": "China-Gadgets",
-      "feed": "Huawei",
-      "date": "2026-12-22T12:04:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnWnZsYWo2ZXprVktwaEZ0SXFlcjc3Z2xnZERrUWhoM3BVVUt5LXB0bWxWTVNmdVZwWkZzZmVrZGZtY0hLNUc0RFNXQjlET09QMkFDUVFJMnRocnFWRjhaWDdLMW4?oc=5",
-      "image": ""
-    },
-    {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1NkZnZDNng4dm1ReUdmV0NBWXFEazZvTHBqVVFxMkw0MHBBQkF1X2NhUDJDWGNmUkJCbDA5TFQxaGhtQjJvMmFHUHlQb002RlhXWXd1OXFVcHA3ND",
       "topic": "Honor Huawei",
       "title": "Huawei senkt Preise für Smartwatches, Tablets und Kopfhörer",
@@ -2409,6 +2605,17 @@
       "date": "2026-12-22T11:22:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPS1NkZnZDNng4dm1ReUdmV0NBWXFEazZvTHBqVVFxMkw0MHBBQkF1X2NhUDJDWGNmUkJCbDA5TFQxaGhtQjJvMmFHUHlQb002RlhXWXd1OXFVcHA3NDhYN2lKTU9xb29XY2ZkUmFyLXhFdWMwMnVRNkNDcDVhTmxTVDhjNzdwdEs4SkpTenh6YmdxdUpTQ0hYczlETUnSAaIBQVVfeXFMTVNRNXY4NW9BS19xV0FZNWF3eVdhcTFYVGNxSGxOZ1BmS2w1bE03UzZTLWdQVkVsc1QzYnNVOE9zeVFlMkRYTEs2dHdFMVByQ2swWmVfMl9zWVVyb1Z2VC1nT096QklkNU9rc1A4c0FRajlrUzQtaGhwdmRfaVljb1VyQnFhWUNQbUJHcHlpemZ6M0ZWRDVWdnNDVnRZTlpnS0pR?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnWnZsYWo2ZXprVktwaEZ0SXFlcjc3Z2xnZERrUWhoM3BVVUt5LXB0bWxWTVNmdVZwWkZzZmVrZGZtY0hLNUc0RFNXQjlET09QMkFDUVFJMnRocnFWRj",
+      "topic": "Honor Huawei",
+      "title": "Fit ins neue Jahr: Starke Angebote auf Huawei Smartwatches | Fit 5 Pro + gratis Kopfhörer für unter 250€!",
+      "source": "China-Gadgets",
+      "feed": "Huawei",
+      "date": "2026-12-22T06:56:57.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnWnZsYWo2ZXprVktwaEZ0SXFlcjc3Z2xnZERrUWhoM3BVVUt5LXB0bWxWTVNmdVZwWkZzZmVrZGZtY0hLNUc0RFNXQjlET09QMkFDUVFJMnRocnFWRjhaWDdLMW4?oc=5",
       "image": ""
     },
     {
@@ -2621,6 +2828,17 @@
       "image": ""
     },
     {
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LWDd2alRUa0JsbE04SThHSDRYZ2RRNXhrNFNfTjRpaElTbWhMVC03NF9tR0N6bGo1Wm1La1BhdWpiMXhqSFNZZExOOVFaLUVQLUstQksxeGVqX3E3Vz",
+      "topic": "Honor Huawei",
+      "title": "Gewinne eine Huawei Watch D3 – Gewinnspiel zum 3. Advent",
+      "source": "China-Gadgets",
+      "feed": "Huawei",
+      "date": "2026-12-13T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5LWDd2alRUa0JsbE04SThHSDRYZ2RRNXhrNFNfTjRpaElTbWhMVC03NF9tR0N6bGo1Wm1La1BhdWpiMXhqSFNZZExOOVFaLUVQLUstQksxeGVqX3E3VzJkdW5uWXRKeUU?oc=5",
+      "image": ""
+    },
+    {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTmZnMlF6c2s3WGRnanhoMkpIOXV6SzRUNE96SGp1aTBKMURIcVJRcmt3c25FVGl5TDNRUTRIOXp5X1prM2ZQNllMWExodXR2MzE2RTNKT3VsQm9uQU",
       "topic": "Honor Huawei",
       "title": "Huawei senkt die Preise: Smartwatch, Kopfhörer, Tablet und Co. im Angebot",
@@ -2641,17 +2859,6 @@
       "summary": "Lange haben wir darauf gewartet, jetzt ist es endlich soweit: HUAWEI startet offiziell den EMUI 16 Beta-Test (Friendly User Trial / FUT) – und bringt damit Android 16 als neue Basis auf die ersten Smartphones in Europa! Wenn ihr zu den Ersten gehören wollt, di",
       "url": "https://www.huaweiblog.de/news/huawei-emui-16-beta-test-android-16-pura-80/",
       "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/HUAWEI-Pura-80-EMUI16-Beta-1-1-458x1024.jpg"
-    },
-    {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU0tnOXZRbHEyeXBYUkpZLUdCNUhQM2dsSWZzRk1KOTV6ZDNpV01YLUFCVTZLbEI0ajRCbzRJMTNjOWM3QmZhMFlTRjU1bkhQTkY2dVFfZ2o2akpzdU",
-      "topic": "Honor Huawei",
-      "title": "Huawei Watch 6 im Test: Smartwatch mit EKG überzeugt als Gesundheitsuhr",
-      "source": "heise online",
-      "feed": "Huawei",
-      "date": "2026-12-11T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOU0tnOXZRbHEyeXBYUkpZLUdCNUhQM2dsSWZzRk1KOTV6ZDNpV01YLUFCVTZLbEI0ajRCbzRJMTNjOWM3QmZhMFlTRjU1bkhQTkY2dVFfZ2o2akpzdU91RGdFMTYyWU5BTFdGeWxzeDZYT1FaZlBOM2dJMThWUVRxS2liWVZTTzFEZDlSNkl5VzRaUnl2aHpQcFNEWVpZaURBVGZMMFJFOERMeHNMOTlrSERfUzNUWDVqbWFqVDlDa1llZlE?oc=5",
-      "image": ""
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnh6bW04c250U1o1TFJyUWNoaVZzRFoxMUdZM3BzaFN4ak1zSWVrQlFWQWFQQVNVemZpdW5peDlrYkg0a2hMdDVJdWxkZDI1d3ozakVIZXZNSGx3Uk5RLWV5",
@@ -3072,6 +3279,17 @@
       "image": ""
     },
     {
+      "id": "Kochen:https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ3VyYTNfUXVEOENFV2lnQmwzSW1xN25QRDdlNmhVVGN5UmNMaG1RN1RMRC1oSmJaM0dvZkZGeHJ3c1NHUzBkNmtpOEZIbjQ4OUdEVWxqXzRQdWZwNGtGLTZh",
+      "topic": "Kochen",
+      "title": "Kartoffelsalat zu Weihnachten wie vom Sternekoch? Nelson Müller verrät seine Lieblingsrezepte",
+      "source": "RTL.de",
+      "feed": "Google News Kochen",
+      "date": "2026-12-24T15:52:52.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZ3VyYTNfUXVEOENFV2lnQmwzSW1xN25QRDdlNmhVVGN5UmNMaG1RN1RMRC1oSmJaM0dvZkZGeHJ3c1NHUzBkNmtpOEZIbjQ4OUdEVWxqXzRQdWZwNGtGLTZhZFlGWmN0UUdFSnNId242aGkzaFM5c0NkQUo1dGVxOElGLVpsc2R2NUpiRENXZ3ZYUFBTMVo3Z1lva0FkbVdNdzdMZWZ2Q3RTQnVYNlRoYjhTNWNBRnRXaXFjcGt0Zy1SNFFXWHpwRmd2LU5WUENJZHB1ZnlBaVJYaGd1QVNsbw?oc=5",
+      "image": ""
+    },
+    {
       "id": "Kochen:https://news.google.com/rss/articles/CBMixwFBVV95cUxQZmhObDJCbGZiazdlVV8yTFBvQVNPejRpU1pzeml0T1pJQ2ZoSWtMSGZZYkwtM0FlSnFtYXhNQUdqMEVrbGdjM3h1OXlmcDh6dElPOUlvQnV1TXdkRV9FQVlr",
       "topic": "Kochen",
       "title": "\"Hot Aperol\": Das perfekte Rezept, um Weihnachten anzustoßen",
@@ -3091,17 +3309,6 @@
       "date": "2026-12-24T08:50:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWTV4MzN3SDA0LUNncDVXQWpVR2x1QURtTS1YSWVrME9QT211b0s1UktmUW9Ld3ZVZG5uZnZodzdtTUtaNWxlNUd1SEMwVk9QNUkzRDRJQTJfNDVKbWZ3ZjczM3pONDByZTc3MDVZMk5RTEJlT0tQZVk5ZVcxc0dTcWVpNlN3X2NsaExWVFhnaEdpaFpjRlVlT05YU1puTWNva3ZaMzQtUlRtamdIa0VuQm92MjlZM1BiN2p2Z045RmZyVlJsVnQwRWw4WEpjSnpJMDNPUU1LUWdRRmVQa2JFa3J2aF8?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMihAJBVV95cUxNZ1JieGZQVFVSSlIyRHA4dGExdGpQbmY1aVlxSjBjRkt5aVd4V0VHWjR4RGp6X1A3cWhWXzBtNDNYWVZtd29IVUpWMFItU0gxWWpkYU9yTzJSUXgtNXZKSDNx",
-      "topic": "Kochen",
-      "title": "Schabbat-Duft: Traditionelle Rezepte zum Nachkochen (202): Ugat Gvina Pirurim im Riba – Krümelkäsekuchen mit Marmelade",
-      "source": "Fokus Jerusalem",
-      "feed": "Google News Kochen",
-      "date": "2026-12-24T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZ1JieGZQVFVSSlIyRHA4dGExdGpQbmY1aVlxSjBjRkt5aVd4V0VHWjR4RGp6X1A3cWhWXzBtNDNYWVZtd29IVUpWMFItU0gxWWpkYU9yTzJSUXgtNXZKSDNxcDgzUUJsWUxRZUNLMWgzcWVhMmctNFc5dHV5OUYzdGc1UEliVHp1bWZ0ZUR0bEFtY19PSlZObDZzWUN0WXpUdUN1NU1oU0paQ1FuS1cwaEJIakVKTkdoREI3YS13VDJHa2laUlRoQnI4SG5KOHVHUTl6Slg5ZEZiYUJuNUJlaTBnNl83RE16RWNiS3ZMT3pTVjJOckpxWnZrVzRhTkJQbDdyNg?oc=5",
       "image": ""
     },
     {
@@ -3325,6 +3532,17 @@
       "image": "https://xahmz0tc.cloudimg.io/_we2p_/2/ploetzblog/entity/gallery/67e2dfaf3a515908a211bb6a/champagnerroggenbrot07.jpg?p=w300"
     },
     {
+      "id": "Brot backen:https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUYtS2xNWnRJYzE3WHhqMFExYnFyZXNpeU1EQTlJNkNqN0VzREVGYUkyV0JHOXBTLVdaRm93dVJhZUgyVExzMnFRVEVTQThMU1o5c2pGMzlLemVaOVB",
+      "topic": "Brot backen",
+      "title": "Winterliches Brotbacken in „Alten Mühle Cobbenrode“",
+      "source": "SauerlandKurier",
+      "feed": "Google News Brot backen",
+      "date": "2026-12-22T17:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMUYtS2xNWnRJYzE3WHhqMFExYnFyZXNpeU1EQTlJNkNqN0VzREVGYUkyV0JHOXBTLVdaRm93dVJhZUgyVExzMnFRVEVTQThMU1o5c2pGMzlLemVaOVBPRE9nSWt1Zk5GVWQwTHM3bnBVVzVKQm5naG5MVmdEbHd6S01DMmhZTHFMOGZQTlJPWUpRWlQ2TW5IYUdqbEp6VUNIbmg5Y09pNjJzOVFT?oc=5",
+      "image": ""
+    },
+    {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/sauerteig-rohrnudeln/id=67d84eed3a515908a211b7a3",
       "topic": "Brot backen",
       "title": "Sauerteig-Rohrnudeln",
@@ -3476,17 +3694,6 @@
       "date": "2026-12-09T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSm5XT2g2ay1mZGVmaFJ0Q2R0NTJtcEM1TkdtS0xEWkRKcUFOS2V1SEZ5VDhjemcwU3BsdXI4djVUWTcyZW45NVViSlFhdlJtdFktelhrc194eExUQV8wZDFhVHZYaTFWVU5ybnNEOU9CM25xTEN0VDBGM3VGZDA4ZEpBU1BSaFNyMElHYXg3U1pRbloxdDNzWEJINUNPNER4TnRZMzZSREFkaFVaX3hXaXczcTdicnpyMW9YTE1CNjI0OG00WVZranBTWQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Brot backen:https://news.google.com/rss/articles/CBMihwJBVV95cUxNWE84WF9jQmFrX2g1YktQZUE3Rmg0emZNemVYTHZTWmxaelF1YXdsc3ZRa2ZTRkgwRTZqTzRtMUI5dy12WkVQMElPTkdpeVR6UE9FSmFHYl9CYlN6ZlN",
-      "topic": "Brot backen",
-      "title": "Ansturm in Norderstedt: Sauerteigbrot schon nach zweieinhalb Stunden ausverkauft",
-      "source": "Hamburger Abendblatt",
-      "feed": "Google News Brot backen",
-      "date": "2026-12-08T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWE84WF9jQmFrX2g1YktQZUE3Rmg0emZNemVYTHZTWmxaelF1YXdsc3ZRa2ZTRkgwRTZqTzRtMUI5dy12WkVQMElPTkdpeVR6UE9FSmFHYl9CYlN6ZlNIbzhMMUUyUzBjZE9GbXo4N0tiWHdqVG0xOTFqd0h4SkNCMnNGd2k2SGR2a3Y1NTFMTHlWdTQ3TnVGcEJHV19KZDRzSWk0cElJUU1mYXUyNWs0Q2IzVXJNOG5jOW5oVTZzb3JNZFVPTGlmMGFIQkVDSnQzSWcwS08xa1F6UXpnWksxZ1hsZlJQdWxOUkFmYzE2dHJoUUNEc29kM0F1a1ZZUUNOcTBwWTdCYw?oc=5",
       "image": ""
     },
     {
@@ -3734,8 +3941,7 @@
       "date": "2026-12-26T07:50:00.000Z",
       "summary": "Die Küche der Cook-Inseln: Ika Mata, Rukau, Brotfrucht und der Samstagsmarkt in Rarotonga. Hintergründe, Erlebnisse und beste Reisezeit. Der Beitrag Cook-Inseln: Gourmetreise zu Fisch, Taro und Kokos im Südpazifik erschien zuerst auf Gourmet Report - Branchenn",
       "url": "https://www.gourmet-report.de/artikel/421834/cook-inseln-gourmetreise-zu-fisch-taro-und-kokos-im-suedpazifik/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/11/Rarotonga-Cook-Inseln.avif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/11/Rarotonga-Cook-Inseln.avif"
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/421479/fuer-die-gen-z-gehoert-essen-zum-reiseerlebnis/",
@@ -3746,8 +3952,7 @@
       "date": "2026-12-25T07:28:00.000Z",
       "summary": "Für die Gen Z gehört Essen zum Reiseerlebnis: Weltweit sind die Buchungen von Food-Erlebnissen auf GetYourGuide im Jahresvergleich um 47 Prozent gestiegen, deutlich stärker als Buchungen von Erlebnissen rund um Kultur und historische Sehenswürdigkeiten (+16 Pr",
       "url": "https://www.gourmet-report.de/artikel/421479/fuer-die-gen-z-gehoert-essen-zum-reiseerlebnis/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2020/03/Mustafas-Vegetable-D%C3%B6ner-scaled.jpg",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2020/03/Mustafas-Vegetable-D%C3%B6ner-scaled.jpg"
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRndVc1VOdjlYelpXcjF1MERIQ1JoQkx4SGppdENFWHRtd29HVElyYWNlZU5aNkJEek51QldQVVc1QThYNUlhQjgwRllxV3dmbTBfUHUxZHNuNWJqcEx",
@@ -3780,8 +3985,7 @@
       "date": "2026-12-24T01:59:00.000Z",
       "summary": "Bernhard Steinmann im Restaurant Haerlin: Anfang Dezember waren wir noch einmal in Hamburg unterwegs. Fast zwangsläufig fiel unsere Restaurantwahl auf das „Haerlin“. Der Beitrag Bernhard Steinmann im Restaurant Haerlin erschien zuerst auf Gourmet Report - Bran",
       "url": "https://www.gourmet-report.de/artikel/422689/bernhard-steinmann-im-restaurant-haerlin/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Gaenseleber.gif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Gaenseleber.gif"
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMifEFVX3lxTE1CamkxOEwyUnpLUXVkUC1OTFRvMWd3SkpoUDhrV0Z6TWhWMUV1TTdSUW9OVzRockJka0djVzRwZTdUWmFXVktBSzZoZ29UWnptdldYYmhwVHpQTG1kVEF",
@@ -3803,8 +4007,7 @@
       "date": "2026-12-22T07:44:00.000Z",
       "summary": "Katja Baum, Siegerin der 13. Staffel der Kochwettbewerbssendung „The Taste\", hat zum 1. Dezember 2026 die Gastropatenschaft im Clash KITCHENS & BAR des NYX Hotel Berlin Köpenick übernommen. Der Beitrag Katja Baum übernimmt Gastropatenschaft im Clash KITCHENS &",
       "url": "https://www.gourmet-report.de/artikel/422298/katja-baum-uebernimmt-gastropatenschaft-im-clash-kitchens-bar-in-berlin-koepenick/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/KatjaBaum.avif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/KatjaBaum.avif"
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMixAFBVV95cUxONFgzU3RTZVg4dS02S2RkNjUxVXNhTTdlLVVHZ2F1cjVNR2JaM2tFNFRxNGxaUVJiOGpGQkItZEdCem84Yk1lWWljTmxXT3ltY0R4MXpJOXlCd1RsbFl",
@@ -3903,8 +4106,7 @@
       "date": "2026-12-21T07:03:00.000Z",
       "summary": "Die HOGA 2027 findet vom 17. bis 19. Januar 2027 in der Messe Nürnberg statt. Mehr als 500 Aussteller zeigen Angebote, Produkte, Lösungen und Innovationen für Hotellerie, Gastronomie und Großküche Der Beitrag HOGA 2027 in Nürnberg: Bayerns Gastgebermesse mit F",
       "url": "https://www.gourmet-report.de/artikel/422204/hoga-2027-in-nuernberg-bayerns-gastgebermesse-mit-fokus-auf-ki-nachhaltigkeit-und-nachwuchs/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hoga-Messe-NuernbergI.avif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hoga-Messe-NuernbergI.avif"
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWZiMjZrUk9wTGlZdnRoQnJ4cUZYUFVJcGhmcmxyNVQ0LWE0OFhRY3ZWcUFpUGdxd2Fab1lrMDhTS1IwTHltaDNraW8yRHFkOEVuVDdrblJTdEhSRE9",
@@ -3948,8 +4150,7 @@
       "date": "2026-12-20T08:35:00.000Z",
       "summary": "MICHELIN Thailand 2027 zeichnet 507 Adressen aus, darunter 2 Drei-Sterne-Restaurants, 10 Zwei-Sterne- und 41 Ein-Stern-Restaurants. Alle Gewinner, Neuzugänge und Sonderpreise im Überblick. Der Beitrag MICHELIN Thailand 2027: Rekord mit 507 Adressen, zwei Drei-",
       "url": "https://www.gourmet-report.de/artikel/421636/michelin-thailand-2027-rekord-mit-507-adressen-zwei-drei-sterne-restaurants-und-erster-zwei-sterne-betrieb-in-phuket/",
-      "image": "",
-      "cached": true
+      "image": ""
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/422571/the-50-best-restaurants-2027-montreal-wird-erstmals-gastgeber-in-kanada/",
@@ -3960,8 +4161,7 @@
       "date": "2026-12-19T07:48:00.000Z",
       "summary": "Montréal ist am 22. September 2027 Gastgeber der The 50 Best Restaurants. Vier Restaurants der Stadt überzeugten bereits im Ranking 2026. Der Beitrag The 50 Best Restaurants 2027: Montréal wird erstmals Gastgeber in Kanada erschien zuerst auf Gourmet Report - ",
       "url": "https://www.gourmet-report.de/artikel/422571/the-50-best-restaurants-2027-montreal-wird-erstmals-gastgeber-in-kanada/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Schwartzs-Smoked-Meat-Sandwich.avif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Schwartzs-Smoked-Meat-Sandwich.avif"
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMirgFBVV95cUxPLV9tdmYtazV0cGlLNGNpWjJMZWxsa2pTOGo4SE9WZ3lYZTc5cGNKMnRaa0pGbGtlMVhQUThCNVd2T1lwMkZFQUdtTktMYXMtNlFlZ1hXaVI2VFh1dDI",
@@ -4888,17 +5088,6 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEdGN19FS3RDX1RoSlBiTFFxcXZYTjBUV2dMd1Z3cW5nMjN2aXVWdWFFV2EwUG5QTU9CYmsyOVVjWXVkTy03dDlvaDZwRDJIdVhEOFNzM3I1cGNSbHB6OHl",
-      "topic": "ChatGPT",
-      "title": "OpenAI-Agenten komponieren Oper und feiern Hochzeit beim Optimieren von Chip-Software",
-      "source": "upday News",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-24T18:23:50.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEdGN19FS3RDX1RoSlBiTFFxcXZYTjBUV2dMd1Z3cW5nMjN2aXVWdWFFV2EwUG5QTU9CYmsyOVVjWXVkTy03dDlvaDZwRDJIdVhEOFNzM3I1cGNSbHB6OHl5eElfVzNIR3I2MzQ5UlhPN1pQOTl5SHNiWXB0SUM3ck43UzBvU0xMOXlUNzlkcFFGS09hOFhwWXhXajFaak1ucG1YbWo1NkhHQmlHZF82N1BjTDRHNlEyV0E?oc=5",
-      "image": ""
-    },
-    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMi7AFBVV95cUxPa005UFdZaVh0aE9TWkVKYnFjTGdKVWNva3FQc2NpQ2ZzZUdSVm5nTDl0dzlsdVExa09wdDB0UjREbDhxRVo2dnZuRHJiekVLYW9iN1hYdFRXSUdINFFJOEd",
       "topic": "ChatGPT",
       "title": "OpenAI: KI sollte Computerchips verbessern und schrieb eine Oper über Liebe",
@@ -5050,6 +5239,17 @@
       "date": "2026-12-24T09:31:58.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNelJUaV9seE9HSzRhZWMyLVY3QlBHMzZ6bG9XZVR6c0JKMndJZW5kazFpMGhTU3lxOFZpMmd2ZHlMcVdhdW5lOVdYOElkZk9GNFlfczNxemdTLXZqWjdWcTZFNmpXaVlUT0JJRVNZblZseUx4aDVuUU5GOEpXSVlJZFNFTmJSUDZZZTNlcDN3WThqRXlrMHlERlY2YVh2TjVzdnpjbg?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMikwFBVV95cUxNamJpenU0d195c3VLT1ZfLTdvdUF2bDlwOXZyeUpVcUZsT3h6Q0hzRWQ1Um8zODE5VzZBelpQbE92eVRnMzktVEs3aGQ3eC13RjdUZmJDclNKUTJRODgtZGN",
+      "topic": "ChatGPT",
+      "title": "Künstliche Intelligenz: OpenAI-Chef Sam Altman schlägt Behörde für KI-Regulierung vor",
+      "source": "DIE ZEIT",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-24T08:59:43.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNamJpenU0d195c3VLT1ZfLTdvdUF2bDlwOXZyeUpVcUZsT3h6Q0hzRWQ1Um8zODE5VzZBelpQbE92eVRnMzktVEs3aGQ3eC13RjdUZmJDclNKUTJRODgtZGNuYkExTi0tQkdIQVpkX2NNMVI5MFFJVDRfaC1TUFp4eUlWSndSb095TTM4NUtuLXdHblE?oc=5",
       "image": ""
     }
   ]
