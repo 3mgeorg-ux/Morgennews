@@ -18,6 +18,13 @@ Ausgangscommit: `de97c4d8e3d60e866134ab9f26cc26273294f87c`. Das ist der geprüft
 - Smart Home nutzt heise und Golem statt des vorher fehlerhaften Feedpfads; Wiesbaden nutzt u. a. die amtlichen Pressemitteilungen, Wiesbaden aktuell, Merkurist Wiesbaden. Für Rheingau bleibt eine gezielte Suchabfrage bestehen.
 - Google-News-Suchabfragen für NIUS und COMPACT sind keine bestätigten direkten RSS-Feeds dieser Anbieter.
 
+## Bilder-Erweiterung (Teststand 26.12.2026)
+
+- Zusätzliche direkt geprüfte RSS-Quellen: Rentenbescheid24, Gegen Hartz, E-Bike News, Pedelec & Elektro-Fahrrad, Gaumenfreundin, Einfach Malene, Emmi kocht einfach und mobiFlip (Smart Home/ChatGPT). Suchabfragen bleiben als ergänzende Quellen bestehen.
+- Bei fehlenden Artikelbildern werden bereits bekannte Bilder aus der letzten Ausgabe wiederverwendet. Danach werden nur Original-Artikel bekannter Direktquellen auf ausdrücklich veröffentlichte Vorschaubilder (Open Graph/Twitter) geprüft. Keine Google-News-Weiterleitungen, keine Bildersuche nach bloßen Schlagwörtern und keine Bildkopien auf GitHub.
+- Maximal 42 zusätzliche Seitenabrufe pro Lauf und maximal sechs pro Host, mit Zeitlimit; nach 429/503 wird der Host für die Bildsuche pausiert. Das reguläre Nachrichtenlimit bleibt unverändert. Generische Seitenbilder, Logos, Werbebanner und Trackingbilder werden möglichst ausgesondert. Bestehende echte redaktionelle Bilder bleiben erhalten. URLs sind keine Garantie für abrufbare Bilder oder die sachliche Bildzuordnung durch den Herausgeber.
+- Die Oberfläche, die Merkliste und der automatische Abrufzeitplan bleiben unangetastet.
+
 ## Wartung
 
 Die HTML-Oberfläche steht in `index.html`. Quellen, Filter und Ausfallsicherung stehen in `scripts/build-news.mjs`.

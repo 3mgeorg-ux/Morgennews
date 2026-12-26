@@ -8,6 +8,7 @@ const google = (name, query) => ({ name, url: "https://news.google.com/rss/searc
 const feed = (name,url) => ({name,url});
 const HEISE = feed("heise online","https://www.heise.de/rss/heise-atom.xml");
 const GOLEM = feed("Golem","https://rss.golem.de/rss.php?feed=ATOM2.0");
+const MOBIFLIP = feed("mobiFlip","https://www.mobiflip.de/feed/");
 
 export const FEEDS = {
   "Schlagzeilen": [
@@ -32,11 +33,11 @@ export const FEEDS = {
     feed("Tagesschau Wirtschaft","https://www.tagesschau.de/wirtschaft/index~rss2.xml"),
     feed("Deutschlandfunk Wirtschaft","https://www.deutschlandfunk.de/wirtschaft-106.rss")
   ],
-  "Rente & Soziales": [google("Google News Rente","(Rente OR Aktivrente OR Sozialversicherung OR Grundsicherung) when:7d")],
+  "Rente & Soziales": [feed("Rentenbescheid24","https://rentenbescheid24.de/feed/"),feed("Gegen Hartz","https://www.gegen-hartz.de/feed"),google("Google News Rente","(Rente OR Aktivrente OR Sozialversicherung OR Grundsicherung) when:7d")],
   "Digital": [HEISE,GOLEM],
   "Honor Huawei": [feed("Huawei Blog","https://www.huaweiblog.de/feed/"),google("Honor","(Honor Smartphone OR Honor Tablet OR Honor Magic) when:30d"),google("Huawei","(Huawei Smartphone OR Huawei MatePad OR Huawei Watch) when:30d")],
-  "E-Bike": [feed("wattmoves","https://wattmoves.de/feed/"),google("Google News E-Bike","(E-Bike OR Pedelec OR Brose E-Bike) when:14d")],
-  "Kochen": [google("Google News Kochen","(Kochrezept OR Rezepte OR Kochtechnik) when:14d")],
+  "E-Bike": [feed("wattmoves","https://wattmoves.de/feed/"),feed("E-Bike News","https://ebike-news.de/feed/"),feed("Pedelec & Elektro-Fahrrad","https://www.pedelec-elektro-fahrrad.de/feed/"),google("Google News E-Bike","(E-Bike OR Pedelec OR Brose E-Bike) when:14d")],
+  "Kochen": [feed("Gaumenfreundin","https://www.gaumenfreundin.de/feed/"),feed("Einfach Malene","https://www.einfachmalene.de/feed/"),feed("Emmi kocht einfach","https://emmikochteinfach.de/feed/"),google("Google News Kochen","(Kochrezept OR Rezepte OR Kochtechnik) when:14d")],
   "Brot backen": [feed("Plötzblog","https://www.ploetzblog.de/feed"),feed("Brotbackliebe und mehr","https://brotbackliebeundmehr.com/feed/"),google("Google News Brot backen","(Sauerteig OR Brot backen OR Brötchen backen) when:30d")],
   "Ninja Küche": [
     google("Ninja Combi",'"Ninja Combi" (Rezept OR Tipps OR Anleitung OR Video)'),
@@ -51,9 +52,9 @@ export const FEEDS = {
     google("Kita Verpflegung","(Kita Verpflegung OR Kita Essen OR Gemeinschaftsverpflegung OR Schulverpflegung) when:30d"),
     google("Kita Fachquellen","(site:fitkid-aktion.de OR site:nqz.de OR site:unser-kitaessen.de OR site:ichkannkochen.de) when:90d")
   ],
-  "Smart Home": [HEISE,GOLEM,google("Google News Smart Home",'("Smart Home" OR Matter Smarthome OR Home Assistant) when:14d')],
+  "Smart Home": [HEISE,GOLEM,MOBIFLIP,google("Google News Smart Home",'("Smart Home" OR Matter Smarthome OR Home Assistant) when:14d')],
   "Android Auto": [feed("GoogleWatchBlog","https://www.googlewatchblog.de/feed/"),google("Google News Android Auto",'"Android Auto" when:14d')],
-  "ChatGPT": [HEISE,GOLEM,google("Google News ChatGPT","(ChatGPT OR OpenAI) when:7d")]
+  "ChatGPT": [HEISE,GOLEM,MOBIFLIP,google("Google News ChatGPT","(ChatGPT OR OpenAI) when:7d")]
 };
 
 // Geprüfte, dauerhaft nützliche Links; absichtlich ohne erfundenes Publikationsdatum.
@@ -93,16 +94,106 @@ function extractLink(block,base){
   const raw=tag(block,["link","guid"]);
   return raw?httpUrl(raw,base):"";
 }
+// Bildadressen möglichst aus redaktionellen Medienfeldern, nie aus einem allgemeinen Seitenlogo.
+function imageUrl(raw,base){
+  if(!raw)return "";
+  const u=httpUrl(raw,base);
+  if(!u)return "";
+  const parsed=new URL(u);
+  if(/^(?:logo|site[-_]?logo|favicon)(?:[-_]?\d+x\d+)?\.[a-z0-9]+$/i.test(parsed.pathname.split("/").pop()||""))return "";
+  if(/(?:^|[/.?=_-])(?:tracking|tracker|spacer|pixel|1x1|favicon|placeholder|default[-_]?image|adserver|advertisement|banner|avatar|facebook[-_]?profil|social[-_]?(?:default|share)|site[-_]?logo|website[-_]?logo)(?:[/.?=&_-]|$)/i.test(parsed.pathname+parsed.search)||/\.(?:svg|mp[34]|m4a|webm|pdf)(?:$|\?)/i.test(u))return "";
+  return u;
+}
 function extractImage(block,base){
   const parts=[...entities(cdata(block)).matchAll(/<(media:content|media:thumbnail|enclosure|img)\b[^>]*>/gi)];
+  const candidates=[];
   for(const m of parts){
-    const type=attr(m[0],"type"), medium=attr(m[0],"medium");
+    const type=attr(m[0],"type"), medium=attr(m[0],"medium"), kind=m[1].toLowerCase();
     if((type&&!type.startsWith("image/"))||(medium&&medium!=="image"))continue;
-    const raw=attr(m[0],m[1].toLowerCase()==="img"?"src":"url");if(!raw)continue;
-    const u=httpUrl(raw,base);
-    if(u&&!/(tracking|spacer|1x1|pixel|\.mp[34](?:\?|$)|\.m4a(?:\?|$))/i.test(u))return u;
+    const w=Number(attr(m[0],"width")),h=Number(attr(m[0],"height"));
+    if((w&&w<120)||(h&&h<80))continue;
+    const raw=kind==="img"?(attr(m[0],"data-src")||attr(m[0],"src")):attr(m[0],"url");
+    const u=imageUrl(raw,base);
+    if(u)candidates.push({u,rank:kind==="media:content"||kind==="enclosure"?3:kind==="media:thumbnail"?2:1,area:w*h});
   }
-  return "";
+  return candidates.sort((a,b)=>b.rank-a.rank||b.area-a.area)[0]?.u||"";
+}
+export function extractArticleImage(html,base){
+  // Nur explizit als Artikelvorschau veröffentlichtes Open-Graph-/Twitter-Bild.
+  const head=html.split(/<\/head\s*>|<body\b/i)[0].slice(0,512000);
+  const fields=new Map();
+  for(const m of head.matchAll(/<meta\b[^>]*>/gi)){
+    const k=(attr(m[0],"property")||attr(m[0],"name")).toLowerCase(),v=attr(m[0],"content");
+    if(k&&v&&!fields.has(k))fields.set(k,v);
+  }
+  const w=Number(fields.get("og:image:width")),h=Number(fields.get("og:image:height"));
+  const og=(w&&w<120)||(h&&h<80)?[]:[fields.get("og:image:secure_url"),fields.get("og:image"),fields.get("og:image:url")];
+  const tw=[fields.get("twitter:image"),fields.get("twitter:image:src")];
+  return [...og,...tw].map(v=>imageUrl(v||"",base)).find(u=>u&&!/\/(?:image|bild|default|share|fallback)\.(?:jpg|jpeg|png|webp)(?:\?|$)/i.test(u))||"";
+}
+function hostRoot(raw){
+  try{return new URL(raw).hostname.toLowerCase().split(".").slice(-2).join(".");}catch{return "";}
+}
+async function limitedHead(response){
+  if(!response.body)return (await response.text()).slice(0,512000);
+  const reader=response.body.getReader(),decoder=new TextDecoder();
+  let s="",total=0;
+  try{
+    while(total<512000){
+      const {done,value}=await reader.read();if(done)break;
+      total+=value.length;s+=decoder.decode(value,{stream:true});
+      if(/<\/head\s*>|<body\b/i.test(s))break;
+    }
+  }finally{await reader.cancel().catch(()=>{});}
+  return s.slice(0,512000);
+}
+export async function enrichArticleImages(articles,{previous=[],feeds=FEEDS,fetchImpl=fetch,maxRequests=42,maxPerHost=6}={}){
+  const old=new Map(previous.filter(a=>a.image).map(a=>[canonicalKey(a),a.image]));
+  const allowed=new Map(Object.values(feeds).flat().filter(s=>!s.google).map(s=>[s.name,hostRoot(s.url)]));
+  const result=articles.map(a=>({...a,image:imageUrl(a.image||"",a.url)||imageUrl(old.get(canonicalKey(a))||"",a.url)}));
+  const requests=new Map(),paused=new Set(),tasks=[];
+  for(const a of result){
+    if(a.image)continue;
+    const host=hostRoot(a.url),guide=NINJA_GUIDES.some(g=>g.url===a.url);
+    // Keine Google-Weiterleitungen auflösen; nur die bekannten Originalanbieter abrufen.
+    if(!host||host==="google.com"||(!guide&&allowed.get(a.feed||a.source)!==host))continue;
+    if((requests.get(host)||0)>=maxPerHost||tasks.length>=maxRequests)continue;
+    requests.set(host,(requests.get(host)||0)+1);tasks.push({a,host});
+  }
+  const found=[];
+  // Pro Host höchstens eine Anfrage gleichzeitig; Fehler beeinflussen den News-Build nicht.
+  const groups=new Map();
+  for(const task of tasks){if(!groups.has(task.host))groups.set(task.host,[]);groups.get(task.host).push(task.a);}
+  const hosts=[...groups];
+  let attempts=0;
+  for(let i=0;i<hosts.length;i+=4)await Promise.all(hosts.slice(i,i+4).map(async([host,items])=>{
+    for(const a of items){
+      if(paused.has(host))break;
+      attempts++;
+      try{
+        let url=a.url,res;
+        for(let redirect=0;redirect<4;redirect++){
+          res=await fetchImpl(url,{redirect:"manual",signal:AbortSignal.timeout(7000),headers:{"User-Agent":"Morgenblick RSS Reader/1.0","Accept":"text/html, application/xhtml+xml"}});
+          if(![301,302,303,307,308].includes(res.status))break;
+          const next=httpUrl(res.headers.get("location")||"",url);
+          await res.body?.cancel().catch(()=>{});
+          if(!next||hostRoot(next)!==host){res=null;break;}
+          url=next;
+        }
+        if(!res)continue;
+        if(res.status===429||res.status===503)paused.add(host);
+        if(!res.ok||!/(text\/html|application\/xhtml\+xml)/i.test(res.headers.get("content-type")||"")){await res.body?.cancel().catch(()=>{});continue;}
+        const image=extractArticleImage(await limitedHead(res),url);
+        if(image)found.push({a,image});
+      }catch{/* Blockierte oder fehlende Bildmetadaten bleiben ohne Bild. */}
+    }
+  }));
+  // Dasselbe generische Seitenbild für mehrere unterschiedliche Artikel ist kein Artikelbild.
+  const seen=new Map();
+  for(const {a,image} of found){if(!seen.has(image))seen.set(image,new Set());seen.get(image).add(canonicalKey(a));}
+  let added=0;
+  for(const {a,image} of found)if(seen.get(image).size===1){a.image=image;added++;}
+  return {articles:result,attempts,added};
 }
 function publisherTitle(title,publisher){
   const suffix=" - "+publisher;
@@ -264,6 +355,11 @@ async function main(){
   let previous={};
   try{previous=JSON.parse(await fs.readFile(out,"utf8"));}catch(e){if(e.code!=="ENOENT")throw e;}
   const result=await build({previous});
+  if(result.generatedAt===result.checkedAt){
+    const images=await enrichArticleImages(result.articles,{previous:previous.articles||[]});
+    result.articles=images.articles;
+    console.log("[INFO] Artikelbilder: "+images.added+" zusätzlich gefunden bei "+images.attempts+" Seitenabrufen");
+  }
   for(const s of result.sourceStatus){
     for(const f of s.feeds)if(!f.ok)console.warn("[WARN] "+s.topic+" / "+f.name+": "+f.error);
     console.log("[INFO] "+s.topic+": "+s.count+" Artikel; "+s.failed+" Quellenfehler");

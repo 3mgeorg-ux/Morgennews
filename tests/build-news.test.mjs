@@ -74,3 +74,45 @@ test('Ninja-Ratgeber ohne Datum bleiben als solche unter den datierten Artikeln'
  const b={topic:'Ninja Küche',title:'Ninja SLUSHi Rezept',source:'B',date:'2026-12-26T10:00:00Z',url:'https://example.test/news'};
  assert.deepEqual(pickArticles([a,b],'Ninja Küche',now).map(x=>x.url),[b.url,a.url]);
 });
+
+test('Bilder: redaktionelles Medienfeld gewinnt vor kleinem Trackingbild',()=>{
+ const a=parseFeedXml(rss(item('Nachricht','https://example.test/a',date,'<description><![CDATA[<img src="https://example.test/logo.png" width="300"/><img src="https://example.test/pixel.gif" width="1" height="1"/>]]></description><media:thumbnail url="https://example.test/klein.jpg" width="150"/><media:content url="https://example.test/foto.jpg" type="image/jpeg" width="800" height="600"/>')),'Schlagzeilen',src,now).articles[0];
+ assert.equal(a.image,'https://example.test/foto.jpg');
+});
+test('Artikelbild: Open Graph vor Twitter, relative URL, keine Logos',async()=>{
+ const {extractArticleImage}=await import('../scripts/build-news.mjs');
+ assert.equal(extractArticleImage('<head><meta content="/artikel.jpg?a=1&amp;b=2" property="og:image"><meta name="twitter:image" content="/twitter.jpg"></head>','https://example.test/story'),'https://example.test/artikel.jpg?a=1&b=2');
+ assert.equal(extractArticleImage('<head><meta property="og:image" content="/logo.png"></head><body><meta property="og:image" content="/fake.jpg">','https://example.test/story'),'');
+ assert.equal(extractArticleImage('<head><meta property="og:image" content="/tiny.jpg"><meta property="og:image:width" content="1"></head>','https://example.test/story'),'');
+});
+test('Artikelbilder: nur bekannte Direktquellen, vorhandenes Bild bleibt, kein Google-Abruf',async()=>{
+ const {enrichArticleImages}=await import('../scripts/build-news.mjs');
+ const a=(key,url,image='')=>({topic:'Schlagzeilen',source:'Quelle',feed:'Quelle',url,title:key,image});
+ const rows=[a('A','https://example.test/a','https://example.test/existing.jpg'),a('B','https://example.test/b'),a('C','https://news.google.com/rss/articles/xyz'),a('D','https://other.invalid/d'),a('E','https://example.test/e')];
+ const calls=[];
+ const r=await enrichArticleImages(rows,{feeds:{Schlagzeilen:[src]},previous:[a('E','https://example.test/e','https://example.test/old.jpg')],fetchImpl:async url=>{calls.push(url);return new Response('<head><meta property="og:image" content="/b.jpg"></head>',{headers:{'content-type':'text/html'}})}});
+ assert.deepEqual(calls,['https://example.test/b']);
+ assert.deepEqual(r.articles.map(x=>x.image),['https://example.test/existing.jpg','https://example.test/b.jpg','','','https://example.test/old.jpg']);
+ assert.equal(r.added,1);
+});
+test('Artikelbilder: identische allgemeine Vorschau und fremde Redirects werden nicht verwendet',async()=>{
+ const {enrichArticleImages}=await import('../scripts/build-news.mjs');
+ const rows=['a','b','c'].map(k=>({topic:'Schlagzeilen',source:'Quelle',feed:'Quelle',url:'https://example.test/'+k,title:k,image:''}));
+ const calls=[];
+ const r=await enrichArticleImages(rows,{feeds:{Schlagzeilen:[src]},fetchImpl:async url=>{calls.push(url);return url.endsWith('/c')?new Response(null,{status:302,headers:{location:'https://other.invalid/c'}}):new Response('<head><meta property="og:image" content="/common.jpg"></head>',{headers:{'content-type':'text/html'}})}});
+ assert.equal(r.added,0);assert.ok(r.articles.every(a=>!a.image));assert.equal(calls.length,3);
+});
+test('Artikelbilder: 429 pausiert weitere Seiten derselben Quelle',async()=>{
+ const {enrichArticleImages}=await import('../scripts/build-news.mjs');
+ const rows=['a','b'].map(k=>({topic:'Schlagzeilen',source:'Quelle',feed:'Quelle',url:'https://example.test/'+k,title:k,image:''}));
+ let calls=0;
+ const r=await enrichArticleImages(rows,{feeds:{Schlagzeilen:[src]},fetchImpl:async()=>{calls++;return new Response('',{status:429})}});
+ assert.equal(r.attempts,1);assert.equal(calls,1);
+});
+test('Ein Artikel über ein Firmenlogo darf sein echtes RSS-Bild behalten',async()=>{
+ const {enrichArticleImages,extractArticleImage}=await import('../scripts/build-news.mjs');
+ const a={topic:'Wirtschaft',source:'Quelle',feed:'Quelle',url:'https://example.test/bericht',title:'Nvidia',image:'https://example.test/nvidia-logo-104.jpg'};
+ const r=await enrichArticleImages([a],{feeds:{Wirtschaft:[src]},fetchImpl:async()=>{throw Error('kein Abruf nötig')}});
+ assert.equal(r.articles[0].image,a.image);
+ assert.equal(extractArticleImage('<meta property="og:image" content="/facebook-profil_version3.png">',a.url),'');
+});
