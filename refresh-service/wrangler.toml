@@ -1,0 +1,9 @@
+# Separate test service, never update the old Morgenblick Cloudflare Pages project.
+# Deploy only after Michael approves, and explicitly verify free plan/available quota.
+name = "morgennews-refresh-test"
+main = "worker.mjs"
+compatibility_date = "2026-12-27"
+workers_dev = true
+[vars]
+TARGET_REF = "dot/dev-refresh-20261227"
+# No scheduled triggers for the isolated test. Production configuration requires approval.

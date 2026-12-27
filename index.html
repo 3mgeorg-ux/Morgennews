@@ -267,6 +267,17 @@
       text-align: center;
       color: var(--muted);
     }
+    #manualRefreshDialog {
+      max-width: min(28rem, calc(100vw - 2rem));
+      border-radius: 12px;
+      border: 2px solid currentColor;
+      background: var(--paper, #fff);
+      color: var(--ink, #202020);
+      padding: 1.25rem;
+    }
+    #manualRefreshDialog::backdrop { background: rgba(0,0,0,.5); }
+    #manualRefreshDialog form { display: grid; gap: .75rem; }
+    #manualRefreshKey { width: 100%; padding: .65rem; font-size: 1rem; box-sizing: border-box; }
   </style>
 </head>
 <body>
@@ -288,6 +299,16 @@
       <nav class="topics" id="topicsNav" aria-label="Rubriken"></nav>
   </header>
 
+  <dialog id="manualRefreshDialog" aria-labelledby="manualRefreshTitle">
+    <form id="manualRefreshForm">
+      <h2 id="manualRefreshTitle">Nachrichten neu abrufen</h2>
+      <p>Der persönliche Abrufschlüssel schützt den Nachrichtenabruf.</p>
+      <label for="manualRefreshKey">Abrufschlüssel</label>
+      <input id="manualRefreshKey" type="password" autocomplete="off" required minlength="32">
+      <button id="manualRefreshCancel" type="button">Abbrechen</button>
+      <button type="submit" class="primary">Abruf starten</button>
+    </form>
+  </dialog>
   <main>
     <div class="toolbar">
       <input id="searchInput" type="search" placeholder="Artikel durchsuchen…" />
@@ -305,11 +326,16 @@
     const STORAGE_KEY_NEWS = "morgenblick_last_news_v1";
     const DEFAULT_TOPICS = ["Schlagzeilen","Lokales","Politik","Wirtschaft","Rente & Soziales","Digital","Honor Huawei","E-Bike","Kochen","Brot backen","Ninja Küche","Gastro/Kita","Smart Home","Android Auto","ChatGPT"];
     const REFRESH_MS = 5 * 60 * 1000;
+    const STALE_MS = 35 * 60 * 1000;
+    // Leave empty until the separate authenticated dispatcher is deployed and verified.
+    const REFRESH_ENDPOINT = "";
     let allArticles = [];
     let topics = DEFAULT_TOPICS;
     let saved = new Map();
     let currentData = null;
     let loading = false;
+    let manualRefreshRunning = false;
+    let refreshKey = "";
     let lastAttempt = 0;
     let activeTopic = "Schlagzeilen";
     let onlyUnread = false;
@@ -447,7 +473,7 @@
         for (const a of items) {
           const isRead = readIds.has(a.id);
           const isSaved = saved.has(a.id);
-          const media = safeUrl(a.image)
+          const media = a.contentType !== "video" && safeUrl(a.image)
             ? `<img src="${escapeHtml(safeUrl(a.image))}" alt="" loading="lazy" onerror="this.parentElement.remove()">`
             : "";
           html += `
@@ -456,15 +482,15 @@
               <div class="card-body">
                 <div class="card-meta">
                   <span>${escapeHtml(a.source || "")}</span>
-                  <span>${a.evergreen ? "Rezept / Tipp" : formatTime(a.date)}</span>
+                  <span>${a.contentType === "video" ? "Video" : a.evergreen ? "Rezept / Tipp" : formatTime(a.date)}</span>
                 </div>
-                ${a.evergreen ? '<span class="cached-label">Dauerhafter Ratgeber · ohne Aktualitätsdatum</span>' : a.cached ? '<span class="cached-label">Vorherige Ausgabe</span>' : ""}
+                ${a.evergreen ? '<span class="cached-label">Dauerhafter Tipp · ohne Aktualitätsdatum</span>' : a.cached ? '<span class="cached-label">Vorherige Ausgabe</span>' : a.olderReference ? '<span class="cached-label">Älterer Fachbeitrag</span>' : ""}
                 <h3><a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title || "")}</a></h3>
                 ${a.summary ? `<p>${escapeHtml(a.summary)}</p>` : ""}
                 <div class="card-foot">
                   <button type="button" class="toggle-read">${isRead ? "Als ungelesen" : "Gelesen"}</button>
                   <button type="button" class="toggle-save ${isSaved ? "saved" : ""}" aria-pressed="${isSaved}">${isSaved ? "Gemerkt" : "Merken"}</button>
-                  <a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">Lesen →</a>
+                  <a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${a.contentType === "video" ? "Video öffnen →" : "Lesen →"}</a>
                 </div>
               </div>
             </article>`;
@@ -524,22 +550,32 @@
       ).join("");
     }
 
+    function editionStatus(data, note = "", cached = false) {
+      const stamp = Date.parse(data.generatedAt);
+      const stale = Number.isFinite(stamp) && Date.now() - stamp > STALE_MS;
+      const failures = (data.sourceStatus || []).reduce((n,s) => n + (s.failed || 0), 0);
+      statusBarEl.classList.toggle("offline", cached || failures > 0 || stale);
+      const parts = [cached ? "Gespeicherte Ausgabe" : "", `Stand: ${formatTime(data.generatedAt) || "unbekannt"}`];
+      if (data.checkedAt && data.checkedAt !== data.generatedAt) parts.push(`Letzter Abrufversuch: ${formatTime(data.checkedAt) || "unbekannt"}`);
+      if (stale) parts.push("Zentrale Ausgabe verspätet");
+      if (failures) parts.push(`${failures} Quellenfehler`);
+      if (note) parts.push(note);
+      statusTextEl.textContent = parts.filter(Boolean).join(" · ");
+    }
+
     function applyData(data, cached = false) {
       if (!data || !Array.isArray(data.articles)) throw new Error("Ungültige Nachrichten-Datei");
       currentData = data;
       allArticles = data.articles;
       topics = Array.isArray(data.topics) && data.topics.length ? data.topics : DEFAULT_TOPICS;
-      const updated = formatTime(data.generatedAt) || "unbekannt";
-      const failures = (data.sourceStatus || []).reduce((n,s) => n + (s.failed || 0), 0);
-      statusBarEl.classList.toggle("offline", cached || failures > 0);
-      statusTextEl.textContent = `${cached ? "Gespeicherte Ausgabe · " : ""}Stand: ${updated}${failures ? " · " + failures + " Quellenfehler" : ""}`;
-      refreshBtn.disabled = false;
+      editionStatus(data, "", cached);
+      refreshBtn.disabled = manualRefreshRunning;
       renderTopics();
       renderArticles();
       renderSourceStatus();
     }
 
-    async function loadNews() {
+    async function loadNews(manual = false) {
       if (loading) return;
       loading = true;
       lastAttempt = Date.now();
@@ -550,12 +586,17 @@
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const data = await res.json();
         if (!data || !Array.isArray(data.articles)) throw new Error("Ungültige Nachrichten-Datei");
+        const currentCheck = Date.parse(currentData?.checkedAt || currentData?.generatedAt);
+        const incomingCheck = Date.parse(data.checkedAt || data.generatedAt);
+        if (Number.isFinite(currentCheck) && (!Number.isFinite(incomingCheck) || incomingCheck < currentCheck)) {
+          editionStatus(currentData, "Ältere Serverausgabe ignoriert");
+          return;
+        }
         if (!currentData || data.checkedAt !== currentData.checkedAt || data.generatedAt !== currentData.generatedAt) {
           applyData(data);
           try { localStorage.setItem(STORAGE_KEY_NEWS, JSON.stringify(data)); } catch {}
         } else {
-          statusBarEl.classList.toggle("offline", Boolean((data.sourceStatus || []).some(s => s.failed)));
-          statusTextEl.textContent = `Stand: ${formatTime(data.generatedAt) || "unbekannt"}${(data.sourceStatus || []).some(s => s.failed) ? " · Quellenfehler" : ""}`;
+          editionStatus(currentData, manual ? "Keine neuere Ausgabe verfügbar" : "");
         }
       } catch (err) {
         if (!currentData) {
@@ -575,7 +616,7 @@
         }
       } finally {
         loading = false;
-        refreshBtn.disabled = false;
+        refreshBtn.disabled = manualRefreshRunning;
       }
     }
 
@@ -596,10 +637,79 @@
       renderArticles();
     });
 
-    refreshBtn.addEventListener("click", loadNews);
-    setInterval(() => { if (!document.hidden) loadNews(); }, REFRESH_MS);
+    const manualDialog = document.getElementById("manualRefreshDialog");
+    const manualKeyInput = document.getElementById("manualRefreshKey");
+    function closeManualDialog() {
+      if (typeof manualDialog.close === "function") manualDialog.close();
+      else manualDialog.removeAttribute("open");
+      manualKeyInput.value = "";
+    }
+    function refreshNote(text) {
+      if (currentData) editionStatus(currentData, text);
+      else statusTextEl.textContent = text;
+    }
+    async function startManualRefresh() {
+      if (loading || manualRefreshRunning || !refreshKey || !REFRESH_ENDPOINT) return;
+      manualRefreshRunning = true;
+      refreshBtn.disabled = true;
+      const previousCheck = Date.parse(currentData?.checkedAt || currentData?.generatedAt);
+      const previousGenerated = Date.parse(currentData?.generatedAt);
+      const requestTime = Date.now();
+      refreshNote("Nachrichtenabruf wird angefragt …");
+      try {
+        const response = await fetch(REFRESH_ENDPOINT, {
+          method: "POST", headers: { Authorization: "Bearer " + refreshKey },
+          cache: "no-store", credentials: "omit", redirect: "error", signal: AbortSignal.timeout(20000)
+        });
+        if (response.status === 401) {
+          refreshKey = "";
+          throw new Error("Abrufschlüssel nicht korrekt");
+        }
+        if (!response.ok) throw new Error("Serverabruf nicht verfügbar (HTTP " + response.status + ")");
+        const result = await response.json();
+        if (!["accepted","active","recent"].includes(result.state)) throw new Error("Abruf nicht bestätigt");
+        const waiting = result.state === "accepted" ? "Abruf angefordert" : "Kürzlicher oder laufender Abruf erkannt";
+        for (let i=0;i<36;i++) {
+          refreshNote(waiting + " · warte auf Veröffentlichung …");
+          await new Promise(resolve => setTimeout(resolve,5000));
+          await loadNews();
+          const checked = Date.parse(currentData?.checkedAt || currentData?.generatedAt);
+          if (Number.isFinite(checked) && (Number.isFinite(previousCheck) ? checked > previousCheck : checked >= requestTime)) {
+            const generated = Date.parse(currentData?.generatedAt);
+            refreshNote(Number.isFinite(generated) && (Number.isFinite(previousGenerated) ? generated > previousGenerated : generated >= requestTime)
+              ? "Neue Ausgabe verfügbar" : "Abruf beendet, bisheriger Stand bleibt");
+            return;
+          }
+        }
+        refreshNote("Neue Ausgabe noch nicht veröffentlicht · bisherige Nachrichten bleiben");
+      } catch (error) {
+        refreshNote(error.message + " · bisherige Ausgabe bleibt");
+      } finally {
+        manualRefreshRunning = false;
+        refreshBtn.disabled = loading;
+      }
+    }
+    if (REFRESH_ENDPOINT) refreshBtn.title = "Neue Nachrichten abrufen";
+    refreshBtn.addEventListener("click", () => {
+      if (!REFRESH_ENDPOINT) return loadNews(true);
+      if (loading || manualRefreshRunning) return;
+      if (refreshKey) return startManualRefresh();
+      if (typeof manualDialog.showModal === "function") manualDialog.showModal();
+      else manualDialog.setAttribute("open", "");
+      manualKeyInput.focus();
+    });
+    document.getElementById("manualRefreshCancel").addEventListener("click",closeManualDialog);
+    manualDialog.addEventListener("cancel", () => { manualKeyInput.value = ""; });
+    document.getElementById("manualRefreshForm").addEventListener("submit",event=>{
+      event.preventDefault();
+      if (manualKeyInput.value.length < 32) return;
+      refreshKey = manualKeyInput.value;
+      closeManualDialog();
+      startManualRefresh();
+    });
+    setInterval(() => { if (!document.hidden && !manualRefreshRunning) loadNews(); }, REFRESH_MS);
     document.addEventListener("visibilitychange", () => {
-      if (!document.hidden && Date.now() - lastAttempt >= REFRESH_MS) loadNews();
+      if (!document.hidden && !manualRefreshRunning && Date.now() - lastAttempt >= REFRESH_MS) loadNews();
     });
     loadNews();
   </script>

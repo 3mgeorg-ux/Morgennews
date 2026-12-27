@@ -1,42 +1,34 @@
-name: Morgenblick News Build
-
+name: Morgennews isolated live retrieval test
 on:
-  schedule:
-    - cron: "7,22,37,52 * * * *"
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/morgenblick.yml'
-      - 'scripts/build-news.mjs'
   workflow_dispatch:
-
-concurrency:
-  group: morgenblick-news-${{ github.ref }}
-  cancel-in-progress: false
-
 permissions:
-  contents: write
-
+  contents: read
 jobs:
-  build-news:
+  build-test:
+    if: github.ref == 'refs/heads/dot/dev-refresh-live-test-20261227'
     runs-on: ubuntu-latest
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "20"
-      - name: Commit updated news.json
+      - name: Fetch real sources without publishing
         run: |
-          git config user.name "morgenblick-bot"
-          git config user.email "bot@example.invalid"
-          for attempt in 1 2 3; do
-            git fetch origin "$GITHUB_REF_NAME"
-            git reset --hard FETCH_HEAD
-            node scripts/build-news.mjs
-            git add news.json
-            if git diff --staged --quiet; then exit 0; fi
-            git commit -m "chore: update news.json"
-            if git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
-            sleep 5
-          done
-          exit 1
+          cp news.json "$RUNNER_TEMP/morgennews-test.json"
+          MORGENBLICK_OUTPUT="$RUNNER_TEMP/morgennews-test.json" node scripts/build-news.mjs
+          node --input-type=module - "$RUNNER_TEMP/morgennews-test.json" <<'JS'
+          import assert from 'node:assert/strict';
+          import {readFileSync} from 'node:fs';
+          const x=JSON.parse(readFileSync(process.argv[2],'utf8'));
+          const counts={};
+          for(const a of x.articles) counts[a.topic]=(counts[a.topic]||0)+1;
+          assert.ok(x.articles.length>0);
+          assert.ok(Math.max(...Object.values(counts))<=30);
+          assert.equal(x.totalArticles,x.articles.length);
+          assert.ok(Date.parse(x.checkedAt)>Date.now()-10*60_000);
+          console.log(JSON.stringify({generatedAt:x.generatedAt,checkedAt:x.checkedAt,total:x.totalArticles,counts,images:x.articles.filter(a=>a.image||a.imageUrl).length,sourceFailures:x.sourceStatus.reduce((n,s)=>n+s.failed,0)}));
+          assert.equal(x.generatedAt,x.checkedAt,'No successful real retrieval');
+          JS

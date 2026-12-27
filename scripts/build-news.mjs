@@ -70,15 +70,23 @@ export const FEEDS = {
 };
 
 // Geprüfte, dauerhaft nützliche Links; absichtlich ohne erfundenes Publikationsdatum.
-const NINJA_GUIDES = [
+export const NINJA_GUIDES = [
   ["Combi","Ninja Combi – Hähnchen-Fajitas mit Reis und Bohnen (Rezept)","Ninja Test Kitchen","https://www.sharkninja.de/hahnchen-fajitas-mit-reis-und-bohnen/REC8547EU.html"],
   ["Combi","Ninja Combi SFP700EU – häufige Fragen und Tipps","SharkNinja Support","https://support.sharkninja.de/de/article/SFP700EU-Serien-Ninja-Combi-12-in-1-Multikocher-Ofen-HeiC39Fluftfritteuse-FAQ-de"],
   ["CREAMi","Ninja CREAMi NC300EU – Test mit Schokoladeneis-Rezept (2023)","Eisrezepte.net","https://www.eisrezepte.net/ninja-creami-eismaschine.html"],
   ["CREAMi","Ninja CREAMi – Bananeneis-Rezept","Eisrezepte.net","https://www.eisrezepte.net/eismaschine/bananeneis.html"],
   ["SLUSHi","Ninja SLUSHi – hausgemachte Limonade (Rezept)","Ninja Test Kitchen","https://www.sharkninja.de/frozen-hausgemachte-limonade-slushi/REC8651EU.html"],
   ["SLUSHi","Ninja SLUSHi FS301EU – häufige Fragen und Tipps","SharkNinja Support","https://support.sharkninja.de/de/article/FS301EU-Serien-Ninja-SLUSHi-Slush-Eismaschine-FAQ-de"],
-  ["Pizzaofen","Ninja Woodfire Pizzaofen OO101EU – Bedienungsanleitung","SharkNinja Support","https://support.sharkninja.de/de/article/OO101EU-Serien-Ninja-Woodfire-Outdoor-Ofen-Bedienungsanleitung-de"]
-].map(([device,title,source,url])=>({id:("Ninja Küche:"+url).slice(0,180),topic:"Ninja Küche",device,title,source,feed:"Geprüfte Geräte-Ratgeber",date:null,evergreen:true,summary:"",url,image:""}));
+  ["Pizzaofen","Ninja Woodfire Pizzaofen OO101EU – Bedienungsanleitung","SharkNinja Support","https://support.sharkninja.de/de/article/OO101EU-Serien-Ninja-Woodfire-Outdoor-Ofen-Bedienungsanleitung-de"],
+  ["Combi","Ninja Combi – Lachs mit Reis und Brokkoli (Rezept)","Ninja Test Kitchen","https://www.sharkninja.de/mit-sojahonig-glasierter-lachs-mit-reis-und-brokkoli/REC8538EU.html"],
+  ["Combi","Ninja Combi 12-in-1 – Gerätevorstellung (Video)","Frank Linke","https://www.youtube.com/watch?v=aQu-SRq5cJA","video"],
+  ["CREAMi","Ninja CREAMi NC300 – Eiskaffee (Rezept)","Wiewowasistgut","https://www.wiewowasistgut.com/rezept/eiskaffee-ninja-creami/"],
+  ["CREAMi","Ninja CREAMi NC300 – Erdbeereis (Video-Rezept)","Testventure","https://www.youtube.com/watch?v=SNmeRCzlL_w","video"],
+  ["SLUSHi","Ninja SLUSHi – Apfel-Zimt-Slush (Rezept)","Ninja Test Kitchen","https://www.sharkninja.de/gefrorener-apfel-zimit-slush/REC8655EU.html"],
+  ["SLUSHi","Ninja SLUSHi – Erdbeer-Milkshake (Video-Rezept)","kitchen2video","https://www.youtube.com/watch?v=elomId4putE","video"],
+  ["Pizzaofen","Ninja Pizzaofen mit Drehknopf – Pilzpizza (Rezept)","Ninja Test Kitchen","https://www.sharkninja.de/davids-single-shroom-pizza/REC8515EU.html"],
+  ["Pizzaofen","Ninja Woodfire Pizzaofen – selbstgemachte Pizza (Video)","Phil The Machine","https://www.youtube.com/watch?v=vZ9kmoShKMs","video"]
+].map(([device,title,source,url,contentType])=>({id:("Ninja Küche:"+url).slice(0,180),topic:"Ninja Küche",device,title,source,feed:"Geprüfte Geräte-Ratgeber",date:null,evergreen:true,summary:"",url,image:"",...(contentType?{contentType}:{})}));
 
 const AGE_DAYS = {"Schlagzeilen":3,"Lokales":14,"Politik":7,"Wirtschaft":14,"Rente & Soziales":14,"Digital":7,"Honor Huawei":30,"E-Bike":14,"Kochen":14,"Brot backen":30,"Ninja Küche":730,"Gastro/Kita":90,"Smart Home":14,"Android Auto":14,"ChatGPT":7};
 const AD = /\b(?:anzeige|advertorial|sponsored|affiliate(?:link)?|deal der woche|schnäppchen|rabattiert|rabattcode|gutscheincode|black friday|cyber monday|kaufangebot|zinsfrei|finanzierung|bestpreis|jetzt kaufen|tickets gewinnen|tiefstpreis|rekordpreis|rabatt|premium sale)\b|\*werbung\*/i;
@@ -165,7 +173,7 @@ export async function enrichArticleImages(articles,{previous=[],feeds=FEEDS,fetc
   const result=articles.map(a=>({...a,image:imageUrl(a.image||"",a.url)||imageUrl(old.get(canonicalKey(a))||"",a.url)}));
   const requests=new Map(),paused=new Set(),tasks=[];
   for(const a of result){
-    if(a.image)continue;
+    if(a.image||a.contentType==="video"||videoId(a.url))continue;
     const host=hostRoot(a.url),guide=NINJA_GUIDES.some(g=>g.url===a.url);
     // Keine Google-Weiterleitungen auflösen; nur die bekannten Originalanbieter abrufen.
     if(!host||host==="google.com"||(!guide&&allowed.get(a.feed||a.source)!==host))continue;
@@ -212,7 +220,15 @@ function publisherTitle(title,publisher){
   return publisher&&title.toLowerCase().endsWith(suffix.toLowerCase())?title.slice(0,-suffix.length).trim():title;
 }
 function titleKey(t=""){return t.toLowerCase().normalize("NFKC").replace(/[^\p{L}\p{N}]+/gu," ").trim();}
+function videoId(raw) {
+  try {
+    const u=new URL(raw),h=u.hostname.toLowerCase().replace(/^www\./,"");
+    const id=h==="youtu.be"?u.pathname.split("/")[1]:h==="youtube.com"&&u.pathname==="/watch"?u.searchParams.get("v"):null;
+    return /^[A-Za-z0-9_-]{11}$/.test(id||"")?id:"";
+  } catch{return "";}
+}
 function canonicalKey(item){
+  const v=videoId(item.url);if(v)return "youtube.com/watch?v="+v;
   try{const u=new URL(item.url);u.hash="";for(const k of [...u.searchParams.keys()])if(/^utm_|^(oc|gclid|fbclid|ref)$/i.test(k))u.searchParams.delete(k);return u.hostname.replace(/^www\./,"")+u.pathname.replace(/\/$/,"")+u.search;}
   catch{return titleKey(item.title);}
 }
@@ -227,9 +243,9 @@ export function relevant(a){
     case "Rente & Soziales": return /rente|rentner|sozialversicherung|grundsicherung|bürgergeld|pflegeversicherung|sozialhilfe|sozialleistung/i.test(t);
     case "Honor Huawei": return /\b(honor|huawei|matepad|matebook|mate\s?\d+)\b/i.test(t)&&/smartphone|handy|tablet|magic|mate|watch|nova|pura|fold|android|harmonyos|technik|mobil/i.test(t);
     case "E-Bike": return /e[- ]?bike|pedelec|brose.{0,30}(?:motor|rad)|elektrofahrrad/i.test(t)&&!/\b(unfall|diebstahl|gestohlen|verletzte|tödlich)\b/i.test(t);
-    case "Kochen": return /rezept|koch(?:en|technik|tipp)|küchentipp|zubereit|gerichte/i.test(t);
+    case "Kochen": return /rezept|koch(?:en|technik|tipp)|küchentipp|zubereit|gerichte/i.test(t)||(a.recipeCategory===true&&FEEDS.Kochen.some(src=>!src.google&&src.name===a.feed));
     case "Brot backen": return (/Plötzblog|Brotbackliebe/i.test(a.feed||"")&&/brot|brötchen|sauerteig|teig|back/i.test(t))||/sauerteig|brot.{0,20}(?:backen|rezept|teig)|(?:backen|rezept|teig).{0,20}brot|brötchen.{0,20}(?:backen|rezept)|brotteig/i.test(t);
-    case "Ninja Küche": return Boolean(ninjaDevice(a))&&!/günstiger|preis|\bangebot\b|\bsale\b|\bspare\b|\bkosten?\b|\bamazon\b|\beuro\b|€|statt\s+ninja|ninjas?\s+slushi\s+twist/i.test(a.title)&&/rezept|tipp|anleitung|zubereit|kochprogramm|programme.{0,30}getestet|frozen cocktails|bedienung|faq/i.test(t);
+    case "Ninja Küche": return Boolean(ninjaDevice(a))&&!/günstiger|preis|\bangebot\b|\bsale\b|\bspare\b|\bkosten?\b|\bamazon\b|\beuro\b|€|statt\s+ninja|ninjas?\s+slushi\s+twist/i.test(a.title)&&(/rezept|tipp|anleitung|zubereit|kochprogramm|programme.{0,30}getestet|frozen cocktails|bedienung|faq/i.test(t)||(a.contentType==="video"&&Boolean(videoId(a.url))));
     case "Gastro/Kita": return !/\bm\s*\/\s*w\s*\/\s*d\b|\ball gender\b|auszubildende|^ausbildung |karrierechance|stellenangebot|jobangebot/i.test(a.title)&&/gastro|küche|koch|essen|verpflegung|speise|restaurant|hotel|catering|lebensmittel|hygiene|ernährung|dge/i.test(t);
     case "Smart Home": return !/heimkinotest|filmrezension/i.test(a.title)&&/smart[- ]?home|home assistant|zigbee|matter[- ](?:standard|gerät|smart|update|support)|smarte? (?:steckdose|lampe|thermostat|beleuchtung)|hausautomation|openhab|homematic/i.test(t);
     case "Android Auto": return /android auto/i.test(t);
@@ -241,8 +257,8 @@ function ninjaDevice(a){
   const t=(a.title+" "+(a.summary||"")).toLowerCase();
   if(/\bninja\s+combi\b|\bsfp700\b/.test(t))return "Combi";
   if(/\bninja\s+creami\b|\bnc300\b/.test(t)&&!/deluxe|scoop\s*(?:&|and|und)\s*swirl/i.test(t))return "CREAMi";
-  if(/\bninja\s+slushi\b|\bfs301\b/.test(t))return "SLUSHi";
-  if(/ninja.{0,35}(?:pizzaofen|pizza oven|outdoor[- ]ofen)|\boo101\b/.test(t)&&!/woodfire[- ]grill/i.test(t))return "Pizzaofen";
+  if(/\bninja\s+slushi\b|\bfs301\b/.test(t)&&!/\bslushi\s+(?:xl|twist)\b/i.test(t))return "SLUSHi";
+  if(/ninja.{0,35}(?:pizzaofen|pizza oven|outdoor[- ]ofen)|\boo101\b/.test(t)&&!/woodfire[- ]grill|ninja\s+artisan/i.test(t))return "Pizzaofen";
   return "";
 }
 export function parseFeedXml(xml,topic,src,now=Date.now()){
@@ -257,11 +273,13 @@ export function parseFeedXml(xml,topic,src,now=Date.now()){
     const date=Date.parse(plain(tag(block,["pubDate","published","dc:date","updated"])));
     if(!title||!url||!Number.isFinite(date)||date>now+5*60000)continue;
     validEntries++;
-    if(AD.test(plain(tag(block,["category"]))))continue;
+    const categories=[...block.matchAll(/<category(?:\s[^>]*)?>([\s\S]*?)<\/category\s*>/gi)].map(m=>plain(m[1]));
+    if(categories.some(c=>AD.test(c)))continue;
     let summary=plain(tag(block,["description","summary","content:encoded","content"])).slice(0,260);
     if(src.google&&[titleKey(title),titleKey(title+" "+publisher)].includes(titleKey(summary)))summary="";
     const item={id:(topic+":"+url).slice(0,180),topic,title,source:publisher,feed:src.name,date:new Date(date).toISOString(),summary,url,image:extractImage(block,src.url)};
-    if(topic==="Ninja Küche")item.device=ninjaDevice(item);
+    if(topic==="Kochen"&&FEEDS.Kochen.some(s=>!s.google&&s.url===src.url&&s.name===src.name)&&categories.some(c=>/rezepte?/i.test(c)))item.recipeCategory=true;
+    if(topic==="Ninja Küche"){item.device=ninjaDevice(item);if(videoId(url))item.contentType="video";}
     if(!badItem(item)&&relevant(item))articles.push(item);
   }
   return {articles,entries:blocks.length,validEntries};
@@ -287,7 +305,7 @@ export function pickArticles(items,topic,now=Date.now()){
   const guides=topic==="Ninja Küche"?candidates.filter(a=>a.evergreen):[];
   const sorted=candidates.filter(a=>!a.evergreen);
   // Fachrubriken: frische Originalquellen vor Google-Suchtreffern, danach wieder chronologisch.
-  if(["Rente & Soziales","E-Bike"].includes(topic)){
+  if(["Rente & Soziales","E-Bike","Kochen"].includes(topic)){
     const isGoogle=a=>/^Google News/i.test(a.feed||"")||hostRoot(a.url)==="google.com";
     sorted.sort((a,b)=>Number(isGoogle(a))-Number(isGoogle(b))||recentFirst(a,b));
   }
@@ -301,7 +319,8 @@ export function pickArticles(items,topic,now=Date.now()){
     if(selected.length>=MAX_PER_TOPIC-guides.length)break;
   }
   // Keine künstliche Auffüllung mit veralteten oder irrelevanten Treffern.
-  return [...selected.sort(recentFirst),...guides].slice(0,MAX_PER_TOPIC);
+  return [...selected.sort(recentFirst),...guides].slice(0,MAX_PER_TOPIC).map(a => topic === "Ninja Küche" && !a.evergreen
+    ? {...a,olderReference:Date.parse(a.date)<now-30*DAY} : a);
 }
 
 async function download(src,fetchImpl=fetch){

@@ -9,7 +9,7 @@ Ausgangscommit: `de97c4d8e3d60e866134ab9f26cc26273294f87c`. Das ist der geprüft
 - Gestaltung bleibt erhalten. Start auf einer Rubrik, Rubrikauswahl bleibt beim nächsten Öffnen erhalten.
 - Merkliste und Lesestatus bleiben im jeweiligen Browser gespeichert. Merkliste enthält die vollständigen Artikeldaten, sodass Einträge auch nach Ablauf der Nachricht erhalten bleiben.
 - Im geöffneten Tab wird die zentrale Ausgabe alle fünf Minuten auf Änderungen geprüft; der Knopf lädt dieselbe Datei sofort. Das löst **keinen** neuen Serverabruf aus.
-- Die vorhandene GitHub Action bleibt auf zwei Stunden eingestellt. Der genaue Ausführungszeitpunkt hängt von GitHub ab.
+- Die GitHub Action ist auf 15 Minuten eingestellt. GitHub kann geplante Läufe verzögern oder auslassen; der Zeitplan ist keine Garantie.
 - Maximal 30 Treffer je Rubrik, URL- und Titeldubletten entfernen, Datum absteigend. Bei Nachrichtenthemen gilt eine Altersgrenze, bei Ninja-Rezepten dürfen passende ältere Inhalte erscheinen. Sieben geprüfte Geräte-Ratgeber bleiben unabhängig vom Nachrichtendatum verfügbar und sind ausdrücklich als undatiert gekennzeichnet. Die Titelauswahl und Quellenfilter sind bewusst konservativ.
 - Bei Teilausfall werden passende vorhandene Artikel fehlgeschlagener Quellen übernommen. Bei Totalausfall bleiben der vorherige Datenstand und Zeitstempel erhalten. Ein erster vollständiger Totalausfall ohne vorherige Datei bricht ab.
 - Nach HTTP 429 werden weitere Abrufe des betroffenen Hosts bis zum nächsten Lauf pausiert, statt die Sperre zu verschärfen.
@@ -49,3 +49,27 @@ NODE_PATH=/tmp/morgenblick-dom/node_modules node --test tests/ui.test.cjs
 ```
 
 **Noch ausstehend:** Prüfung mit einem echten Browser auf den Zielgeräten, wiederholte erfolgreiche Abrufe auf GitHub Actions sowie Freigabe der Entwicklungsfassung. Die bestehende Live-Version bleibt bis zur gezielten Übernahme unverändert.
+
+## Lokaler Entwicklungsstand 27.12.2026
+
+- Eine zentrale Ausgabe, deren letzter erfolgreicher Stand mehr als 35 Minuten zurückliegt, wird ausdrücklich als verspätet gekennzeichnet. Ein neuer Abrufversuch wird vom letzten erfolgreichen Stand unterschieden. Alte Antworten überschreiben keine bereits angezeigte neuere Ausgabe. Der manuelle Knopf lädt weiterhin nur die bereitgestellte Ausgabe; ein echter Serverabruf ist separat zu lösen.
+
+## Separater Abrufdienst – Entwicklungsstand 27.12.2026 (nicht veröffentlicht)
+
+Die statische GitHub-Pages-Webseite kann keine GitHub-Action mit Schreibrecht ohne authentifizierten Server starten. Der vorhandene GitHub-Zeitplan läuft nachweislich nicht regelmäßig. In dieser Arbeitskopie liegt deshalb ein **separater, optionaler** Abrufdienst unter `refresh-service/`. Der alte Cloudflare-Stand bleibt unangetastet.
+
+- Der Dienst akzeptiert ausschließlich den fest konfigurierten Morgennews-Zweig und nur authentifizierte manuelle Anfragen von der Morgennews-Web-Origin. Ein zufälliger persönlicher Abrufschlüssel (mindestens 32 Zeichen) wird nur im Speicher des geöffneten Tabs gehalten; ein GitHub-Token liegt ausschließlich als Worker-Secret vor. Keine Schlüssel in HTML, GitHub-Dateien, URLs oder Chat.
+- Ein angeforderter oder laufender GitHub-Auftrag zählt **nicht** als neue Ausgabe. Der Browser wartet auf einen neueren Zeitstempel im zentralen Nachrichtenbestand; bei Fehler oder Zeitüberschreitung bleiben die bisherigen Artikel sichtbar.
+- Die getrennte Testkonfiguration hat **keinen Cron** und kann nur einen Entwicklungszweig auslösen. Vor einem realen Test müssen dessen Existenz, die Pages-Quelle und das fehlende Produktions-Deployment bei einem Entwicklungs-Push geprüft werden. Der Endpunkt im HTML bleibt absichtlich leer, bis ein verifizierter Dienst bereitsteht.
+- Nach Freigabe wäre als Produktionskonfiguration ein eigenständiger Worker mit `TARGET_REF = "main"` und `crons = ["10,25,40,55 * * * *"]` möglich. Dieser prüft den letzten tatsächlichen Abrufversuch und startet nur bei mehr als 20 Minuten Alter / nicht erreichbarer Ausgabe. GitHub-Workflow-Laufstatus und zwei Minuten Schonfrist vermeiden unnötige Aufträge; die vorhandene GitHub-Concurrency serialisiert parallele Starts. Das ist eine zusätzliche Ausfallsicherung, keine garantierte 15-Minuten-Zustellung.
+- Voraussetzung: Kostenfreiheit im tatsächlichen Cloudflare-Konto prüfen, keine Umstellung auf einen kostenpflichtigen Tarif. Ein auf ausschließlich Morgennews beschränktes Fine-grained GitHub-Token mit Actions: Write wird im getrennten Dienst als Secret `GITHUB_ACTIONS_TOKEN` hinterlegt, der persönliche Schlüssel als `REFRESH_KEY`. Keine echten Zugangsdaten für lokale Tests.
+- Abnahme: separater Testzweig, authentifizierter Testabruf, GitHub-Auftrag und neue **Testdatei** tatsächlich nachweisen, fehlgeschlagenen Abruf simulieren. Erst anschließend Produktionsfreigabe einholen; alte Version, Merkliste und Nutzereinstellungen unverändert lassen.
+
+Testbefehl (lokale GitHub-/Browserantworten simuliert):
+```sh
+NODE_PATH=/tmp/morgenblick-dom/node_modules node --test tests/*.test.*
+```
+
+## Ninja-Prüfung 27.12.2026 (Entwicklung)
+
+Vier echte Suchfeed-Abrufe lieferten HTTP 200: 10/32/20/6 Rohmeldungen für Combi/CREAMi/SLUSHi/Pizzaofen. Nur zwei SLUSHi-Beiträge waren sachlich geeignet, aber älter als 30 Tage. Der lokale Auswahltest ergibt 17 Einträge: 15 dauerhafte Gerätehinweise (davon vier Video-Links) und zwei ausdrücklich ältere Fachbeiträge; Combi 4, CREAMi 4, SLUSHi 6, Pizzaofen 3. Keine tagesaktuellen Meldungen vorgetäuscht. Acht neue Links wurden per Artikelabruf bzw. YouTube-oEmbed geprüft. Video-Metadaten erfolgreich, Wiedergabe nicht getestet; keine Player/Autoplay. Der direkte Pizza-Rezeptlink nennt keine Modellnummer, beschreibt aber den Drehknopf-Ofen. Ein anderes Rezept bezog sich auf den Ninja Artisan und wurde ebenso wie ein CREAMi-Deluxe-Rezept ausgeschlossen. Der Live-Datenstand bleibt unverändert.

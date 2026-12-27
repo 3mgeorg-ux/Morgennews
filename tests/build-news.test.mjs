@@ -129,3 +129,56 @@ test('Direktfeed hat Vorrang vor anbieterspezifischer Google-Suche',async()=>{
  await build({now,feeds,fetchImpl:async url=>{calls.push(url);return url===direct.url?new Response('',{status:503}):response(rss(item('Nachricht',url+'/artikel')));}});
  assert.ok(calls.includes(fallback.url));
 });
+
+test('Kochen: Original-Rezeptkategorien erkennen, Werbung und fremde Kategorie-Treffer ausschließen',async()=>{
+ const {FEEDS}=await import('../scripts/build-news.mjs');
+ const provider=FEEDS.Kochen[0];
+ const xml=rss(item('Mini-Thunfisch-Sandwiches','https://www.gaumenfreundin.de/sandwich/',date,'<category>Fingerfood</category><category>20 Minuten Rezepte</category>'),item('Werbetext','https://www.gaumenfreundin.de/produkt/',date,'<category>Rezepte</category><category>Anzeige</category>'),item('Unklarer Text','https://www.gaumenfreundin.de/sonstiges/',date,'<category>Allgemein</category>'));
+ const r=parseFeedXml(xml,'Kochen',provider,now);
+ assert.deepEqual(r.articles.map(a=>a.title),['Mini-Thunfisch-Sandwiches']);
+ assert.equal(r.articles[0].recipeCategory,true);
+ assert.equal(pickArticles(r.articles,'Kochen',now).length,1);
+ assert.equal(parseFeedXml(xml,'Kochen',src,now).articles.length,0);
+});
+test('Kochen: aktuelle Originalrezepte vor Suchtreffern, Ausgabe chronologisch, maximal 30',async()=>{
+ const direct={topic:'Kochen',title:'Käsefondue Rezept',source:'Emmi kocht einfach',feed:'Emmi kocht einfach',url:'https://emmikochteinfach.de/kaesefondue/',date:'2026-12-25T10:00:00Z'};
+ const search=Array.from({length:40},(_,i)=>({...direct,title:'Rezept '+i,source:'Verlag '+i,feed:'Google News Kochen',url:'https://news.google.com/rss/articles/'+i,date:'2026-12-26T10:00:00Z'}));
+ const result=pickArticles([direct,...search],'Kochen',now);
+ assert.equal(result.length,30);
+ assert.ok(result.some(a=>a.url===direct.url));
+ assert.equal(result.at(-1).url,direct.url);
+});
+
+test('Ninja: Video-Links deduplizieren, falsche Modellvarianten ausschließen und keine Video-Seite für Bilder abrufen',async()=>{
+ const {enrichArticleImages}=await import('../scripts/build-news.mjs');
+ const items=[
+ item('Ninja Combi Video','https://www.youtube.com/watch?v=aQu-SRq5cJA'),
+ item('Ninja Combi Gerätevorstellung','https://youtu.be/aQu-SRq5cJA?si=x'),
+ item('Ninja SLUSHi XL Rezept','https://example.test/xl'),
+ item('Ninja Artisan Pizzaofen Rezept','https://example.test/artisan'),
+ item('Ninja CREAMi Deluxe Rezept','https://example.test/deluxe')];
+ const rows=parseFeedXml(rss(...items),'Ninja Küche',src,now).articles;
+ assert.equal(rows.length,2);
+ const picked=pickArticles(rows,'Ninja Küche',now);
+ assert.equal(picked.length,1);assert.equal(picked[0].contentType,'video');
+ let calls=0;
+ const r=await enrichArticleImages(picked,{feeds:{'Ninja Küche':[src]},fetchImpl:async()=>{calls++;throw Error('kein Abruf');}});
+ assert.equal(calls,0);assert.equal(r.attempts,0);
+});
+
+test('Ninja: geprüfte Quellen für alle vier Geräte, ältere Fachbeiträge klar gekennzeichnet',async()=>{
+ const {NINJA_GUIDES}=await import('../scripts/build-news.mjs');
+ const older={topic:'Ninja Küche',title:'Ninja SLUSHi Rezept',source:'Fachquelle',date:'2026-08-01T10:00:00Z',url:'https://example.test/older'};
+ const current={...older,title:'Ninja SLUSHi Tipps',date:'2026-12-25T10:00:00Z',url:'https://example.test/current'};
+ const rows=pickArticles([older,current,...NINJA_GUIDES],'Ninja Küche',now);
+ assert.equal(rows[0].url,current.url);assert.equal(rows[0].olderReference,false);
+ assert.equal(rows[1].url,older.url);assert.equal(rows[1].olderReference,true);
+ assert.equal(rows.length,17);
+ const devices=['Combi','CREAMi','SLUSHi','Pizzaofen'];
+ for(const device of devices) {
+   const group=rows.filter(a=>a.device===device);
+   assert.ok(group.some(a=>a.contentType==='video'),device);
+   assert.ok(group.some(a=>a.title.includes('Rezept')&&a.contentType!=='video'),device);
+ }
+ assert.equal(rows.filter(a=>a.evergreen).length,15);
+});
