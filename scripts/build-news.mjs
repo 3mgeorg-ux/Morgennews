@@ -217,7 +217,7 @@ function canonicalKey(item){
   catch{return titleKey(item.title);}
 }
 function sourceKey(s=""){return s.toLowerCase().replace(/^www\./,"").trim();}
-function badItem(a){const s=sourceKey(a.source);return AD.test(a.title+" "+(a.summary||""))||/\/(?:werbung|anzeige|advertorial|sponsored)(?:[/-]|$)/i.test(a.url)||BLOCKED.some(x=>s===x||s.endsWith("."+x));}
+function badItem(a){const s=sourceKey(a.source);if((s==="zdfheute"||a.feed==="ZDFheute")&&(/^(?:Entdecken Sie das ZDF-Nachrichtenstudio|Aktuelle Pressemitteilungen des ZDF)$/i.test(a.title)||/^https?:\/\/(?:3d|presseportal)\.zdf\.de\//i.test(a.url)))return true;return AD.test(a.title+" "+(a.summary||""))||/\/(?:werbung|anzeige|advertorial|sponsored)(?:[/-]|$)/i.test(a.url)||BLOCKED.some(x=>s===x||s.endsWith("."+x));}
 
 export function relevant(a){
   const t=(a.title+" "+(a.summary||"")).toLowerCase(), source=a.source||"";
