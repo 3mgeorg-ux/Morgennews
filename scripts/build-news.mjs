@@ -286,6 +286,11 @@ export function pickArticles(items,topic,now=Date.now()){
   const candidates=unique(items.filter(a=>fresh(a,now)&&!badItem(a)&&relevant(a)).sort(recentFirst));
   const guides=topic==="Ninja Küche"?candidates.filter(a=>a.evergreen):[];
   const sorted=candidates.filter(a=>!a.evergreen);
+  // Fachrubriken: frische Originalquellen vor Google-Suchtreffern, danach wieder chronologisch.
+  if(["Rente & Soziales","E-Bike"].includes(topic)){
+    const isGoogle=a=>/^Google News/i.test(a.feed||"")||hostRoot(a.url)==="google.com";
+    sorted.sort((a,b)=>Number(isGoogle(a))-Number(isGoogle(b))||recentFirst(a,b));
+  }
   const counts=new Map(), selected=[];
   for(const a of guides)counts.set(ninjaDevice(a),(counts.get(ninjaDevice(a))||0)+1);
   const max=topic==="Ninja Küche"?10:15;
@@ -296,7 +301,7 @@ export function pickArticles(items,topic,now=Date.now()){
     if(selected.length>=MAX_PER_TOPIC-guides.length)break;
   }
   // Keine künstliche Auffüllung mit veralteten oder irrelevanten Treffern.
-  return [...selected,...guides].slice(0,MAX_PER_TOPIC);
+  return [...selected.sort(recentFirst),...guides].slice(0,MAX_PER_TOPIC);
 }
 
 async function download(src,fetchImpl=fetch){
