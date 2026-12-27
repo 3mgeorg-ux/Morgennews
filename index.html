@@ -257,7 +257,58 @@
     .source-errors summary { cursor: pointer; }
     .source-errors ul { margin: .4rem 0 0; padding-left: 1.4rem; overflow-wrap: anywhere; }
     .cached-label { color: var(--warn); font-size: .78rem; }
-    @media (max-width: 430px) { .brand { flex-wrap: wrap; gap: .25rem .75rem; } .masthead-top { gap: .4rem; } }
+    /* Kompakte Smartphone-Ansicht. Das bisherige Tablet-/Desktop-Layout bleibt unverändert. */
+    @media (max-width: 599px) {
+      header.masthead { padding: .4rem .65rem; }
+      .masthead-top { gap: .3rem; }
+      .brand { flex-wrap: wrap; gap: .1rem .5rem; }
+      .brand h1 { font-size: 1.25rem; line-height: 1.2; }
+      .brand .meta { font-size: .75rem; }
+      .actions { gap: .35rem; }
+      .actions button, nav.topics button {
+        font-size: .85rem;
+        padding: .3rem .6rem;
+        min-height: 44px;
+      }
+      .status-bar { margin-top: .25rem; gap: .1rem .4rem; font-size: .72rem; line-height: 1.3; }
+      .status-bar span { min-width: 0; overflow-wrap: anywhere; }
+      nav.topics { margin-top: .35rem; padding: 0; gap: .3rem; }
+      main { margin: .55rem auto 2rem; padding: 0 .65rem; }
+      .toolbar { gap: .35rem; margin-bottom: .5rem; }
+      .toolbar button, .toolbar input[type="search"] { font-size: .8rem; min-height: 44px; }
+      .toolbar input[type="search"] { flex: 1 1 120px; min-width: 100px; }
+      .section-head { margin: .65rem 0 .5rem; padding-bottom: .2rem; }
+      .section-head h2 { font-size: 1.1rem; }
+      .grid { grid-template-columns: minmax(0, 1fr); gap: .45rem; }
+      article.card { flex-direction: row; align-items: flex-start; }
+      .card-media {
+        flex: 0 0 clamp(80px, 26vw, 112px);
+        aspect-ratio: 4 / 3;
+        margin: .55rem 0 .55rem .55rem;
+        border-radius: 6px;
+      }
+      .card-body { min-width: 0; align-self: stretch; padding: .55rem; gap: .25rem; }
+      .card-meta { font-size: .72rem; line-height: 1.25; gap: .25rem; flex-wrap: wrap; }
+      .card h3 { font-size: .92rem; line-height: 1.3; overflow-wrap: anywhere; }
+      .card p {
+        font-size: .78rem;
+        line-height: 1.35;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 2;
+        overflow: hidden;
+        overflow-wrap: anywhere;
+      }
+      .card-foot { gap: .15rem .35rem; padding-top: .1rem; font-size: .75rem; }
+      .card-foot button, .card-foot a {
+        min-height: 44px;
+        padding: .2rem .35rem;
+        font-size: .75rem;
+        display: inline-flex;
+        align-items: center;
+      }
+      .source-errors { font-size: .75rem; margin-bottom: .4rem; }
+    }
 
     .empty {
       background: var(--paper);
