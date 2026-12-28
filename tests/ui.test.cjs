@@ -31,7 +31,8 @@ test('Rubrik, Merkliste, Wiederherstellung, Lesestatus, Aktualisierung und Offli
   assert.ok(buttons(doc,'Smart Home'));
   const title=doc.querySelector('article h3').textContent;
   doc.querySelector('.toggle-save').click();
-  assert.equal(doc.querySelector('.toggle-save').textContent,'Gemerkt');
+  assert.equal(doc.querySelector('.toggle-save').textContent,'★');
+  assert.equal(doc.querySelector('.toggle-save').getAttribute('aria-pressed'),'true');
   buttons(doc,'Merkliste').click();
   assert.equal(doc.querySelectorAll('article.card').length,1);
   assert.equal(doc.querySelector('article h3').textContent,title);
@@ -39,7 +40,7 @@ test('Rubrik, Merkliste, Wiederherstellung, Lesestatus, Aktualisierung und Offli
   try{await settle();assert.equal(reopened.doc.querySelector('article h3').textContent,title);}finally{reopened.dom.window.close();}
   buttons(doc,'Lokales').click();
   assert.equal(doc.querySelectorAll('article.card').length,30);
-  doc.querySelector('.toggle-read').click();
+  doc.querySelector('article h3 a').click();
   assert.equal(doc.querySelectorAll('.card.read').length,1);
   buttons(doc,'Nur Ungelesene').click();
   assert.equal(doc.querySelectorAll('article.card').length,29);
@@ -80,7 +81,9 @@ test('Kompaktkarten: vollständige Überschrift, keine Vorschautexte, Quelle, Da
   assert.equal(card.querySelectorAll('.card-body p').length,0);
   assert.ok(!card.textContent.includes('EINDEUTIGER VORSCHAUTEXT'));
   assert.ok(card.querySelector('.card-meta').textContent.trim());
-  assert.ok(card.querySelector('.toggle-save'));assert.ok(card.querySelector('.card-foot a'));
+  assert.equal(card.querySelector('.toggle-save').textContent,'☆');assert.ok(card.querySelector('h3 a'));
+  assert.equal(card.querySelectorAll('a').length,1);assert.equal(card.querySelector('.toggle-read'),null);
+  assert.equal(card.querySelector('.toggle-save').getAttribute('aria-label'),'Artikel merken');
   assert.equal(app.doc.querySelector('input[type=search], #markAllReadBtn, .toolbar'),null);
   assert.equal(app.doc.querySelectorAll('article.card').length,30);
  }finally{app.dom.window.close();}
@@ -96,5 +99,36 @@ test('Schlagzeilen mischen gleichzeitige Verlage, ältere Zeitfenster bleiben da
   const ids=[...app.doc.querySelectorAll('article.card')].map(a=>a.dataset.id);
   assert.equal(ids.length,8);assert.equal(ids[0],'0');assert.equal(ids[1],'3');assert.equal(ids[2],'4');assert.equal(ids[3],'6');assert.equal(ids.at(-1),'old');
   assert.equal(new Set(ids).size,8);
+ }finally{app.dom.window.close();}
+});
+
+test('Leseliste: Stern speichert ohne Lesestatus, Überschrift öffnet/markiert, relative Zeit und alte Merkliste bleiben',async()=>{
+ const stamp=new Date(Date.now()-65*60000).toISOString();
+ const entry={id:'a',topic:'Schlagzeilen',title:'Aktuelle Meldung',source:'Quelle',url:'https://example.test/a',date:stamp};
+ const second={...entry,id:'b',url:'https://example.test/b',title:'Weitere Meldung'};
+ const old={...entry,id:'saved-old',url:'https://example.test/old',title:'Früher gemerkt'};
+ const app=setup({payload:{...data,articles:[entry,second]},storage:{morgenblick_bookmarks_v1:JSON.stringify([old])}});
+ try{
+  await settle();
+  const doc=app.doc;
+  assert.match(doc.querySelector('time').textContent,/Vor 1 Stunde/);
+  const a=doc.querySelector('[data-id="a"]');
+  assert.equal(a.querySelector('a').target,'_blank');
+  a.querySelector('.toggle-save').click();
+  assert.equal(doc.querySelector('[data-id="a"] .toggle-save').textContent,'★');
+  assert.equal(doc.querySelectorAll('.card.read').length,0);
+  buttons(doc,'Nur Ungelesene').click();
+  doc.querySelector('[data-id="a"] h3 a').click();
+  await settle();
+  assert.equal(doc.querySelectorAll('article.card').length,1);
+  assert.ok(JSON.parse(app.storage().morgenblick_read_ids_v1).includes('a'));
+  buttons(doc,'Nur Ungelesene').click();
+  buttons(doc,'Merkliste').click();
+  assert.equal(doc.querySelectorAll('article.card').length,2);
+  assert.ok(doc.querySelector('[data-id="saved-old"]'));
+  doc.querySelector('[data-id="a"] .toggle-save').click();
+  assert.equal(doc.querySelectorAll('article.card').length,1);
+  assert.ok(doc.querySelector('[data-id="saved-old"]'));
+  assert.deepEqual(app.errors,[]);
  }finally{app.dom.window.close();}
 });

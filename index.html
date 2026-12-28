@@ -149,103 +149,86 @@
       font-size: 1.25rem;
     }
 
+    /* Ruhige einspaltige Leseliste, Bild rechts wie in einer Tageszeitung. */
+    main { max-width: 920px; }
     .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
-      gap: 0.65rem;
-    }
-
-    article.card {
       background: var(--paper);
       border: 1px solid var(--line);
-      border-radius: var(--radius);
+      border-radius: 12px;
       overflow: hidden;
-      display: flex;
-      flex-direction: row;
-      align-items: flex-start;
     }
-
-    article.card.read {
-      opacity: 0.6;
+    article.card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas: "body media" "foot foot";
+      column-gap: 1rem;
+      padding: .8rem 1rem .25rem;
+      border-bottom: 1px solid var(--line);
+      background: var(--paper);
     }
-
+    article.card:last-child { border-bottom: 0; }
+    .card-body { grid-area: body; min-width: 0; }
     .card-media {
-      flex: 0 0 clamp(88px, 12vw, 128px);
+      grid-area: media;
+      width: clamp(88px, 16vw, 144px);
       aspect-ratio: 4 / 3;
-      margin: .65rem 0 .65rem .65rem;
-      border-radius: 6px;
-      background: #ece7dc;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      color: var(--muted);
-      font-size: 0.8rem;
+      border-radius: 11px;
       overflow: hidden;
+      background: #ece7dc;
     }
-
     .card-media img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+      width: 100%; height: 100%;
+      object-fit: cover; display: block;
     }
-
-    .card-body {
-      padding: .6rem .65rem;
-      display: flex;
-      flex-direction: column;
-      gap: .3rem;
-      flex: 1;
-      min-width: 0;
-      align-self: stretch;
-    }
-
-    .card-meta {
-      display: flex;
-      justify-content: space-between;
-      gap: .2rem .5rem;
-      font-size: .75rem;
-      flex-wrap: wrap;
-      color: var(--muted);
-    }
-
     .card h3 {
       margin: 0;
-      font-size: 1rem;
-      line-height: 1.3;
-      font-weight: 600;
+      font-size: clamp(1rem, 2.2vw, 1.2rem);
+      line-height: 1.42;
+      font-weight: 400;
       overflow-wrap: anywhere;
     }
-
-    .card h3 a {
-      color: inherit;
-      text-decoration: none;
+    .card h3 a { color: inherit; text-decoration: none; }
+    .card h3 a:hover { text-decoration: underline; }
+    .card h3 a:focus-visible, .toggle-save:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 3px;
     }
-
-    .card h3 a:hover {
-      text-decoration: underline;
-    }
-
     .card-foot {
-      margin-top: auto;
-      padding-top: .15rem;
+      grid-area: foot;
       display: flex;
+      align-items: center;
       justify-content: space-between;
-      align-items: center;
-      gap: .2rem .35rem;
-      font-size: .78rem;
+      gap: .45rem;
+      margin-top: .15rem;
+    }
+    .card-meta {
+      min-width: 0;
+      display: flex;
       flex-wrap: wrap;
+      align-items: baseline;
+      column-gap: .35rem;
+      row-gap: .08rem;
+      color: var(--muted);
+      font-size: .79rem;
+      overflow-wrap: anywhere;
     }
-
-    .card-foot button, .card-foot a {
+    .read-label:not([hidden])::before { content: "· "; }
+    .toggle-save {
+      flex: 0 0 44px;
       min-height: 44px;
-      padding: .2rem .35rem;
-      font-size: .75rem;
-      display: inline-flex;
-      align-items: center;
+      padding: 0;
+      display: grid;
+      place-items: center;
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--ink);
+      font-size: 1.45rem;
+      line-height: 1;
     }
-
-    .saved { background: var(--accent-soft); border-color: var(--accent); }
+    .toggle-save:hover { background: var(--accent-soft); }
+    .toggle-save.saved { color: var(--accent); background: var(--accent-soft); }
+    .cached-label { display: block; margin-top: .2rem; }
     .source-errors { color: var(--warn); font-size: .82rem; margin-bottom: .85rem; }
     .source-errors summary { cursor: pointer; }
     .source-errors ul { margin: .4rem 0 0; padding-left: 1.4rem; overflow-wrap: anywhere; }
@@ -269,25 +252,10 @@
       main { margin: .55rem auto 2rem; padding: 0 .65rem; }
       .section-head { margin: .65rem 0 .5rem; padding-bottom: .2rem; }
       .section-head h2 { font-size: 1.1rem; }
-      .grid { grid-template-columns: minmax(0, 1fr); gap: .45rem; }
-      article.card { flex-direction: row; align-items: flex-start; }
-      .card-media {
-        flex: 0 0 clamp(80px, 26vw, 112px);
-        aspect-ratio: 4 / 3;
-        margin: .55rem 0 .55rem .55rem;
-        border-radius: 6px;
-      }
-      .card-body { min-width: 0; align-self: stretch; padding: .55rem; gap: .25rem; }
-      .card-meta { font-size: .72rem; line-height: 1.25; gap: .25rem; flex-wrap: wrap; }
-      .card h3 { font-size: .92rem; line-height: 1.3; overflow-wrap: anywhere; }
-      .card-foot { gap: .15rem .35rem; padding-top: .1rem; font-size: .75rem; }
-      .card-foot button, .card-foot a {
-        min-height: 44px;
-        padding: .2rem .35rem;
-        font-size: .75rem;
-        display: inline-flex;
-        align-items: center;
-      }
+      article.card { padding: .65rem .65rem .15rem; column-gap: .6rem; }
+      .card-media { width: clamp(78px, 24vw, 108px); border-radius: 9px; }
+      .card h3 { font-size: .98rem; line-height: 1.38; }
+      .card-meta { font-size: .74rem; }
       .source-errors { font-size: .75rem; margin-bottom: .4rem; }
     }
 
@@ -408,6 +376,22 @@
         minute: "2-digit"
       });
     }
+    function articleAge(iso) {
+      if (!iso) return "";
+      const stamp = Date.parse(iso);
+      if (!Number.isFinite(stamp)) return "";
+      const elapsed = Date.now() - stamp;
+      if (elapsed < 0) return formatTime(iso);
+      const minutes = Math.floor(elapsed / 60000);
+      if (minutes === 0) return "Gerade eben";
+      if (minutes < 60) return `Vor ${minutes} Min.`;
+      const hours = Math.floor(minutes / 60);
+      if (hours < 24) return hours === 1 ? "Vor 1 Stunde" : `Vor ${hours} Stunden`;
+      const days = Math.floor(hours / 24);
+      if (days < 7) return days === 1 ? "Vor 1 Tag" : `Vor ${days} Tagen`;
+      return formatTime(iso);
+    }
+
 
     // In den Schlagzeilen möglichst verschiedene Verlage direkt nebeneinander.
     // Nur innerhalb von 15-Minuten-Zeitfenstern mischen; ältere Gruppen bleiben
@@ -503,19 +487,19 @@
             : "";
           html += `
             <article class="card ${isRead ? "read" : ""}" data-id="${escapeHtml(a.id)}">
-              ${media ? `<div class="card-media">${media}</div>` : ""}
               <div class="card-body">
                 <h3><a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title || "")}</a></h3>
+                ${a.evergreen ? '<span class="cached-label">Dauerhafter Tipp · ohne Aktualitätsdatum</span>' : a.cached ? '<span class="cached-label">Vorherige Ausgabe</span>' : a.olderReference ? '<span class="cached-label">Älterer Fachbeitrag</span>' : ""}
+              </div>
+              ${media ? `<div class="card-media">${media}</div>` : ""}
+              <div class="card-foot">
                 <div class="card-meta">
                   <span>${escapeHtml(a.source || "")}</span>
-                  <span>${a.evergreen ? "Rezept / Tipp" : formatTime(a.date)}</span>
+                  ${a.contentType === "video" ? "<span>· Video</span>" : ""}
+                  ${a.evergreen ? '<span>· Rezept / Tipp</span>' : articleAge(a.date) ? `<time datetime="${escapeHtml(a.date)}" title="${escapeHtml(formatTime(a.date))}">· ${escapeHtml(articleAge(a.date))}</time>` : ""}
+                  <span class="read-label" ${isRead ? "" : "hidden"}>Gelesen</span>
                 </div>
-                ${a.evergreen ? '<span class="cached-label">Dauerhafter Ratgeber · ohne Aktualitätsdatum</span>' : a.cached ? '<span class="cached-label">Vorherige Ausgabe</span>' : ""}
-                <div class="card-foot">
-                  <button type="button" class="toggle-read">${isRead ? "Als ungelesen" : "Gelesen"}</button>
-                  <button type="button" class="toggle-save ${isSaved ? "saved" : ""}" aria-pressed="${isSaved}">${isSaved ? "Gemerkt" : "Merken"}</button>
-                  <a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">Lesen →</a>
-                </div>
+                <button type="button" class="toggle-save ${isSaved ? "saved" : ""}" aria-pressed="${isSaved}" aria-label="${isSaved ? "Aus Merkliste entfernen" : "Artikel merken"}" title="${isSaved ? "Aus Merkliste entfernen" : "Artikel merken"}"><span aria-hidden="true">${isSaved ? "★" : "☆"}</span></button>
               </div>
             </article>`;
         }
@@ -523,17 +507,6 @@
       }
 
       contentEl.innerHTML = html;
-
-      contentEl.querySelectorAll(".toggle-read").forEach((btn) => {
-        btn.addEventListener("click", () => {
-          const card = btn.closest("article.card");
-          const id = card.dataset.id;
-          if (readIds.has(id)) readIds.delete(id);
-          else readIds.add(id);
-          saveReadIds();
-          renderArticles();
-        });
-      });
 
       contentEl.querySelectorAll(".toggle-save").forEach((btn) => {
         btn.addEventListener("click", () => {
@@ -545,19 +518,27 @@
             if (item) saved.set(id, item);
           }
           if (!saveBookmarks()) saved = previous;
+          const restoreFocus = document.activeElement === btn;
           renderArticles();
+          if (restoreFocus) {
+            const same = [...contentEl.querySelectorAll("article.card")].find(card => card.dataset.id === id);
+            (same?.querySelector(".toggle-save") || contentEl.querySelector(".toggle-save") || topicsNavEl.querySelector(".active"))?.focus();
+          }
         });
       });
 
-      contentEl.querySelectorAll("article.card a").forEach((link) => {
-        link.addEventListener("click", () => {
+      contentEl.querySelectorAll("article.card h3 a").forEach((link) => {
+        const markOpened = () => {
           const card = link.closest("article.card");
-          if (card) {
-            readIds.add(card.dataset.id);
-            saveReadIds();
-            card.classList.add("read");
-          }
-        });
+          if (!card) return;
+          readIds.add(card.dataset.id);
+          saveReadIds();
+          card.classList.add("read");
+          card.querySelector(".read-label").hidden = false;
+          if (onlyUnread) setTimeout(renderArticles, 0);
+        };
+        link.addEventListener("click", markOpened);
+        link.addEventListener("auxclick", event => { if (event.button === 1) markOpened(); });
       });
     }
 
