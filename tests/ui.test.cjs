@@ -114,6 +114,11 @@ test('Leseliste: Stern speichert ohne Lesestatus, Überschrift öffnet/markiert,
   assert.match(doc.querySelector('time').textContent,/Vor 1 Stunde/);
   const a=doc.querySelector('[data-id="a"]');
   assert.equal(a.querySelector('a').target,'_blank');
+  const star=a.querySelector('.toggle-save');
+  assert.equal(star.closest('.card-meta').parentElement.className,'card-body');
+  assert.equal(star.previousElementSibling.tagName,'TIME');
+  assert.equal(star.parentElement.nextElementSibling.className,'read-label');
+
   a.querySelector('.toggle-save').click();
   assert.equal(doc.querySelector('[data-id="a"] .toggle-save').textContent,'★');
   assert.equal(doc.querySelectorAll('.card.read').length,0);

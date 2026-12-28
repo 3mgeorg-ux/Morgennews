@@ -160,13 +160,15 @@
     article.card {
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto;
-      grid-template-areas: "body media" "foot foot";
+      grid-template-areas: "body media";
+      align-items: start;
       column-gap: 1rem;
-      padding: .8rem 1rem .25rem;
+      padding: .65rem 1rem .3rem;
       border-bottom: 1px solid var(--line);
       background: var(--paper);
     }
     article.card:last-child { border-bottom: 0; }
+    article.card:not(:has(.card-media)) { grid-template-columns: minmax(0, 1fr); grid-template-areas: "body"; }
     .card-body { grid-area: body; min-width: 0; }
     .card-media {
       grid-area: media;
@@ -194,28 +196,28 @@
       outline-offset: 3px;
       border-radius: 3px;
     }
-    .card-foot {
-      grid-area: foot;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: .45rem;
-      margin-top: .15rem;
-    }
     .card-meta {
       min-width: 0;
       display: flex;
       flex-wrap: wrap;
-      align-items: baseline;
+      align-items: center;
       column-gap: .35rem;
-      row-gap: .08rem;
+      row-gap: 0;
       color: var(--muted);
       font-size: .79rem;
       overflow-wrap: anywhere;
     }
+    .card-age-save {
+      display: inline-flex;
+      align-items: center;
+      gap: .1rem;
+      max-width: 100%;
+    }
+    .card-age-save time { min-width: 0; }
     .read-label:not([hidden])::before { content: "· "; }
     .toggle-save {
       flex: 0 0 44px;
+      width: 44px;
       min-height: 44px;
       padding: 0;
       display: grid;
@@ -252,7 +254,7 @@
       main { margin: .55rem auto 2rem; padding: 0 .65rem; }
       .section-head { margin: .65rem 0 .5rem; padding-bottom: .2rem; }
       .section-head h2 { font-size: 1.1rem; }
-      article.card { padding: .65rem .65rem .15rem; column-gap: .6rem; }
+      article.card { padding: .55rem .65rem .25rem; column-gap: .6rem; }
       .card-media { width: clamp(78px, 24vw, 108px); border-radius: 9px; }
       .card h3 { font-size: .98rem; line-height: 1.38; }
       .card-meta { font-size: .74rem; }
@@ -490,17 +492,15 @@
               <div class="card-body">
                 <h3><a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title || "")}</a></h3>
                 ${a.evergreen ? '<span class="cached-label">Dauerhafter Tipp · ohne Aktualitätsdatum</span>' : a.cached ? '<span class="cached-label">Vorherige Ausgabe</span>' : a.olderReference ? '<span class="cached-label">Älterer Fachbeitrag</span>' : ""}
-              </div>
-              ${media ? `<div class="card-media">${media}</div>` : ""}
-              <div class="card-foot">
                 <div class="card-meta">
                   <span>${escapeHtml(a.source || "")}</span>
                   ${a.contentType === "video" ? "<span>· Video</span>" : ""}
-                  ${a.evergreen ? '<span>· Rezept / Tipp</span>' : articleAge(a.date) ? `<time datetime="${escapeHtml(a.date)}" title="${escapeHtml(formatTime(a.date))}">· ${escapeHtml(articleAge(a.date))}</time>` : ""}
+                  <span class="card-age-save">${a.evergreen ? '<span>· Rezept / Tipp</span>' : articleAge(a.date) ? `<time datetime="${escapeHtml(a.date)}" title="${escapeHtml(formatTime(a.date))}">· ${escapeHtml(articleAge(a.date))}</time>` : ""}
+                  <button type="button" class="toggle-save ${isSaved ? "saved" : ""}" aria-pressed="${isSaved}" aria-label="${isSaved ? "Aus Merkliste entfernen" : "Artikel merken"}" title="${isSaved ? "Aus Merkliste entfernen" : "Artikel merken"}"><span aria-hidden="true">${isSaved ? "★" : "☆"}</span></button></span>
                   <span class="read-label" ${isRead ? "" : "hidden"}>Gelesen</span>
                 </div>
-                <button type="button" class="toggle-save ${isSaved ? "saved" : ""}" aria-pressed="${isSaved}" aria-label="${isSaved ? "Aus Merkliste entfernen" : "Artikel merken"}" title="${isSaved ? "Aus Merkliste entfernen" : "Artikel merken"}"><span aria-hidden="true">${isSaved ? "★" : "☆"}</span></button>
               </div>
+              ${media ? `<div class="card-media">${media}</div>` : ""}
             </article>`;
         }
         html += `</div></section>`;
