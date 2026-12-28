@@ -48,8 +48,8 @@ export const FEEDS = {
   "Rente & Soziales": [feed("Rentenbescheid24","https://rentenbescheid24.de/feed/"),feed("Gegen Hartz","https://www.gegen-hartz.de/feed"),google("Google News Rente","(Rente OR Aktivrente OR Sozialversicherung OR Grundsicherung) when:7d")],
   "Digital": [HEISE,GOLEM,feed("Teltarif","https://www.teltarif.de/feed/news/20.rss2"),feed("Notebookcheck","https://www.notebookcheck.com/News.37.100.html"),feed("Netzwelt","https://feeds.feedburner.com/netzwelt"),feed("PC-WELT","https://www.pcwelt.de/feed?story_types=news%2Cfeature"),feed("Caschys Blog","https://stadt-bremerhaven.de/feed/"),feed("t-online Digital","https://www.t-online.de/digital/feed.rss")],
   "Honor Huawei": [feed("Huawei Blog","https://www.huaweiblog.de/feed/"),google("Honor","(Honor Smartphone OR Honor Tablet OR Honor Magic) when:30d"),google("Huawei","(Huawei Smartphone OR Huawei MatePad OR Huawei Watch) when:30d")],
-  "E-Bike": [feed("wattmoves","https://wattmoves.de/feed/"),feed("E-Bike News","https://ebike-news.de/feed/"),feed("Pedelec & Elektro-Fahrrad","https://www.pedelec-elektro-fahrrad.de/feed/"),google("Google News E-Bike","(E-Bike OR Pedelec OR Brose E-Bike) when:14d")],
-  "Kochen": [feed("Gaumenfreundin","https://www.gaumenfreundin.de/feed/"),feed("Einfach Malene","https://www.einfachmalene.de/feed/"),feed("Emmi kocht einfach","https://emmikochteinfach.de/feed/"),google("Google News Kochen","(Kochrezept OR Rezepte OR Kochtechnik) when:14d")],
+  "E-Bike": [feed("wattmoves","https://wattmoves.de/feed/"),feed("Pedelec & Elektro-Fahrrad","https://www.pedelec-elektro-fahrrad.de/feed/"),feed("eMTB-News","https://www.emtb-news.de/news/feed/"),feed("Nimms Rad","https://www.nimms-rad.de/news/feed/"),google("Google News E-Bike","(E-Bike OR Pedelec OR Brose E-Bike) when:14d")],
+  "Kochen": [feed("Gaumenfreundin","https://www.gaumenfreundin.de/feed/"),feed("Einfach Malene","https://www.einfachmalene.de/feed/"),feed("Emmi kocht einfach","https://emmikochteinfach.de/feed/"),feed("Chefkoch – Tagesrezepte","https://www.chefkoch.de/recipe-of-the-day/rss"),google("Google News Kochen","(Kochrezept OR Rezepte OR Kochtechnik) when:14d")],
   "Brot backen": [feed("Plötzblog","https://www.ploetzblog.de/feed"),feed("Brotbackliebe und mehr","https://brotbackliebeundmehr.com/feed/"),google("Google News Brot backen","(Sauerteig OR Brot backen OR Brötchen backen) when:30d")],
   "Ninja Küche": [
     google("Ninja Combi",'"Ninja Combi" (Rezept OR Tipps OR Anleitung OR Video)'),
@@ -226,8 +226,8 @@ export function relevant(a){
     case "Politik": return /politik|regierung|bundeskanzler|minister|bundestag|parlament|koalition|wahl|opposition|partei|europäische union|\beu\b|\bnato\b|diplomat|staatschef|präsident|gesetz|haushalt|afd|\bcdu\b|\bcsu\b|\bspd\b|grüne|linke|\bfdp\b|\bbsw\b/i.test(t);
     case "Rente & Soziales": return /rente|rentner|sozialversicherung|grundsicherung|bürgergeld|pflegeversicherung|sozialhilfe|sozialleistung/i.test(t);
     case "Honor Huawei": return /\b(honor|huawei|matepad|matebook|mate\s?\d+)\b/i.test(t)&&/smartphone|handy|tablet|magic|mate|watch|nova|pura|fold|android|harmonyos|technik|mobil/i.test(t);
-    case "E-Bike": return /e[- ]?bike|pedelec|brose.{0,30}(?:motor|rad)|elektrofahrrad/i.test(t)&&!/\b(unfall|diebstahl|gestohlen|verletzte|tödlich)\b/i.test(t);
-    case "Kochen": return /rezept|koch(?:en|technik|tipp)|küchentipp|zubereit|gerichte/i.test(t);
+    case "E-Bike": return /e[- ]?bike|e[- ]?mtb|e[- ]?mountainbike|e[- ]?enduro|pedelec|brose.{0,30}(?:motor|rad)|elektrofahrrad/i.test(t)&&!/unfall|diebstahl|gestohl|entwend|festnahme|geschossen|schießt|schoss|verletz|tödlich|verlosung|gewinnspiel/i.test(a.title);
+    case "Kochen": return !/\be[- ]?rezept|viagra|arznei|apotheke|krankengeld|e[- ]?card|patient|belieferungsfrist|verschreibung/i.test(a.title)&&(/rezept|koch(?:en|technik|tipp)|küchentipp|zubereit|gerichte/i.test(t)||(a.recipeCategory===true&&FEEDS.Kochen.some(src=>!src.google&&src.name===a.feed)));
     case "Brot backen": return (/Plötzblog|Brotbackliebe/i.test(a.feed||"")&&/brot|brötchen|sauerteig|teig|back/i.test(t))||/sauerteig|brot.{0,20}(?:backen|rezept|teig)|(?:backen|rezept|teig).{0,20}brot|brötchen.{0,20}(?:backen|rezept)|brotteig/i.test(t);
     case "Ninja Küche": return Boolean(ninjaDevice(a))&&!/günstiger|preis|\bangebot\b|\bsale\b|\bspare\b|\bkosten?\b|\bamazon\b|\beuro\b|€|statt\s+ninja|ninjas?\s+slushi\s+twist/i.test(a.title)&&/rezept|tipp|anleitung|zubereit|kochprogramm|programme.{0,30}getestet|frozen cocktails|bedienung|faq/i.test(t);
     case "Gastro/Kita": return !/\bm\s*\/\s*w\s*\/\s*d\b|\ball gender\b|auszubildende|^ausbildung |karrierechance|stellenangebot|jobangebot/i.test(a.title)&&/gastro|küche|koch|essen|verpflegung|speise|restaurant|hotel|catering|lebensmittel|hygiene|ernährung|dge/i.test(t);
@@ -257,10 +257,17 @@ export function parseFeedXml(xml,topic,src,now=Date.now()){
     const date=Date.parse(plain(tag(block,["pubDate","published","dc:date","updated"])));
     if(!title||!url||!Number.isFinite(date)||date>now+5*60000)continue;
     validEntries++;
-    if(AD.test(plain(tag(block,["category"]))))continue;
+    const categories=[...(block.matchAll(/<category\b[^>]*>([\s\S]*?)<\/category\s*>/gi))].map(m=>plain(m[1]));
+    if(topic==="Kochen"?categories.some(c=>AD.test(c)):AD.test(plain(tag(block,["category"]))))continue;
     let summary=plain(tag(block,["description","summary","content:encoded","content"])).slice(0,260);
     if(src.google&&[titleKey(title),titleKey(title+" "+publisher)].includes(titleKey(summary)))summary="";
     const item={id:(topic+":"+url).slice(0,180),topic,title,source:publisher,feed:src.name,date:new Date(date).toISOString(),summary,url,image:extractImage(block,src.url)};
+    if(topic==="Kochen"&&!src.google&&FEEDS.Kochen.some(s=>!s.google&&s.url===src.url&&s.name===src.name)){
+      // Rezeptkategorien echter Originalfeeds und der ausdrücklich als Tagesrezept
+      // veröffentlichte Chefkoch-Feed; dessen Datum bezeichnet die Tagesempfehlung.
+      const daily=src.url==="https://www.chefkoch.de/recipe-of-the-day/rss"&&/^https:\/\/www\.chefkoch\.de\/rezepte\/\d+\//i.test(url);
+      if(daily||categories.some(c=>/rezepte?/i.test(c)))item.recipeCategory=true;
+    }
     if(topic==="Ninja Küche")item.device=ninjaDevice(item);
     if(!badItem(item)&&relevant(item))articles.push(item);
   }
@@ -283,7 +290,11 @@ function unique(items){
 }
 const recentFirst=(a,b)=>(Date.parse(b.date)||0)-(Date.parse(a.date)||0);
 export function pickArticles(items,topic,now=Date.now()){
-  const candidates=unique(items.filter(a=>fresh(a,now)&&!badItem(a)&&relevant(a)).sort(recentFirst));
+  const isGoogle=a=>/^Google News/i.test(a.feed||"")||hostRoot(a.url)==="google.com";
+  const targeted=topic==="E-Bike"||topic==="Kochen";
+  // In diesen Rubriken hat ein identischer Originalartikel mit echtem Quellbild
+  // Vorrang vor dem möglicherweise neu datierten Google-Weiterleitungslink.
+  const candidates=unique(items.filter(a=>fresh(a,now)&&!badItem(a)&&relevant(a)).sort((a,b)=>targeted?(Number(isGoogle(a))-Number(isGoogle(b))||recentFirst(a,b)):recentFirst(a,b))).sort(recentFirst);
   // Schlagzeilen: zunächst die neueste Ausgabe der letzten 24 Stunden
   // ausgewogen über alle verfügbaren Verlage verteilen. Kein Verlag erhält
   // eine Sonderbehandlung. Bei wenigen Treffern flexibel auffüllen, ohne
@@ -311,13 +322,12 @@ export function pickArticles(items,topic,now=Date.now()){
   const guides=topic==="Ninja Küche"?candidates.filter(a=>a.evergreen):[];
   const sorted=candidates.filter(a=>!a.evergreen);
   // Fachrubriken: frische Originalquellen vor Google-Suchtreffern, danach wieder chronologisch.
-  if(["Rente & Soziales","E-Bike"].includes(topic)){
-    const isGoogle=a=>/^Google News/i.test(a.feed||"")||hostRoot(a.url)==="google.com";
+  if(["Rente & Soziales","E-Bike","Kochen"].includes(topic)){
     sorted.sort((a,b)=>Number(isGoogle(a))-Number(isGoogle(b))||recentFirst(a,b));
   }
   const counts=new Map(), selected=[];
   for(const a of guides)counts.set(ninjaDevice(a),(counts.get(ninjaDevice(a))||0)+1);
-  const max=topic==="Ninja Küche"?10:15;
+  const max=topic==="Ninja Küche"?10:topic==="Kochen"?12:15;
   for(const a of sorted){
     const key=topic==="Ninja Küche"?ninjaDevice(a):sourceKey(a.source);
     if((counts.get(key)||0)>=max)continue;

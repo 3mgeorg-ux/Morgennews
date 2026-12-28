@@ -145,3 +145,32 @@ test('Schlagzeilen: frische echte Artikel gehen vor altem oder übernommenem Ang
  assert.equal(out.length,30);assert.ok(out.every(a=>['A','B'].includes(a.source)));
  assert.equal(pickArticles([row(1,'A',1),row(2,'B',2)],'Schlagzeilen',now).length,2);
 });
+
+test('Kochen: echte Rezeptkategorien, Tagesrezepte und keine medizinischen Rezepte',async()=>{
+ const {FEEDS}=await import('../scripts/build-news.mjs');
+ const gaumen=FEEDS.Kochen.find(s=>s.name==='Gaumenfreundin');
+ const chef=FEEDS.Kochen.find(s=>s.name==='Chefkoch – Tagesrezepte');
+ const recipe=item('Kartoffelsalat','https://www.gaumenfreundin.de/kartoffelsalat/',date,'<category>Rezepte</category><media:thumbnail url="https://www.gaumenfreundin.de/salat.jpg"/>');
+ assert.equal(parseFeedXml(rss(recipe),'Kochen',gaumen,now).articles.length,1);
+ assert.equal(parseFeedXml(rss(recipe),'Kochen',src,now).articles.length,0);
+ assert.equal(parseFeedXml(rss(item('E-Rezept in der Apotheke')),'Kochen',src,now).articles.length,0);
+ const daily=item('Kartoffelsalat','https://www.chefkoch.de/rezepte/123/kartoffelsalat.html',date,'<media:thumbnail url="https://img.chefkoch-cdn.de/salat.jpg"/>');
+ assert.equal(parseFeedXml(rss(daily),'Kochen',chef,now).articles[0].image,'https://img.chefkoch-cdn.de/salat.jpg');
+ assert.equal(parseFeedXml(rss(item('Kartoffelsalat','https://www.chefkoch.de/werbung')),'Kochen',chef,now).articles.length,0);
+});
+test('E-Bike: E-MTB und E-Enduro statt Unfall- und Gewinnspielmeldungen',()=>{
+ const rows=['E-MTB Innovation','E-Enduro Testfahrt','E-Bike Unfall','E-Bike Gewinnspiel','E-Bikes gestohlen'].map((t,i)=>item(t,'https://example.test/'+i));
+ assert.deepEqual(parseFeedXml(rss(...rows),'E-Bike',src,now).articles.map(a=>a.title),['E-MTB Innovation','E-Enduro Testfahrt']);
+});
+test('E-Bike und Kochen: gleiche Originalmeldung gewinnt vor Google, Zeitfolge und Limit bleiben',()=>{
+ for(const topic of ['E-Bike','Kochen']){
+  const title=topic==='E-Bike'?'E-Bike Test':'Rezept Kartoffelsalat';
+  const base={topic,title,source:'Original',feed:'Original',date:'2026-12-26T09:00:00Z',url:'https://example.test/a',image:'https://example.test/a.jpg'};
+  const google={...base,feed:'Google News',url:'https://news.google.com/rss/articles/a',date:'2026-12-26T11:00:00Z',image:''};
+  const others=Array.from({length:50},(_,i)=>({...base,source:'Quelle '+i%4,feed:'Quelle '+i%4,title:title+' '+i,url:'https://example.test/'+i}));
+  const chosen=pickArticles([google,base,...others],topic,now);
+  assert.equal(chosen.length,30);
+  assert.equal(chosen.find(a=>a.title===title)?.url,base.url);
+  assert.ok(chosen.every((a,i)=>i===0||Date.parse(chosen[i-1].date)>=Date.parse(a.date)));
+ }
+});
