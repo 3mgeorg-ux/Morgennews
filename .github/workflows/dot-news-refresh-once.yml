@@ -1,0 +1,29 @@
+name: One-time requested news refresh
+on:
+  push:
+    branches: [dot/news-refresh-now-20261228]
+    paths: ['.github/workflows/dot-news-refresh-once.yml']
+permissions:
+  actions: write
+  contents: read
+jobs:
+  dispatch:
+    if: github.ref == 'refs/heads/dot/news-refresh-now-20261228'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger the existing main news workflow if still stale
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo=3mgeorg-ux/Morgennews
+          doc=$(gh api "repos/$repo/contents/news.json?ref=main" --jq .content | base64 -d)
+          edition=$(jq -r '.checkedAt // .generatedAt' <<<"$doc")
+          age=$(( $(date +%s) - $(date -d "$edition" +%s) ))
+          if [ "$age" -lt 1800 ]; then echo "Already fresh; no dispatch."; exit 0; fi
+          for status in queued in_progress waiting requested pending; do
+            n=$(gh api "repos/$repo/actions/workflows/morgenblick.yml/runs?branch=main&status=$status&per_page=1" --jq .total_count)
+            if [ "$n" -gt 0 ]; then echo "Existing news run active; no dispatch."; exit 0; fi
+          done
+          gh workflow run morgenblick.yml --repo "$repo" --ref main
+          echo "Requested ordinary news refresh only; no code release."
