@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T14:32:47.721Z",
-  "checkedAt": "2026-12-28T14:32:47.721Z",
+  "generatedAt": "2026-12-28T15:24:37.408Z",
+  "checkedAt": "2026-12-28T15:24:37.408Z",
   "maxPerTopic": 30,
   "totalArticles": 425,
   "topics": [
@@ -35,32 +35,32 @@
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 44,
-          "accepted": 44
+          "entries": 41,
+          "accepted": 41
         },
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 177,
-          "accepted": 175
+          "entries": 179,
+          "accepted": 177
         },
         {
           "name": "n-tv",
           "ok": true,
-          "entries": 49,
-          "accepted": 49
+          "entries": 50,
+          "accepted": 50
         },
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 168,
-          "accepted": 167
+          "entries": 170,
+          "accepted": 169
         },
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 37,
-          "accepted": 37
+          "entries": 38,
+          "accepted": 38
         },
         {
           "name": "WELT",
@@ -102,7 +102,7 @@
         {
           "name": "hessenschau",
           "ok": true,
-          "entries": 39,
+          "entries": 40,
           "accepted": 1
         },
         {
@@ -115,13 +115,13 @@
           "name": "Rheingau und Walluf",
           "ok": true,
           "entries": 69,
-          "accepted": 36
+          "accepted": 35
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 86
+          "accepted": 85
         }
       ]
     },
@@ -134,7 +134,7 @@
           "name": "Tagesschau Politik",
           "ok": true,
           "entries": 49,
-          "accepted": 27
+          "accepted": 26
         },
         {
           "name": "Deutschlandfunk Politik",
@@ -152,7 +152,7 @@
           "name": "NIUS",
           "ok": true,
           "entries": 50,
-          "accepted": 17
+          "accepted": 18
         },
         {
           "name": "COMPACT",
@@ -222,7 +222,7 @@
           "name": "Gegen Hartz",
           "ok": true,
           "entries": 24,
-          "accepted": 16
+          "accepted": 17
         },
         {
           "name": "Google News Rente",
@@ -265,7 +265,7 @@
           "name": "Netzwelt",
           "ok": true,
           "entries": 22,
-          "accepted": 18
+          "accepted": 20
         },
         {
           "name": "PC-WELT",
@@ -324,53 +324,64 @@
           "accepted": 4
         },
         {
-          "name": "E-Bike News",
-          "ok": true,
-          "entries": 10,
-          "accepted": 4
-        },
-        {
           "name": "Pedelec & Elektro-Fahrrad",
           "ok": true,
           "entries": 60,
-          "accepted": 21
+          "accepted": 23
+        },
+        {
+          "name": "eMTB-News",
+          "ok": true,
+          "entries": 20,
+          "accepted": 10
+        },
+        {
+          "name": "Nimms Rad",
+          "ok": true,
+          "entries": 10,
+          "accepted": 2
         },
         {
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 62
+          "accepted": 54
         }
       ]
     },
     {
       "topic": "Kochen",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Gaumenfreundin",
           "ok": true,
           "entries": 10,
-          "accepted": 2
+          "accepted": 10
         },
         {
           "name": "Einfach Malene",
           "ok": true,
           "entries": 10,
-          "accepted": 3
+          "accepted": 10
         },
         {
           "name": "Emmi kocht einfach",
           "ok": true,
           "entries": 10,
-          "accepted": 2
+          "accepted": 10
+        },
+        {
+          "name": "Chefkoch – Tagesrezepte",
+          "ok": false,
+          "error": "HTTP 403"
         },
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 90,
-          "accepted": 82
+          "entries": 91,
+          "accepted": 72
         }
       ]
     },
@@ -488,13 +499,13 @@
           "name": "mobiFlip",
           "ok": true,
           "entries": 20,
-          "accepted": 0
+          "accepted": 1
         },
         {
           "name": "Google News Smart Home",
           "ok": true,
           "entries": 43,
-          "accepted": 28
+          "accepted": 27
         }
       ]
     },
@@ -512,8 +523,8 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 47,
-          "accepted": 31
+          "entries": 48,
+          "accepted": 32
         }
       ]
     },
@@ -551,114 +562,323 @@
   ],
   "articles": [
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-der-usa-nach-angriff-auf-kuba-100.html",
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Kuba-bricht-diplomatische-Beziehungen-zu-den-USA-ab-id31684255.html",
       "topic": "Schlagzeilen",
-      "title": "Angriff auf Kuba - Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
+      "title": "Rückführungsflüge ausgesetzt: Kuba bricht diplomatische Beziehungen zu den USA ab",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-28T15:22:10.000Z",
+      "summary": "Nach dem US-Angriff auf Kuba beendet der Karibikstaat seine diplomatischen Beziehungen mit den USA. Außenminister Rodríguez erklärt, dass US-amerikanische Diplomaten das Land verlassen müssen.",
+      "url": "https://www.n-tv.de/politik/Kuba-bricht-diplomatische-Beziehungen-zu-den-USA-ab-id31684255.html",
+      "image": "https://www.n-tv.de/img/31684294/1798473483/Img_4_3/250/image.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog zum US-Angriff: ++ Trump spricht von \"direkter Bedrohung\" für USA ++",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T15:19:27.000Z",
+      "summary": "In seiner ersten Stellungnahme nach dem Militäreinsatz hat US-Präsident Trump von einem vollen Erfolg gesprochen. Kubas Außenminister verkündete den Abbruch der diplomatischen Beziehungen zu den USA.",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+      "image": "https://images.tagesschau.de/image/f2775905-a306-4db9-bcc4-6b156690a029/AAABoryFeF8/AAABnSSvrFg/16x9-big/diaz-canel-126.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594654/angriff-auf-kuba-kreml-verurteilt-usa-aufs-entschiedenste-.html",
+      "topic": "Schlagzeilen",
+      "title": "Angriff auf Kuba: Kreml verurteilt USA \"aufs Entschiedenste\"",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-28T15:17:38.000Z",
+      "summary": "Kuba bricht die Beziehungen zu den USA ab, Russland warnt Trump vor Konsequenzen. Zweifel kommen selbst aus den Reihen der Republikaner. In Deutschland ist die Union uneins.",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594654/angriff-auf-kuba-kreml-verurteilt-usa-aufs-entschiedenste-.html",
+      "image": "https://images.t-online.de/2026/12/XMLt8zF4e7y4/0x0:4000x2250/fit-in/1200x0/image.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-internationale-kritik-an-militaeraktion-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Angriff auf Kuba - Bundesregierung verlangt Klarstellung - internationale Kritik an Militäraktion",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-28T14:30:21.000Z",
+      "date": "2026-12-28T15:16:06.000Z",
       "summary": "Die Bundesregierung hat in einer ersten Stellungnahme direkte Kritik am US-Angriff auf Kuba vermieden, jedoch eine Klarstellung eingefordert.",
-      "url": "https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-der-usa-nach-angriff-auf-kuba-100.html",
+      "url": "https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-internationale-kritik-an-militaeraktion-100.html",
       "image": "https://bilder.deutschlandfunk.de/49/ff/ef/85/49ffef85-968f-4ffe-9769-04686b89ba84/kuba-angriff-usa-100-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/us-militaeroperation-stoesst-international-auf-kritik-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/el-ni-o-weitere-ueberschwemmungen-und-erdrutsche-in-suedamerika-100.html",
       "topic": "Schlagzeilen",
-      "title": "Kuba - US-Militäroperation stößt international auf Kritik",
+      "title": "Wetterphänomen - \"El Niño\": Weitere Überschwemmungen und Erdrutsche in Südamerika",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-28T14:30:21.000Z",
-      "summary": "Frankreichs Präsident Macron hat den US-Angriff auf Kuba als Verstoß gegen das Völkerrecht kritisiert.",
-      "url": "https://www.deutschlandfunk.de/us-militaeroperation-stoesst-international-auf-kritik-100.html",
-      "image": "https://bilder.deutschlandfunk.de/5d/9d/c1/51/5d9dc151-9fa5-456c-bb16-478a3065a353/frankreichs-praesident-macron-100-1920x1920.jpg"
+      "date": "2026-12-28T15:16:06.000Z",
+      "summary": "In Südamerika sind auch über das Wochenende mehrere Länder von Extremwetter-Ereignissen betroffen gewesen.",
+      "url": "https://www.deutschlandfunk.de/el-ni-o-weitere-ueberschwemmungen-und-erdrutsche-in-suedamerika-100.html",
+      "image": "https://bilder.deutschlandfunk.de/69/78/e8/74/6978e874-9dfc-4a7e-87db-d0ba785447b9/ecuador-110-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/us-praesident-trump-haben-ziele-in-havanna-angegriffen-kuba-wirft-usa-verstoss-gegen-das-voelkerrech-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/chronologie-von-us-interventionen-in-lateinamerika-100.html",
       "topic": "Schlagzeilen",
-      "title": "Militäroperation - US-Präsident Trump: Haben Ziele in Havanna angegriffen - Kuba wirft USA Verstoß gegen das Völkerrecht vor",
+      "title": "Kein Einzelfall - Chronologie von US-Interventionen in Lateinamerika",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-28T14:30:21.000Z",
-      "summary": "Die USA haben nach Angaben von Präsident Trump Ziele in Kuba angegriffen. Er erklärte auf seinem Online-Dienst Truth Social, das US-Militär habe eine Militäranlage und eine Marinewerft im Hafen von Havanna zerstört. Kuba warf den USA einen Verstoß gegen das Vö",
-      "url": "https://www.deutschlandfunk.de/us-praesident-trump-haben-ziele-in-havanna-angegriffen-kuba-wirft-usa-verstoss-gegen-das-voelkerrech-100.html",
-      "image": "https://bilder.deutschlandfunk.de/38/01/91/14/38019114-c0a5-4b7e-a62b-d9ed5282f2a1/donald-trump-266-1920x1920.jpg"
+      "date": "2026-12-28T15:16:06.000Z",
+      "summary": "Der US-Angriff auf das kommunistisch regierte Kuba reiht sich ein in eine jahrzehntelange Serie militärischer Interventionen Washingtons in Lateinamerika ein. Zum Teil wurde direkt eingegriffen, oder es wurden Umstürze unterstützt etwa mit Hilfe der CIA.",
+      "url": "https://www.deutschlandfunk.de/chronologie-von-us-interventionen-in-lateinamerika-100.html",
+      "image": "https://bilder.deutschlandfunk.de/2c/7d/ea/55/2c7dea55-b3ea-4e16-aa17-2e0c2c76601d/maduro-new-york-104-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/union-spricht-bei-us-attacke-auf-kuba-von-ernst-zu-nehmenden-sorgen-spd-sieht-voelkerrechtsbruch-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/sozialverband-regierung-rechnet-grundsicherung-klein-100.html",
       "topic": "Schlagzeilen",
-      "title": "Militärische Eskalation - Union spricht bei US-Attacke auf Kuba \"von ernst zu nehmenden Sorgen\", SPD sieht Völkerrechtsbruch",
+      "title": "Sozialpolitik - Sozialverband: Regierung rechnet Grundsicherung klein",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-28T14:30:21.000Z",
-      "summary": "In Deutschland hat der US-Angriff auf Kuba unterschiedliche Reaktionen hervorgerufen.",
-      "url": "https://www.deutschlandfunk.de/union-spricht-bei-us-attacke-auf-kuba-von-ernst-zu-nehmenden-sorgen-spd-sieht-voelkerrechtsbruch-100.html",
-      "image": "https://bilder.deutschlandfunk.de/ea/f9/53/4f/eaf9534f-f568-456d-be25-424b53d3ed0a/juergen-hardt-cdu-aussenpolitik-100-1920x1920.jpg"
+      "date": "2026-12-28T15:16:06.000Z",
+      "summary": "Der Paritätische Gesamtverband hat der Bundesregierung vorgeworfen, die Lebenshaltungskosten von Empfängern der Grundsicherung kleinzurechnen.",
+      "url": "https://www.deutschlandfunk.de/sozialverband-regierung-rechnet-grundsicherung-klein-100.html",
+      "image": "https://bilder.deutschlandfunk.de/d0/63/c9/37/d063c937-e056-44b9-9843-43ca55efa50c/joachim-rock-paritaetischer-gesamtverband-100-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594570/us-angriff-auf-kuba-welche-rolle-china-und-russland-spielen.html",
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg-a-d89c47e9-f60c-4224-8780-24227cbfcbbe#ref=rs",
       "topic": "Schlagzeilen",
-      "title": "US-Angriff auf Kuba: Welche Rolle China und Russland spielen",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-28T14:28:53.000Z",
-      "summary": "Im Kalten Krieg war die Karibikinsel der äußerste Vorposten der Kommunisten, die Raketenkrise brachte die Welt an den Rand eines Atomkriegs. Nun greifen die USA in Kuba an.",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594570/us-angriff-auf-kuba-welche-rolle-china-und-russland-spielen.html",
-      "image": "https://images.t-online.de/2026/12/lhDdA1pxcNI0/0x152:2048x1152/fit-in/1200x0/die-usa-erhoehen-mit-ihren-militaerangriffen-den-druck-auf-kuba-archivbild.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate-a-e521aa97-3e4f-4281-8796-f190ddc009bf#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Frankreich: Bürgermeister in Sète stoppt Druck hässlicher KI-Plakate",
+      "title": "Menschenjagd in Sarajevo: Die rätselhafte Recherche eines Reporters zum Bosnienkrieg",
       "source": "DER SPIEGEL",
       "feed": "DER SPIEGEL",
-      "date": "2026-12-28T14:28:00.000Z",
-      "summary": "Vom Schachclub bis zum Schulfest: Wer im südfranzösischen Sète Plakate von der KI gestalten lässt, bekommt sie nicht mehr von der Gemeinde gedruckt. Warum Bürgermeister Hervé Marquès damit in Frankreich einen Nerv trifft.",
-      "url": "https://www.spiegel.de/ausland/frankreich-buergermeister-in-sete-stoppt-druck-haesslicher-ki-plakate-a-e521aa97-3e4f-4281-8796-f190ddc009bf#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/df712a9e-b373-433d-ace0-3e524b98bc28_w520_r2.08_fpx29.99_fpy54.99.jpg"
+      "date": "2026-12-28T15:15:00.000Z",
+      "summary": "Zahlten reiche Ausländer im Bosnienkrieg dafür, in Sarajevo auf Zivilisten zu schießen? Unser Autor hat die Belagerung als SPIEGEL-Reporter erlebt. Nun traf er Mailänder Ermittler – die erstmals öffentlich redeten.",
+      "url": "https://www.spiegel.de/ausland/menschenjagden-von-sarajevo-die-raetselhafteste-recherche-eines-reporters-zum-bosnienkrieg-a-d89c47e9-f60c-4224-8780-24227cbfcbbe#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/38d32e93-1f71-48ae-a35f-57bbfb50726b_w520_r2.08_fpx60_fpy48.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.zdfheute.de/video/zdfheute-live/kuba-trump-pressekonferenz-video-100.html",
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-wirtschaft-2027-investitionen-koennten-noch-weiter-sinken-201809432.html",
       "topic": "Schlagzeilen",
-      "title": "Das sagt Trump zu Kuba",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T14:25:00.000Z",
-      "summary": "US-Präsident Trump äußert sich zu den Angriffen gegen Kuba. International gibt es scharfe Kritik an seinem Vorgehen. ZDFheute live zeigt die Pressekonferenz und ordnet sie ein.",
-      "url": "https://www.zdfheute.de/video/zdfheute-live/kuba-trump-pressekonferenz-video-100.html",
-      "image": "https://www.zdfheute.de/assets/kuba-trump-pressekonferenz-tn-clean-100~384x216?cb=1798465274758"
+      "title": "IW-Erhebung: Investitionen könnten 2027 noch tiefer sinken",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T15:13:32.000Z",
+      "summary": "Nur auf den ersten Blick stimmt die Verbandsumfrage zuversichtlich: Die Erwartungen an Beschäftigung und Investitionen sind verheerend.",
+      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/deutsche-wirtschaft-2027-investitionen-koennten-noch-weiter-sinken-201809432.html",
+      "image": "https://media0.faz.net/image/ea6c5535f53e/w6000h3375x0y313/202612/9f46da1f-b7e1-48dd-abe0-cd0fdea47175/am-laufenden-band.webp"
     },
     {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+      "id": "Schlagzeilen:https://www.welt.de/finanzen/plus6b31895aa11b8fcd3184b12d/kia-pv5-wie-ein-gefaengnistransporter-der-rueckschritt-des-e-auto-pioniers.html",
       "topic": "Schlagzeilen",
-      "title": "Nach US-Angriff auf Kuba: Exilkubaner in Miami feiern",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T14:24:00.000Z",
-      "summary": "Liveblog zum US-Angriff auf Kuba: Das US-Militär hat laut Trump Ziele auf der Insel angegriffen. Alle aktuellen Entwicklungen im News-Ticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-      "image": "https://www.zdfheute.de/assets/usa-miami-demoinstrationen-little-havana-100~384x216?cb=1798460800553"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/sport/darts-wm-runde-drei-niko-springer-ergebnis-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Soutar zu stark: Niko Springer scheidet bei Darts-WM aus",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T14:22:00.000Z",
-      "summary": "Niko Springer hat den Einzug ins Darts-WM-Achtelfinale verpasst. Einen Tag nach dem historischen Neun-Darter von Martin Schindler unterlag der Mainzer dem Schotten Soutar mit 1:4.",
-      "url": "https://www.zdfheute.de/sport/darts-wm-runde-drei-niko-springer-ergebnis-100.html",
-      "image": "https://www.zdfheute.de/assets/niko-springer-100~384x216?cb=1798034674106"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/satire/article6901ecb88ef09a6aa251c87f/irrsinn-artikel-fuer-weihnachten-2027-jetzt-schon-in-den-laeden.html",
-      "topic": "Schlagzeilen",
-      "title": "Jetzt schon Weihnachtsartikel für 2027 in den Läden",
+      "title": "„Erinnert an einen Gefängnistransporter“ – der erstaunliche Rückschritt des E-Auto-Pioniers",
       "source": "WELT",
       "feed": "WELT",
-      "date": "2026-12-28T14:21:00.000Z",
-      "summary": "Der Weihnachtswahnsinn im deutschen Einzelhandel geht immer früher los! Schon jetzt wird in den Läden Christbaumschmuck und Festliches fürs nächste Jahr verkauft.",
-      "url": "https://www.welt.de/satire/article6901ecb88ef09a6aa251c87f/irrsinn-artikel-fuer-weihnachten-2027-jetzt-schon-in-den-laeden.html",
-      "image": "https://images.welt.de/6901ecb88ef09a6aa251c87f/cbcb2616ebaef5751318a4bfe905211e-master/ci23x11-w1200/224917140-jpg"
+      "date": "2026-12-28T15:10:59.000Z",
+      "summary": "Mit seinem ersten elektrischen Kleinbus macht Kia dem ID. Buzz von Volkswagen eine Kampfansage: mehr Platz für deutlich weniger Geld. Doch im WELT-Test scheitert der Elektro-Pionier ausgerechnet an dem, was anderen bislang voraus hatte.",
+      "url": "https://www.welt.de/finanzen/plus6b31895aa11b8fcd3184b12d/kia-pv5-wie-ein-gefaengnistransporter-der-rueckschritt-des-e-auto-pioniers.html",
+      "image": "https://images.welt.de/6b31895aa11b8fcd3184b12d/bfc5dbae117444568fb56533a4325978/ci23x11-w1200/kia-pv5-passenger-lake-house-grey-dynamic-print-3600x2400-002-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau/ts-83122.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T15:10:51.000Z",
+      "summary": "tagesschau",
+      "url": "https://www.tagesschau.de/tagesschau/ts-83122.html",
+      "image": "https://images.tagesschau.de/image/6629c7d4-a60d-4eb6-b10c-c2300dcfdf2c/AAABor00Bfs/AAABnSSvrFg/16x9-big/sendungsbild-1849028.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/rhein-main/region-und-hessen/opel-zoo-bei-frankfurt-verfuettert-weihnachtsbaeume-an-elefanten-201809835.html",
+      "topic": "Schlagzeilen",
+      "title": "Elefanten im Opel-Zoo: Lunchpaket mit Tannenzweigen",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T15:09:05.000Z",
+      "summary": "Abwechslung für Elefanten im Opel-Zoo: Nach Weihnachten bekommen sie Nordmanntannen serviert. Als Erstes fressen sie den Schmuck aus Äpfeln und Karotten. Aber auch die Nadeln munden den Tieren offenbar.",
+      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/opel-zoo-bei-frankfurt-verfuettert-weihnachtsbaeume-an-elefanten-201809835.html",
+      "image": "https://media0.faz.net/image/a0db1b306470/w4000h2250x0y209/e8a58e1c-ae11-4689-b7dc-67aeb1dfa3aa-AV_Zoo_Weihnachtsbaeume_2812016_1.jpg/ungewoehnliche-kost.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/faz-podcast-mit-ehemaligen-verkehrsminister-schneider-im-japanischen-shinkansen-201803639.html",
+      "topic": "Schlagzeilen",
+      "title": "F.A.Z. Podcast für Deutschland: Best of 2026: Mit dem ehemaligen Verkehrsminister im japanischen Shinkansen",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T15:08:00.000Z",
+      "summary": "In der fünften Best of-Folge 2026 senden wir eine Wiederholung einer Sendung über die Bahn. Im legendären Shinkansen-Zug spricht der ehemalige Verkehrsminister Patrick Schnieder über die Unerreichbarkeit japanischer Pünktlichkeit und seine eigenen Erwartungen ",
+      "url": "https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/faz-podcast-mit-ehemaligen-verkehrsminister-schneider-im-japanischen-shinkansen-201803639.html",
+      "image": "https://media0.faz.net/image/a06e8ceedabf/w2990h1682x0y156/202607/43601.0.2366990799/hr-in-berlin-zu-dpa-merz-baut.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-nennt-angriff-auf-kuba-kompletten-erfolg-faz-19444916.html",
+      "topic": "Schlagzeilen",
+      "title": "USA unter Trump: Trump nennt Angriff auf Kuba „vollen Erfolg“",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T15:05:01.000Z",
+      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-nennt-angriff-auf-kuba-kompletten-erfolg-faz-19444916.html",
+      "image": "https://media0.faz.net/image/c8e4de5aa48f/w7386h4155x0y385/202612/e38b8b19-6b20-454c-8d07-fadaaf043787/donald-trump-spricht-in-mar-a.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/deutschland/rueckkehrer-sachsen-anhalt-fachkraeftemangel-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Fachkräfte fehlen: Warum Rückkehrer allein nicht reichen",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T15:05:00.000Z",
+      "summary": "Die neue AfD-Landesregierung in Sachsen-Anhalt will beim Fachkräftemangel unter anderem auf Rückkehrer setzen. Unternehmer aus der Altmark sagen: Das allein reicht nicht.",
+      "url": "https://www.zdfheute.de/politik/deutschland/rueckkehrer-sachsen-anhalt-fachkraeftemangel-100.html",
+      "image": "https://www.zdfheute.de/assets/rueckkehrertage-sachsen-anhalt-fachkraeftemangel-100~384x216?cb=1798464403220"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Kuba-News: Trump nennt Kuba »direkte Bedrohung« für die USA",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T15:04:00.000Z",
+      "summary": "Donald Trump versucht, die Luftschläge auf Kuba als Akt der Selbstverteidigung darzustellen. Neue Angriffe seien nicht geplant – es sei denn, Kuba schlägt zurück. Alle Entwicklungen in der Live-Analyse.",
+      "url": "https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/37e820fc-63a7-4010-8d2e-6621fc96353a_w520_r2.08_fpx67_fpy13.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog: Mindestens zwei Tote nach Hauseinsturz in Leverkusen",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T15:04:00.000Z",
+      "summary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Bisher gibt es mindestens zwei Tote und vier Verletzte, mehrere Menschen werden noch vermisst. Alle Infos im Liveblog,",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "image": "https://images.tagesschau.de/image/90ed9a15-3ac5-4965-bca4-b1f6fba06e9f/AAABorwgxFg/AAABnSSvrFg/16x9-big/leverkusen-haus-eingestuerzt-suche-104.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/sport/wintersport/ski-alpin/article6b3272fdd4ca574e749cc6f0/ski-alpin-erst-schimpft-emma-aicher-dann-laesst-sie-einen-lauten-frustschrei-raus.html",
+      "topic": "Schlagzeilen",
+      "title": "Erst schimpft Aicher, dann lässt sie einen lauten Frustschrei raus",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-28T14:58:47.000Z",
+      "summary": "Emma Aicher erlebt im Ski-Alpin-Weltcup eine kleine Krise. Sie ereilt der dritte Ausfall in vier Rennen. Die Sportlerin des Jahres macht ihrem Frust lautstark Ausdruck.",
+      "url": "https://www.welt.de/sport/wintersport/ski-alpin/article6b3272fdd4ca574e749cc6f0/ski-alpin-erst-schimpft-emma-aicher-dann-laesst-sie-einen-lauten-frustschrei-raus.html",
+      "image": "https://images.welt.de/6b3272fdd4ca574e749cc6f0/27059482e37650a345c37a1bbbda8128-master/ci23x11-w1200/1798453964804-afp-e3hg2rb-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b3266895a25007e0a36e88e/bad-teinach-weihnachtsfeier-laeuft-deutlich-aus-dem-ruder-buergermeister-will-komplette-feuerwehr-auflo",
+      "topic": "Schlagzeilen",
+      "title": "Weihnachtsfeier läuft „deutlich aus dem Ruder“ – Bürgermeister will komplette Feuerwehr auflösen",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-28T14:57:42.000Z",
+      "summary": "Bürgermeister Markus Wendel stellt die Feuerwehrabteilung Bad Teinach außer Dienst und plant ihre Auflösung zum Frühjahr 2027. Die Feuerwehr widerspricht seiner Darstellung einer Weihnachtsfeier.",
+      "url": "https://www.welt.de/vermischtes/article6b3266895a25007e0a36e88e/bad-teinach-weihnachtsfeier-laeuft-deutlich-aus-dem-ruder-buergermeister-will-komplette-feuerwehr-aufloesen.html",
+      "image": "https://images.welt.de/6b3266895a25007e0a36e88e/575a2268a7af4d26c05e18929cf94d32/ci23x11-w1200/dpa-com-261227-935-1832106-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T14:56:00.000Z",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b327709d4ca574e749cc743/zippert-zappt-mal-sehen-ob-angela-merkel-da-wirklich-haengt.html",
+      "topic": "Schlagzeilen",
+      "title": "Mal sehen, ob Angela Merkel da wirklich hängt",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-28T14:55:12.000Z",
+      "summary": "Das Porträt der Ex-Kanzlerin sorgt für Furore.",
+      "url": "https://www.welt.de/debatte/kolumnen/zippert_zappt/article6b327709d4ca574e749cc743/zippert-zappt-mal-sehen-ob-angela-merkel-da-wirklich-haengt.html",
+      "image": "https://images.welt.de/6b327709d4ca574e749cc743/36be08b4f91353db835b78b01ca6275f/ci23x11-w1200/dscf3016-17d43f3d-f1fc-4428-b7b6-c4ecd8612851-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/krisen/id_101594632/usa-greifen-kuba-an-drohnen-und-waffen-wie-stark-ist-kubas-militaer-.html",
+      "topic": "Schlagzeilen",
+      "title": "USA greifen Kuba an: Drohnen und Waffen – Wie stark ist Kubas Militär?",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-28T14:54:07.000Z",
+      "summary": "Die USA haben Ziele in Havanna angegriffen und den Schritt mit Kubas angeblichem Drohnen- und Raketenprogramm begründet. Doch wie groß ist die Bedrohung tatsächlich?",
+      "url": "https://www.t-online.de/nachrichten/ausland/krisen/id_101594632/usa-greifen-kuba-an-drohnen-und-waffen-wie-stark-ist-kubas-militaer-.html",
+      "image": "https://images.t-online.de/2026/12/1b4ANXk8zCIY/0x290:5568x3132/fit-in/1200x0/260522-havana-may-22-2026-cuban-president-miguel-diaz-canel-participates-in-a-rally-at-the-anti-imperialist-platform-in-havana-capital-of-cuba-on-may-22-2026-thousands-of-cubans-rallied-in-havana-on-friday-to-condemn-the-u-s-indictment-of-raul-castro-and-the-decades-long-u-s-embargo-on-cuba-while-expressing-support-for-the-country-s-revolutionary-process-photo-by-joaquin-hernandez-xinhua-cuba-havana-rally-reject-accusation-by-u-s-joaqu-nxhern-ndez-publicationxnotxinxchn.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby-a-4170d062-d42e-476f-8410-58243b8477ad#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Berlin: Polizei entdeckt 43 Kugelbomben in Wohnung mit Baby",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T14:52:00.000Z",
+      "summary": "Rauchende Familienmitglieder, ein acht Monate altes Kind und 132 Kilogramm Sprengstoff: In einer Wohnung im Berliner Stadtteil Wedding hat die Polizei ein hochgefährliches Lager entdeckt.",
+      "url": "https://www.spiegel.de/panorama/justiz/berlin-polizei-entdeckt-43-kugelbomben-in-wohnung-mit-baby-a-4170d062-d42e-476f-8410-58243b8477ad#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/81c5ea80-a54e-4c18-80c6-48c28c48f70b_w520_r2.08_fpx50.58_fpy50.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595164/kuba-bricht-beziehungen-zu-usa-ab-diplomaten-muessen-ausreisen.html",
+      "topic": "Schlagzeilen",
+      "title": "Kuba bricht Beziehungen zu USA ab – Diplomaten müssen ausreisen",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-28T14:46:41.000Z",
+      "summary": "Das Regime in Havanna reagiert auf die US-Angriffe. Der Außenminister will den Schritt jedoch nicht als Eskalation verstanden wissen.",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595164/kuba-bricht-beziehungen-zu-usa-ab-diplomaten-muessen-ausreisen.html",
+      "image": "https://images.t-online.de/2026/12/4kCkKpysl8Hi/0x107:2048x1152/fit-in/1200x0/kuba-bricht-diplomatische-beziehungen-zu-den-usa-ab-archivbild.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/video/politik-lesch-lanz-precht-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Harald Lesch über Atomkraft: \"Kurzfristiger Egoismus\"",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T14:45:06.000Z",
+      "summary": "Harald Lesch ist zu Gast bei Lanz und Precht. Sie diskutieren über den Einsatz von Kernkraft. Hätte Deutschland früher stärker auf erneuerbare Energien setzen sollen?",
+      "url": "https://www.zdfheute.de/video/politik-lesch-lanz-precht-100.html",
+      "image": "https://www.zdfheute.de/assets/lup-tn-02-100~384x216?cb=1796408333297"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101594578/trump-greift-kuba-an-auch-dieser-militaerschlag-gefaehrdet-den-weltfrieden.html",
+      "topic": "Schlagzeilen",
+      "title": "Trump greift Kuba an: Auch dieser Militärschlag gefährdet den Weltfrieden",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-28T14:41:46.000Z",
+      "summary": "Donald Trump lässt Kuba bombardieren und verkauft den Angriff als Beitrag zu Sicherheit und Freiheit. Doch auch mit diesem Militärschlag höhlt der US-Präsident das Völkerrecht weiter aus.",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101594578/trump-greift-kuba-an-auch-dieser-militaerschlag-gefaehrdet-den-weltfrieden.html",
+      "image": "https://images.t-online.de/2026/12/6y61-2PDWQVG/0x0:5456x3069/fit-in/1200x0/donald-trump-spricht-am-heiligabend-per-videoschalte-mit-angehoerigen-des-us-militaers-aufgenommen-in-mar-a-lago-in-palm-beach-florida-jetzt-hat-der-us-praesident-einen-angriff-auf-kuba-befohlen.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/auto/gebrauchte/Cupra-Born-liefert-beim-TUeV-ein-solides-Ergebnis-ab-id31667652.html",
+      "topic": "Schlagzeilen",
+      "title": "Gebrauchtwagencheck: Cupra Born liefert beim TÜV \"ein solides Ergebnis\" ab",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-28T14:40:58.000Z",
+      "summary": "Der Born ist das erste vollelektrische Modell von Cupra. Bei der Kfz-Hauptuntersuchung zeigen sich wenige Mängel - kein Wunder eigentlich, denn das Elektroauto ist noch jung.",
+      "url": "https://www.n-tv.de/auto/gebrauchte/Cupra-Born-liefert-beim-TUeV-ein-solides-Ergebnis-ab-id31667652.html",
+      "image": "https://www.n-tv.de/img/31658873/1797851941/Img_4_3/250/image.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-128.html",
+      "topic": "Schlagzeilen",
+      "title": "Riesenslalom: Aicher scheidet aus, auch Dürr patzt",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T14:40:00.000Z",
+      "summary": "Die deutschen Alpin-Asse haben den Riesenslalom in Gosau verpatzt. Emma Aicher schied aus, Lena Dürr rettete noch Rang 14. Die Wintersport-News.",
+      "url": "https://www.zdfheute.de/sport/wintersport/blog-aktuelle-ergebnisse-news-128.html",
+      "image": "https://www.zdfheute.de/assets/emma-aicher-262~384x216?cb=1798469161127"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Leverkusen: »Das ist ein trauriger und bedrückender Tag«",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T14:36:00.000Z",
+      "summary": "Mehrere Menschen konnten gerettet werden, mindestens zwei Personen sind tot. Bei der Suche nach Verschütteten setzt die Feuerwehr auch einen Rettungshund ein. Warum das Haus einstürzte, ist weiterhin unklar.",
+      "url": "https://www.spiegel.de/panorama/leverkusen-feuerwehr-sucht-nach-verschuetteten-rettungshund-im-einsatz-a-b1906a05-ceb5-4ede-a488-1018c3f7e6b4#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/176f738a-b80b-4d21-8506-f04c8b3ed197_w520_r2.08_fpx50_fpy52.87.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.n-tv.de/politik/Iran-lehnt-US-Gespraechsangebot-ab-id31683968.html",
@@ -672,213 +892,15 @@
       "image": "https://www.n-tv.de/img/31683984/1798468142/Img_4_3/250/641433652.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/inland/islamisten-immer-noch-die-groesste-gefahr-201793391.html",
-      "topic": "Schlagzeilen",
-      "title": "Islamistische Gefahr: Nötiges Eingeständnis",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T14:18:51.000Z",
-      "summary": "Auf die Bedrohung durch Islamisten war der Staat vor zehn Jahren nicht ausreichend vorbereitet, gesteht der Bundespräsident. Heute ist er besser gerüstet. Doch die Gefahr bleibt.",
-      "url": "https://www.faz.net/aktuell/politik/inland/islamisten-immer-noch-die-groesste-gefahr-201793391.html",
-      "image": "https://media0.faz.net/image/a33805d5ab7a/w7226h4065x0y376/202612/9ab01199-ce39-4ca0-a815-670bb3a8d859/bundespraesident-frank-walter.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/debatte/plus6b322635a11b8fcd3184b995/kuba-das-kalkuel-hinter-donald-trumps-angriff.html",
-      "topic": "Schlagzeilen",
-      "title": "Das Kalkül hinter Donald Trumps Angriff",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-28T14:18:37.000Z",
-      "summary": "Eine Militäraktion zur Befreiung Kubas wäre nicht nur illegal, sondern kontraproduktiv. Es reicht ein Warnschuss der USA. Schon jetzt hat der US-Präsident in der Karibik viel erreicht.",
-      "url": "https://www.welt.de/debatte/plus6b322635a11b8fcd3184b995/kuba-das-kalkuel-hinter-donald-trumps-angriff.html",
-      "image": "https://images.welt.de/6b322635a11b8fcd3184b995/16e743e24c117567a7da404628535d44/ci23x11-w1200/gettyimages-2307703532-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/satire/article249109370/berlin-schwangere-jungfrau-und-ihr-mann-finden-keine-wohnung.html",
-      "topic": "Schlagzeilen",
-      "title": "Schwangere Jungfrau und Mann finden keine Wohnung in Berlin",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-28T14:17:55.000Z",
-      "summary": "Die Wohnungsnot in Deutschland wird immer schlimmer: Eine hochschwangere Jungfrau und ihr Mann finden in Berlin partout keine bezahlbare Unterkunft.",
-      "url": "https://www.welt.de/satire/article249109370/berlin-schwangere-jungfrau-und-ihr-mann-finden-keine-wohnung.html",
-      "image": "https://images.welt.de/65802d35e342b85ebd4a867f/c1173a93a660aaeb143850617f0a9fcf/ci23x11-w1200/gottsdorfer-stallweihnacht"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Slowakischer Regierungschef Fico trifft Putin in Moskau",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T14:16:50.000Z",
-      "summary": "Der slowakische Regierungschef Fico gilt derzeit als russlandfreundlichster Regierungschef in der EU. Nun hat er erneut Kremlchef Putin getroffen. Dabei warb er für engere Beziehungen mit der EU - und kritisierte die Sanktionen.",
-      "url": "https://www.tagesschau.de/ausland/asien/russland-putin-fico-100.html",
-      "image": "https://images.tagesschau.de/image/e983b819-bb9d-4a73-93d9-4a006c2701ce/AAABorylIRg/AAABnSSvrFg/16x9-big/fico-putin-108.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/plus6b3253f6a11b8fcd3184bfb2/us-militaerschlag-fuer-kubas-kommunisten-ist-dieser-angriff-eine-steilvorlage.html",
-      "topic": "Schlagzeilen",
-      "title": "Für Kubas Kommunisten ist dieser Angriff eine Steilvorlage",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-28T14:16:42.000Z",
-      "summary": "Nach dem US-Angriff auf Kuba sind Fragen offen. Steht das kubanische Regime vor dem Zusammenbruch? Oder könnte es sogar gestärkt aus der Situation hervorgehen? Drei Szenarien sind nun denkbar.",
-      "url": "https://www.welt.de/politik/ausland/plus6b3253f6a11b8fcd3184bfb2/us-militaerschlag-fuer-kubas-kommunisten-ist-dieser-angriff-eine-steilvorlage.html",
-      "image": "https://images.welt.de/6b3253f6a11b8fcd3184bfb2/cdd1c05f9d744e7993636e25eee85543-master/ci23x11-w1200/dpa-com-261228-99-682996-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/politik/China-stellt-sich-demonstrativ-hinter-Kuba-id31683800.html",
-      "topic": "Schlagzeilen",
-      "title": "Peking fordert sofortigen Stopp: China stellt sich demonstrativ hinter Kuba",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-28T14:16:19.000Z",
-      "summary": "Die beiden kommunistisch regierten Länder China und Kuba unterhalten enge politische und wirtschaftliche Beziehungen. Nun wirft Peking Washington einen schweren Verstoß gegen das Völkerrecht vor. Kritik an dem US-Angriff kommt auch aus dem Kreml.",
-      "url": "https://www.n-tv.de/politik/China-stellt-sich-demonstrativ-hinter-Kuba-id31683800.html",
-      "image": "https://www.n-tv.de/img/31683861/1798465679/Img_4_3/250/641422093.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Kuba-News: Kuba bricht diplomatische Beziehungen zu USA ab",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-28T14:16:00.000Z",
-      "summary": "Kubas Regierung kappt die diplomatischen Beziehungen zu den USA. Die Bundesregierung geht in einem dürren Statement auf Abstand zum US-Angriff in Havanna – völkerrechtliche Bedenken inklusive. Alle Entwicklungen in der Live-Analyse.",
-      "url": "https://www.spiegel.de/ausland/kuba-news-koalition-aeussert-zweifel-an-einhaltung-des-voelkerrechts-bei-us-angriff-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/9fb6a9a8-094b-42bc-b064-5fa5f8f0fac4_w520_r2.08_fpx57.33_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-ein-toter-aus-den-truemmern-geborgen-accg-201808580.html",
-      "topic": "Schlagzeilen",
-      "title": "Unglück in Leverkusen: Zweiter Toter aus Trümmern des Mehrfamilienhauses geborgen",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T14:15:02.000Z",
-      "summary": "Mitten in der Nacht stürzt in Leverkusen ein vierstöckiges Wohnhaus ein. Die Feuerwehr sucht weiter nach Vermissten. Auflodernde Flammen behindern immer wieder die Suche.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-ein-toter-aus-den-truemmern-geborgen-accg-201808580.html",
-      "image": "https://media0.faz.net/image/e0b80d9f1339/w7554h4249x0y406/202612/302111df-639e-4529-ac7b-019179304ca0/rettungskraefte-suchen-in-den.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-was-die-fotos-der-us-regierung-ueber-kubas-drohnenarsenal-verraten-faz-19444916.html",
-      "topic": "Schlagzeilen",
-      "title": "USA unter Trump: Was die Fotos der US-Regierung über Kubas Drohnenarsenal verraten (könnten)",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T14:14:32.000Z",
-      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-was-die-fotos-der-us-regierung-ueber-kubas-drohnenarsenal-verraten-faz-19444916.html",
-      "image": "https://media0.faz.net/image/1701511f574d/w2116h1190x0y180/202612/7ca55a87-e02a-4187-a69c-e808f581cf4e/kubanische-drohnen-unter.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/sport/Schottischer-Feuerwehrmann-wirft-Niko-Springer-aus-der-Darts-WM-id31683996.html",
-      "topic": "Schlagzeilen",
-      "title": "Alan Soutar im Achtelfinale: Schottischer Feuerwehrmann wirft Niko Springer aus der Darts-WM",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-28T14:14:02.000Z",
-      "summary": "Niko Springer scheidet bei der Darts-WM in der dritten Runde gegen Alan Soutar aus. Der schottische Feuerwehrmann spielt das Match seines Lebens, lässt Springer überraschenderweise nicht den Hauch einer Chance.",
-      "url": "https://www.n-tv.de/sport/Schottischer-Feuerwehrmann-wirft-Niko-Springer-aus-der-Darts-WM-id31683996.html",
-      "image": "https://www.n-tv.de/img/31684075/1798469434/Img_4_3/250/KC_2027WCR3_Soutar02.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T14:13:30.000Z",
-      "summary": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder etwas gewachsen. Trotzdem stellt sich ein Gefühl von Aufbruch und Zuversicht bislang nicht ein. Dabei gäbe es hierfür genug Gründe. Von Anne-Catherine Petry Beck",
-      "url": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
-      "image": "https://images.tagesschau.de/image/344a5484-2b87-4c10-aee5-a8c0db458958/AAABolqZVlo/AAABnSSvrFg/16x9-big/bundestag-1510.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Was zum US-Angriff auf Kuba bekannt ist",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T14:13:00.000Z",
-      "summary": "Das US-Militär hat laut Präsident Trump Ziele in Kuba angegriffen. Es handle sich um gezielte Schläge gegen das Drohnen- und Raketenprogramm des Karibikstaats.",
-      "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html",
-      "image": "https://www.zdfheute.de/assets/karte-kuba-usa-venezuela-100~384x216?cb=1798451242531"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/wer-wetten-dass-im-zdf-wirklich-moderieren-sollte-201809929.html",
-      "topic": "Schlagzeilen",
-      "title": "ZDF, denk nach!: Wer „Wetten, dass..?“ am besten moderieren sollte",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T14:11:31.000Z",
-      "summary": "Beim ZDF denken sie über eine Fortsetzung von „Wetten, dass..?“ nach. Aber müssten das unbedingt die Kaulitz-Brüder machen? Wir hätten da ein paar Vorschläge.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/talkshow/wer-wetten-dass-im-zdf-wirklich-moderieren-sollte-201809929.html",
-      "image": "https://media0.faz.net/image/e5de32e90aa6/w4125h2320x101y117/202612/bb6b1a56-a7b5-4346-84de-40f3db74eed2/das-waers-doch-fuer-wetten.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Kanye West und Bianca Censori teilen Einblicke in ihre Hochzeitsfeier",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-28T14:10:00.000Z",
-      "summary": "Weiße Kleider, Rosenblätter, eingeblendete Gebetszeilen: Kanye West und Bianca Censori zeigen jüngste Bilder ihrer Hochzeitsfeier. Verheiratet sind die beiden aber schon länger.",
-      "url": "https://www.spiegel.de/kultur/kanye-west-und-bianca-censori-teilen-einblicke-in-ihre-hochzeitsfeier-a-1350107e-22c3-4a2c-8866-6f0aca56ed37#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/946ede7e-642e-409e-8fb4-33ec5ae6b102_w520_r2.08_fpx53.32_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog: Mehrfamilienhaus in Leverkusen eingestürzt",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T14:07:00.000Z",
-      "summary": "In Leverkusen ist ein Mehrfamilienhaus teilweise eingestürzt. Die Feuerwehr geht von elf Vermissten aus. Vor dem Einsturz wurden der Polizei Explosionsgeräusche gemeldet.",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "image": "https://images.tagesschau.de/image/90ed9a15-3ac5-4965-bca4-b1f6fba06e9f/AAABorwgxFg/AAABnSSvrFg/16x9-big/leverkusen-haus-eingestuerzt-suche-104.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T14:01:20.000Z",
-      "summary": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
-      "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-      "image": "https://images.tagesschau.de/image/f2775905-a306-4db9-bcc4-6b156690a029/AAABoryFeF8/AAABnSSvrFg/16x9-big/diaz-canel-126.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/politik/Kuba-eine-Gefahr-fuer-die-USA-id31683134.html",
-      "topic": "Schlagzeilen",
-      "title": "\"Heimlich Drohnen beschafft\": Kuba - eine Gefahr für die USA?",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-28T13:56:15.000Z",
-      "summary": "Die Trump-Regierung stellt ihren Angriff auf Kuba als Präventivschlag gegen ein Regime dar, das eine Gefahr für die USA darstelle. Doch angesichts des Machtgefälles und der Lage auf Kuba gibt es an dieser Argumentation berechtigte Zweifel.",
-      "url": "https://www.n-tv.de/politik/Kuba-eine-Gefahr-fuer-die-USA-id31683134.html",
-      "image": "https://www.n-tv.de/img/31683227/1798456205/Img_4_3/250/639756916.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/krisen/id_101594632/usa-greifen-kuba-an-drohnen-und-waffen-wie-stark-ist-kubas-militaer-.html",
-      "topic": "Schlagzeilen",
-      "title": "USA greifen Kuba an: Drohnen und Waffen – Wie stark ist Kubas Militär?",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-28T13:31:58.000Z",
-      "summary": "Die USA haben Ziele in Havanna angegriffen und den Schritt mit Kubas angeblichem Drohnen- und Raketenprogramm begründet. Doch wie groß ist die Bedrohung tatsächlich?",
-      "url": "https://www.t-online.de/nachrichten/ausland/krisen/id_101594632/usa-greifen-kuba-an-drohnen-und-waffen-wie-stark-ist-kubas-militaer-.html",
-      "image": "https://images.t-online.de/2026/12/1b4ANXk8zCIY/0x290:5568x3132/fit-in/1200x0/260522-havana-may-22-2026-cuban-president-miguel-diaz-canel-participates-in-a-rally-at-the-anti-imperialist-platform-in-havana-capital-of-cuba-on-may-22-2026-thousands-of-cubans-rallied-in-havana-on-friday-to-condemn-the-u-s-indictment-of-raul-castro-and-the-decades-long-u-s-embargo-on-cuba-while-expressing-support-for-the-country-s-revolutionary-process-photo-by-joaquin-hernandez-xinhua-cuba-havana-rally-reject-accusation-by-u-s-joaqu-nxhern-ndez-publicationxnotxinxchn.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594654/angriff-auf-kuba-kreml-verurteilt-usa-aufs-entschiedenste-.html",
-      "topic": "Schlagzeilen",
-      "title": "Angriff auf Kuba: Kreml verurteilt USA \"aufs Entschiedenste\"",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-28T13:16:04.000Z",
-      "summary": "Russland warnt Trump vor Konsequenzen wegen des Angriffs auf Kuba, Brasiliens Regierung sieht ganz Lateinamerika bedroht. Selbst in den Reihen der Republikaner wachsen die Zweifel.",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594654/angriff-auf-kuba-kreml-verurteilt-usa-aufs-entschiedenste-.html",
-      "image": "https://images.t-online.de/2026/12/XMLt8zF4e7y4/0x0:4000x2250/fit-in/1200x0/image.jpg"
+      "id": "Lokales:https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGxMSl94UkhoSkRWVU1vOENsVnFuZ0Z1b2FhTGZFbFJreDNlYUR4Q053ak5tdk1UaEYwbWY3dzdEeUVvU19PVE1vQ01JU3FhcUtkaWZtaUVvX0t2LXZBOER",
+      "topic": "Lokales",
+      "title": "Kazim: Yarim Kalan in Wiesbaden",
+      "source": "www.cineplex.de",
+      "feed": "Wiesbaden",
+      "date": "2026-12-28T14:52:33.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGxMSl94UkhoSkRWVU1vOENsVnFuZ0Z1b2FhTGZFbFJreDNlYUR4Q053ak5tdk1UaEYwbWY3dzdEeUVvU19PVE1vQ01JU3FhcUtkaWZtaUVvX0t2LXZBOERpRWNtOFJzNVZkWkNmV3M1cGlMeExjLVdsY0xFWE1iZw?oc=5",
+      "image": ""
     },
     {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/28/entwarnung-am-landgericht-wiesbaden-verdaechtiger-gegenstand-ist-ungefaehrlich/",
@@ -991,17 +1013,6 @@
       "image": "https://www.merkurist.de/storage/image/1/1/4/0/60411_autos-parken_teaser-zweier_1GNLCy_FkfnvK.jpg"
     },
     {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMimAFBVV95cUxPLURpTGdSRWI1NzdGQXZVSi1wWFVMMjJXc013TGl4VTFfTmVFUmxEYlhWR1dZQ1prTndlQ3RjTUY5Q2pFemxFUzlablQyU3hGek5DYzBUZHk4RkZyWWlETUh",
-      "topic": "Lokales",
-      "title": "Hessen à la carte: Sendetermin hr 14.02.2027 14:45 Uhr: Feine Küche im Rheingau",
-      "source": "fernsehserien.de",
-      "feed": "Rheingau und Walluf",
-      "date": "2026-12-28T11:49:06.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLURpTGdSRWI1NzdGQXZVSi1wWFVMMjJXc013TGl4VTFfTmVFUmxEYlhWR1dZQ1prTndlQ3RjTUY5Q2pFemxFUzlablQyU3hGek5DYzBUZHk4RkZyWWlETUh2X0pVZFhqS1FlUlZFZFV1ZmpFNmp3VVZyZFlMdFlaSjFfNGhVdXhvSUUzSURPWXY3NlFxZTMxdA?oc=5",
-      "image": ""
-    },
-    {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/28/silvester-2026-in-wiesbaden-hier-feiern-sie-ins-neue-jahr-alle-partys-und-events/",
       "topic": "Lokales",
       "title": "Silvester 2026 in Wiesbaden: Hier feiern Sie ins neue Jahr – Alle Partys und Events",
@@ -1057,14 +1068,14 @@
       "image": "https://www.merkurist.de/storage/image/8/9/6/7/57698_tanken-tankstelle-zapfsaeule-benzin_teaser-zweier_1GNK2N_ALnOGQ.jpg"
     },
     {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMihgFBVV95cUxORXJFYkhQdWllaFlldWNyN01BWTZtUjA1UnBvNGF3N2pEdHhIM2lyVV8yNWJtb0FEUExpSmVKdXR6QjctdWZPV0VnejlTZG9KQ2lyOUswbEJTTUdhLXB1NVR",
+      "id": "Lokales:https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0ZHZVZ2SjdwLWlLTTdWOXJFb1dqQ3VTeHI5QXl4eWF4VFlsZjExME9wY1I3RllRbW43cUhfMHA5RWltWTNSc1pSYzRzelp0VjhsLWVQT3FYSkg5NUppZ0x",
       "topic": "Lokales",
-      "title": "VfB Westend Wiesbaden",
-      "source": "Transfermarkt",
+      "title": "Wiesbaden baut Rettungshundestaffel mit sechs Teams neu auf – bis dahin helfen Staffeln aus der Region",
+      "source": "Wiesbadener Kurier",
       "feed": "Wiesbaden",
-      "date": "2026-12-27T20:33:59.000Z",
+      "date": "2026-12-28T08:40:00.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXJFYkhQdWllaFlldWNyN01BWTZtUjA1UnBvNGF3N2pEdHhIM2lyVV8yNWJtb0FEUExpSmVKdXR6QjctdWZPV0VnejlTZG9KQ2lyOUswbEJTTUdhLXB1NVRnSmhoVUZhRWxNR3ctT3FqWF81YW5ya0VUYmhrbUNZNVVIRHVDdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNU0ZHZVZ2SjdwLWlLTTdWOXJFb1dqQ3VTeHI5QXl4eWF4VFlsZjExME9wY1I3RllRbW43cUhfMHA5RWltWTNSc1pSYzRzelp0VjhsLWVQT3FYSkg5NUppZ0x5UHNqRWtCWEw1aURFdG5KbkloaGhGQ2Y5Umg4UG5ndTdsbkpBbTlYQkpPaXdwbU9RN21za21hWXotNDhIcDk0QjBBUzFHV2wxUW5Fek1TeHlmUzFfRVl3MFA1OFdrOFpMLVdhMHFQX3lFTlFrUF9TbXc?oc=5",
       "image": ""
     },
     {
@@ -1211,13 +1222,35 @@
       "image": ""
     },
     {
+      "id": "Politik:https://www.compact-online.de/kuba-aggression-wagenknecht-stark-frohnmaier-schwach/",
+      "topic": "Politik",
+      "title": "Kuba-Überfall: Wagenknecht stark, Frohnmaier schwach",
+      "source": "COMPACT",
+      "feed": "COMPACT",
+      "date": "2026-12-28T15:22:12.000Z",
+      "summary": "In den sozialen Netzwerken wird über die Einordnung der jüngsten US-Aggression gegen Kuba heftig gestritten. Wir dokumentieren vier interessante – und mitunter aussagekräftige – Stellungnahmen. Höchste Zeit, den Druck auf die US-Politik zu erhöhen. Passend daz",
+      "url": "https://www.compact-online.de/kuba-aggression-wagenknecht-stark-frohnmaier-schwach/",
+      "image": "https://www.compact-online.de/wp-content/uploads/2026/11/Wagenknecht_Parteitag_BSW-Sahra.jpg"
+    },
+    {
+      "id": "Politik:https://nius.de/ausland/trump-angriffe-auf-kuba-voller-erfolg",
+      "topic": "Politik",
+      "title": "Trump: Angriffe auf Kuba voller Erfolg",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-28T15:21:18.000Z",
+      "summary": "US-Präsident Donald Trump spricht von einem großen Erfolg der Streitkräfte – und von bedrohlichen kubanischen Waffen.",
+      "url": "https://nius.de/ausland/trump-angriffe-auf-kuba-voller-erfolg",
+      "image": "https://api.nius.de/api/assets/office-hr/6fe4651e-ba7e-4bc7-8d4e-f1835ac7ee29?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
       "id": "Politik:https://www.n-tv.de/politik/Iran-lehnt-US-Gespraechsangebot-ab-id31683968.html",
       "topic": "Politik",
       "title": "Brief von Vance und Bessent: Iran lehnt US-Gesprächsangebot ab",
       "source": "n-tv Politik",
       "feed": "n-tv Politik",
       "date": "2026-12-28T14:19:09.000Z",
-      "summary": "Die US-Minister JD Vance und Scott Bessent machen dem Iran ein Gesprächsangebot. Dessen Außenamt bestätigt das, fragt aber, worum es überhaupt gehen soll. Die Vereinigten Staaten seien nicht verhandlungsbereit, sagt der iranische Sprecher.",
+      "summary": "US-Vizepräsident JD Vance und Finanzminister Scott Bessent machen dem Iran ein Gesprächsangebot. Dessen Außenamt bestätigt das, fragt aber, worum es überhaupt gehen soll. Die Vereinigten Staaten seien nicht verhandlungsbereit, sagt der iranische Sprecher.",
       "url": "https://www.n-tv.de/politik/Iran-lehnt-US-Gespraechsangebot-ab-id31683968.html",
       "image": "https://www.n-tv.de/img/31683984/1798468142/Img_4_3/250/641433652.jpg"
     },
@@ -1252,7 +1285,7 @@
       "date": "2026-12-28T13:56:15.000Z",
       "summary": "Die Trump-Regierung stellt ihren Angriff auf Kuba als Präventivschlag gegen ein Regime dar, das eine Gefahr für die USA darstelle. Doch angesichts des Machtgefälles und der Lage auf Kuba gibt es an dieser Argumentation berechtigte Zweifel.",
       "url": "https://www.n-tv.de/politik/Kuba-eine-Gefahr-fuer-die-USA-id31683134.html",
-      "image": "https://www.n-tv.de/img/31683227/1798456205/Img_4_3/250/639756916.jpg"
+      "image": "https://www.n-tv.de/img/31684224/1798472552/Img_4_3/250/641421805.jpg"
     },
     {
       "id": "Politik:https://www.n-tv.de/politik/Bundesregierung-reagiert-ausweichend-auf-Kuba-Angriff-id31683637.html",
@@ -1330,6 +1363,17 @@
       "summary": "Der selbsternannte Friedenspräsident Donald Trump hat am Montagmorgen den nächsten Angriffskrieg begonnen. Die kubanische Hauptstadt Havanna wurde bombardiert, die Situation rund um die Karibik-Insel damit endgültig eskaliert. Korea, Vietnam, Afghanistan, Iran",
       "url": "https://www.compact-online.de/bomben-auf-havanna-trump-greift-kuba-an/",
       "image": "https://www.compact-online.de/wp-content/uploads/2026/12/Kuba_Havanna_Angriff.jpg"
+    },
+    {
+      "id": "Politik:https://www.deutschlandfunk.de/usa-greifen-kuba-an-100.html",
+      "topic": "Politik",
+      "title": "Die USA greifen militärische Ziele in Kuba an",
+      "source": "Deutschlandfunk Politik",
+      "feed": "Deutschlandfunk Politik",
+      "date": "2026-12-28T08:10:52.000Z",
+      "summary": "Das US-Militär hat nach Angaben von Präsident Trump Kuba angegriffen. Auf Social Media legitimiert er den Angriff als einen Präventivschlag. Drohnen und Raketen sollen in Havanna gebaut worden sein, die eine Bedrohung für die USA dargestellt hätten. Barenberg,",
+      "url": "https://www.deutschlandfunk.de/usa-greifen-kuba-an-100.html",
+      "image": "https://bilder.deutschlandfunk.de/84/17/08/d0/841708d0-0b6f-4013-b7f3-e489b760d1d3/hafen-von-havanna-in-kuba-100-1920x1920.jpg"
     },
     {
       "id": "Politik:https://www.deutschlandfunk.de/reiche-vs-schneider-klima-clinch-in-der-bundesregierung-100.html",
@@ -1508,37 +1552,15 @@
       "image": "https://www.n-tv.de/img/31677973/1798125226/Img_4_3/250/639685207.jpg"
     },
     {
-      "id": "Politik:https://www.compact-online.de/besatzungsmacht-und-kanzlerakte/",
-      "topic": "Politik",
-      "title": "Besatzungsmacht und Kanzlerakte",
-      "source": "COMPACT",
-      "feed": "COMPACT",
-      "date": "2026-12-27T14:00:30.000Z",
-      "summary": "Die Kontrolle der Allierten über die BRD. Gibt es einen Geheimvertrag, der jeden deutschen Regierungschef an Befehle der West-Alliierten bindet? Eine Spurensuche. Dieser Artikel erschien im neuen COMPACT-Geschichte 27: „Verheimlichte Dokumente“. _ von Jürgen E",
-      "url": "https://www.compact-online.de/besatzungsmacht-und-kanzlerakte/",
-      "image": "https://www.compact-online.de/wp-content/uploads/2026/12/bilder-geschichte-27_039.jpg"
-    },
-    {
-      "id": "Politik:https://nius.de/wirtschaft/2026-krise-wirtschaft-gesellschaft-hausgemacht",
-      "topic": "Politik",
-      "title": "2026: Die Krise in Wirtschaft und Gesellschaft ist hausgemacht",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-27T13:11:24.000Z",
-      "summary": "Die verheerende Regierungspolitik der letzten Jahre zeitigt dramatische Folgen.",
-      "url": "https://nius.de/wirtschaft/2026-krise-wirtschaft-gesellschaft-hausgemacht",
-      "image": "https://api.nius.de/api/assets/office-hr/c4888399-a104-4547-8c52-45ff152a798f?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
-      "topic": "Politik",
-      "title": "Silvester: Ärztepräsident dringt auf Böllerverbote auf Landesebene",
-      "source": "Tagesschau Politik",
-      "feed": "Tagesschau Politik",
-      "date": "2026-12-27T11:02:27.000Z",
-      "summary": "Bundesweit gibt es wohl vorerst kein Böllerverbot zu Silvester. Unter anderem die Bundesärztekammer fordert deswegen, dass Bundesländer eigene Verbote erlassen können sollen. Dafür bräuchte es eine Änderung im Sprengstoffrecht.",
-      "url": "https://www.tagesschau.de/inland/boellerverbot-bundesaerztekammer-100.html",
-      "image": "https://images.tagesschau.de/image/f031bbf7-bd31-486e-a7a6-48dc99bd4afd/AAABm3RLriM/AAABnSSvrFg/16x9-big/sicherheit-berlin-silvester-102.jpg?width=1920"
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101437238/rente-2027-was-sich-ab-januar-aendert-und-wo-einschnitte-drohen.html",
+      "topic": "Wirtschaft",
+      "title": "Rente 2027: Was sich ab Januar ändert – und wo Einschnitte drohen",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-28T15:08:09.000Z",
+      "summary": "Ein neues Gesetz beendet ab 2027 den beliebten 99,99-Prozent-Trick beim Krankengeld. Welche Optionen betroffene Rentner jetzt haben.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101437238/rente-2027-was-sich-ab-januar-aendert-und-wo-einschnitte-drohen.html",
+      "image": "https://images.t-online.de/2026/09/1B5hYblhn6c0/0x107:2048x1152/fit-in/1200x0/wer-weiterarbeitet-sollte-rechnen-neue-regeln-treffen-arbeitende-rentner-mit-teilrente-beim-krankengeld-gibt-s-einschnitte.jpg"
     },
     {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/lufthansa-ufo-tarifstreit-flugbegleiter-100.html",
@@ -1605,17 +1627,6 @@
       "summary": "Viele Sparkassen haben bei alten Prämiensparverträgen jahrelang zu wenig Zinsen gezahlt. Was Sparer wissen sollten und ob sich Prämiensparen heute noch lohnt.",
       "url": "https://www.t-online.de/finanzen/ratgeber/geldanlage/geldtipps/id_90695382/praemiensparen-so-fordern-sie-zu-wenig-gezahlte-zinsen-zurueck.html",
       "image": "https://images.t-online.de/2021/10/90924216v2/0x70:1920x1081/fit-in/1200x0/rot-fuer-sparer-symbolbild-die-sparkasse-wehrt-sich-gegen-die-zinsforderungen-vieler-altkunden-frueher-waren-die-praemiensparer-ein-grosses-geschaeftsfeld-fuer-die-sparkasse.jpg"
-    },
-    {
-      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/leben/id_101594208/weihnachtsgeschenk-umtauschen-wann-haendler-zahlen-muessen.html",
-      "topic": "Wirtschaft",
-      "title": "Weihnachtsgeschenk umtauschen: Wann Händler zahlen müssen",
-      "source": "t-online Wirtschaft",
-      "feed": "t-online Wirtschaft",
-      "date": "2026-12-28T11:28:47.000Z",
-      "summary": "Nicht immer kommen Geschenke gut an. Mal gefallen sie nicht, mal sind sie defekt. Dann hilft es, wenn Verbraucher ihre Rechte kennen – und Händler vor Ort sich kulant zeigen.",
-      "url": "https://www.t-online.de/finanzen/ratgeber/leben/id_101594208/weihnachtsgeschenk-umtauschen-wann-haendler-zahlen-muessen.html",
-      "image": "https://images.t-online.de/2026/12/tzWtY3jlVGw0/0x107:2048x1152/fit-in/1200x0/oh-du-selige-gefaellt-ein-weihnachtsgeschenk-nicht-kommt-es-mitunter-auf-die-kulanz-des-haendlers-an-ob-und-inwiefern-das-produkt-umgetauscht-werden-kann.jpg"
     },
     {
       "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/verbraucher/id_101592422/nettogehalt-im-januar-2027-wird-ihnen-zu-viel-steuer-abgezogen.html",
@@ -1871,6 +1882,28 @@
       "image": "https://www.n-tv.de/img/31672567/1798368382/Img_4_3/250/imago0058882440h.jpg"
     },
     {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rentengewinner-fuer-diese-jahrgaenge-lohnen-sich-die-rentenbeitraege-am-meisten",
+      "topic": "Rente & Soziales",
+      "title": "Rentengewinner: Für diese Jahrgänge lohnen sich die Rentenbeiträge am meisten",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-28T15:22:50.000Z",
+      "summary": "71 Jahrgänge im Vergleich – für wen sich die Rentenbeiträge besonders lohnen Auf der ersten Seite … „Rentengewinner: Für diese Jahrgänge lohnen sich die Rentenbeiträge am meisten“ weiterlesen Der Beitrag Rentengewinner: Für diese Jahrgänge lohnen sich die Rent",
+      "url": "https://www.gegen-hartz.de/news/rentengewinner-fuer-diese-jahrgaenge-lohnen-sich-die-rentenbeitraege-am-meisten",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentengewinner-rentenjahrgaenge.jpeg"
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTdQeS1wZUk1RXRmT2diZXJuU0x1UHBfMFBKUThOR3VrdThaak9jdVg4dHJGVzQ0bzNPdXdCTHN1V3NWR3l1TzJkZWFDRE9LeUw4ak9TbG5NVH",
+      "topic": "Rente & Soziales",
+      "title": "Medieninterview - Nahles: Weniger Geflüchtete in Grundsicherung",
+      "source": "Deutschlandfunk",
+      "feed": "Google News Rente",
+      "date": "2026-12-28T15:00:29.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTdQeS1wZUk1RXRmT2diZXJuU0x1UHBfMFBKUThOR3VrdThaak9jdVg4dHJGVzQ0bzNPdXdCTHN1V3NWR3l1TzJkZWFDRE9LeUw4ak9TbG5NVHJ1U2ZZeWpxQ3ZTZ3g5U0U0ZzZOZEhncU5KZy1LN0FYeGlaTjRNOFhpLTI1aW9WMHdwTjln?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/jobcenter-verweigert-buergergeld-weil-mutter-nur-4-stunden-arbeitet",
       "topic": "Rente & Soziales",
       "title": "Jobcenter verweigert Bürgergeld, weil Mutter nur 4 Stunden arbeitet",
@@ -2001,17 +2034,6 @@
       "summary": "Eine Erwerbsminderungsrentnerin aus Salzgitter sollte mehr als 200 Euro an das Jobcenter zurückzahlen, obwohl sie ihr … „Rentenzuschlag doppelt angerechnet – EM-Rentner sollten jetzt Bescheid prüfen“ weiterlesen Der Beitrag Rentenzuschlag doppelt angerechnet –",
       "url": "https://www.gegen-hartz.de/news/rentenzuschlag-doppelt-angerechnet-em-rentner-sollten-jetzt-bescheid-pruefen",
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/steuererklaerung-rentner-digital.jpeg"
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTdQeS1wZUk1RXRmT2diZXJuU0x1UHBfMFBKUThOR3VrdThaak9jdVg4dHJGVzQ0bzNPdXdCTHN1V3NWR3l1TzJkZWFDRE9LeUw4ak9TbG5NVH",
-      "topic": "Rente & Soziales",
-      "title": "Medieninterview - Nahles: Weniger Geflüchtete in Grundsicherung",
-      "source": "Deutschlandfunk",
-      "feed": "Google News Rente",
-      "date": "2026-12-28T11:42:45.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTdQeS1wZUk1RXRmT2diZXJuU0x1UHBfMFBKUThOR3VrdThaak9jdVg4dHJGVzQ0bzNPdXdCTHN1V3NWR3l1TzJkZWFDRE9LeUw4ak9TbG5NVHJ1U2ZZeWpxQ3ZTZ3g5U0U0ZzZOZEhncU5KZy1LN0FYeGlaTjRNOFhpLTI1aW9WMHdwTjln?oc=5",
-      "image": ""
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi8gFBVV95cUxPNldEWkZPdF9SZFE4LVR1dDRIc2xIanJaUm5TSnBMY3RFaWJ4ZVN4WWhRQTBqS0V2Z1ZveVZIVVdYY3pEbWNjRGExNzFXaEtpbnpYN3NhY1VZa1",
@@ -2168,17 +2190,6 @@
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/schwerbehinderung-rente-gbd-ab-januar-2027.jpeg"
     },
     {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/alter-erbvertrag-kostet-rentner-die-sozialhilfe-fuers-pflegeheim",
-      "topic": "Rente & Soziales",
-      "title": "Alter Erbvertrag kostet Rentner die Sozialhilfe fürs Pflegeheim",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-27T16:36:02.000Z",
-      "summary": "Einem Witwer fehlten monatlich 308,44 Euro fürs Pflegeheim. Das Sozialamt rechnete ihm einen Anspruch gegen seinen … „Alter Erbvertrag kostet Rentner die Sozialhilfe fürs Pflegeheim“ weiterlesen Der Beitrag Alter Erbvertrag kostet Rentner die Sozialhilfe fürs ",
-      "url": "https://www.gegen-hartz.de/urteile/alter-erbvertrag-kostet-rentner-die-sozialhilfe-fuers-pflegeheim",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erbvertrag-pflegeheim-kosten.jpeg"
-    },
-    {
       "id": "Rente & Soziales:https://rentenbescheid24.de/rentner-fuenf-gute-nachrichten-die-hoffnung-fuer-2027-machen-koennen/",
       "topic": "Rente & Soziales",
       "title": "Rentner: Fünf gute Nachrichten, die Hoffnung für 2027 machen können",
@@ -2199,6 +2210,127 @@
       "summary": "Eine Witwe sollte 7.569,58 Euro an die Deutsche Rentenversicherung zurückzahlen und künftig nur noch 2,01 Euro monatliche Witwenrente erhalten. Die Rentenversicherung hatte jahrelang ihre eigene […] Der Beitrag 7.569 Euro Witwenrente zurückgefordert: Gericht w",
       "url": "https://rentenbescheid24.de/7-569-euro-witwenrente-zurueckgefordert-gericht-weist-forderung-zurueck/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/abgelehnt-rente-jurist-dokument-1024x576.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Snapdragon-X-OLED-20-h-Akkulaufzeit-Asus-Office-Notebook-im-Angebot.1490176.0.html",
+      "topic": "Digital",
+      "title": "Snapdragon X, OLED, 20 h Akkulaufzeit: Asus Office-Notebook im Angebot",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T15:21:00.000Z",
+      "summary": "Das ZenBook 14 kommt mit einem Snapdragon X, 16 GB RAM, einer 512-GB-SSD, einer beleuchteten Tastatur, USB 3.2 Gen 2, Power Delivery, WiFi 6E und einem 14-Zoll-Bildschirm (1.920 x 1.200 Pixel, 16:10, OLED, DCI-P3).",
+      "url": "https://www.notebookcheck.com/Snapdragon-X-OLED-20-h-Akkulaufzeit-Asus-Office-Notebook-im-Angebot.1490176.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/Asus/Zenbook_14_UX3480QA/zenbook_14_ux3480_case_01-JPG-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.golem.de/news/6g-technik-isac-der-mobilfunkmast-als-auge-des-mordor-2612-216777.html",
+      "topic": "Digital",
+      "title": "6G-Technik ISAC: Der Mobilfunkmast als Auge des Mordor",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-28T15:17:02.000Z",
+      "summary": "Der neue Mobilfunkstandard 6G kann Radartechnik zur Ortung von Objekten und Menschen nutzen. Das könnte eine bislang ungeahnte Überwachung ermöglichen. Ein Bericht von Friedhelm Greis ( 6G , Datenschutz )",
+      "url": "https://www.golem.de/news/6g-technik-isac-der-mobilfunkmast-als-auge-des-mordor-2612-216777.html",
+      "image": "https://www.golem.de/2612/216777-616130-616128_rc.jpg"
+    },
+    {
+      "id": "Digital:https://www.t-online.de/digital/aktuelles/id_101595084/cyberangriff-auf-vodafone-datenleck-betrifft-kunden-in-grossbritannien.html",
+      "topic": "Digital",
+      "title": "Cyberangriff auf Vodafone: Datenleck betrifft Kunden in Großbritannien",
+      "source": "t-online Digital",
+      "feed": "t-online Digital",
+      "date": "2026-12-28T15:16:07.000Z",
+      "summary": "Kurz vor Weihnachten ist Vodafone Ziel eines Cyberangriffs geworden. Möglicherweise geht es auch um Bankdaten. Was das für Kunden in Deutschland bedeutet.",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101595084/cyberangriff-auf-vodafone-datenleck-betrifft-kunden-in-grossbritannien.html",
+      "image": "https://images.t-online.de/2026/12/aicAtLPX2JE-/0x0:6485x3648/fit-in/1200x0/image.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Neues-5G-KI-Gadget-im-Taschenformat-mit-4-Zoll-Display-und-99-Gramm-Gewicht-erscheint-in-Kuerze.1490172.0.html",
+      "topic": "Digital",
+      "title": "Neues 5G-KI-Gadget im Taschenformat mit 4-Zoll-Display und 99 Gramm Gewicht erscheint in Kürze",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T15:02:00.000Z",
+      "summary": "Meizu hat die Reservierungen für den AI Cube im Vorfeld seiner Markteinführung am 6. Januar in China eröffnet. Das Gerät im Taschenformat hat ein 4-Zoll-Display, wiegt lediglich 99 Gramm und nutzt Flyme AIOS als Betriebssystem.",
+      "url": "https://www.notebookcheck.com/Neues-5G-KI-Gadget-im-Taschenformat-mit-4-Zoll-Display-und-99-Gramm-Gewicht-erscheint-in-Kuerze.1490172.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/meizu-ai-mini-cube-png-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/nothing-phone-3a-und-4a-hersteller-prueft-die-akkuprobleme-und-bittet-um-feedback/",
+      "topic": "Digital",
+      "title": "Nothing Phone (3a) und (4a): Hersteller prüft die Akkuprobleme und bittet um Feedback",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-28T15:00:19.000Z",
+      "summary": "Nutzer der Nothing Phone (3a) und (4a) konfrontieren den Hersteller seit einiger Zeit mit Berichten über Akkuprobleme. Seit mehreren Monaten plagt einige User das Problem, dass... Zum Beitrag: Nothing Phone (3a) und (4a): Hersteller prüft die Akkuprobleme und ",
+      "url": "https://stadt-bremerhaven.de/nothing-phone-3a-und-4a-hersteller-prueft-die-akkuprobleme-und-bittet-um-feedback/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/03/Nothing-Phone-4a-Series_0942-720x540.jpg"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/whatsapp-android-medien-fotos-videos/news/108942.html",
+      "topic": "Digital",
+      "title": "WhatsApp räumt auf: Neue Übersicht für empfangene Medien",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-28T15:00:00.000Z",
+      "summary": "WhatsApp führt eine neue Ansicht für kürzlich erhaltene Bilder, Videos und Links ein. Erste Android-Betanutzer können die Funktion bereits ausprobieren. Wir erklären, wo sie zu finden ist.",
+      "url": "https://www.teltarif.de/nr0/whatsapp-android-medien-fotos-videos/news/108942.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/whatsapp-android-medien-fotos-videos-2s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Coolpad-kuendigt-neues-Smartphone-mit-breitem-Display-und-ueber-7-Zoll-Bildschirmdiagonale-an.1490057.0.html",
+      "topic": "Digital",
+      "title": "Coolpad kündigt neues Smartphone mit breitem Display und über 7 Zoll Bildschirmdiagonale an",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T14:58:00.000Z",
+      "summary": "Coolpad hat einen ersten Teaser zu seinem Smartphone mit breitem Display der zweiten Generation veröffentlicht. Während der offizielle Name geheim bleibt, wird immerhin verraten, dass das kommende Smartphone über ein größeres Display als das Cool X Wide verfüg",
+      "url": "https://www.notebookcheck.com/Coolpad-kuendigt-neues-Smartphone-mit-breitem-Display-und-ueber-7-Zoll-Bildschirmdiagonale-an.1490057.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/coolpad-cool-x-wide-2-news-png-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.golem.de/news/gefaelschte-rezensionen-amazons-kampf-gegen-fake-bewertungen-2612-216776.html",
+      "topic": "Digital",
+      "title": "Gefälschte Rezensionen: Amazons Kampf gegen Fake-Bewertungen",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-28T14:50:02.000Z",
+      "summary": "Amazon ist in Deutschland nach eigenen Angaben gegen zahlreiche Angebote für gefälschte Bewertungen vorgegangen. ( Amazon , Politik )",
+      "url": "https://www.golem.de/news/gefaelschte-rezensionen-amazons-kampf-gegen-fake-bewertungen-2612-216776.html",
+      "image": "https://www.golem.de/2612/216776-616124-616122_rc.jpg"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/bosch-mediamarkt-saugroboter-wischen/news/108941.html",
+      "topic": "Digital",
+      "title": "Saugen, wischen, Flecken erkennen: Bosch-Roboter mit Station im Deal",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-28T14:45:00.000Z",
+      "summary": "MediaMarkt verkauft den Bosch Spotless 2 Advanced+. Der Saugroboter hat eine Wischrolle mit Fleckenerkennung und eine Station, die Staub und Schmutzwasser aufnimmt.",
+      "url": "https://www.teltarif.de/nr0/bosch-mediamarkt-saugroboter-wischen/news/108941.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/bosch-mediamarkt-saugroboter-wischen-3s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Motorola-Razr-27-leakt-mit-Qi2-grossem-Zweitdisplay-und-Metallrahmen.1490152.0.html",
+      "topic": "Digital",
+      "title": "Motorola Razr 27 leakt mit Qi2, großem Zweitdisplay und Metallrahmen",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T14:45:00.000Z",
+      "summary": "Mit dem Motorola Razr 27 könnte das Motorola Razr 70 schon bald einen Nachfolger erhalten, der nun bereits beim Wireless Power Consortium gesichtet wurde. Das faltbare Smartphone kann drahtlos geladen werden, nutzt aber offenbar ein ähnliches Design wie sein V",
+      "url": "https://www.notebookcheck.com/Motorola-Razr-27-leakt-mit-Qi2-grossem-Zweitdisplay-und-Metallrahmen.1490152.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Motorola-Razr-27b-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/Bahn-schwoert-auf-harte-Zeiten-ein-Zwei-Jahre-Geduldsprobe-11572576.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Bahn schwört auf harte Zeiten ein: Zwei Jahre Geduldsprobe",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-28T14:39:00.000Z",
+      "summary": "Die Bahn baut so viel wie nie im maroden Schienennetz. Für Fahrgäste bedeutet das mindestens 24 weitere Monate „Geduldsprobe“.",
+      "url": "https://www.heise.de/news/Bahn-schwoert-auf-harte-Zeiten-ein-Zwei-Jahre-Geduldsprobe-11572576.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/7/5/schiene-e736d49cdf76b0a9.jpeg"
     },
     {
       "id": "Digital:https://stadt-bremerhaven.de/xiaomi-neue-koerperanalysewaage-s800-misst-mit-acht-elektroden-und-handgriff/",
@@ -2300,6 +2432,17 @@
       "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/google-gemini-regeln-teaser-q82-w672-h.webp"
     },
     {
+      "id": "Digital:https://www.netzwelt.de/news/262587-game-boy-musikplayer-cartridge-anyway-spielt-songs-microsd-karte.html",
+      "topic": "Digital",
+      "title": "Game Boy wird zum Musikplayer: Cartridge \"anyway\" spielt eure Songs von der microSD-Karte",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-28T14:00:00.000Z",
+      "summary": "Ein japanischer Entwickler will Nintendos Kult-Handheld um eine ungewöhnliche Funktion erweitern. Das steckt hinter dem Projekt, das auf Kickstarter bereits viele Unterstützer gefunden hat. Dieser Artikel wurde einsortiert unter Gaming , Nintendo , Best of Net",
+      "url": "https://www.netzwelt.de/news/262587-game-boy-musikplayer-cartridge-anyway-spielt-songs-microsd-karte.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw663_sh663_sx264_sy0_sr1x1_nu0/picture/original/2026/12/anyway-cartridge-macht-game-boy-musikplayer-zeigt-sogar-passenden-albumcover-kleinen-display-483085.png"
+    },
+    {
       "id": "Digital:https://www.teltarif.de/nr0/aldi-fm-transmitter-bluetooth/news/108936.html",
       "topic": "Digital",
       "title": "Kein Bluetooth im Auto? Dieses 10-Euro-Gadget von Aldi löst das Problem",
@@ -2320,6 +2463,17 @@
       "summary": "Selbst abseits des Mobilfunknetzes lässt sich unterwegs surfen. MediaMarkt reduziert die kompakte Satellitenantenne von Starlink um 70 Euro.",
       "url": "https://www.teltarif.de/nr0/starlink-mediamarkt-wlan/news/108935.html",
       "image": "https://www.teltarif.de/img/arch/2026/kw53/starlink-mediamarkt-wlan-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.netzwelt.de/news/262598-oswald-micky-maus-vorlaeufer-nimmt-endlich-seinen-rechtmaessigen-platz-disney-voller-easter-eggs-anspielungen.html",
+      "topic": "Digital",
+      "title": "Oswald: Micky-Maus-Vorläufer nimmt endlich seinen rechtmäßigen Platz bei Disney ein - und das voller Easter Eggs und Anspielungen",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-28T13:41:21.000Z",
+      "summary": "Oswald der lustige Hase ist praktisch Micky Maus' Vetter. Nach jahrelangem Rechtsstreit ist er nun zurück im Hause Disney - und erhält bei Disney+ eine eigene Serie! Dieser Artikel wurde einsortiert unter TV-Serie / Webserie , Video-Streaming-Dienste , Enterta",
+      "url": "https://www.netzwelt.de/news/262598-oswald-micky-maus-vorlaeufer-nimmt-endlich-seinen-rechtmaessigen-platz-disney-voller-easter-eggs-anspielungen.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw900_sh900_sx700_sy0_sr1x1_nu0/picture/original/2026/12/oswald-lustige-hase-bekommt-disney-plus-eigenes-dreiteiliges-special-483102.png"
     },
     {
       "id": "Digital:https://www.heise.de/news/Apple-TV-Diese-Shows-wurden-und-werden-eingestellt-11572271.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -2377,158 +2531,15 @@
       "image": "https://www.teltarif.de/img/arch/2026/kw46/smartphones-2027-handy-kauf-speicherkrise-preise-2s.jpg"
     },
     {
-      "id": "Digital:https://www.teltarif.de/nr0/xiaomi17tpro-gutschein-rabatt/news/108934.html",
+      "id": "Digital:https://www.netzwelt.de/serien/harry-potter-tv-serie/262574-harry-potter-serie-17-easter-eggs-ersten-folgen-detail-erkennen-nur-buchleser.html",
       "topic": "Digital",
-      "title": "Xiaomi 17T Pro: 512 GB günstiger als 256 GB - wie denn das?",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-28T13:15:00.000Z",
-      "summary": "Das Xiaomi 17T Pro kombiniert einen schnellen Dimensity-Prozessor, eine Leica-Kamera und einen ausdauernden 7000-mAh-Akku. Warum ausgerechnet die Version mit 512 GB Speicher derzeit besonders interessant ist und welches Angebot im Preisvergleich die Nase vorn ",
-      "url": "https://www.teltarif.de/nr0/xiaomi17tpro-gutschein-rabatt/news/108934.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/xiaomi17tpro-gutschein-rabatt-1s.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Leak-Garmin-Instinct-4-Pro-kostet-weniger-als-die-Haelfte-der-Fenix-9.1490012.0.html",
-      "topic": "Digital",
-      "title": "Leak: Garmin Instinct 4 Pro kostet weniger als die Hälfte der Fenix 9",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-28T13:14:00.000Z",
-      "summary": "Der Launch der Garmin Instinct 4 und der Garmin Instinct 4 Pro rückt offenbar mit großen Schritten näher, denn eine zuverlässige Quelle konnte bereits erste Details zum Topmodell enthüllen, das offenbar weniger als halb so viel wie das Einstiegsmodell der Feni",
-      "url": "https://www.notebookcheck.com/Leak-Garmin-Instinct-4-Pro-kostet-weniger-als-die-Haelfte-der-Fenix-9.1490012.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Garmin-Instinct-4-Pro-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/fritzbox-5690pro-mediamarkt/news/108933.html",
-      "topic": "Digital",
-      "title": "Erst DSL, dann Glasfaser: Diese FritzBox für 329 Euro macht beides mit",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-28T13:10:00.000Z",
-      "summary": "Wer noch auf seinen Glasfaseranschluss wartet, kann diese FritzBox schon heute am DSL-Anschluss nutzen. MediaMarkt bietet sie günstiger an.",
-      "url": "https://www.teltarif.de/nr0/fritzbox-5690pro-mediamarkt/news/108933.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/fritzbox-5690pro-mediamarkt-1s.jpg"
-    },
-    {
-      "id": "Digital:https://www.t-online.de/digital/aktuelles/id_101594712/gesetz-gegen-elektroschrott-recht-auf-reparatur-was-viele-nicht-wissen.html",
-      "topic": "Digital",
-      "title": "Gesetz gegen Elektroschrott: Recht auf Reparatur – was viele nicht wissen",
-      "source": "t-online Digital",
-      "feed": "t-online Digital",
-      "date": "2026-12-28T13:07:59.000Z",
-      "summary": "Das Recht auf Reparatur ist in Deutschland gesetzlich verankert. Trotzdem hat die Hälfte der Verbraucher kaum oder keine Kenntnis davon.",
-      "url": "https://www.t-online.de/digital/aktuelles/id_101594712/gesetz-gegen-elektroschrott-recht-auf-reparatur-was-viele-nicht-wissen.html",
-      "image": "https://images.t-online.de/2026/12/Wu57XPyrA2sP/0x130:2048x1152/fit-in/1200x0/hersteller-sind-verpflichtet-produkte-wie-smartphones-tablets-kaffee-oder-waschmaschinen-zu-einem-angemessenen-preis-zu-reparieren-sofern-dies-technisch-moeglich-ist.jpg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/hintertuer-in-debian-und-ubuntu-google-findet-ein-jahr-alte-luecke-in-anacron-2612-216772.html",
-      "topic": "Digital",
-      "title": "Hintertür in Debian und Ubuntu: Google findet ein Jahr alte Lücke in Anacron",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-28T13:01:02.000Z",
-      "summary": "Den Schadcode für die Hintertür schleust ein Unbekannter über eine angebliche Fehlerkorrektur in den Quellcode von Anacron ein. ( Backdoor , Ubuntu )",
-      "url": "https://www.golem.de/news/hintertuer-in-debian-und-ubuntu-google-findet-ein-jahr-alte-luecke-in-anacron-2612-216772.html",
-      "image": "https://www.golem.de/2612/216772-616107-616105_rc.jpg"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/waeschetrockner-eu-energielabel-zeigt-ab-2027-die-reparierbarkeit/",
-      "topic": "Digital",
-      "title": "Wäschetrockner: EU-Energielabel zeigt ab 2027 die Reparierbarkeit",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-28T13:00:48.000Z",
-      "summary": "Wer ab dem 1. Januar 2027 einen neuen Wäschetrockner kauft, kann direkt am EU-Energielabel ablesen, wie gut sich das Ding reparieren lässt. Das teilt das Bundesumweltministerium... Zum Beitrag: Wäschetrockner: EU-Energielabel zeigt ab 2027 die Reparierbarkeit ",
-      "url": "https://stadt-bremerhaven.de/waeschetrockner-eu-energielabel-zeigt-ab-2027-die-reparierbarkeit/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/waschmaschine-laundry-room-scene-720x540.webp"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11550479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "heise-Angebot: iX-Workshop: Microsoft 365 Copilot für IT-Administratoren",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-28T13:00:00.000Z",
-      "summary": "Lernen Sie, wie Sie Microsoft 365 Copilot sicher und datenschutzkonform implementieren.",
-      "url": "https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11550479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/2/6/microsoft_365_copilot_fuer_it-administratoren_ticker-1920x1080px-e55a0d0e8757b3e3.png"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/tagesschau-ard-fernsehen-streaming-nachfolger/news/108821.html",
-      "topic": "Digital",
-      "title": "tagesschau live: Das läuft beim tagesschau24-Nachfolger",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-28T13:00:00.000Z",
-      "summary": "tagesschau24 hat den Sendebetrieb eingestellt. Ein digitaler Nachfolger geht jedoch schon bald on air. Wir verraten, wann das neue Angebot startet, wo es verbreitet wird und wie die Inhalte aussehen.",
-      "url": "https://www.teltarif.de/nr0/tagesschau-ard-fernsehen-streaming-nachfolger/news/108821.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw52/tagesschau24-ard-fernsehen-streaming-nachfolger-2s.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Duesterer-Stealth-Shooter-mit-93-positiven-Reviews-fuer-unter-2-Euro-auf-Steam.1490014.0.html",
-      "topic": "Digital",
-      "title": "Düsterer Stealth-Shooter mit 93 % positiven Reviews für unter 2 Euro auf Steam",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-28T12:58:00.000Z",
-      "summary": "In Hitman: Absolution lernen Spieler die menschliche Seite von Agent 47 kennen: Statt im Auftrag seiner Organisation zu töten, muss der Auftragskiller ein junges Mädchen beschützen. Der wohl actionlastigste Teil der Reihe ist auf Steam noch bis zum 4. Januar u",
-      "url": "https://www.notebookcheck.com/Duesterer-Stealth-Shooter-mit-93-positiven-Reviews-fuer-unter-2-Euro-auf-Steam.1490014.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Hitman-Absolution-Steam-Deal-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Neue-Alternative-zu-DJI-Drohnen-startet-mit-Waermebildkamera-80-Minuten-Flugzeit-und-VIO-Navigation.1489975.0.html",
-      "topic": "Digital",
-      "title": "Neue Alternative zu DJI-Drohnen startet mit Wärmebildkamera, 80 Minuten Flugzeit und VIO-Navigation",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-28T12:51:00.000Z",
-      "summary": "Eine neue Drohne könnte eine attraktive Alternative zu vergleichbaren DJI-Modellen sein. Die X8T 2027 verfügt über mehrere Kameras und ermöglicht auch Aufnahmen außerhalb des sichtbaren Spektrums.",
-      "url": "https://www.notebookcheck.com/Neue-Alternative-zu-DJI-Drohnen-startet-mit-Waermebildkamera-80-Minuten-Flugzeit-und-VIO-Navigation.1489975.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/fimix8t2027-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-28T12:48:00.000Z",
-      "summary": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
-      "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/7/9/_DSC6470-78fb40969119ca72.jpeg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Core-Ultra-7-32-GB-RAM-1-TB-SSD-Samsung-Convertible-im-Angebot.1489971.0.html",
-      "topic": "Digital",
-      "title": "Core Ultra 7, 32 GB RAM, 1 TB SSD: Samsung Convertible im Angebot",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-28T12:48:00.000Z",
-      "summary": "Das Galaxy Book5 Pro 360 kommt mit Core Ultra 7, 32 GB RAM, einer 1-TB-SSD, einer beleuchteten Tastatur, WiFi 7, Thunderbolt 4, Power Delivery, einem Active Stylus und einem 16-Zoll-Bildschirm (2.880 x 1.800 Pixel, 16:10, OLED, DCI-P3, 120 Hz, Multi-Touch).",
-      "url": "https://www.notebookcheck.com/Core-Ultra-7-32-GB-RAM-1-TB-SSD-Samsung-Convertible-im-Angebot.1489971.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/4zu3_Samsung_Galaxy_Book5_Pro_360-q82-w738-h.webp"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Lenovo-Guenstige-Gaming-Maeuse-mit-drei-Verbindungsmodi-gelauncht.1489965.0.html",
-      "topic": "Digital",
-      "title": "Lenovo: Günstige Gaming-Mäuse mit drei Verbindungsmodi gelauncht",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-28T12:46:00.000Z",
-      "summary": "Lenovo hat vier neue Gaming-Mäuse der Legion-Serie auf den Markt gebracht. Sie zeichnen sich durch ein schlankes, leichtes Design, eine hohe Performance und erschwingliche Preise aus. So kostet die Lenovo Legion Y5 Pro mit einer Abfragerate von 8.000 Hz umgere",
-      "url": "https://www.notebookcheck.com/Lenovo-Guenstige-Gaming-Maeuse-mit-drei-Verbindungsmodi-gelauncht.1489965.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Lenovo-has-launched-multiple-different-Legion-gaming-mice-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html",
-      "topic": "Digital",
-      "title": "KI: Mistral erleidet Hackerangriff auf Sandboxes von Kunden",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-28T12:44:02.000Z",
-      "summary": "Bei Mistral AI hat es einen Sicherheitsvorfall gegeben. Welche Daten kopiert wurden, kann das Unternehmen nicht genau feststellen. ( Mistral , KI )",
-      "url": "https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html",
-      "image": "https://www.golem.de/2612/216771-616101-616099_rc.jpg"
+      "title": "Harry-Potter-Serie: 17 Easter Eggs in den ersten Folgen - dieses Detail erkennen nur Buchleser",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-28T13:30:00.000Z",
+      "summary": "Die neue \"Harry Potter\"-Serie steckt voller versteckter Easter Eggs. Egal, ob versteckte Details für Buchfans oder Anspielungen auf die Filme - habt ihr alle entdeckt? Dieser Artikel wurde einsortiert unter TV-Serie / Webserie , Entertainment , HBO Max , Harry",
+      "url": "https://www.netzwelt.de/serien/harry-potter-tv-serie/262574-harry-potter-serie-17-easter-eggs-ersten-folgen-detail-erkennen-nur-buchleser.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw900_sh900_sx350_sy0_sr1x1_nu0/picture/original/2026/12/harry-potter-stein-weisen-kommt-harry-dominic-mclaughlin-winkelgasse-staunen-gar-mehr-heraus-483053.png"
     },
     {
       "id": "Honor Huawei:https://www.huaweiblog.de/news/dezember-update-fuer-huawei-pura-80-pro-ultra-emui-15-0-0-195-ist-da/",
@@ -2594,6 +2605,17 @@
       "date": "2026-12-26T14:42:38.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NX0gwTTZFTHRINHFnb2g1RklNSl9aUDVaYzM5cEtFV2xmcDRsX2g5T255ZzY4RXNILUktQjU2WjRkT0xPeGs3TUxiZkRYdm1CSVNXYWV1X0loY2gxaVpQWmNmdmlmVmppQ2Zid0c4T3VIU2s?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMidEFVX3lxTFBycUhlemdQdHRCdWZKRllWMUNkMDVPUzVLVmNlRHBsbkpCOWNZTFJrRWZyNTVtYUtYQWZ5TVRZaEVlOWYtY2V0RS0xOFQ2WURnbkhpcjVueTM0Y0NkRX",
+      "topic": "Honor Huawei",
+      "title": "Huawei Watch Ultimate 2",
+      "source": "Netzwelt",
+      "feed": "Huawei",
+      "date": "2026-12-26T10:42:07.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBycUhlemdQdHRCdWZKRllWMUNkMDVPUzVLVmNlRHBsbkpCOWNZTFJrRWZyNTVtYUtYQWZ5TVRZaEVlOWYtY2V0RS0xOFQ2WURnbkhpcjVueTM0Y0NkRXZjUGNFZlJQd3lEN2pDb0pUOUJLYm9S?oc=5",
       "image": ""
     },
     {
@@ -2850,26 +2872,15 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjMwOVViajhCcVRNdWF3T3lHNlNwQmloMTJHTnNTTjIyNE5mOHhqbXVfRVVxdTk1Yl81TndkVEtRZ21Sdl9oNElRSW5McE8wZWxlMWJadG1YWmhPSW",
-      "topic": "Honor Huawei",
-      "title": "Honor Magic 9 Pro Max: CHIP kritisiert KI-Bilder und unbrauchbaren 200-fach-Zoom",
-      "source": "BornCity",
-      "feed": "Honor",
-      "date": "2026-12-14T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYjMwOVViajhCcVRNdWF3T3lHNlNwQmloMTJHTnNTTjIyNE5mOHhqbXVfRVVxdTk1Yl81TndkVEtRZ21Sdl9oNElRSW5McE8wZWxlMWJadG1YWmhPSWh0QVhNanBjWHo1TVRkaFZyVS1sc1BDT09ya2FQZFpaWWlWVmdvMjIzZ2Z1d0dQeVFtTmVuUzB1aFVqbjNGV0h5WVpkUTBuYUNvMUxBdw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXc4ZGlYdUJzRkVZZHZRMVhIODVXSEFCWlZVR3BjNEFlcV95NEg3bWpma0x2M3FpbkJvUTZIXzZwbGZRVTY3bld2VTExMlpYUmpSRDVKX09aT0dCWGgtOFA3",
+      "id": "E-Bike:https://www.nimms-rad.de/news/autofahren-2027-was-die-neuen-regeln-fuers-rad-bedeuten/",
       "topic": "E-Bike",
-      "title": "Frau kippt mit dreirädrigem E-Bike in Bellenberg um und verletzt sich",
-      "source": "Augsburger Allgemeine",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-28T14:09:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXc4ZGlYdUJzRkVZZHZRMVhIODVXSEFCWlZVR3BjNEFlcV95NEg3bWpma0x2M3FpbkJvUTZIXzZwbGZRVTY3bld2VTExMlpYUmpSRDVKX09aT0dCWGgtOFA3azRORUxjNnVudVpYSTlWYnAteHdqeGEwS3JRSlo3S2lQaE91cTdidmpCTzZ5SEl2dUZoUUVucTI0TXdNWlloV0NvM0JrcUJGTFU3UFVob3R6RGJLWFctSXJTYW1SdmExdmJjMVlPdg?oc=5",
-      "image": ""
+      "title": "Autofahren 2027: Was die neuen Regeln fürs Rad bedeuten",
+      "source": "Nimms Rad",
+      "feed": "Nimms Rad",
+      "date": "2026-12-28T15:00:27.000Z",
+      "summary": "Neue Regeln für Radverkehr, E-Bikes und Autofahrer ab 2027: Was gilt, was kostet mehr, was bringt der Mobilitätswende wenig?",
+      "url": "https://www.nimms-rad.de/news/autofahren-2027-was-die-neuen-regeln-fuers-rad-bedeuten/",
+      "image": "https://www.nimms-rad.de/news/wp-content/uploads/2026/12/stvo-header-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMiywFBVV95cUxPZmNabXBTREd0VzVpYThTQ2xkZExVVUZ4VFJqZk9ONG5IUWt2cWxTZHJBa0l0QWlTbm5yVGxnaENTdFhES1lZOUNnNjQ3MUlCRHY1Nmd0eDFmM2pUTkc3QzJq",
@@ -2883,26 +2894,26 @@
       "image": ""
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXBlS1VHUkhCbkxoNjh5R1k1Wjc4WWkyR2JHMUl0MllraS1ld1JDbDZuLVY3eVhBMVNyVVRrRXg3MVhITmN3OXZwZmZZRVVXd1ZVNVQ3R3pNZEJOdjU1LVo0",
+      "id": "E-Bike:https://www.emtb-news.de/news/fahrradproduktion-europa-2025-statistik/",
       "topic": "E-Bike",
-      "title": "Warum hat ein E-Bike-Fahrer auf ein Auto geschossen?",
-      "source": "SWR",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-28T13:42:17.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeXBlS1VHUkhCbkxoNjh5R1k1Wjc4WWkyR2JHMUl0MllraS1ld1JDbDZuLVY3eVhBMVNyVVRrRXg3MVhITmN3OXZwZmZZRVVXd1ZVNVQ3R3pNZEJOdjU1LVo0MFRjZ29EZjBFUnI3NGwxMG5yQnpnTU0ydnVMM1ZXQnlHYWhORFRtYVk0MklsTU1LM3Vzd0ppNVFzZ0lCOXk5SkdPYVRqUzFzcXV5RDZWSFQyaVpsUHBNYlhHSlp4czYzT09CaVNoWUxDNA?oc=5",
-      "image": ""
+      "title": "EU-Fahrradproduktion 2025: Auf ein E-Bike kommen über fünf Fahrräder!",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-28T10:00:56.000Z",
+      "summary": "10,4 Mio. Räder aus der EU: Rumänien führt, und „produziert“ heißt meist nur montiert.",
+      "url": "https://www.emtb-news.de/news/fahrradproduktion-europa-2025-statistik/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg"
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVJHZjB6NXN5RE5hRFc3TXNySHo1Rk5UWE5ZUExsZkoxeTUweWJnRGtxSU1rNW5vTGtPSEZCMmFlR2xhNTJFQnlaenp4NFpHMmFYWlVBUXhyQXVMalNFY3dv",
+      "id": "E-Bike:https://www.nimms-rad.de/news/fahrradproduktion-europa-2025-statistik/",
       "topic": "E-Bike",
-      "title": "Polizei findet gestohlenes E-Bike in Riesaer Wohnung",
-      "source": "Die Sachsen News",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-28T12:15:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVJHZjB6NXN5RE5hRFc3TXNySHo1Rk5UWE5ZUExsZkoxeTUweWJnRGtxSU1rNW5vTGtPSEZCMmFlR2xhNTJFQnlaenp4NFpHMmFYWlVBUXhyQXVMalNFY3dva3RHMEsxWUpqa3JXTmdnZHNGcHlhSWRDdTJEbHh4UGpZQlBZbzRRSjZ0M3d0eVZKUzIyNUY0TjhrMmRfdm9v?oc=5",
-      "image": ""
+      "title": "EU-Fahrradproduktion 2025: Mehr als 5 x so viele Fahrräder wie E-Bikes!",
+      "source": "Nimms Rad",
+      "feed": "Nimms Rad",
+      "date": "2026-12-28T10:00:42.000Z",
+      "summary": "10,4 Mio. Räder aus der EU: Rumänien führt, und „produziert“ heißt meist nur montiert.",
+      "url": "https://www.nimms-rad.de/news/fahrradproduktion-europa-2025-statistik/",
+      "image": "https://www.nimms-rad.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNFptckRySUY5ZDlpN1NUdzR2S2RlWUVQdDNCek5EdzNyTFBBTmZZWi1NQUFyc1M3bWUxVUtGY3BXM3JlWmdXUGhmeU5qNm5rckF3V2Q2bmlDQVllS3lNZUt0",
@@ -2916,15 +2927,15 @@
       "image": ""
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjZTV1d6Z2lzMkJtWkVYWDNsd28zd1VENlZNODdOemwzN3J5Y0thZ1pKSjJJdnJGS0VKMkNLYVY2bU91VWNGOGE0T281bVJiYzNCRTdsT3BSTUltTHdGVFNw",
+      "id": "E-Bike:https://www.emtb-news.de/news/bernard-kerr-finale-ligure-e-mtb/",
       "topic": "E-Bike",
-      "title": "Spezialeinsatzkommando: E-Bike-Fahrer schießt auf Auto - Festnahme",
-      "source": "Main-Post",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-27T15:01:20.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjZTV1d6Z2lzMkJtWkVYWDNsd28zd1VENlZNODdOemwzN3J5Y0thZ1pKSjJJdnJGS0VKMkNLYVY2bU91VWNGOGE0T281bVJiYzNCRTdsT3BSTUltTHdGVFNwVE1HT2JFNmJTUnZ6UExPSWZzejBlYW9kOUU5bXZlekVIVjd6VFMtV0htYWxOaUxzM0FRaHNjbnBNeVV4aEI3MXdmeEtsZjFHVzA2RmZPWmFJN1g3b08w?oc=5",
-      "image": ""
+      "title": "Bernard Kerr in Finale Ligure: Erst Gelato, dann aufs E-MTB",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-27T09:00:50.000Z",
+      "summary": "Mit Pivot-E-MTBs und ortskundigen Guides geht’s für Bernard Kerr und seine Freunde auf die Trails von Finale Ligure.",
+      "url": "https://www.emtb-news.de/news/bernard-kerr-finale-ligure-e-mtb/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFdXN3p4QnlOaFlWdURLdm1hWmRNSG9wY0lZbHZmYnJXSWpxYkg4bzFQcEFIbVRNTVUtV29IYXBsT0FHcmZNanNtLVlWV0JIZm5YM3kwYzlnMWRhVUM5NXpn",
@@ -2949,15 +2960,15 @@
       "image": ""
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMixgFBVV95cUxNOFlCOXpzR0lvS3dsQTV6UC1HR3RqU1RtdkkxcGVILWRUMFZRakRkYWlFbDdQM243T1lUZ0FyY3JYdWQtUlFKUnAtSFFyYWE2QUNUX180SHRLRXpwaUdVNkNV",
+      "id": "E-Bike:https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
       "topic": "E-Bike",
-      "title": "Türkheim: Weißes E-Bike am Bahnhof entwendet",
-      "source": "BSAktuell",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-26T18:51:08.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOFlCOXpzR0lvS3dsQTV6UC1HR3RqU1RtdkkxcGVILWRUMFZRakRkYWlFbDdQM243T1lUZ0FyY3JYdWQtUlFKUnAtSFFyYWE2QUNUX180SHRLRXpwaUdVNkNVeXhSdTNOd0l6TVFXNkR6eXE3ZmktMXpaR2hNQ2JRbzRjREZ4aWp0X202bEVyUjNMak9rVVhKRmExQ2NmMDFyUW1pTDR1cTdfMW94YS1kNWF6OVFLSG9TbGVRZ2xEZUJBbHl3WFE?oc=5",
-      "image": ""
+      "title": "Mit dem E-MTB im Bikepark Kanuga: Hayden Cavanah wagt sich an Big Brutus",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-26T09:00:03.000Z",
+      "summary": "Bergauf zieht Hayden Cavanah ein zweites Bike, bergab wartet im Bikepark Kanuga ein rund 15 Meter weiter Sprung.",
+      "url": "https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNnh6bW04c250U1o1TFJyUWNoaVZzRFoxMUdZM3BzaFN4ak1zSWVrQlFWQWFQQVNVemZpdW5peDlrYkg0a2hMdDVJdWxkZDI1d3ozakVIZXZNSGx3Uk5RLWV5",
@@ -2982,81 +2993,48 @@
       "image": ""
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMid0FVX3lxTFBpQzMwcGNxYkpsRFRfVzdKc3hOdVF1eEJHbC1CdVQ3MGo4Z1lJZ2dySjdwMWtvZ3BJWDZYc2dxVkpkTVF5SlVxbVR4M1FSTFNSMmFJVjBWUFh5M2V6SGp0d3Rp",
+      "id": "E-Bike:https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
       "topic": "E-Bike",
-      "title": "Vom Prüfbericht zum Pedelec",
-      "source": "openPR.de",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-25T11:16:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpQzMwcGNxYkpsRFRfVzdKc3hOdVF1eEJHbC1CdVQ3MGo4Z1lJZ2dySjdwMWtvZ3BJWDZYc2dxVkpkTVF5SlVxbVR4M1FSTFNSMmFJVjBWUFh5M2V6SGp0d3RpSUdkOVVLcGhZY3JkdFMwcmFKSXpZ?oc=5",
-      "image": ""
+      "title": "E-MTB-Challenge mit Matt Jones: Beide Füße auf den Pedalen lassen!",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-25T09:00:24.000Z",
+      "summary": "Matt und Jono Jones stellen sich fünf Aufgaben auf Brendan Faircloughs Hometrails. Schon die erste Kurve hat es in sich.",
+      "url": "https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg"
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMimgFBVV95cUxOekEzOFlCZkVBallBQTJLbEUzVVlfTTJ4Njd6Wk1NbF9zVUVyaVRTaUxyb0R1WGZLVWgwNXhuSEFsRDFNNmhGaENWMEdEeFBzU2ducWdTQWQ0VW5sRTJvNFB0",
+      "id": "E-Bike:https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
       "topic": "E-Bike",
-      "title": "Bestes leichtes E-Bike im Test: Die Top 10",
-      "source": "heise online",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-25T08:00:35.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOekEzOFlCZkVBallBQTJLbEUzVVlfTTJ4Njd6Wk1NbF9zVUVyaVRTaUxyb0R1WGZLVWgwNXhuSEFsRDFNNmhGaENWMEdEeFBzU2ducWdTQWQ0VW5sRTJvNFB0ajloWC1LUm5rVlVydGJucm5TazVIZVFhNXV4SHlwRl9PYjMtZGNLQ09BcFYtdHdEVUxlb29DWGFR?oc=5",
-      "image": ""
+      "title": "Lukas Knopf im Schnee: Mit dem E-MTB auf die schwarze Piste",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-24T09:00:59.000Z",
+      "summary": "Am Klínovec fahren Lukas Knopf und Danny zwei unpräparierte Skipisten hinunter. Der Schnee reicht bis zur Bremsscheibe.",
+      "url": "https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg"
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOEVXeUk5R2NHMnZMUlJaNzFxOVB6QTI4a3BQS3hpa25JRW43a1ZqOEtlSXR6MGplSTZ3dVFsRDZYbEFTUHllWGZEWmFrcnltdmdTZHFDUFZUa3FGNjR3RUxI",
+      "id": "E-Bike:https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
       "topic": "E-Bike",
-      "title": "Günstig & leicht: Taugt dieses E-Bike wirklich als Auto-Ersatz?",
-      "source": "BikeX",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-25T07:35:57.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOEVXeUk5R2NHMnZMUlJaNzFxOVB6QTI4a3BQS3hpa25JRW43a1ZqOEtlSXR6MGplSTZ3dVFsRDZYbEFTUHllWGZEWmFrcnltdmdTZHFDUFZUa3FGNjR3RUxIVndKZXFHU2tYYWhWRVRYSUxtb25IWW9BdmFlRmt5R1V1T1U4WEF4Y3ZCVUhQSmtSZE14TUpXRk5JdXNlZnFIOUVsZ1VwR2ZYV09UQWRtTm9BMUdVWXpp?oc=5",
-      "image": ""
+      "title": "Forx Nox fürs E-MTB: 155-mm-Kurbeln für Bosch, Avinox & Co.",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-23T10:25:28.000Z",
+      "summary": "Die Forx Nox wiegt rund 90 g mehr als die gleich lange Hex 2. Was bringen die geschlossenen Kurbelarme?",
+      "url": "https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg"
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZeXNPMFRUcVh4SHhYQTZ0TXBFR2w5djJXcVRoX0RWUVhLTFd2VVBuR1pJMnVVVUdMekQ0MTBuc0Jid2dLSEdzOE9hYTdYckozQTRqd3YxeEFvcUN1SFBOVGNo",
+      "id": "E-Bike:https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
       "topic": "E-Bike",
-      "title": "Schnelldorf | schwerer Sturz mit E-Bike",
-      "source": "Radio 8",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-24T07:31:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZeXNPMFRUcVh4SHhYQTZ0TXBFR2w5djJXcVRoX0RWUVhLTFd2VVBuR1pJMnVVVUdMekQ0MTBuc0Jid2dLSEdzOE9hYTdYckozQTRqd3YxeEFvcUN1SFBOVGNoQ3V0b0N3WDQyREZMZGs1bmRQeVE?oc=5",
-      "image": ""
-    },
-    {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXVsVXhLS0JHTy1PM00tdEh3TFZLR2VQdzhUWkx6ajRvaXpqTkM3TGJTVVViT25DaW5VdXkyenBhMFN1c3NwU09fZ0Y2MTUzUGFhT0lraUQxWkpCWkpldTRS",
-      "topic": "E-Bike",
-      "title": "Spenden fürs THW + E-Bike-Diebstähle in MV + Weihnachten in der Senioren-WG",
-      "source": "Ostsee Zeitung",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-24T03:57:13.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQZXVsVXhLS0JHTy1PM00tdEh3TFZLR2VQdzhUWkx6ajRvaXpqTkM3TGJTVVViT25DaW5VdXkyenBhMFN1c3NwU09fZ0Y2MTUzUGFhT0lraUQxWkpCWkpldTRSa1RkN2NjZDZ4c04weTlMWTJNZGdFRElpWk9TdzZPbmhEWHJ0cTZ6MjIzOFFyenJyeEtlc0lUV0hxQ2hmUXE1OFR2VTZNLTcxSWhYUHdjR25mVkYtcDZNOGdVX0VDaDhkZlRJeEh3TnUwc0dVNFBoTGtrazRiOW5OU080dC13ZlR3dHJGRklINzJBclJMUkhGUTM1NUplMFdGeUtvRmVDREHSAZ4CQVVfeXFMTU9RZmcwa2lNVkFmSGNZVnl1YXJYcklWaGptdzIyMW5kQkNqNWF2aFFXY3VNRWptN0VFVHJlNmk0dHB3TDVBbjVSQjM4SlIybnJEQ2xrX045d0FPSnlJcjJlWXF0Nldsemc4aU5qZTQwUXlGNTFVNkdPTE56RnZ2cWhid3F4TmNZN0p5d1VFYlAwTFF0UVJaallxYjZUc0h4czdSSVJ3dmJnUV91RDlXU3lKWkNSUnh0X3pZSHpGT3BtMkduQVUwZDBpLVhjaHlOY2dLRER1V0dEdmNWY21oNGVNbFlKaXh6WXl1T1p3QjVtZlFpUTlVaFU5ZTVjUWVPUDF1bWI0dHVobDl3eHhycDl0RnhpMnRWTWZpTTJhUQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVFvQmNYb0htZG95azFvcVFTdFl1SFRUWVctUlNXT1ZhbTZjbnh3ajBrRGFyUlhoOWp5d1lza2hZbnVYSjV2R1RyYTVrbVAxNmE4TmJ3ajhDOHBudGVXWm42",
-      "topic": "E-Bike",
-      "title": "E-Bike-Akku explodiert im Zimmer: 35-Jähriger aus Kappeln verliert sein ganzes Erspartes",
-      "source": "shz",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-23T17:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVFvQmNYb0htZG95azFvcVFTdFl1SFRUWVctUlNXT1ZhbTZjbnh3ajBrRGFyUlhoOWp5d1lza2hZbnVYSjV2R1RyYTVrbVAxNmE4TmJ3ajhDOHBudGVXWm42b3Nkc2ZPbU55cVF3RkFvY09ERV9TODZLZ2QxRng0Rm9Za0VOdWxjai16aFNlbHVqYjdpdzNCa0tvdkRmNDMzanZrQU1BeU56MDJmOGRfMVdvdDJYQQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMia0FVX3lxTE13SjB1a1ZsY2pGTV9aZUdyc0hCbEhTbS00YXRaTXRIWEh1RDczTzhweWhlVjlUVTRJeTRfSVRHZkRyVTMyQmgzRkhPNzNuMmhXaWtrOUkwTWlsYjhveTRpcXBX",
-      "topic": "E-Bike",
-      "title": "E-Bike entwendet",
-      "source": "Jena TV",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-23T16:49:27.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13SjB1a1ZsY2pGTV9aZUdyc0hCbEhTbS00YXRaTXRIWEh1RDczTzhweWhlVjlUVTRJeTRfSVRHZkRyVTMyQmgzRkhPNzNuMmhXaWtrOUkwTWlsYjhveTRpcXBXcE1mQkhqN3Fj?oc=5",
-      "image": ""
+      "title": "Großes Update – TQ E-Bike App 2.0: Drei Fahrmodi, vier Regler pro Stufe",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-23T07:47:00.000Z",
+      "summary": "In der neuen TQ-App vergleicht ihr die drei Fahrmodi direkt. Der Ride-Screen zeigt jetzt auch die Tageskilometer.",
+      "url": "https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/tq-praesentiert-neue-e-bike-app-2-0-fuer-alle-aktuellen-antriebssysteme/673570/",
@@ -3070,6 +3048,17 @@
       "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/01_Header_1600x600.jpg"
     },
     {
+      "id": "E-Bike:https://www.emtb-news.de/news/dedicated-faster-serie-infos-preise/",
+      "topic": "E-Bike",
+      "title": "Dedicated Faster geht in Serie: 25 E-Enduros mit bis zu 190 mm Federweg",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-22T09:00:54.000Z",
+      "summary": "Nach den Craft Bike Days baut Dedicated die ersten 25 Faster. Das E-Enduro aus Siegen kostet ab 12.899 €.",
+      "url": "https://www.emtb-news.de/news/dedicated-faster-serie-infos-preise/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg"
+    },
+    {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/kellys-drei-jahre-garantie-auf-panasonic-gxm-antriebe/673567/",
       "topic": "E-Bike",
       "title": "KELLYS: Drei Jahre Garantie auf Panasonic-GXM-Antriebe",
@@ -3079,6 +3068,28 @@
       "summary": "Nachdem Panasonic Cycle Technology Europe bereits eine Verlängerung der Garantie für seine GXM-Antriebssysteme angekündigt hatte, bestätigt nun auch Fahrradhersteller KELLYS die Bedeutung der Neuerung für seine E-Bikes. Besitzer von KELLYS-Modellen Der Beitrag",
       "url": "https://pedelec-elektro-fahrrad.de/news/kellys-drei-jahre-garantie-auf-panasonic-gxm-antriebe/673567/",
       "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/Panasonic_GXM_UPGRADE2_DE.jpg"
+    },
+    {
+      "id": "E-Bike:https://www.emtb-news.de/news/14-verrueckte-irrwege-der-bike-industrie/",
+      "topic": "E-Bike",
+      "title": "Wasserbremse, Druckluftschaltung & Co.: Die 14 verrücktesten Irrwege der Bike-Industrie",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-22T06:00:34.000Z",
+      "summary": "Wasserbremse, Linkage-Federgabel, Druckluft-Schaltung & Co.: Diese Bike-Innovationen sind von der Bildfläche verschwunden.",
+      "url": "https://www.emtb-news.de/news/14-verrueckte-irrwege-der-bike-industrie/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg"
+    },
+    {
+      "id": "E-Bike:https://www.emtb-news.de/news/atherton-bikes-brand-neustart-produktion/",
+      "topic": "E-Bike",
+      "title": "Nach dem Brand bei Atherton Bikes: E-MTB-Versand ab Februar geplant",
+      "source": "eMTB-News",
+      "feed": "eMTB-News",
+      "date": "2026-12-21T09:34:58.000Z",
+      "summary": "Atherton will ab Februar 2027 wieder E-MTBs verschicken. Im März soll die MTB-Produktion anlaufen.",
+      "url": "https://www.emtb-news.de/news/atherton-bikes-brand-neustart-produktion/",
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/cb81f4b4f958926bd309b13e05c0f4a896c949c4-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/moenchsweg-mit-dem-e-bike-durch-den-norden-deutschlands/673533/",
@@ -3191,6 +3202,18 @@
       "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/GXM_3years.jpg"
     },
     {
+      "id": "Kochen:https://www.gaumenfreundin.de/hot-dog-raclette/",
+      "topic": "Kochen",
+      "title": "Hot Dog Raclette: Das Pfännchen, das die ganze Familie feiert",
+      "source": "Gaumenfreundin",
+      "feed": "Gaumenfreundin",
+      "date": "2026-12-28T14:00:00.000Z",
+      "summary": "Mein Hot Dog Raclette mit Kartoffeln, Wiener Würstchen, Gewürzgurken und Cheddar ist bei uns der Hit am Familientisch. Obendrauf gibt es Ketchup, Hot Dog Sauce und Röstzwiebeln. Jeder nimmt sich, was er mag. Die Zutaten lassen sich prima vorbereiten, sodass al",
+      "url": "https://www.gaumenfreundin.de/hot-dog-raclette/",
+      "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Hot-Dog-Raclette-chritt-fuer-Schritt.jpg",
+      "recipeCategory": true
+    },
+    {
       "id": "Kochen:https://news.google.com/rss/articles/CBMi8gFBVV95cUxQQkhkVmpkYTFDSFVJTU9Hb1RreUI5RW94NHVPU1dKdXZUZHhScVFmZFpoQ1JzZWFnMWswR3FNOXpLVTJnaFl3MEh1WHZMd1hXVURfT0E1TEh1V2dHNFllSHl3",
       "topic": "Kochen",
       "title": "Raclette-Rezepte für Silvester 2026: Fünf leckere Ideen, an die kaum jemand denkt",
@@ -3213,31 +3236,9 @@
       "image": ""
     },
     {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVhUTTVNWTZod2ZIVUFVS0pVOWNaTEprc0NpYTFWeFBMaGkwOEY1c0lrLXY2TFhBcS1qckdmVUFDYVl1MTFxbkZXNUhTbDVMSWdFa2FDdkdSWkd6X0J6VS1M",
-      "topic": "Kochen",
-      "title": "Viagra-Rezepte für Hundertjährige auf Rekordhoch",
-      "source": "Il Mattino",
-      "feed": "Google News Kochen",
-      "date": "2026-12-28T08:40:16.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMVhUTTVNWTZod2ZIVUFVS0pVOWNaTEprc0NpYTFWeFBMaGkwOEY1c0lrLXY2TFhBcS1qckdmVUFDYVl1MTFxbkZXNUhTbDVMSWdFa2FDdkdSWkd6X0J6VS1MZnFrdExnSFhDWTI5ZjRFN1lESDUyXzlpRGtBWmkzVzh5cUluNmcxbnJ2QlBhUWR1MUnSAZgBQVVfeXFMT2NxRmZEU1A1Z2E1dlZCVEF3OVhydkdqT19vREFxS3Rkc3pnYkt0UFZJX3hvTW5pNHhHNVh3Vmk0bmZyamIwZEZHTUZzMWdnM25weU9TMHAwdDJoYi1nNTY1a2lsSWlhbEZ2QXRWVURNZFRUUUUzQ3JuQVRVMW1xZEl3ZWRLZEIzaFlpdlFialliRERNeDFVd2U?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMizAFBVV95cUxPTjVycFRQQzhFczlDeVJQY055bzFaRFNqbVlDYUxHa0pPazltVmxOUDM0WG15eXdOZGUxWVFhdG5XaG1aWHNoMGZvSWJ3RVdnVnlLVWREdHpDUXQ0Z2o3UWlP",
-      "topic": "Kochen",
-      "title": "Belieferungsfristen, anfallende Kosten und besondere Rezepte",
-      "source": "Deutsche Apotheker Zeitung, DAZ",
-      "feed": "Google News Kochen",
-      "date": "2026-12-27T23:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTjVycFRQQzhFczlDeVJQY055bzFaRFNqbVlDYUxHa0pPazltVmxOUDM0WG15eXdOZGUxWVFhdG5XaG1aWHNoMGZvSWJ3RVdnVnlLVWREdHpDUXQ0Z2o3UWlPWDZFUnI2aUdDLTBpZkU3ZmVKdUpVcEVRZ2Yxa1VQV1dTOFlWVzg2NUdRQTJPemN5aU9OT205c1NBTk5oX3ZHYWJkM3F1OEV3N2xPQUhJelR4N0pKS0ZSUjRHc0xQZkpZbE1vQWxGWTVsUC0?oc=5",
-      "image": ""
-    },
-    {
       "id": "Kochen:https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWTRUdkIwNl9XY2w0cnhwNmF5SzItT1NWbFROVTZrcjVmVTVVek9uZkl4LWpyZjN4SllUOXZZZUFucC0tZWhWS3hOc2gwdEhTYWEzSVBQMVBnM1BHWlFOUG1R",
       "topic": "Kochen",
-      "title": "Weihnachtsgans-Reste verwerten: Rezepte vom Münchner Profi-Koch für Braten & Knödel",
+      "title": "Weihnachtsgans-Reste verwerten: Kreative Rezepte vom Münchner Profi-Koch",
       "source": "Abendzeitung München",
       "feed": "Google News Kochen",
       "date": "2026-12-27T18:38:00.000Z",
@@ -3254,7 +3255,8 @@
       "date": "2026-12-27T08:44:05.000Z",
       "summary": "------- Der Beitrag 20 einfache Rezepte für deinen perfekten Silvester-Abend stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/20-einfache-rezepte-fur-silvester/",
-      "image": "https://www.einfachmalene.de/wp-content/uploads/2023/09/Laugenstangen-ueberbacken_0077.jpg"
+      "image": "https://www.einfachmalene.de/wp-content/uploads/2023/09/Laugenstangen-ueberbacken_0077.jpg",
+      "recipeCategory": true
     },
     {
       "id": "Kochen:https://news.google.com/rss/articles/CBMickFVX3lxTFA3a3lPQ0RBR25keEd0VTg2VVBZcUNHOF9iVHdFVlZKdW5pX1hJZU11WUZNbkstTUdsaFYxaU5Tamp1bnlwLS1BQ0FRc2liWlp1VTBpRFJaTzU5RDJEeVRuRzAy",
@@ -3320,7 +3322,8 @@
       "date": "2026-12-25T07:00:00.000Z",
       "summary": "Ihr habt entschieden: Das sind die 10 beliebtesten Rezepte 2026 von meinem Blog! Eine bunte Mischung aus Feierabendküche, neuen Airfryer-Lieblingen, saisonalen Favoriten und einfachen Wohlfühlgerichten. Diese 10 Rezepte habt ihr in 2026 am meisten geklickt, na",
       "url": "https://www.gaumenfreundin.de/die-besten-rezepte-2026/",
-      "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Kartoffelsalat-mit-Bruehe-Rezept-Kommentar.jpg"
+      "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Kartoffelsalat-mit-Bruehe-Rezept-Kommentar.jpg",
+      "recipeCategory": true
     },
     {
       "id": "Kochen:https://news.google.com/rss/articles/CBMiigJBVV95cUxORmlkbWUyQUxXUnE3S1VvS1V5TDNNU3c0blp6b3VXSDc3XzMtOGtPRzFtd2NScFZOR2NlcW1fclFjd0pvN2JGY21pV1hWU2pwZWR5U3A5cXVqXzNqNU0xZEx2",
@@ -3334,17 +3337,6 @@
       "image": ""
     },
     {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmF6ZTJPVmdXZDMxS1hDN25ZMnJvMWhUOTJYX0FHNmtzd0tJXzZIdjlYaC1QV01WVm1IX013LWFWc1l4c2xILXQ4MlJzYkhzOC1SS3dpMFJGRndmNmQ3N092",
-      "topic": "Kochen",
-      "title": "Darum können Patienten nun bei der Sparkasse Gelsenkirchen ihre Rezepte einlösen",
-      "source": "WAZ",
-      "feed": "Google News Kochen",
-      "date": "2026-12-25T05:04:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmF6ZTJPVmdXZDMxS1hDN25ZMnJvMWhUOTJYX0FHNmtzd0tJXzZIdjlYaC1QV01WVm1IX013LWFWc1l4c2xILXQ4MlJzYkhzOC1SS3dpMFJGRndmNmQ3N092NVgyUTdhVk9KTUdMczBIZU8wRlFNZjgzdDNtbDNQYW01RzRockV3SF9zcFlNS1NTVFpPRUY2ejBtTkIwUEZfTnczVkJjeEIzREhjVXhKa2dLMGMyTVoxbE1OMlZMUjU4UncwTGtsUGtvUmZMR0FpQjlIWmszdXY5bTZiNEE?oc=5",
-      "image": ""
-    },
-    {
       "id": "Kochen:https://news.google.com/rss/articles/CBMisAFBVV95cUxNc0pWQlQ1MTlONzlSNVluMWx2VVJQaV9RWmZGRHh4T2lTTnotNEJVTnFTUjczOXl3d2FvemRidXdoNERQUHE2ZHdRYzBIeHJHVV9fLTd4RVdNVnNDQ1lfQ3Zv",
       "topic": "Kochen",
       "title": "Rezepte mit Ei",
@@ -3353,17 +3345,6 @@
       "date": "2026-12-24T23:38:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNc0pWQlQ1MTlONzlSNVluMWx2VVJQaV9RWmZGRHh4T2lTTnotNEJVTnFTUjczOXl3d2FvemRidXdoNERQUHE2ZHdRYzBIeHJHVV9fLTd4RVdNVnNDQ1lfQ3ZvZXlDeUFTU25XR3pEV2x5REc1NnZuM1l5eDlWUzdGMzduNVNrd2Y4VGpJYldDT2ZNMDRWNU1fZGw5eUg0Vm1TTTExUG1DRlM5MnRHUXNhVQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcU1SaGl4dXJpbVVxVTlDdDJoLXh4R2N0ai1nUl9uWlhuNHBDQWt0amQ5NjFIMXQybU9pUGloSThFMHdJRy0yTEt3U2NBMXM2WVRnaXFELTQ5WlhZNF9Pc1hH",
-      "topic": "Kochen",
-      "title": "Spaghetti, Penne, Ravioli & Co.: Leckere Pasta-Rezepte",
-      "source": "SWR",
-      "feed": "Google News Kochen",
-      "date": "2026-12-24T23:36:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcU1SaGl4dXJpbVVxVTlDdDJoLXh4R2N0ai1nUl9uWlhuNHBDQWt0amQ5NjFIMXQybU9pUGloSThFMHdJRy0yTEt3U2NBMXM2WVRnaXFELTQ5WlhZNF9Pc1hHTHBBX2k3VzE4dzc2TWdGUDVteGpPS1lZOUsydWpBMFZIRkhtRjJ3d1loTC00REI0UVBvaG04REh3amZFaU9SdFdyS2JwaFp5ZU0?oc=5",
       "image": ""
     },
     {
@@ -3389,105 +3370,6 @@
       "image": ""
     },
     {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1k0dmNqRV9LY0RqWTh0QXRQbTN5dWlqd2QxZ3daekhCdTFtaEFxaWNjWllUQjhoUVFtSmtNSlFpYlNsU1VaV0FaZHhNRFFPUl9iZ1FtdjluZUhoS2NfRkgy",
-      "topic": "Kochen",
-      "title": "Was koche ich heute? Unser Rezept des Tages an Heiligabend, 24.12.2026",
-      "source": "RND.de",
-      "feed": "Google News Kochen",
-      "date": "2026-12-24T22:01:55.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZ1k0dmNqRV9LY0RqWTh0QXRQbTN5dWlqd2QxZ3daekhCdTFtaEFxaWNjWllUQjhoUVFtSmtNSlFpYlNsU1VaV0FaZHhNRFFPUl9iZ1FtdjluZUhoS2NfRkgyUUFzamo4UEZMeTBoNzQ3VnhVZWk1UXVlSGZ4Ri1zb0ZlNmFGRzRyVVlBZzNXU21vQ3NhdGVqRnFPbkIxVF8tczNGdmg5N3h1ODNwcWhVeldNOTVJbktKOW5aM1NWT2VqR1MzZVNnbw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMixwFBVV95cUxQZmhObDJCbGZiazdlVV8yTFBvQVNPejRpU1pzeml0T1pJQ2ZoSWtMSGZZYkwtM0FlSnFtYXhNQUdqMEVrbGdjM3h1OXlmcDh6dElPOUlvQnV1TXdkRV9FQVlr",
-      "topic": "Kochen",
-      "title": "\"Hot Aperol\": Das perfekte Rezept, um Weihnachten anzustoßen",
-      "source": "GALA.de",
-      "feed": "Google News Kochen",
-      "date": "2026-12-24T12:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZmhObDJCbGZiazdlVV8yTFBvQVNPejRpU1pzeml0T1pJQ2ZoSWtMSGZZYkwtM0FlSnFtYXhNQUdqMEVrbGdjM3h1OXlmcDh6dElPOUlvQnV1TXdkRV9FQVlrZVcySmFEYjFfVWNySlRiNFQ3YVpNWGNocmxtVWhTcUNQM3dLdXcySHBRbXlQSE93dlNUOUNTN0x1V0hPeWhBZEUxdTdBVXkyeGZoZ2Q1TjJxVDVZc2hwbXRTaVdacVNvR292SVhN?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMie0FVX3lxTE4zYzAxYzZXYk9IVkhrdzVMREVlazhScmxuem14bEhBclFVNERwQnRRSzB0bXhvdmw1MlkxOHQ1SUxVWjJrZE1UaFFNNWgxcm9RUEVXOEFIZS1HWUE0SjNhdHlZ",
-      "topic": "Kochen",
-      "title": "Was koch' ich heute?: Hier finden Sie täglich eine gute Rezeptidee zur Inspiration | BR.de",
-      "source": "BR",
-      "feed": "Google News Kochen",
-      "date": "2026-12-24T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zYzAxYzZXYk9IVkhrdzVMREVlazhScmxuem14bEhBclFVNERwQnRRSzB0bXhvdmw1MlkxOHQ1SUxVWjJrZE1UaFFNNWgxcm9RUEVXOEFIZS1HWUE0SjNhdHlZbWdiRnZZQkI0T29PN2VZRDdBVWlVNDF4RQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMihAJBVV95cUxNZ1JieGZQVFVSSlIyRHA4dGExdGpQbmY1aVlxSjBjRkt5aVd4V0VHWjR4RGp6X1A3cWhWXzBtNDNYWVZtd29IVUpWMFItU0gxWWpkYU9yTzJSUXgtNXZKSDNx",
-      "topic": "Kochen",
-      "title": "Schabbat-Duft: Traditionelle Rezepte zum Nachkochen (202): Ugat Gvina Pirurim im Riba – Krümelkäsekuchen mit Marmelade",
-      "source": "Fokus Jerusalem",
-      "feed": "Google News Kochen",
-      "date": "2026-12-24T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZ1JieGZQVFVSSlIyRHA4dGExdGpQbmY1aVlxSjBjRkt5aVd4V0VHWjR4RGp6X1A3cWhWXzBtNDNYWVZtd29IVUpWMFItU0gxWWpkYU9yTzJSUXgtNXZKSDNxcDgzUUJsWUxRZUNLMWgzcWVhMmctNFc5dHV5OUYzdGc1UEliVHp1bWZ0ZUR0bEFtY19PSlZObDZzWUN0WXpUdUN1NU1oU0paQ1FuS1cwaEJIakVKTkdoREI3YS13VDJHa2laUlRoQnI4SG5KOHVHUTl6Slg5ZEZiYUJuNUJlaTBnNl83RE16RWNiS3ZMT3pTVjJOckpxWnZrVzRhTkJQbDdyNg?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWdCY1EyYzBYSkRzdkg0NUZVenFmN3hoZUxrbkd5THJtQ0V2NkRLenJsN0NKb2J3bVE5RzZMTjZkSGZBd3RCQzJ6eFVFODM1dEkyUDY3aEc3eEFpbFY0R3dk",
-      "topic": "Kochen",
-      "title": "Krankengeld, E-Card und Rezepte: Was 2027 auf Österreich zukommt",
-      "source": "oe24",
-      "feed": "Google News Kochen",
-      "date": "2026-12-24T07:28:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTWdCY1EyYzBYSkRzdkg0NUZVenFmN3hoZUxrbkd5THJtQ0V2NkRLenJsN0NKb2J3bVE5RzZMTjZkSGZBd3RCQzJ6eFVFODM1dEkyUDY3aEc3eEFpbFY0R3dkTi1qR0RnQjllTnF3NDJ1YzRMVTQ5MDFzOS1Fejg5Q0NNczlNVU5seVktQll2NzUyTXR3b3dWUEJqZ9IBoAFBVV95cUxOYWZubWk2X0tPUlBmR005azIxak9pMVNzWGcxcWduSERvZWpYb3VMeXpTRGRIT1JLcml0aUM4YURMVmhmcVplajdhYUNCWC1wS0Y1cnctWE1tRkJTWHo0czF5RmJZdVd1WnRZRlpueFV2Wm9HRWN6cTBSMVI2aEhrT005aGpZX0NrMzR5LW1zX3NhX0ljNlllcWhPVzlzSjMw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMikgFBVV95cUxOQndwNkoxU1lIb0ZhVG1QU21uT21tT2R6eS1ROXg0Zi1TV0lsTUxFUGlpdmE3Y2FvbHU0X094cW9PMTY3aWVDZU9NUENUdnR4T0dMSHMtYmwtWkl2NTNXNlZW",
-      "topic": "Kochen",
-      "title": "Krankengeld, Rezepte, E-Card – Ganz neue Regeln gelten ab 2027 für alle Österreicher",
-      "source": "Heute",
-      "feed": "Google News Kochen",
-      "date": "2026-12-24T07:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQndwNkoxU1lIb0ZhVG1QU21uT21tT2R6eS1ROXg0Zi1TV0lsTUxFUGlpdmE3Y2FvbHU0X094cW9PMTY3aWVDZU9NUENUdnR4T0dMSHMtYmwtWkl2NTNXNlZWdWhkS1Y0NDhteW1KMGl2eVJDR3dGZkRnNElQNDJhNFBqNlE4aHZzRndUYUZ5ZjFJdw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2pZM05kYWl2SjVMOUVOTDRzd09zN2V0QXRtQ2xkZmd4b0dlUFVlSmZSVGIxbl93OTVUVDRHWURxaVJWUHI0cFJrQlZ1OTg3cWJGcTBEVElaa1dRWVgzUVhW",
-      "topic": "Kochen",
-      "title": "Lost Coast Brewery verkauft Rezepte und Etiketten an Ackley Brands",
-      "source": "Vinetur",
-      "feed": "Google News Kochen",
-      "date": "2026-12-23T20:53:59.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOU2pZM05kYWl2SjVMOUVOTDRzd09zN2V0QXRtQ2xkZmd4b0dlUFVlSmZSVGIxbl93OTVUVDRHWURxaVJWUHI0cFJrQlZ1OTg3cWJGcTBEVElaa1dRWVgzUVhWU181SkFzY0tWLXc4NWhhZ0tzTjVya3EyY3NORHR6dmw0OHdYV0NDM1N6cGY0ZUhGdnJNWlhGQkhrUjVaWXE3akpLSDFKTk9RdzF5NGQ5dzUxMkNteHotSm9icDQ3OWc0QdIBxwFBVV95cUxOeVNkMGZ5ZXN4Y1ZpRVpWcndmVmFWeHNmNWZKYVp6ckwtSG9xMEhPQUpxU0daUlZWUjhoa2pVaTNzSmRvOWpwY3pOa0gwXzFMeDROcERVam9aYWVlcVA0RWk0azIwUEJwRlJhaWlWUEdDcGRwd1gzVTRhTW5mZmwwTWJJZFRlYlM5UmE1VGE1cUdvVXVDM0hieFZvd25WcE9MVWNxNnlUZDRUTzJKdnRDbk1nNzkzdVhfQjdNTWdJM01uNzY0WWdF?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMingFBVV95cUxOQTgwc0FCdVkxZUp4eVdDdVFNNUtxRUdfbmF1YXVxVFVocGdYNC1RM0pJVVF2NHpfNTh1aFY0OE9FdTRqYzVoZTJBVVJyYjZLS1FHS1gxZG8wQTdLMXd1ZUZa",
-      "topic": "Kochen",
-      "title": "Norwegische Küche für den Romjul: Rezepte zwischen Weihnachten und Neujahr",
-      "source": "aktien.news",
-      "feed": "Google News Kochen",
-      "date": "2026-12-23T20:52:39.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQTgwc0FCdVkxZUp4eVdDdVFNNUtxRUdfbmF1YXVxVFVocGdYNC1RM0pJVVF2NHpfNTh1aFY0OE9FdTRqYzVoZTJBVVJyYjZLS1FHS1gxZG8wQTdLMXd1ZUZaRFFhYnhKdEh1MHhDWXV6QVM3OTdPcFRHeFpOQmVtUGwyZGhXN1hldmIxNkpqMlVTVlZBR1dZdThadHRHUQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjJzWXM1UjRoel8wdWRLNFdWN0VNU2VwYkV4QlMwRnVfZlFteHozZE5rUVQwalJIbUt6cl9SRWNTTVBTOEdoOWQ3ZjJ3ZC1rdXFaZ0lPcmdXN2h0VU9Eb0Ey",
-      "topic": "Kochen",
-      "title": "E-Rezept-App: Anmeldung wird nicht mehr dauerhaft gespeichert",
-      "source": "Caschys Blog",
-      "feed": "Google News Kochen",
-      "date": "2026-12-23T16:00:08.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUjJzWXM1UjRoel8wdWRLNFdWN0VNU2VwYkV4QlMwRnVfZlFteHozZE5rUVQwalJIbUt6cl9SRWNTTVBTOEdoOWQ3ZjJ3ZC1rdXFaZ0lPcmdXN2h0VU9Eb0EybUZRSDJPemFncnRxT3Q4Q19kRk1Kd3dWbEdmemNCMGF3LTgwOUdGSG1SVmVGdDNOVFNr?oc=5",
-      "image": ""
-    },
-    {
       "id": "Kochen:https://emmikochteinfach.de/sonntagsbroetchen/",
       "topic": "Kochen",
       "title": "Sonntagsbrötchen selber backen",
@@ -3496,29 +3378,176 @@
       "date": "2026-12-23T13:25:22.000Z",
       "summary": "Mein Sonntagsbrötchen-Rezept sorgt für herrlichen Brötchenduft und ein leckeres Frühstück – ganz gemütlich zu Hause. The post Sonntagsbrötchen selber backen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/sonntagsbroetchen/",
-      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg"
+      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg",
+      "recipeCategory": true
     },
     {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUsweVFBVVptVFNHclBTZGRvdTU5YzRxZWFqc0wwVUdRR2RhbXVJa0VKQnBVZGFTNFFoSVdJQW0ybW5yUHdBQTZjczE0WjU1a0c2NGM0alJyYU0xZTJPbkw5",
+      "id": "Kochen:https://www.gaumenfreundin.de/mini-thunfisch-sandwiches/",
       "topic": "Kochen",
-      "title": "MasterChef: Sechs Kandidaten kochen berühmte Chef-Rezepte",
-      "source": "KarloBag.eu",
-      "feed": "Google News Kochen",
-      "date": "2026-12-23T12:45:08.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUsweVFBVVptVFNHclBTZGRvdTU5YzRxZWFqc0wwVUdRR2RhbXVJa0VKQnBVZGFTNFFoSVdJQW0ybW5yUHdBQTZjczE0WjU1a0c2NGM0alJyYU0xZTJPbkw5dlNlUE1QYy1nSVlGR0FHcmpqaXotaXl3QzR1MU50WVdPSUtIM1l5b2Q0X05VM0tsWDg2WGU2cHJyVHZwR0RIU05IaHJvaE55bFZuSTVRSTY2eExnVTdTZV9PVC14ZmE?oc=5",
-      "image": ""
+      "title": "Mini Thunfisch-Sandwiches in 20 Minuten",
+      "source": "Gaumenfreundin",
+      "feed": "Gaumenfreundin",
+      "date": "2026-12-23T07:00:00.000Z",
+      "summary": "Mini Thunfisch-Sandwiches mit Toastbrot, Thunfischcreme und Kirschtomate sind das Fingerfood, das bei uns auf keinem Buffet fehlt, auch nicht an Silvester. Die Creme aus Thunfisch, Mayonnaise, Frischkäse und Petersilie ist schnell gerührt und lässt sich gut vo",
+      "url": "https://www.gaumenfreundin.de/mini-thunfisch-sandwiches/",
+      "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Mini-Thunfisch-Sandwiches.jpg",
+      "recipeCategory": true
     },
     {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3ZRRVNleUhmazJvOVNJbnlfOS1MeXhCT09Bbkp4dEhqWWs1UUtjcXZBYVFOMUY4YXNDOWszTXlMdjZGVTV5OThuWjl0eklkYzcxVVVOTWxzTWJTcFp4OTQ1",
+      "id": "Kochen:https://emmikochteinfach.de/zwiebelmarmelade/",
       "topic": "Kochen",
-      "title": "Für Sie gelesen: \"Rezepte aus dem Garten der Avocados\"",
-      "source": "Prisma",
-      "feed": "Google News Kochen",
-      "date": "2026-12-23T11:41:09.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3ZRRVNleUhmazJvOVNJbnlfOS1MeXhCT09Bbkp4dEhqWWs1UUtjcXZBYVFOMUY4YXNDOWszTXlMdjZGVTV5OThuWjl0eklkYzcxVVVOTWxzTWJTcFp4OTQ1OTAtRGx2ekhkV3Q3Mlk2UmhVaFI5Mzl6ZTRhYmphVjhqS2VzbjIxRVdYSWFaeDJjd1l2Njdwam1ieWl0Y29V?oc=5",
-      "image": ""
+      "title": "Zwiebelmarmelade selber machen",
+      "source": "Emmi kocht einfach",
+      "feed": "Emmi kocht einfach",
+      "date": "2026-12-22T09:00:32.000Z",
+      "summary": "Meine Zwiebelmarmelade aus roten Zwiebeln überzeugt mit karamelliger Süße, fruchtiger Säure und einem wunderbar feinen Aroma. The post Zwiebelmarmelade selber machen appeared first on emmikochteinfach .",
+      "url": "https://emmikochteinfach.de/zwiebelmarmelade/",
+      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Zwiebelmarmelade-Rezept-2.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://www.gaumenfreundin.de/blaetterteig-haeppchen/",
+      "topic": "Kochen",
+      "title": "Blätterteig-Häppchen: Herzhaftes Fingerfood fürs Buffet",
+      "source": "Gaumenfreundin",
+      "feed": "Gaumenfreundin",
+      "date": "2026-12-22T07:00:00.000Z",
+      "summary": "Meine herzhaften Blätterteig-Häppchen mache ich als einfachen Snack fürs Buffet, für Gäste oder den gemütlichen Sofaabend. Mit Pesto-Schmand, Gemüse und zwei Lagen Blätterteig sind 30 Mini-Häppchen in nur 15 Minuten vorbereitet. Das Beste: Den Belag kannst du ",
+      "url": "https://www.gaumenfreundin.de/blaetterteig-haeppchen/",
+      "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Blaetterteig-Haeppchen.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://www.gaumenfreundin.de/mini-blatterteig-croissants/",
+      "topic": "Kochen",
+      "title": "Mini Blätterteig-Croissants: Fingerfood fürs Buffet",
+      "source": "Gaumenfreundin",
+      "feed": "Gaumenfreundin",
+      "date": "2026-12-21T07:00:00.000Z",
+      "summary": "Wenn ich schnell Fingerfood für eine Feier brauche, mache ich meine Blätterteig-Croissants: eine Rolle Teig, 12 Minis, 10 Minuten Arbeit, mehr braucht es nicht. Belegt wird nach Lust und Laune, deshalb greifen auch die Kinder gern zu und machen beim Belegen mi",
+      "url": "https://www.gaumenfreundin.de/mini-blatterteig-croissants/",
+      "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Blaetterteig-Croissants.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://www.einfachmalene.de/nachtisch-weihnachten/",
+      "topic": "Kochen",
+      "title": "Nachtisch für Weihnachten: 12 einfache Desserts zum Vorbereiten",
+      "source": "Einfach Malene",
+      "feed": "Einfach Malene",
+      "date": "2026-12-19T19:28:54.000Z",
+      "summary": "------- Der Beitrag Nachtisch für Weihnachten: 12 einfache Desserts zum Vorbereiten stammt vom Blog Einfach Malene .",
+      "url": "https://www.einfachmalene.de/nachtisch-weihnachten/",
+      "image": "https://www.einfachmalene.de/wp-content/uploads/2023/10/Lotus-Cheesecake-16.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://www.einfachmalene.de/bratapfel-airfryer-marzipan/",
+      "topic": "Kochen",
+      "title": "Bratapfel aus dem Airfryer – mit Marzipan-Mandel-Füllung",
+      "source": "Einfach Malene",
+      "feed": "Einfach Malene",
+      "date": "2026-12-19T08:09:04.000Z",
+      "summary": "Bratapfel mit Marzipan aus der Heißluftfritteuse: kleine Äpfel mit einer Füllung aus Marzipan, Mandeln und Zimt, bei 160 °C in 20 bis 25 Minuten gegart. Dazu selbstgemachte Vanillesoße. ------- Der Beitrag Bratapfel aus dem Airfryer – mit Marzipan-Mandel-Füllu",
+      "url": "https://www.einfachmalene.de/bratapfel-airfryer-marzipan/",
+      "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Bratapfel-mit-Marzipan-13-683x1024.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://www.gaumenfreundin.de/blaetterteig-tannenbaeume-schinken-kaese/",
+      "topic": "Kochen",
+      "title": "Blätterteig-Tannenbäume mit Schinken & Käse – herzhaft, festlich, in 35 Min.",
+      "source": "Gaumenfreundin",
+      "feed": "Gaumenfreundin",
+      "date": "2026-12-18T07:00:00.000Z",
+      "summary": "Meine Blätterteig-Tannenbäume mit Schinken und Käse sind herzhaft, festlich und in 35 Minuten fertig. Zwischen den knusprigen Schichten aus fertigem Blätterteig stecken Kräuterfrischkäse, Schinken und Gouda. Obendrauf kommt ein Gouda-Stern, damit sie als Vorsp",
+      "url": "https://www.gaumenfreundin.de/blaetterteig-tannenbaeume-schinken-kaese/",
+      "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Blaetterteig-Tannenbaeume.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://www.einfachmalene.de/weihnachts-crunch-popcorn/",
+      "topic": "Kochen",
+      "title": "Weihnachts-Crunch – Popcorn mit weißer Schokolade",
+      "source": "Einfach Malene",
+      "feed": "Einfach Malene",
+      "date": "2026-12-17T18:59:19.000Z",
+      "summary": "Weihnachts-Crunch aus Popcorn, weißer Schokolade, Brezeln und Schokolinsen: ohne Backen, schnell fest und in Tüten ein Geschenk aus der Küche. ------- Der Beitrag Weihnachts-Crunch – Popcorn mit weißer Schokolade stammt vom Blog Einfach Malene .",
+      "url": "https://www.einfachmalene.de/weihnachts-crunch-popcorn/",
+      "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Weihnachts-Crunch-Popcorn-mit-weisser-Schokolade-1-683x1024.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://emmikochteinfach.de/himbeertraum/",
+      "topic": "Kochen",
+      "title": "Himbeertraum – fruchtiges Schichtdessert",
+      "source": "Emmi kocht einfach",
+      "feed": "Emmi kocht einfach",
+      "date": "2026-12-17T11:30:24.000Z",
+      "summary": "Der süße Himbeertraum, ein geschichtetes Dessert im Glas, ist der perfekte Abschluss nach einer herzhaften Mahlzeit. The post Himbeertraum – fruchtiges Schichtdessert appeared first on emmikochteinfach .",
+      "url": "https://emmikochteinfach.de/himbeertraum/",
+      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Himbeertraum-Rezept-1.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://www.einfachmalene.de/muerbeteig-plaetzchen-10-sorten/",
+      "topic": "Kochen",
+      "title": "Mürbeteig Plätzchen Grundrezept – 1 Teig, 10 Sorten",
+      "source": "Einfach Malene",
+      "feed": "Einfach Malene",
+      "date": "2026-12-16T17:55:56.000Z",
+      "summary": "Aus einem Mürbeteig backst du zehn Sorten Plätzchen: mit Prägerolle, Mehrfachausstecher und Teigrad formen, dann tauchen, bestreuen und verzieren. ------- Der Beitrag Mürbeteig Plätzchen Grundrezept – 1 Teig, 10 Sorten stammt vom Blog Einfach Malene .",
+      "url": "https://www.einfachmalene.de/muerbeteig-plaetzchen-10-sorten/",
+      "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Muerbeteig-Plaetzchen-Auswahl-86-1024x683.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://emmikochteinfach.de/gluehweinkuchen/",
+      "topic": "Kochen",
+      "title": "Glühweinkuchen mit Zuckerguss",
+      "source": "Emmi kocht einfach",
+      "feed": "Emmi kocht einfach",
+      "date": "2026-12-16T14:15:05.000Z",
+      "summary": "Saftiger Glühweinkuchen mit Rotwein, Schokolade und winterlichen Gewürzen – ein herrlich aromatischer Genuss zur Weihnachtszeit! The post Glühweinkuchen mit Zuckerguss appeared first on emmikochteinfach .",
+      "url": "https://emmikochteinfach.de/gluehweinkuchen/",
+      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Gluehweinkuchen-Rezept-1.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://emmikochteinfach.de/kaesefondue/",
+      "topic": "Kochen",
+      "title": "Schweizer Käsefondue selber machen",
+      "source": "Emmi kocht einfach",
+      "feed": "Emmi kocht einfach",
+      "date": "2026-12-15T15:00:29.000Z",
+      "summary": "Wenn durch den ganzen Raum der Duft von geschmolzenem Käse zieht, kehrt mit einem großen Topf Käsefondue die Gemütlichkeit ein. The post Schweizer Käsefondue selber machen appeared first on emmikochteinfach .",
+      "url": "https://emmikochteinfach.de/kaesefondue/",
+      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Kaesefondue-Rezept-1.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://www.einfachmalene.de/kinderschokolade-dessert/",
+      "topic": "Kochen",
+      "title": "Schnelle Idee für Weihnachten – Kinderschokolade Dessert im Glas",
+      "source": "Einfach Malene",
+      "feed": "Einfach Malene",
+      "date": "2026-12-15T13:09:39.000Z",
+      "summary": "Kinderschokolade Dessert für Weihnachten: Mascarpone-Quark-Creme mit geschmolzener Kinderschokolade, im Glas geschichtet. Ohne Backen, in 25 Minuten fertig. ------- Der Beitrag Schnelle Idee für Weihnachten – Kinderschokolade Dessert im Glas stammt vom Blog Ei",
+      "url": "https://www.einfachmalene.de/kinderschokolade-dessert/",
+      "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Kinderschokolade-Dessert-10-683x1024.jpg",
+      "recipeCategory": true
+    },
+    {
+      "id": "Kochen:https://emmikochteinfach.de/vitello-tonnato/",
+      "topic": "Kochen",
+      "title": "Vitello Tonnato – italienischer Vorspeisen-Klassiker",
+      "source": "Emmi kocht einfach",
+      "feed": "Emmi kocht einfach",
+      "date": "2026-12-15T13:00:54.000Z",
+      "summary": "Diese feine Vorspeise kannst du ganz einfach zu Hause selber machen, deine Gäste werden garantiert begeistert sein. The post Vitello Tonnato – italienischer Vorspeisen-Klassiker appeared first on emmikochteinfach .",
+      "url": "https://emmikochteinfach.de/vitello-tonnato/",
+      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/11/Vitello-Tonnato-Rezept-1.jpg",
+      "recipeCategory": true
     },
     {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/champagnerroggenbrot/id=67e2dfaf3a515908a211bb6a",
@@ -3642,17 +3671,6 @@
       "image": ""
     },
     {
-      "id": "Brot backen:https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHFOUDg3RFdKNllrMV91VHcyS3h6eVJ2cDV0UkZRV0ZNaGFtVXBNbGNXZXFPMzN6eGtVZHFJbzZmbkI1QW5XRFVSbUZSb1Y4MjhHVXlFdGdSZ1JwXzM",
-      "topic": "Brot backen",
-      "title": "Sauerteig & Brot backen",
-      "source": "RTL+",
-      "feed": "Google News Brot backen",
-      "date": "2026-12-10T02:44:32.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHFOUDg3RFdKNllrMV91VHcyS3h6eVJ2cDV0UkZRV0ZNaGFtVXBNbGNXZXFPMzN6eGtVZHFJbzZmbkI1QW5XRFVSbUZSb1Y4MjhHVXlFdGdSZ1JwXzMtX0Rvb0FCUklndC12VkNRMmw0QWtBT1VUYl9wcFg5cDhLcmZNYkxSUUpoOU5KT3M4emd3Zw?oc=5",
-      "image": ""
-    },
-    {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/teufenbacher-roggenbrot/id=67d181093a515908a211b65b",
       "topic": "Brot backen",
       "title": "Teufenbacher Roggenbrot",
@@ -3662,6 +3680,17 @@
       "summary": "Durch den hohen Röstbrotanteil bindet der Teig viel Wasser. Mit einer Teigausbeute von 195 ist der Teig mit ausreichend Wasser versorgt, würde aber von der Teigkonsistenz gedacht noch mehr Wasser vertragen. Das hieße aber, dass die Gefahr einer zu feuchten Kru",
       "url": "https://www.ploetzblog.de/rezepte/teufenbacher-roggenbrot/id=67d181093a515908a211b65b",
       "image": "https://xahmz0tc.cloudimg.io/_we2p_/2/ploetzblog/entity/gallery/67d181093a515908a211b65b/IMG_6390_bearbeitet_sw.jpg?p=w300"
+    },
+    {
+      "id": "Brot backen:https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHFOUDg3RFdKNllrMV91VHcyS3h6eVJ2cDV0UkZRV0ZNaGFtVXBNbGNXZXFPMzN6eGtVZHFJbzZmbkI1QW5XRFVSbUZSb1Y4MjhHVXlFdGdSZ1JwXzM",
+      "topic": "Brot backen",
+      "title": "Sauerteig & Brot backen",
+      "source": "RTL+",
+      "feed": "Google News Brot backen",
+      "date": "2026-12-09T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHFOUDg3RFdKNllrMV91VHcyS3h6eVJ2cDV0UkZRV0ZNaGFtVXBNbGNXZXFPMzN6eGtVZHFJbzZmbkI1QW5XRFVSbUZSb1Y4MjhHVXlFdGdSZ1JwXzMtX0Rvb0FCUklndC12VkNRMmw0QWtBT1VUYl9wcFg5cDhLcmZNYkxSUUpoOU5KT3M4emd3Zw?oc=5",
+      "image": ""
     },
     {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDZwRnpENEI1OHUwRFJZZXNrN3JRNXBaamVRdlR0V3dBZVlNWnNCb2hmRnN3Zmt4VHdZM1JfektiejJlc04wRU43QXMxM3huTG1ndGJrN1R0MGpnd2V",
@@ -4252,6 +4281,28 @@
       "image": ""
     },
     {
+      "id": "Smart Home:https://www.mobiflip.de/shelly-gen4-neues-update-macht-wlan-ueberfluessig/",
+      "topic": "Smart Home",
+      "title": "Shelly Gen4: Neues Update macht WLAN überflüssig",
+      "source": "mobiFlip",
+      "feed": "mobiFlip",
+      "date": "2026-12-28T15:19:46.000Z",
+      "summary": "Der Smart-Home-Hersteller Shelly bringt Matter over Thread per Beta-Update auf acht Geräte seiner vierten Generation. Wer bereits einen Shelly der Gen4-Serie verbaut hat, muss für den Wechsel zu Thread unter …",
+      "url": "https://www.mobiflip.de/shelly-gen4-neues-update-macht-wlan-ueberfluessig/",
+      "image": "https://i0.wp.com/www.mobiflip.de/wp-content/uploads/2026/12/shelly-gen4.jpg?fit=690%2C431&ssl=1"
+    },
+    {
+      "id": "Smart Home:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnY5bG9iYzRCREEzYkhLM2R6cUNvMkNNbng1ekxZRk9ZNUJTblJLZTBpU0RTRGt0Tk9aeVNnc0NKTndjUGtWY3pxT2U3X1VleUVLNXVYRWVsZFBSaTlW",
+      "topic": "Smart Home",
+      "title": "Ledvance Smart+ | Über HACS steuerst du WLAN-Lampen jetzt lokal mit Home Assistant",
+      "source": "SmarthomeAssistent",
+      "feed": "Google News Smart Home",
+      "date": "2026-12-28T14:37:12.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnY5bG9iYzRCREEzYkhLM2R6cUNvMkNNbng1ekxZRk9ZNUJTblJLZTBpU0RTRGt0Tk9aeVNnc0NKTndjUGtWY3pxT2U3X1VleUVLNXVYRWVsZFBSaTlWdDhMUkdqcU00d2tzRnczLUFqUDlTYU4wR3J1Qm5Ja0xwTGZmZ0MzamFa?oc=5",
+      "image": ""
+    },
+    {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMigwFBVV95cUxPUHJnbHNpQTdVRWFIVllOZnQwcVoyZ2VCT29jRU9Ed0xpVjRBZmJGSU0zdUNwWWhSVDZMYkZaY0dVcGk1TUNDUmhYYVotR2dGdEdsek5LczIxZk9Jbzdy",
       "topic": "Smart Home",
       "title": "SwitchBot Outdoor Plug | Außensteckdose misst Solarstrom und läuft mit Home Assistant",
@@ -4315,28 +4366,6 @@
       "date": "2026-12-27T05:00:57.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkwwNlAtNGRmQ2gwZXdiQkJteXVqb3ByY01vekpXSlpldENvXzlVMW9uRVdFTWZ3VmlXQmstalpuUThjeDFpRkpTdE1LdklGWXU1MHZoNlA2U3h0Rk0tWW8xSExjcWJ0UnpoTW5EcVlJc2U1MTJMWl9Ma3VFY1lsZWdxTlFpTzJ0emlGek9XQTJQX2R6bzFycTRwSGV6SlItdGxOVzRsSlVBUVlMVmh6UU9jbWF4VmdXekE?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Smart Home:https://news.google.com/rss/articles/CBMid0FVX3lxTE0yenFYYk5tN1cxMllidUdvSTN2VmEyOXlvLS1YLXZrVUdzcHZWQnBUalhUVzBNUV9QcGdSdkxfaFNrN04xNVBFM0pSOC1tc280NTFkTWxxSV9UcjhlTE95",
-      "topic": "Smart Home",
-      "title": "Heizung in Home Assistant | Homeward sagt lokal voraus, wann jemand heimkommt",
-      "source": "SmarthomeAssistent",
-      "feed": "Google News Smart Home",
-      "date": "2026-12-26T07:46:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yenFYYk5tN1cxMllidUdvSTN2VmEyOXlvLS1YLXZrVUdzcHZWQnBUalhUVzBNUV9QcGdSdkxfaFNrN04xNVBFM0pSOC1tc280NTFkTWxxSV9UcjhlTE95aWdQZ1RRQ3Z6cHZBcV9DR2FuOUhNZHVR?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Smart Home:https://news.google.com/rss/articles/CBMiugFBVV95cUxOX055cWRzeGhwVW9RWVBJS1VIN3Y2OEFZc21Vb1lOb1hBakk4T1Y2SmZCTUlES0tacWhQaHU0dnY4OGJNZkw1QVEyMmMydTVuME4teFpIM2k3b29kWEZC",
-      "topic": "Smart Home",
-      "title": "Elstar: automatische Dashboards für Home Assistant",
-      "source": "KarloBag.eu",
-      "feed": "Google News Smart Home",
-      "date": "2026-12-25T20:08:18.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX055cWRzeGhwVW9RWVBJS1VIN3Y2OEFZc21Vb1lOb1hBakk4T1Y2SmZCTUlES0tacWhQaHU0dnY4OGJNZkw1QVEyMmMydTVuME4teFpIM2k3b29kWEZCcXBMOV9mZDBnMUcyZUJSZU9fS3FLbUloZlh2UEJncmZiMEVYT3NlQmlnMzNSWUhrVlNHSnpBZXRzZktDN3lqYjdUTjVteURrTWVTLUd2eXFhdWhuNUdiTTYzZHc?oc=5",
       "image": ""
     },
     {
@@ -4579,6 +4608,17 @@
       "date": "2026-12-16T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3Ny1CS3FJNXktLWFyQkw2TkdGRE5hdUR4UFlnWlR4UzlLbTJpRkxXdXgyd1RPY0l2MlZleGlicTZOVG9zZUhEaFRGb1dVWG1tOGNsVnBQeGFCaFB6THRxT0JpWEZsLVJpeFpMQkd4aVNDRTRRSmJEQW1R?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Android Auto:https://news.google.com/rss/articles/CBMirAFBVV95cUxOVU1qTzczUHN4bHM5SS1kM2tjWmgyeDNyWjhqTy1FUWdRX3BLdllIN082eGMtMXpnVGltMDhTRlQ5NzFxeTdrRWk1MlNtalpHSEstcnlPRW9rWkluX2",
+      "topic": "Android Auto",
+      "title": "Bilderstrecke (1 Bilder) zu \"Android Auto NBT id4\" aus dem Forum \"BMW 5er F07 (GT), F10 & F11 \"",
+      "source": "Motor-Talk",
+      "feed": "Google News Android Auto",
+      "date": "2026-12-28T14:09:09.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVU1qTzczUHN4bHM5SS1kM2tjWmgyeDNyWjhqTy1FUWdRX3BLdllIN082eGMtMXpnVGltMDhTRlQ5NzFxeTdrRWk1MlNtalpHSEstcnlPRW9rWkluX2d5eHA0VVNsZTktUnlYaEZqb1J4LWVFV1RiMUs2RWJqb293Q1NuS25pQmt0MXJZNzdSenJ3QmxmYi1HVTFmeTVXUDlnSUNQZFJsSU5Ya0JL?oc=5",
       "image": ""
     },
     {
@@ -4901,14 +4941,14 @@
       "image": ""
     },
     {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMipAFBVV95cUxNaWZmRHVHNU1HUVMxRDFnTURoZUtXZmdUZUxXUWVqUTBVSzFxcUNxbnk2OFNMZFl3OWdROTJGakVqZlA2WVNEQkVycFhEajdlLUlVTGxBTmxkT3Z5Vn",
-      "topic": "Android Auto",
-      "title": "Android Auto: Google öffnet die Beta für alle - so testet ihr das neue Design sofort",
-      "source": "Netzwelt",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-16T08:00:00.000Z",
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2JzM21HTDg1RU8xN0pBMmNBaTZ1UlBVUkNFX3EyNVhVaVJJT19pRzlQQmZDekJnbGZfbTlVTkt2a3QxR2ZWbk54cURiQmZVM3dEbTBHU3lhdjZ6dmppaVd",
+      "topic": "ChatGPT",
+      "title": "KUBA-ANGRIFF. OPENAI und ANTHROPIC sehen Wachstumsabkühlung.",
+      "source": "Onvista",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-28T14:09:27.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNaWZmRHVHNU1HUVMxRDFnTURoZUtXZmdUZUxXUWVqUTBVSzFxcUNxbnk2OFNMZFl3OWdROTJGakVqZlA2WVNEQkVycFhEajdlLUlVTGxBTmxkT3Z5VnBlNjJBZHpkOVNOSi01RDRhOHEzOFRLajJyOUpBazUzM2ZqbWZpVV9pWV9DU0RzU09DZDZzNks2a3VHQmw3T0ZPUVd6Vi1YYg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNV2JzM21HTDg1RU8xN0pBMmNBaTZ1UlBVUkNFX3EyNVhVaVJJT19pRzlQQmZDekJnbGZfbTlVTkt2a3QxR2ZWbk54cURiQmZVM3dEbTBHU3lhdjZ6dmppaVdGM3M4Xy1ZTW5ReVhDYVNXUzZhUVRlcVEzNmFxcXpFN0ticmRma0JYdEh3UXhHRGhZOFBPVmdvWk1qMFM3d1drZkVKZmMzTnhoYVRRd3M1VENR?oc=5",
       "image": ""
     },
     {
@@ -5212,7 +5252,7 @@
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRQTNZX1Vob3VWQzFkSmpaQnh6a0lwdExJNm5tVWpWSGhYSHJ1LXQ2Rm4yM2VscDQza3RucllMbkkzNl96MFBTT3hVZEppZGV6TGwyNGVMUHVKX0I3Z3pV?oc",
       "topic": "ChatGPT",
       "title": "Kostenlose KI statt ChatGPT-Abo: Warum die Cloud dem eigenen Laptop weiter davonzieht",
-      "source": "T3N",
+      "source": "t3n",
       "feed": "Google News ChatGPT",
       "date": "2026-12-26T19:53:51.000Z",
       "summary": "",
@@ -5228,17 +5268,6 @@
       "date": "2026-12-26T18:59:42.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ZT25IZEd0bFJ6VWF2YVU0VHUtbjNVVmpGWGo2WkJ6SGxFTEVXaTNLYkIyeHl3eFZHMmZXXzdjdG9OdG9aNDRTZjM2UWpkYUZuYWE3anc3dXBzRFBnZnNZOHFDbTVaYS10cmJDUGZMRFliX0syc1JwRFZpUQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYWgwaXN0OHB4WDFNN3dqaTVrTEppY2wxems1YjhDaU9GdGdIV3JuS2dlVzBXZ2dYUlBLNmZPTmJmOEx4TFlHMWV5X2FtY241bkxoeEVEd1R3NVhWM0duay1",
-      "topic": "ChatGPT",
-      "title": "Amazon said to be eyeing Meta, OpenAI for AI shopping assistants",
-      "source": "TradingView",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-26T13:33:32.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOYWgwaXN0OHB4WDFNN3dqaTVrTEppY2wxems1YjhDaU9GdGdIV3JuS2dlVzBXZ2dYUlBLNmZPTmJmOEx4TFlHMWV5X2FtY241bkxoeEVEd1R3NVhWM0duay1LYU1ObGdQaXhvel82MzZ6Tm5CTjVGcm1YTXdHT0Jjbk9Cdnk5RU44dlhBVzNjWFlTQXBCbXF0RHpNRW9CVXlZMzlEZUw3QkVrdkVHSTltR0xUZUtETkVpSWFKZmcwSUl5eFFLb2JndGUzVlBhWXMzcjVIck5sYTBjMExE?oc=5",
       "image": ""
     }
   ]
