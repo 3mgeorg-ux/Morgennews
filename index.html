@@ -134,19 +134,6 @@
       padding: 0 1rem;
     }
 
-    .toolbar {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-      align-items: center;
-      margin-bottom: 1rem;
-    }
-
-    .toolbar input[type="search"] {
-      flex: 1 1 220px;
-      cursor: text;
-    }
-
     .section-head {
       display: flex;
       align-items: baseline;
@@ -280,9 +267,6 @@
       .status-bar span { min-width: 0; overflow-wrap: anywhere; }
       nav.topics { margin-top: .35rem; padding: 0; gap: .3rem; }
       main { margin: .55rem auto 2rem; padding: 0 .65rem; }
-      .toolbar { gap: .35rem; margin-bottom: .5rem; }
-      .toolbar button, .toolbar input[type="search"] { font-size: .8rem; min-height: 44px; }
-      .toolbar input[type="search"] { flex: 1 1 120px; min-width: 100px; }
       .section-head { margin: .65rem 0 .5rem; padding-bottom: .2rem; }
       .section-head h2 { font-size: 1.1rem; }
       .grid { grid-template-columns: minmax(0, 1fr); gap: .45rem; }
@@ -337,10 +321,6 @@
   </header>
 
   <main>
-    <div class="toolbar">
-      <input id="searchInput" type="search" placeholder="Artikel durchsuchen…" />
-      <button id="markAllReadBtn" type="button">Sichtbare als gelesen markieren</button>
-    </div>
     <details id="sourceErrors" class="source-errors" hidden><summary id="sourceErrorsSummary"></summary><ul id="sourceErrorsList"></ul></details>
     <div id="content"></div>
   </main>
@@ -361,7 +341,6 @@
     let lastAttempt = 0;
     let activeTopic = "Schlagzeilen";
     let onlyUnread = false;
-    let searchQuery = "";
     let readIds = new Set();
 
     try {
@@ -387,10 +366,8 @@
     const countTextEl = document.getElementById("countText");
     const topicsNavEl = document.getElementById("topicsNav");
     const contentEl = document.getElementById("content");
-    const searchInputEl = document.getElementById("searchInput");
     const toggleUnreadBtn = document.getElementById("toggleUnreadBtn");
     const refreshBtn = document.getElementById("refreshBtn");
-    const markAllReadBtn = document.getElementById("markAllReadBtn");
 
     if (todayDateEl) {
       todayDateEl.textContent = new Date().toLocaleDateString("de-DE", {
@@ -463,16 +440,11 @@
     }
 
     function getFilteredArticles() {
-      const q = searchQuery.trim().toLowerCase();
       const items = activeTopic === "Merkliste" ? [...saved.values()] : allArticles;
       const filtered = items.filter((a) => {
         if (!a || !safeUrl(a.url)) return false;
         if (activeTopic !== "Merkliste" && a.topic !== activeTopic) return false;
         if (onlyUnread && readIds.has(a.id)) return false;
-        if (q) {
-          const hay = `${a.title || ""} ${a.summary || ""} ${a.source || ""} ${a.topic || ""}`.toLowerCase();
-          if (!hay.includes(q)) return false;
-        }
         return true;
       });
       return activeTopic === "Schlagzeilen" ? mixHeadlineDisplay(filtered) : filtered;
@@ -657,20 +629,9 @@
       }
     }
 
-    searchInputEl.addEventListener("input", (e) => {
-      searchQuery = e.target.value;
-      renderArticles();
-    });
-
     toggleUnreadBtn.addEventListener("click", () => {
       onlyUnread = !onlyUnread;
       toggleUnreadBtn.classList.toggle("active", onlyUnread);
-      renderArticles();
-    });
-
-    markAllReadBtn.addEventListener("click", () => {
-      for (const a of getFilteredArticles()) readIds.add(a.id);
-      saveReadIds();
       renderArticles();
     });
 

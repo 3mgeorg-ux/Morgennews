@@ -81,7 +81,7 @@ test('Kompaktkarten: vollständige Überschrift, keine Vorschautexte, Quelle, Da
   assert.ok(!card.textContent.includes('EINDEUTIGER VORSCHAUTEXT'));
   assert.ok(card.querySelector('.card-meta').textContent.trim());
   assert.ok(card.querySelector('.toggle-save'));assert.ok(card.querySelector('.card-foot a'));
-  const search=app.doc.querySelector('input[type=search]');search.value='EINDEUTIGER VORSCHAUTEXT';search.dispatchEvent(new app.dom.window.Event('input'));
+  assert.equal(app.doc.querySelector('input[type=search], #markAllReadBtn, .toolbar'),null);
   assert.equal(app.doc.querySelectorAll('article.card').length,30);
  }finally{app.dom.window.close();}
 });
