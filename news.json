@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T12:24:40.295Z",
-  "checkedAt": "2026-12-28T12:24:40.295Z",
+  "generatedAt": "2026-12-28T13:24:26.810Z",
+  "checkedAt": "2026-12-28T13:24:26.810Z",
   "maxPerTopic": 30,
   "totalArticles": 427,
   "topics": [
@@ -29,38 +29,38 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 60,
-          "accepted": 60
+          "entries": 57,
+          "accepted": 57
         },
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 38,
-          "accepted": 38
+          "entries": 42,
+          "accepted": 42
         },
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 174,
-          "accepted": 172
+          "entries": 175,
+          "accepted": 173
         },
         {
           "name": "n-tv",
           "ok": true,
-          "entries": 48,
-          "accepted": 48
+          "entries": 50,
+          "accepted": 50
         },
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 164,
-          "accepted": 163
+          "entries": 166,
+          "accepted": 165
         },
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 37,
-          "accepted": 37
+          "entries": 36,
+          "accepted": 36
         },
         {
           "name": "WELT",
@@ -102,7 +102,7 @@
         {
           "name": "hessenschau",
           "ok": true,
-          "entries": 36,
+          "entries": 37,
           "accepted": 0
         },
         {
@@ -114,14 +114,14 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 66,
-          "accepted": 32
+          "entries": 68,
+          "accepted": 34
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 85
+          "accepted": 87
         }
       ]
     },
@@ -146,13 +146,13 @@
           "name": "n-tv Politik",
           "ok": true,
           "entries": 30,
-          "accepted": 24
+          "accepted": 23
         },
         {
           "name": "NIUS",
           "ok": true,
           "entries": 50,
-          "accepted": 18
+          "accepted": 17
         },
         {
           "name": "COMPACT",
@@ -184,8 +184,8 @@
         {
           "name": "Tagesschau Wirtschaft",
           "ok": true,
-          "entries": 16,
-          "accepted": 16
+          "entries": 17,
+          "accepted": 17
         },
         {
           "name": "Deutschlandfunk Wirtschaft",
@@ -210,7 +210,7 @@
     {
       "topic": "Rente & Soziales",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "Rentenbescheid24",
@@ -220,14 +220,15 @@
         },
         {
           "name": "Gegen Hartz",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 24,
+          "accepted": 16
         },
         {
           "name": "Google News Rente",
           "ok": true,
           "entries": 100,
-          "accepted": 95
+          "accepted": 96
         }
       ]
     },
@@ -246,25 +247,25 @@
           "name": "Golem",
           "ok": true,
           "entries": 40,
-          "accepted": 38
+          "accepted": 37
         },
         {
           "name": "Teltarif",
           "ok": true,
           "entries": 20,
-          "accepted": 20
+          "accepted": 19
         },
         {
           "name": "Notebookcheck",
           "ok": true,
           "entries": 500,
-          "accepted": 479
+          "accepted": 480
         },
         {
           "name": "Netzwelt",
           "ok": true,
           "entries": 22,
-          "accepted": 19
+          "accepted": 18
         },
         {
           "name": "PC-WELT",
@@ -289,12 +290,13 @@
     {
       "topic": "Honor Huawei",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "Huawei Blog",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 10,
+          "accepted": 7
         },
         {
           "name": "Honor",
@@ -306,7 +308,7 @@
           "name": "Huawei",
           "ok": true,
           "entries": 100,
-          "accepted": 59
+          "accepted": 60
         }
       ]
     },
@@ -344,7 +346,7 @@
     {
       "topic": "Kochen",
       "count": 30,
-      "failed": 2,
+      "failed": 0,
       "feeds": [
         {
           "name": "Gaumenfreundin",
@@ -354,19 +356,21 @@
         },
         {
           "name": "Einfach Malene",
-          "ok": false,
-          "error": "HTTP 415"
+          "ok": true,
+          "entries": 10,
+          "accepted": 3
         },
         {
           "name": "Emmi kocht einfach",
-          "ok": false,
-          "error": "HTTP 415"
+          "ok": true,
+          "entries": 10,
+          "accepted": 2
         },
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 92,
-          "accepted": 82
+          "entries": 91,
+          "accepted": 81
         }
       ]
     },
@@ -490,7 +494,7 @@
           "name": "Google News Smart Home",
           "ok": true,
           "entries": 43,
-          "accepted": 28
+          "accepted": 27
         }
       ]
     },
@@ -522,7 +526,7 @@
           "name": "heise online",
           "ok": true,
           "entries": 150,
-          "accepted": 5
+          "accepted": 4
         },
         {
           "name": "Golem",
@@ -540,22 +544,308 @@
           "name": "Google News ChatGPT",
           "ok": true,
           "entries": 100,
-          "accepted": 93
+          "accepted": 92
         }
       ]
     }
   ],
   "articles": [
     {
+      "id": "Schlagzeilen:https://www.faz.net/video/jahresendrally-beim-dax-gestoppt-201810144.html",
+      "topic": "Schlagzeilen",
+      "title": "Sorgen über Handels- und Geopolitik: Jahresendrally beim Dax gestoppt",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T13:16:26.000Z",
+      "summary": "US-Streitkräfte haben Militäranlagen im Hafen von Havanna angegriffen. Trump kündigte an, ein Gesetz zur Beschränkung des chinesischen Zugangs zu KI-Chips ohne seine Unterschrift passieren zu lassen.",
+      "url": "https://www.faz.net/video/jahresendrally-beim-dax-gestoppt-201810144.html",
+      "image": "https://media0.faz.net/image/1d27815cf324/w4032h2268x0y304/202612/25767435-7358-478b-869d-cf908b27f261/reuters.webp"
+    },
+    {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594654/angriff-auf-kuba-kreml-verurteilt-usa-aufs-entschiedenste-.html",
       "topic": "Schlagzeilen",
       "title": "Angriff auf Kuba: Kreml verurteilt USA \"aufs Entschiedenste\"",
       "source": "t-online",
       "feed": "t-online",
-      "date": "2026-12-28T12:21:15.000Z",
+      "date": "2026-12-28T13:16:04.000Z",
       "summary": "Russland warnt Trump vor Konsequenzen wegen des Angriffs auf Kuba, Brasiliens Regierung sieht ganz Lateinamerika bedroht. Selbst in den Reihen der Republikaner wachsen die Zweifel.",
       "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594654/angriff-auf-kuba-kreml-verurteilt-usa-aufs-entschiedenste-.html",
       "image": "https://images.t-online.de/2026/12/XMLt8zF4e7y4/0x0:4000x2250/fit-in/1200x0/image.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau/ts-82870.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T13:14:26.000Z",
+      "summary": "tagesschau",
+      "url": "https://www.tagesschau.de/tagesschau/ts-82870.html",
+      "image": "https://images.tagesschau.de/image/cd864520-4ccb-4394-a3e0-0c9b11f4b4ce/AAABorzI6X0/AAABnSSvrFg/16x9-big/sendungsbild-1848926.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T13:11:00.000Z",
+      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Rekordwert: Deutsche Rüstungsexporte über 20 Milliarden Euro",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T13:10:00.000Z",
+      "summary": "Die Bundesregierung hat 2026 Rüstungsexporte von über 20 Milliarden Euro genehmigt - ein neuer Rekordwert. Der größte Anteil ging in die Ukraine, aber einiges auch nach Israel.",
+      "url": "https://www.zdfheute.de/politik/deutschland/ruestungsexporte-deutschland-rekordwert-100.html",
+      "image": "https://www.zdfheute.de/assets/mitarbeiter-an-fliessband-fuer-das-gepanzerte-transportfahrzeug-gtk-boxer-102~384x216?cb=1798457001779"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/flugbegleiter-der-lufthansa-lehnen-tarifeinigung-ihrer-gewerkschaft-ab-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Tarifkonflikt - Flugbegleiter der Lufthansa lehnen Tarifeinigung ihrer Gewerkschaft ab",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T13:09:55.000Z",
+      "summary": "Die Flugbegleiter bei der Lufthansa haben die Tarifeinigung ihrer Gewerkschaft UFO mit dem Unternehmen abgelehnt.",
+      "url": "https://www.deutschlandfunk.de/flugbegleiter-der-lufthansa-lehnen-tarifeinigung-ihrer-gewerkschaft-ab-102.html",
+      "image": ""
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/kassen-spitzenverband-krankenhausreform-praktisch-wirkungslos-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Gesundheit - Kassen-Spitzenverband: \"Krankenhausreform praktisch wirkungslos\"",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T13:09:55.000Z",
+      "summary": "Die Krankenhausreform bleibt nach einer Analyse der gesetzlichen Krankenkassen weitgehend wirkungslos.",
+      "url": "https://www.deutschlandfunk.de/kassen-spitzenverband-krankenhausreform-praktisch-wirkungslos-102.html",
+      "image": "https://bilder.deutschlandfunk.de/86/95/3e/33/86953e33-6d8e-4fb5-85ad-259c2fb9510a/stefanie-stoff-ahnis-spitzenverband-gkv-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/gespraech-zwischen-putin-und-slowakischem-premier-im-kreml-fico-kritisiert-eu-sanktionen-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Unangekündigtes Treffen - Gespräch zwischen Putin und slowakischem Premier im Kreml - Fico kritisiert EU-Sanktionen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T13:09:55.000Z",
+      "summary": "Der russische Staatschef Putin hat den slowakischen Ministerpräsidenten Fico zu einem unangekündigten Treffen im Kreml empfangen.",
+      "url": "https://www.deutschlandfunk.de/gespraech-zwischen-putin-und-slowakischem-premier-im-kreml-fico-kritisiert-eu-sanktionen-100.html",
+      "image": "https://bilder.deutschlandfunk.de/f9/1a/4e/c1/f91a4ec1-70e0-4d44-8dc5-b9ab2332e72b/fico-putin-moskau-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-der-usa-nach-angriff-auf-kuba-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Angriff auf Kuba - Bundesregierung verlangt Klarstellung der USA nach Angriff auf Kuba",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T13:09:55.000Z",
+      "summary": "Die Bundesregierung hat in einer ersten Stellungnahme direkte Kritik am US-Angriff auf Kuba vermieden, jedoch eine Klarstellung eingefordert.",
+      "url": "https://www.deutschlandfunk.de/bundesregierung-verlangt-klarstellung-der-usa-nach-angriff-auf-kuba-100.html",
+      "image": "https://bilder.deutschlandfunk.de/49/ff/ef/85/49ffef85-968f-4ffe-9769-04686b89ba84/kuba-angriff-usa-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T13:09:05.000Z",
+      "summary": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+      "image": "https://images.tagesschau.de/image/f2775905-a306-4db9-bcc4-6b156690a029/AAABoryFeF8/AAABnSSvrFg/16x9-big/diaz-canel-126.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein-a-847c920e-a0d4-4536-b",
+      "topic": "Schlagzeilen",
+      "title": "KI von OpenAI, Anthropic und Google in der Medizin: Bei Ratschlägen knicken Sprachmodelle schnell ein",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T13:08:00.000Z",
+      "summary": "Auf medizinische Fragen gibt KI mittlerweile oft seriöse Ratschläge. Doch wehe, man beginnt nachzuhaken. Dann kann es Forschenden zufolge hanebüchen werden – und gefährlich.",
+      "url": "https://www.spiegel.de/wissenschaft/medizin/ki-von-openai-anthropic-und-google-in-der-medizin-bei-ratschlaegen-knicken-sprachmodelle-schnell-ein-a-847c920e-a0d4-4536-b0f2-efa850b1f6a2#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/d757fde2-ae19-4d3e-ae76-df72f5dca995_w520_r2.08_fpx38_fpy55.01.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/kultur/article6b2b89bc5a25007e0a368a3e/hariton-pushwagner-der-mann-der-die-duesterste-zukunft-in-rosa-malte.html",
+      "topic": "Schlagzeilen",
+      "title": "Der Mann, der die düsterste Zukunft in Rosa malte",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-28T13:05:29.000Z",
+      "summary": "Er war ein Exzentriker des Osloer Nachtlebens und schuf düstere Visionen einer vollkommen durchorganisierten Welt. Der Künstler Hariton Pushwagner ist in Norwegen ein Volksheld, international aber kaum bekannt. Eine Entdeckung.",
+      "url": "https://www.welt.de/kultur/article6b2b89bc5a25007e0a368a3e/hariton-pushwagner-der-mann-der-die-duesterste-zukunft-in-rosa-malte.html",
+      "image": "https://images.welt.de/6b2b89bc5a25007e0a368a3e/b178d1bf514f65b009d2cdf479d520e5-master/ci23x11-w1200/gettyimages-598102308-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b325454c4219ced89dc7b6a/nrw-explosion-in-juelich-lka-entschaerfer-identifiziert-substanz-als-zuendfaehiges-selbstlaborat.html",
+      "topic": "Schlagzeilen",
+      "title": "Explosion in Jülich – LKA-Entschärfer identifiziert Substanz als „zündfähiges Selbstlaborat“",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-28T13:05:20.000Z",
+      "summary": "Nach der Explosion eines Hauses an Heiligabend wird bei der Suche nach dem vermissten 18-Jährigen ein verdächtiges Gefäß gefunden. Es enthält laut Polizei eine selbst hergestellte Substanz.",
+      "url": "https://www.welt.de/vermischtes/article6b325454c4219ced89dc7b6a/nrw-explosion-in-juelich-lka-entschaerfer-identifiziert-substanz-als-zuendfaehiges-selbstlaborat.html",
+      "image": "https://images.welt.de/6b325454c4219ced89dc7b6a/4042b2f1efad3f38b90a5d7fcc333cd1-master/ci23x11-w1200/dpa-com-261227-936-182675-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/technik-motor/elektromobilitaet/ds-numero-7-im-test-schickes-suv-mit-wenig-reichweite-accg-201775596.html",
+      "topic": "Schlagzeilen",
+      "title": "Im Test: DS NumÉro 7: Fern au weh",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T13:00:00.000Z",
+      "summary": "DS meldet sich mit Numéro 7 und frischem Schwung zurück. Die Franzosen offerieren ein wohltemperiertes SUV. Mit Schwächen in der Technik.",
+      "url": "https://www.faz.net/aktuell/technik-motor/elektromobilitaet/ds-numero-7-im-test-schickes-suv-mit-wenig-reichweite-accg-201775596.html",
+      "image": "https://media0.faz.net/image/101afea54f59/w3419h1923x1004y1484/202612/04204e22-73f8-43e4-aaf1-3b7fac508944/ungeplanter-zwischenstopp-auf.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/finanzen/finanzmarkt/tankrabatt-endet-benzinpreis-koennte-um-20-cent-je-liter-steigen-accg-201809401.html",
+      "topic": "Schlagzeilen",
+      "title": "Jahreswechsel: Benzinpreis könnte um 20 Cent je Liter steigen",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T12:59:51.000Z",
+      "summary": "Zum Jahreswechsel endet der Tankrabatt. Am 6. Januar beginnt der Spritpreisdeckel. Autofahrer sollten sich auf höhere Preise einstellen.",
+      "url": "https://www.faz.net/aktuell/finanzen/finanzmarkt/tankrabatt-endet-benzinpreis-koennte-um-20-cent-je-liter-steigen-accg-201809401.html",
+      "image": "https://media0.faz.net/image/87e7dabc10b9/w4252h2392x0y222/angebote/b1d1a2d7-4958-49e8-99dc-2861e809a502-imago_st_1228_11120001_0891420368.jpg/wie-geht-es-mit-den.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/sport/sportfotos-2026-die-schoenheit-des-augenblicks-die-last-des-augenblicks-a-ca047228-0a8f-4ba5-aae1-070a1aa7052e#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Sportfotos 2026: Die Schönheit des Augenblicks, die Last des Augenblicks",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T12:59:00.000Z",
+      "summary": "Die Agentur Getty Images gilt als führend auf dem Feld der Sportfotografie – das haben ihre Bilder in diesem Jahr erneut unterstrichen. Doch die Konkurrenz durch KI ist brutal.",
+      "url": "https://www.spiegel.de/sport/sportfotos-2026-die-schoenheit-des-augenblicks-die-last-des-augenblicks-a-ca047228-0a8f-4ba5-aae1-070a1aa7052e#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/b99587a5-bf56-468b-b27c-b904b2b1e0e9_w520_r2.08_fpx52_fpy55.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Kuba-ist-kein-Einzelfall-id31683177.html",
+      "topic": "Schlagzeilen",
+      "title": "US-Eingriffe in Lateinamerika: Kuba ist kein Einzelfall",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-28T12:58:38.000Z",
+      "summary": "Invasionen, Putsche und geheime Operationen: Die Liste US-amerikanischer Eingriffe in Lateinamerika ist lang. Trumps jüngster Schlag gegen Kuba folgt dabei einem vertrauten Muster aus sieben Jahrzehnten. Eine Chronologie.",
+      "url": "https://www.n-tv.de/politik/Kuba-ist-kein-Einzelfall-id31683177.html",
+      "image": "https://www.n-tv.de/img/31683796/1798464608/Img_4_3/250/461092306.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Bundesregierung-reagiert-ausweichend-auf-Kuba-Angriff-id31683637.html",
+      "topic": "Schlagzeilen",
+      "title": "Deutliche Worte der Opposition: Bundesregierung reagiert ausweichend auf Kuba-Angriff",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-28T12:55:45.000Z",
+      "summary": "In zurückhaltenden Worten gibt die Bundesregierung eine Erklärung zum US-Angriff auf Kuba ab. Zwischen den Zeilen klingt allerdings durchaus eine Meinung durch. Andere Stimmen aus Union und SPD kommen zu deutlicheren Worten, einhellig ist die Ablehnung bei Grü",
+      "url": "https://www.n-tv.de/politik/Bundesregierung-reagiert-ausweichend-auf-Kuba-Angriff-id31683637.html",
+      "image": "https://www.n-tv.de/img/31414714/1791925206/Img_4_3/250/620035756.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/deutschland/pandemie-corona-lauterbach-vorbereitung-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Lauterbach: Für neue Pandemie viel schlechter vorbereitet",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T12:55:00.000Z",
+      "summary": "Im Falle einer neuen Pandemie sieht der frühere Gesundheitsminister Lauterbach das Land deutlich schlechter vorbereitet. Der SPD-Politiker macht auch AfD und BSW verantwortlich.",
+      "url": "https://www.zdfheute.de/politik/deutschland/pandemie-corona-lauterbach-vorbereitung-100.html",
+      "image": "https://www.zdfheute.de/assets/karl-lauterbach-bundestag-104~384x216?cb=1798460086771"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/sport/wintersport/marco-odermatt-mit-sieg-bei-ski-weltcup-abfahrt-in-bormio-accg-201810171.html",
+      "topic": "Schlagzeilen",
+      "title": "Ski-alpin-Weltcup: Jocher mit Fingerzeig bei Odermatt-Sieg in Bormio",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T12:54:58.000Z",
+      "summary": "Deutschlands Abfahrer durchleben eine bislang sehr komplizierte Saison. Beim schweren Klassiker in Bormio gelingt nun immerhin ein kleiner Achtungserfolg. Über den Sieg jubelt der Star der Szene.",
+      "url": "https://www.faz.net/aktuell/sport/wintersport/marco-odermatt-mit-sieg-bei-ski-weltcup-abfahrt-in-bormio-accg-201810171.html",
+      "image": "https://media0.faz.net/image/6efcf699ff32/w2901h1632x171y162/202612/69b69bf4-6c6c-4076-8d97-f9bf991a714f/simon-jocher-wird-beim-rennen.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/usa-trump-ziele-kuba-was-erreichen-faq-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Was Donald Trump in Kuba wirklich erreichen will",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T12:54:00.000Z",
+      "summary": "Die USA haben in der vergangenen Nacht Kuba angegriffen. Dabei geht es US-Präsident Trump nicht nur um militärische Ziele oder wirtschaftliche Interessen.",
+      "url": "https://www.zdfheute.de/politik/ausland/usa-trump-ziele-kuba-was-erreichen-faq-100.html",
+      "image": "https://www.zdfheute.de/assets/donald-trump-1864~384x216?cb=1798448417032"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/panorama/justiz/ludwigsdorf-sachsen-polizei-entdeckt-bei-kontrolle-1723-illegale-boeller-in-einem-kofferraum-a-11ed3e16-2584-46e2-99dd-e4816d3cc",
+      "topic": "Schlagzeilen",
+      "title": "Ludwigsdorf, Sachsen: Polizei entdeckt bei Kontrolle 1723 illegale Böller in einem Kofferraum",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T12:50:00.000Z",
+      "summary": "Bei einer Grenzkontrolle an der A4 ist der Bundespolizei in Sachsen ein Mann aufgefallen. Er hatte eine größere Menge illegaler Pyrotechnik im Auto. Bei einem Unfall hätte er ein erhebliches Sicherheitsrisiko dargestellt.",
+      "url": "https://www.spiegel.de/panorama/justiz/ludwigsdorf-sachsen-polizei-entdeckt-bei-kontrolle-1723-illegale-boeller-in-einem-kofferraum-a-11ed3e16-2584-46e2-99dd-e4816d3cce5d#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/4a6239af-0842-41ed-ade4-a02df6727f2d_w520_r2.08_fpx25.3_fpy52.77.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/kuba-vs-usa-donald-trump-erhoeht-mit-seinem-angriff-auf-kuba-den-druck-auf-sich-selbst-kommentar-a-e2d58212-54ba-4b76-a2dc-1c32e763ca74#",
+      "topic": "Schlagzeilen",
+      "title": "Kuba vs. USA: Donald Trump erhöht mit seinem Angriff auf Kuba den Druck – auf sich selbst – Kommentar",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T12:35:00.000Z",
+      "summary": "Mit seiner Militäraktion will der US-Präsident das Regime in Havanna zum Abdanken zwingen. Ein umfassender Militärschlag wäre hochriskant – auch für die US-Regierung.",
+      "url": "https://www.spiegel.de/ausland/kuba-vs-usa-donald-trump-erhoeht-mit-seinem-angriff-auf-kuba-den-druck-auf-sich-selbst-kommentar-a-e2d58212-54ba-4b76-a2dc-1c32e763ca74#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/34b77091-0f5c-42a4-a98c-fee5629a2c47_w520_r2.08_fpx33.32_fpy49.99.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/finanzen/plus6b2bdd77a11b8fcd31847280/einkommens-check-was-verdienen-die-anderen-deutschlands-neue-gehaltstabellen.html",
+      "topic": "Schlagzeilen",
+      "title": "Was verdienen die anderen? Deutschlands neue Gehaltstabellen liefern die Antwort",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-28T12:33:47.000Z",
+      "summary": "Wie viel die Deutschen je nach Branche, Region, Arbeitgeber und Abschluss verdienen, zeigt eine Auswertung von drei Millionen Gehaltsangaben. Dabei lässt ein kaum bekannter Konzern Top-Firmen wie Airbus oder Siemens hinter sich.",
+      "url": "https://www.welt.de/finanzen/plus6b2bdd77a11b8fcd31847280/einkommens-check-was-verdienen-die-anderen-deutschlands-neue-gehaltstabellen.html",
+      "image": "https://images.welt.de/6b2bdd77a11b8fcd31847280/7a97f8ce48b5a1cf93f895a5bb6b2123/ci23x11-w1200/dwosb-wi-bestzahler-neu-js-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/wirtschaft/video6b324e23c4219ced89dc7ad7/auswirkungen-auf-die-maerkte-kuba-verfuegt-ueber-kein-oel-es-sind-keine-wichtigen-schifffahrtsstrassen-bet",
+      "topic": "Schlagzeilen",
+      "title": "„Kuba verfügt über kein Öl, es sind keine wichtigen Schifffahrtsstraßen betroffen“",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-28T12:31:53.000Z",
+      "summary": "Welche Auswirkungen hat der Angriff auf Kuba auf Aktien? „Es ist nichts betroffen, was irgendwie die Inflation und damit die Zinsen nach oben treiben könnte“, sagt Karsten Junius, Chefökonom von J. Safra Sarasin im Gespräch mit Dietmar Deffner.",
+      "url": "https://www.welt.de/wirtschaft/video6b324e23c4219ced89dc7ad7/auswirkungen-auf-die-maerkte-kuba-verfuegt-ueber-kein-oel-es-sind-keine-wichtigen-schifffahrtsstrassen-betroffen.html",
+      "image": "https://images.welt.de/6b324e23c4219ced89dc7ad7/741b3b2552dd0b1c5e73fc2946be69d0/ci16x9-w1200/1797867477546-2311042749-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/krisen/id_101594586/kuba-staatsfuehrung-reagiert-auf-us-angriffe.html",
+      "topic": "Schlagzeilen",
+      "title": "Kuba: Staatsführung reagiert auf US-Angriffe",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-28T12:27:32.000Z",
+      "summary": "Nach den US-Angriffen hat sich die kubanische Führung zu Wort gemeldet – und verurteilt Trumps Regierung scharf.",
+      "url": "https://www.t-online.de/nachrichten/ausland/krisen/id_101594586/kuba-staatsfuehrung-reagiert-auf-us-angriffe.html",
+      "image": "https://images.t-online.de/2026/05/WW61UXis6WWr/0x107:2048x1152/fit-in/1200x0/an-der-kundgebung-nahmen-auch-praesident-diaz-canel-und-ex-staatschef-castro-teil.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T12:23:34.000Z",
+      "summary": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+      "image": "https://images.tagesschau.de/image/71dfe021-06ff-4382-a08e-334cf5cd5ac9/AAABorwWzFw/AAABnSSvrFg/16x9-big/kuba-404.jpg?width=1920"
     },
     {
       "id": "Schlagzeilen:https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
@@ -567,83 +857,6 @@
       "summary": "Offiziell begründete US-Präsident Trump den Militärschlag gegen Kuba mit dessen Raketen- und Drohnenarsenal. Doch zwischen Washington und Havanna gibt es noch weitere Streitpunkte. Von Samuel Jackisch.",
       "url": "https://www.tagesschau.de/ausland/amerika/usa-forderungen-kuba-100.html",
       "image": "https://images.tagesschau.de/image/85d130a0-a2de-475b-a80d-15b8a4a6f0d5/AAABoryFvi8/AAABnSSvrFg/16x9-big/flaggen-usa-kuba-100.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/donald-trump-verkuendet-angriff-auf-kuba-zerstoerung-von-militaereinrichtungen-in-havanna-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Liveticker: Bundesregierung äußert Zweifel an Einhaltung des Völkerrechts bei US-Angriff",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-28T12:17:00.000Z",
-      "summary": "In einem dürren Statement geht die Bundesregierung auf Abstand zum US-Angriff gegen Kuba – völkerrechtliche Bedenken inklusive. Und: Exilkubaner in Florida feiern die Attacke. Alle Entwicklungen in der Live-Analyse.",
-      "url": "https://www.spiegel.de/ausland/donald-trump-verkuendet-angriff-auf-kuba-zerstoerung-von-militaereinrichtungen-in-havanna-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/978119d1-ca64-45a8-b515-a006686443ca_w520_r2.08_fpx33.33_fpy49.99.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Bundesregierung ruft zu Deeskalation auf",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T12:15:00.000Z",
-      "summary": "Scharfe Kritik an den US-Militärschlägen auf Ziele in Kuba: SPD, Linke und Grüne sprechen von einem Bruch des Völkerrechts. Die Bundesregierung mahnt eine diplomatische Lösung an.",
-      "url": "https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html",
-      "image": "https://www.zdfheute.de/assets/friedrich-merz-988~384x216?cb=1796829516537"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/us-praesident-trump-haben-ziele-in-havanna-angegriffen-kuba-wirft-usa-verstoss-gegen-das-voelkerrech-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Militäroperation - US-Präsident Trump: Haben Ziele in Havanna angegriffen - Kuba wirft USA Verstoß gegen das Völkerrecht vor",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-28T12:14:46.000Z",
-      "summary": "Die USA haben nach Angaben von Präsident Trump Ziele in Kuba angegriffen. Er erklärte auf seinem Online-Dienst Truth Social, das US-Militär habe eine Militäranlage und eine Marinewerft im Hafen von Havanna zerstört. Kuba warf den USA einen Verstoß gegen das Vö",
-      "url": "https://www.deutschlandfunk.de/us-praesident-trump-haben-ziele-in-havanna-angegriffen-kuba-wirft-usa-verstoss-gegen-das-voelkerrech-100.html",
-      "image": "https://bilder.deutschlandfunk.de/38/01/91/14/38019114-c0a5-4b7e-a62b-d9ed5282f2a1/donald-trump-266-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/union-spricht-bei-us-attacke-auf-kuba-von-ernst-zu-nehmenden-sorgen-spd-sieht-voelkerrechtsbruch-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Militärische Eskalation - Union spricht bei US-Attacke auf Kuba \"von ernst zu nehmenden Sorgen\", SPD sieht Völkerrechtsbruch",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-28T12:14:46.000Z",
-      "summary": "In Deutschland hat der US-Angriff auf Kuba unterschiedliche Reaktionen hervorgerufen.",
-      "url": "https://www.deutschlandfunk.de/union-spricht-bei-us-attacke-auf-kuba-von-ernst-zu-nehmenden-sorgen-spd-sieht-voelkerrechtsbruch-100.html",
-      "image": "https://bilder.deutschlandfunk.de/ea/f9/53/4f/eaf9534f-f568-456d-be25-424b53d3ed0a/juergen-hardt-cdu-aussenpolitik-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/vierstoeckiges-haus-in-leverkusen-eingestuerzt-reul-ein-toter-geborgen-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Nordrhein-Westfalen - Vierstöckiges Haus in Leverkusen eingestürzt - Reul: Ein Toter geborgen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-28T12:14:46.000Z",
-      "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen suchen Einsatzkräfte in den Trümmern weiter nach Vermissten. Nordrhein-Westfalens Innenminister Reul sagte am Unglücksort, ein Toter sei geborgen worden.",
-      "url": "https://www.deutschlandfunk.de/vierstoeckiges-haus-in-leverkusen-eingestuerzt-reul-ein-toter-geborgen-100.html",
-      "image": "https://bilder.deutschlandfunk.de/b2/63/fa/78/b263fa78-33ca-43b8-9399-8770f993e116/leverkusen-haus-einsturz-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/russlands-staatschef-putin-empfaengt-slowakischen-premier-fico-im-kreml-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Unangekündigtes Treffen - Russlands Staatschef Putin empfängt slowakischen Premier Fico im Kreml",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-28T12:14:46.000Z",
-      "summary": "Der russische Staatschef Putin hat den slowakischen Ministerpräsidenten Fico zu einem unangekündigten Treffen im Kreml empfangen.",
-      "url": "https://www.deutschlandfunk.de/russlands-staatschef-putin-empfaengt-slowakischen-premier-fico-im-kreml-100.html",
-      "image": "https://bilder.deutschlandfunk.de/f9/1a/4e/c1/f91a4ec1-70e0-4d44-8dc5-b9ab2332e72b/fico-putin-moskau-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/warum-trump-jetzt-kuba-angreift-accg-201809182.html",
-      "topic": "Schlagzeilen",
-      "title": "Fragen und Antworten: Warum Trump jetzt Kuba angreift",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T12:13:27.000Z",
-      "summary": "Erstmals seit Jahrzehnten greifen die USA Kuba direkt an. Trump begründet das mit einer angeblichen Bedrohung durch kubanische Drohnen. Was steckt dahinter?",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/warum-trump-jetzt-kuba-angreift-accg-201809182.html",
-      "image": "https://media0.faz.net/image/1b8f7f760c90/w5679h3194x0y592/202612/c723dbe5-322b-49d8-a991-6229a8ac3df8/rauch-ueber-dem-hafen-von.webp"
     },
     {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101594578/trump-greift-kuba-an-auch-dieser-militaerschlag-gefaehrdet-den-weltfrieden.html",
@@ -668,213 +881,48 @@
       "image": "https://www.n-tv.de/img/31672335/1797950172/Img_4_3/250/citroen%20c5%20aircross.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/video/tote-bei-ausschreitungen-hasina-an-grenze-abgewiesen-201809942.html",
-      "topic": "Schlagzeilen",
-      "title": "Bangladesch: Tote bei Ausschreitungen: Hasina an Grenze abgewiesen",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T12:12:20.000Z",
-      "summary": "Vor der Rückkehr der ehemaligen Regierungschefin ist es zu schweren Zusammenstößen gekommen.",
-      "url": "https://www.faz.net/video/tote-bei-ausschreitungen-hasina-an-grenze-abgewiesen-201809942.html",
-      "image": "https://media0.faz.net/image/d553a96c0f45/w8256h4644x0y430/202612/6f07de27-de86-426c-92ee-9b574e0e8e1b/afp.webp"
+      "id": "Lokales:https://wiesbadenaktuell.de/2026/12/28/verdaechtiger-gegenstand-am-landgericht-wiesbaden/",
+      "topic": "Lokales",
+      "title": "Verdächtiger Gegenstand am Landgericht Wiesbaden",
+      "source": "Wiesbaden aktuell",
+      "feed": "Wiesbaden aktuell",
+      "date": "2026-12-28T13:08:08.000Z",
+      "summary": "Am Landgericht Wiesbaden in der Mainzer Straße läuft seit 10:40 Uhr am Montag, 28. Dezember, ein größerer Einsatz von Polizei und Feuerwehr. Anlass ist das Auffinden eines verdächtigen Gegenstandes. Aus Sicherheitsgründen wurden mehrere Büroräumlichkeiten vors",
+      "url": "https://wiesbadenaktuell.de/2026/12/28/verdaechtiger-gegenstand-am-landgericht-wiesbaden/",
+      "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Gefahrstoffeinsatz_Landgericht-Wiesbaden_28_12_2026_02.jpeg"
     },
     {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101594446/nach-angriff-auf-kuba-zieht-trump-jetzt-in-den-naechsten-krieg-.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach Angriff auf Kuba: Zieht Trump jetzt in den nächsten Krieg?",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-28T12:12:15.000Z",
-      "summary": "Die USA haben auf Kuba einen Militärschlag ausgeführt. Wie geht es jetzt weiter? Ein Überblick in Szenarien.",
-      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101594446/nach-angriff-auf-kuba-zieht-trump-jetzt-in-den-naechsten-krieg-.html",
-      "image": "https://images.t-online.de/2026/12/u5E5mACDlgoM/327x45:2940x1654/fit-in/1200x0/image.jpg"
+      "id": "Lokales:https://news.google.com/rss/articles/CBMixgFBVV95cUxNOExORGtybGIxa1Z2MXZsUDJ3UGtMS0pwRWxXMG5LZXRXdTd1X04wU1FjNjZLWFJCTS1UNllrZTZMbmtXYkxNQ1BIVGVfRHg5REVlc3dEVlFsMTBpX0t5RVd",
+      "topic": "Lokales",
+      "title": "Cannabis und Kokain auf A3 entdeckt: 22-Jähriger aus Eltville in U-Haft",
+      "source": "Main-Spitze",
+      "feed": "Rheingau und Walluf",
+      "date": "2026-12-28T12:55:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOExORGtybGIxa1Z2MXZsUDJ3UGtMS0pwRWxXMG5LZXRXdTd1X04wU1FjNjZLWFJCTS1UNllrZTZMbmtXYkxNQ1BIVGVfRHg5REVlc3dEVlFsMTBpX0t5RVdjeXhYWllteTJDaW0wT0lFcDBHZGNxLXA1UkdnYW1KUVlHaVlNSkRReTlyazQ2cmxQZlJpLW5wTWw4bUxNRU5mS0RST3NpbzJ1aTZpQ2JKUnVHZXJReENMN2k0SUVUOERrOVpTcXc?oc=5",
+      "image": ""
     },
     {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594570/us-angriff-auf-kuba-welche-rolle-china-und-russland-spielen.html",
-      "topic": "Schlagzeilen",
-      "title": "US-Angriff auf Kuba: Welche Rolle China und Russland spielen",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-28T12:10:56.000Z",
-      "summary": "Im Kalten Krieg war die Karibikinsel der äußerste Vorposten der Kommunisten, die Raketenkrise brachte die Welt an den Rand eines Atomkriegs. Nun greifen die USA in Kuba an.",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101594570/us-angriff-auf-kuba-welche-rolle-china-und-russland-spielen.html",
-      "image": "https://images.t-online.de/2026/12/lhDdA1pxcNI0/0x152:2048x1152/fit-in/1200x0/die-usa-erhoehen-mit-ihren-militaerangriffen-den-druck-auf-kuba-archivbild.jpg"
+      "id": "Lokales:https://www.merkurist.de/wiesbaden/blaulicht/einsatz-wegen-verdaechtigem-gegenstand-am-wiesbadener-landgericht-art-29899",
+      "topic": "Lokales",
+      "title": "Einsatz wegen verdächtigen Gegenstands am Wiesbadener Landgericht",
+      "source": "Merkurist Wiesbaden",
+      "feed": "Merkurist Wiesbaden",
+      "date": "2026-12-28T12:46:00.000Z",
+      "summary": "Spezialkräfte, die den Gegenstand untersuchen sollen, sind noch auf dem Weg zum Einsatzort.",
+      "url": "https://www.merkurist.de/wiesbaden/blaulicht/einsatz-wegen-verdaechtigem-gegenstand-am-wiesbadener-landgericht-art-29899",
+      "image": "https://www.merkurist.de/storage/image/4/2/9/1/61924_polizei-polizist_teaser-zweier_1GTSol_2O3Xwg.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog zum US-Angriff: ++ Kuba will militärische Eskalation vermeiden ++",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T12:09:17.000Z",
-      "summary": "Kubas Präsident Diaz-Canel will eine militärische Eskalation vermeiden - und hat die US-Begründung für die Angriffe zurückgewiesen. Laut US-Außenminister Rubio richtete sich die Attacke gegen ein Drohnenprogramm.",
-      "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-      "image": "https://images.tagesschau.de/image/f2775905-a306-4db9-bcc4-6b156690a029/AAABoryFeF8/AAABnSSvrFg/16x9-big/diaz-canel-126.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/usa-trump-ziele-kuba-was-erreichen-faq-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Was Donald Trump in Kuba wirklich erreichen will",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T12:09:00.000Z",
-      "summary": "Die USA haben in der vergangenen Nacht Kuba angegriffen. Dabei geht es US-Präsident Trump nicht nur um militärische Ziele oder wirtschaftliche Interessen.",
-      "url": "https://www.zdfheute.de/politik/ausland/usa-trump-ziele-kuba-was-erreichen-faq-100.html",
-      "image": "https://www.zdfheute.de/assets/donald-trump-1864~384x216?cb=1798448417032"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog: Mehrfamilienhaus in Leverkusen eingestürzt",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T12:05:00.000Z",
-      "summary": "In Leverkusen ist ein Mehrfamilienhaus teilweise eingestürzt. Die Feuerwehr geht von elf Vermissten aus. Vor dem Einsturz wurden der Polizei Explosionsgeräusche gemeldet.",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "image": "https://images.tagesschau.de/image/90ed9a15-3ac5-4965-bca4-b1f6fba06e9f/AAABorwgxFg/AAABnSSvrFg/16x9-big/leverkusen-haus-eingestuerzt-suche-104.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/tiere/hundewelpe-max-ist-neuer-mitbewohner-bei-papst-leo-xiv-accg-201809884.html",
-      "topic": "Schlagzeilen",
-      "title": "Chow-Chow: Hundewelpe Max ist neuer Mitbewohner bei Papst Leo XIV.",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T12:03:30.000Z",
-      "summary": "Eigentlich ist Tierhaltung im Vatikan verboten. Nun ist dort aber offenbar ein Hundewelpe namens Max eingezogen.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/tiere/hundewelpe-max-ist-neuer-mitbewohner-bei-papst-leo-xiv-accg-201809884.html",
-      "image": "https://media0.faz.net/image/bded26e2cbc8/w4992h2808x0y414/202612/8562d9a8-d50f-40e9-9d24-61487518362a/erinnern-an-einen-baeren-bei.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b323019c4219ced89dc76d1/kuba-bundesregierung-zweifelt-an-rechtmaessigkeit-des-us-angriffs-kritik-von-spd-bsw-und-gruenen.ht",
-      "topic": "Schlagzeilen",
-      "title": "Bundesregierung zweifelt an Rechtmäßigkeit des US-Angriffs auf Kuba – Kritik von SPD, BSW und Grünen",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-28T12:01:00.000Z",
-      "summary": "SPD, Grüne und BSW werfen den USA einen Völkerrechtsbruch vor. Die Union äußert Verständnis für die Sorgen der US‑Regierung. Die Reaktionen im Überblick.",
-      "url": "https://www.welt.de/politik/ausland/article6b323019c4219ced89dc76d1/kuba-bundesregierung-zweifelt-an-rechtmaessigkeit-des-us-angriffs-kritik-von-spd-bsw-und-gruenen.html",
-      "image": "https://images.welt.de/6b323019c4219ced89dc76d1/3a579fb916157c1be91da632a7ee957a/ci23x11-w1200/dpa-com-261222-935-1824148-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/sport/DHB-Star-Juri-Knorr-bereitet-Sorgen-vor-Heim-WM-id31683076.html",
-      "topic": "Schlagzeilen",
-      "title": "Nächster fehlt angeschlagen: DHB-Star Juri Knorr bereitet Sorgen vor Heim-WM",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-28T11:58:54.000Z",
-      "summary": "Alfred Gislason dürfte Weihnachten nicht in aller Ruhe verbracht haben. Kurz vor der Heim-WM plagen den Handball-Bundestrainer mehrere Personalsorgen. Und das Lazarett wächst an.",
-      "url": "https://www.n-tv.de/sport/DHB-Star-Juri-Knorr-bereitet-Sorgen-vor-Heim-WM-id31683076.html",
-      "image": "https://www.n-tv.de/img/31683080/1798454045/Img_4_3/250/631157659.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-      "topic": "Schlagzeilen",
-      "title": "US-Angriff auf Kuba: Havanna beklagt Völkerrechtsbruch",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T11:57:00.000Z",
-      "summary": "Liveblog zum US-Angriff auf Kuba: Das US-Militär hat laut Trump Ziele auf der Insel angegriffen. Alle aktuellen Entwicklungen im News-Ticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-      "image": "https://www.zdfheute.de/assets/marinewerft-nach-us-angriff-in-havanna-100~384x216?cb=1798457619914"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/debatte/plus6b2a273466f4895ef19b8378/alterseinkommen-wie-in-deutschland-private-vermieter-vergrault-werden.html",
-      "topic": "Schlagzeilen",
-      "title": "Wie in Deutschland private Vermieter vergrault werden",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-28T11:56:43.000Z",
-      "summary": "Immer neue Vorschriften zum Mieterschutz überfordern Millionen privater Eigentümer, die nur eine oder zwei Wohnungen besitzen. Was oft der Altersvorsorge dienen sollte, wird zunehmend zum Risiko.",
-      "url": "https://www.welt.de/debatte/plus6b2a273466f4895ef19b8378/alterseinkommen-wie-in-deutschland-private-vermieter-vergrault-werden.html",
-      "image": "https://images.welt.de/6b2a273466f4895ef19b8378/079730d1505a3ddf655dde6bccc8cfdf/ci23x11-w1200/dpa-com-261213-935-1804659-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/wirtschaft/unternehmen/emma-walmsley-wer-ist-die-neue-chefin-von-hp-accg-201803527.html",
-      "topic": "Schlagzeilen",
-      "title": "Emma Walmsley: Wer ist die Frau, die jetzt den Computerhersteller HP führt?",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T11:55:01.000Z",
-      "summary": "Von Pharma zu Computern: Emma Walmsley steht nun an der Spitze von HP. Sie soll das Traditionsunternehmen zu früherem Glanz zurückführen. Was auf sie zukommt.",
-      "url": "https://www.faz.net/aktuell/wirtschaft/unternehmen/emma-walmsley-wer-ist-die-neue-chefin-von-hp-accg-201803527.html",
-      "image": "https://media0.faz.net/image/e7934b7fdd84/w4964h2792x0y48/202611/85a23ac2-5293-4f78-a0d0-cb30d049e515/einst-chefin-gsk-dame-bald-an.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-      "topic": "Schlagzeilen",
-      "title": "US-Angriff auf Kuba: Sicherheitsexperte Lange zu Trumps Plänen",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T11:53:56.000Z",
-      "summary": "Die USA haben Ziele in Kuba angegriffen. Sicherheitsexperte Lange rechnet mit weiteren Militäroperationen. Im Interview erklärt er, was Washington erreichen will und was der Iran damit zu tun hat.",
-      "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-100.html",
-      "image": "https://images.tagesschau.de/image/d6470179-a852-478c-8f12-d8b69c8df009/AAABoryABu4/AAABnSSvrFg/16x9-big/trump-5516.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b3243d3d4ca574e749cc17b/ukraine-krieg-die-eu-braucht-russland-slowakischer-ministerpraesident-fico-setzt-bei-putin-auf-wied",
-      "topic": "Schlagzeilen",
-      "title": "„Die EU braucht Russland“ – Fico setzt bei Putin auf Wiederannäherung",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-28T11:45:03.000Z",
-      "summary": "Bei seinem Besuch in Russland stellt sich der slowakische Ministerpräsident Robert Fico gegen den Kurs vieler EU-Staaten. Er lehnt Sanktionen gegen Moskau und eine Nato-Mitgliedschaft der Ukraine ab.",
-      "url": "https://www.welt.de/politik/ausland/article6b3243d3d4ca574e749cc17b/ukraine-krieg-die-eu-braucht-russland-slowakischer-ministerpraesident-fico-setzt-bei-putin-auf-wiederannaeherung.html",
-      "image": "https://images.welt.de/6b3243d3d4ca574e749cc17b/5c9de7583bf07616765bc942dd336148-master/ci23x11-w1200/2026-12-28t103919z-656738408-rc2xgpahow6i-rtrmadp-3-russia-slovakia-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/vermischtes/video6b324a52c4219ced89dc7a6d/nrw-mindestens-ein-toter-nach-hauseinsturz-in-leverkusen-retter-suchen-weiter-nach-vermissten.html",
-      "topic": "Schlagzeilen",
-      "title": "Mindestens ein Toter nach Hauseinsturz in Leverkusen – Retter suchen weiter nach Vermissten",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-28T11:44:41.000Z",
-      "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen sind nach Angaben von NRW-Innenminister Herbert Reul eine Person ums Leben gekommen und vier weitere Personen verletzt worden.",
-      "url": "https://www.welt.de/vermischtes/video6b324a52c4219ced89dc7a6d/nrw-mindestens-ein-toter-nach-hauseinsturz-in-leverkusen-retter-suchen-weiter-nach-vermissten.html",
-      "image": "https://images.welt.de/6b324a52c4219ced89dc7a6d/e8c341af6814ba53526193f98d4437c4/ci16x9-w1200/2026-12-28t103749z-1521384319-rc2ygpa59sky-rtrmadp-3-germany-collapse-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Donald Trump bezeichnet Taiwan als Teil von China",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-28T11:43:00.000Z",
-      "summary": "Donald Trump philosophiert über Chip-Produktion und bezeichnet den Inselstaat als »China (Taiwan)«. Taiwan widerspricht umgehend. Auch eine Äußerung des Präsidenten zum neuen Chip-Gesetz stößt auf Kritik.",
-      "url": "https://www.spiegel.de/ausland/donald-trump-bezeichnet-taiwan-als-teil-von-china-a-b5bcd7f8-6174-4115-a924-a002fe0d2cb8#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/4f656010-93bf-4645-a1ae-f20c47eef089_w520_r2.08_fpx65.38_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T11:39:00.000Z",
-      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
-      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/wissen/Darum-verschwindet-Durst-bereits-nach-wenigen-Schlucken-id31682700.html",
-      "topic": "Schlagzeilen",
-      "title": "Schutzmechanismus für Trinkstopp: Darum verschwindet Durst bereits nach wenigen Schlucken",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-28T11:35:06.000Z",
-      "summary": "Kaum sind ein paar Schlucke getrunken, ist der Durst weg - obwohl das Wasser noch gar nicht im Blut angekommen ist. Ein Forschungsteam geht diesem Phänomen auf den Grund. Seine Erkenntnisse zeigen einen klugen Schutzmechanismus des Körpers.",
-      "url": "https://www.n-tv.de/wissen/Darum-verschwindet-Durst-bereits-nach-wenigen-Schlucken-id31682700.html",
-      "image": "https://www.n-tv.de/img/31682752/1798449325/Img_4_3/250/601578269.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/sport/wintersport/wintersport-leonie-perry-offenbart-zwangseinweisung-wegen-magersucht-und-depressionen-a-4be7ed7c-dce8-40bc-8ca2-45788c916b01#r",
-      "topic": "Schlagzeilen",
-      "title": "Wintersport: Léonie Perry offenbart Zwangseinweisung wegen Magersucht und Depressionen",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-28T11:27:00.000Z",
-      "summary": "Das Jahr startete für Langläuferin Léonie Perry verheißungsvoll. Sie nahm an Olympia teil und gewann bei der U23-WM mehrere Medaillen. Wie sie aber nun erzählt, verlor sie dann die Kontrolle über sich selbst.",
-      "url": "https://www.spiegel.de/sport/wintersport/wintersport-leonie-perry-offenbart-zwangseinweisung-wegen-magersucht-und-depressionen-a-4be7ed7c-dce8-40bc-8ca2-45788c916b01#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/d89cdda3-b46f-4efc-89a5-2d9878485239_w520_r2.08_fpx38_fpy47.jpg"
+      "id": "Lokales:https://www.merkurist.de/wiesbaden/verkehr/wiesbaden-prueft-einsatz-von-kamera-autos-gegen-falschparker-art-29897",
+      "topic": "Lokales",
+      "title": "Wiesbaden will Kamera-Auto gegen Falschparker einsetzen",
+      "source": "Merkurist Wiesbaden",
+      "feed": "Merkurist Wiesbaden",
+      "date": "2026-12-28T12:26:00.000Z",
+      "summary": "Scan-Autos sollen in Hessen künftig Falschparker aufspüren. Was die Stadt Wiesbaden plant.",
+      "url": "https://www.merkurist.de/wiesbaden/verkehr/wiesbaden-prueft-einsatz-von-kamera-autos-gegen-falschparker-art-29897",
+      "image": "https://www.merkurist.de/storage/image/1/1/4/0/60411_autos-parken_teaser-zweier_1GNLCy_FkfnvK.jpg"
     },
     {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/28/silvester-2026-in-wiesbaden-hier-feiern-sie-ins-neue-jahr-alle-partys-und-events/",
@@ -941,6 +989,17 @@
       "summary": "Ein Betrunkener hat an einer Tankstelle in Wiesbaden-Südost einen Sachschaden angerichtet und sich anschließend aus dem Staub gemacht.",
       "url": "https://www.merkurist.de/wiesbaden/blaulicht/betrunkener-reisst-zapfhahn-aus-saeule-an-wiesbadener-tankstelle-art-29891",
       "image": "https://www.merkurist.de/storage/image/8/9/6/7/57698_tanken-tankstelle-zapfsaeule-benzin_teaser-zweier_1GNK2N_ALnOGQ.jpg"
+    },
+    {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMihgFBVV95cUxORXJFYkhQdWllaFlldWNyN01BWTZtUjA1UnBvNGF3N2pEdHhIM2lyVV8yNWJtb0FEUExpSmVKdXR6QjctdWZPV0VnejlTZG9KQ2lyOUswbEJTTUdhLXB1NVR",
+      "topic": "Lokales",
+      "title": "VfB Westend Wiesbaden",
+      "source": "Transfermarkt",
+      "feed": "Wiesbaden",
+      "date": "2026-12-27T20:33:59.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORXJFYkhQdWllaFlldWNyN01BWTZtUjA1UnBvNGF3N2pEdHhIM2lyVV8yNWJtb0FEUExpSmVKdXR6QjctdWZPV0VnejlTZG9KQ2lyOUswbEJTTUdhLXB1NVRnSmhoVUZhRWxNR3ctT3FqWF81YW5ya0VUYmhrbUNZNVVIRHVDdw?oc=5",
+      "image": ""
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMixgFBVV95cUxNWjBhdVNqQzJ6RTRnemwyNFU2QTkxa2xIbFMySGFNeFc1MnNOUmZjeVpVSEVjclFabFBWOFp2VWRkQ0FxUlY3RGJySjB6NnlOU0UwRmJzQlp0OWpNV3dDeDd",
@@ -1152,59 +1211,15 @@
       "image": ""
     },
     {
-      "id": "Lokales:https://wiesbadenaktuell.de/2026/12/27/mit-dem-seniorenbeirat-in-die-liebeskomoedie/",
-      "topic": "Lokales",
-      "title": "Mit dem Seniorenbeirat in die „Liebeskomödie“",
-      "source": "Wiesbaden aktuell",
-      "feed": "Wiesbaden aktuell",
-      "date": "2026-12-27T08:29:26.000Z",
-      "summary": "Der Seniorenbeirat in der Landeshauptstadt Wiesbaden lädt am Mittwoch, 6. Januar, in Kooperation mit dem Murnau-Filmtheater, Murnaustraße 6, in seiner Reihe „Kino am Nachmittag“ zu dem Film „Liebeskomödie“ aus dem Jahr 1942 ein. Personen aller Altersklassen si",
-      "url": "https://wiesbadenaktuell.de/2026/12/27/mit-dem-seniorenbeirat-in-die-liebeskomoedie/",
-      "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Kino_Leinwand_Vorhang_Filmrolle_Popcorn_Tickets_01.jpg"
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGdHWFRnNjJvbEZ3SE1fZXdGU3lCNzRtdm1ybjAzVThuT3hYaGVXWGNxUm1rQ1BaWEFjX19ZMERjc09fRHJxVlBqaUpXUlVhT0FjR3REdjlVdEJmeURLX1d",
-      "topic": "Lokales",
-      "title": "Barbara Honigmann mit \"Mischka\" beim Rheingau Literatur Festival",
-      "source": "FAZ",
-      "feed": "Rheingau und Walluf",
-      "date": "2026-12-27T07:07:09.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOTGdHWFRnNjJvbEZ3SE1fZXdGU3lCNzRtdm1ybjAzVThuT3hYaGVXWGNxUm1rQ1BaWEFjX19ZMERjc09fRHJxVlBqaUpXUlVhT0FjR3REdjlVdEJmeURLX1drSzdjdWFndGdHVHUxV1cxaHRRQVhReHFVaTh3YnRIX0lFc01lSXhkeE8wNWhvWkNXNUJINjJJU3FIZlItVG10R09TX0dGUm95Unc3cTlWV1lEVVNOZTh6THUxYVVEdlNGelFnSkNj?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHhORmNpMUhvUkgtdDFONmpfNENoZy1kSExaWEJMSkJQaXZNcDJwckNJRGVLc0JDRjRKVGNndC0wa1Mtam5rZkFiTTVUa1pkelNCZXZJUG5Fc0dOVVNQZll",
-      "topic": "Lokales",
-      "title": "Sicherheitskonzept für Silvester in Wiesbaden",
-      "source": "Rhein Main Verlag",
-      "feed": "Wiesbaden",
-      "date": "2026-12-27T07:00:39.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHhORmNpMUhvUkgtdDFONmpfNENoZy1kSExaWEJMSkJQaXZNcDJwckNJRGVLc0JDRjRKVGNndC0wa1Mtam5rZkFiTTVUa1pkelNCZXZJUG5Fc0dOVVNQZllZdGItazBuVjV5ZUg1SXVMV2lXN3JHWlpPTXVCRWRzMkZqRGt3cWNSUDViX0wzd2FBd0VCUGc?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMizgFBVV95cUxQRTFjWEhkc3lGekFpU1ZiRUs1UGJ1UEk3RUdMVXRaOUpKSHZCdlRtVEE1UDVLUHBsUWpSeWNmbHNVS0E3Si04Szg1YTA5dVVnQWJhUVRDOVQ4MU1xQlJ0anN",
-      "topic": "Lokales",
-      "title": "Neustart nach Auflösung: Wiesbaden baut neue Rettungshundestaffel auf",
-      "source": "Wiesbadener Kurier",
-      "feed": "Wiesbaden",
-      "date": "2026-12-26T19:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRTFjWEhkc3lGekFpU1ZiRUs1UGJ1UEk3RUdMVXRaOUpKSHZCdlRtVEE1UDVLUHBsUWpSeWNmbHNVS0E3Si04Szg1YTA5dVVnQWJhUVRDOVQ4MU1xQlJ0anNYbXc3Uk1qQ3A2NUt1QW5uY0llRVNkZEVEZ1FKcGZ2Tm5Mdk0tUmJrM0x2QV9aVWQxUUVaWEs2TlpESmx4dUxXODgyckhRWFRZQWhsTmxQSVZJa0wzbVpjUXJzWjNJX3FGZ1o2YjBMWGtkT1JXdw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWWhlX25uZ2FsbDBvcXVRZW9vTDRzNVhDWVFWS0pEVE5IREtoalhtN0REZkgtQlBWNDhHU0hoZTdDVmVsUFIxZXhrMmhRRndGYkk2RWdLcGpaN0lLNUZMc1F",
-      "topic": "Lokales",
-      "title": "VBL: VC Wiesbaden mit Mega-Comeback im Verfolger-Duell",
-      "source": "SPORT1",
-      "feed": "Wiesbaden",
-      "date": "2026-12-26T18:49:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWWhlX25uZ2FsbDBvcXVRZW9vTDRzNVhDWVFWS0pEVE5IREtoalhtN0REZkgtQlBWNDhHU0hoZTdDVmVsUFIxZXhrMmhRRndGYkk2RWdLcGpaN0lLNUZMc1F0bUp2Tk5oaHpteWUtb0Y4VWFyQ1VqUGdMdGdjZTZFYjd5eU1sSUJ6c0NOUmRYa3V2aXlGTW9kUUtnX29zVGlmNjlfUXc5eTNJdFNWUEdUT3JLcmtvenZ3SXpISEd0UFFocGh6X3lNczJlOUhNeVRiT3RYQ3pFQzBWMDFTZHJkREFlQUJkXzhEb3c?oc=5",
-      "image": ""
+      "id": "Politik:https://www.n-tv.de/politik/Bundesregierung-reagiert-ausweichend-auf-Kuba-Angriff-id31683637.html",
+      "topic": "Politik",
+      "title": "Deutliche Worte der Opposition: Bundesregierung reagiert ausweichend auf Kuba-Angriff",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-28T12:55:45.000Z",
+      "summary": "In zurückhaltenden Worten gibt die Bundesregierung eine Erklärung zum US-Angriff auf Kuba ab. Zwischen den Zeilen klingt allerdings durchaus eine Meinung durch. Andere Stimmen aus Union und SPD kommen zu deutlicheren Worten, einhellig ist die Ablehnung bei Grü",
+      "url": "https://www.n-tv.de/politik/Bundesregierung-reagiert-ausweichend-auf-Kuba-Angriff-id31683637.html",
+      "image": "https://www.n-tv.de/img/31414714/1791925206/Img_4_3/250/620035756.jpg"
     },
     {
       "id": "Politik:https://www.deutschlandfunk.de/usa-greifen-kuba-an-trump-venezuela-regimewechsel-100.html",
@@ -1262,17 +1277,6 @@
       "image": "https://www.n-tv.de/img/31683056/1798453566/Img_4_3/250/641401570.jpg"
     },
     {
-      "id": "Politik:https://www.n-tv.de/politik/13-10-EU-verbietet-europaeischen-Airlines-Fluege-nach-und-ueber-Kuba-id31683018.html",
-      "topic": "Politik",
-      "title": "US-Angriff auf Kuba im Ticker: +++ 13:10 EU verbietet europäischen Airlines Flüge nach und über Kuba +++",
-      "source": "n-tv Politik",
-      "feed": "n-tv Politik",
-      "date": "2026-12-28T09:20:19.000Z",
-      "summary": "",
-      "url": "https://www.n-tv.de/politik/13-10-EU-verbietet-europaeischen-Airlines-Fluege-nach-und-ueber-Kuba-id31683018.html",
-      "image": "https://www.n-tv.de/img/31683039/1798453206/Img_4_3/250/641408914.jpg"
-    },
-    {
       "id": "Politik:https://www.compact-online.de/bomben-auf-havanna-trump-greift-kuba-an/",
       "topic": "Politik",
       "title": "Bomben auf Havanna: Trump greift Kuba an!",
@@ -1326,17 +1330,6 @@
       "summary": "Rund 20,7 Milliarden Euro an Rüstungsausfuhren segnet die Bundesregierung in diesem Jahr ab. Die Ukraine bleibt mit Abstand wichtigster Abnehmer deutscher Waffen. Doch auch ein umstrittener Empfänger kehrt überraschend in die Spitzengruppe zurück.",
       "url": "https://www.n-tv.de/politik/Deutsche-Ruestungsexporte-erreichen-Rekordwert-id31682269.html",
       "image": "https://www.n-tv.de/img/31682347/1798441593/Img_4_3/250/621029974.jpg"
-    },
-    {
-      "id": "Politik:https://nius.de/nachrichten/mehrfamilienhaus-in-leverkusen-eingestuerzt",
-      "topic": "Politik",
-      "title": "Hauseinsturz in Leverkusen: Mindestens ein Toter – Innenminister Reul vor Ort",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-28T05:41:52.000Z",
-      "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen werden elf Menschen vermisst. Die Feuerwehr sucht nach Verschütteten.",
-      "url": "https://nius.de/nachrichten/mehrfamilienhaus-in-leverkusen-eingestuerzt",
-      "image": "https://api.nius.de/api/assets/office-hr/09e2f809-9855-4fd0-8915-4fd5a84087af?width=1400&height=1000&mode=CropUpsize"
     },
     {
       "id": "Politik:https://nius.de/energie/ulrich-graeber-energiewende-fortsetzung-wider-jegliche-vernunft",
@@ -1537,6 +1530,39 @@
       "image": "https://www.compact-online.de/wp-content/uploads/2026/03/kuba_flag_under200kb.jpg"
     },
     {
+      "id": "Politik:https://nius.de/gesellschaft/ich-sehe-da-eine-gefahr-auf-uns-zukommen",
+      "topic": "Politik",
+      "title": "„Ich sehe da eine Gefahr auf uns zukommen”",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-27T03:00:00.000Z",
+      "summary": "Sollte die AfD im nächsten Jahr verboten werden? NIUS hat sich vor dem Hauptbahnhof umgehört, wie die Menschen in der Hauptstadt zu einem möglichen Verbotsverfahren stehen.",
+      "url": "https://nius.de/gesellschaft/ich-sehe-da-eine-gefahr-auf-uns-zukommen",
+      "image": "https://api.nius.de/api/assets/office-hr/a03d96c7-9771-4879-b3e4-eadf8d04aa51?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101582942/neuerungen-bei-der-rente-2027-wichtige-aenderungen-kommen-auf-rentner-zu.html",
+      "topic": "Wirtschaft",
+      "title": "Neuerungen bei der Rente 2027: Wichtige Änderungen kommen auf Rentner zu",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-28T13:19:22.000Z",
+      "summary": "Neues Jahr, neue Regeln: Das gilt auch bei der Rente. Wo es mehr Geld gibt, wo die Regeln strenger werden und wo Sie noch vor Silvester handeln sollten.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101582942/neuerungen-bei-der-rente-2027-wichtige-aenderungen-kommen-auf-rentner-zu.html",
+      "image": "https://images.t-online.de/2026/12/QKCvyZJXPwhb/0x77:2120x1192/fit-in/1200x0/aelteres-paar-liest-ein-schreiben-symbolbild-2027-aendern-sich-wieder-einige-regeln-bei-der-rente.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+      "topic": "Wirtschaft",
+      "title": "Was der US-Angriff auf Kuba für die Finanzmärkte bedeutet",
+      "source": "Tagesschau Wirtschaft",
+      "feed": "Tagesschau Wirtschaft",
+      "date": "2026-12-28T12:23:34.000Z",
+      "summary": "Der US-Angriff auf Kuba verschärft die geopolitische Lage. Während der DAX recht robust bleibt, geraten Kryptowährungen unter Druck. Was bedeutet die Eskalation für die Finanzmärkte? Von Michelle Goddemeier.",
+      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/us-angriff-kuba-maerkte-100.html",
+      "image": "https://images.tagesschau.de/image/71dfe021-06ff-4382-a08e-334cf5cd5ac9/AAABorwWzFw/AAABnSSvrFg/16x9-big/kuba-404.jpg?width=1920"
+    },
+    {
       "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/geldanlage/geldtipps/id_90695382/praemiensparen-so-fordern-sie-zu-wenig-gezahlte-zinsen-zurueck.html",
       "topic": "Wirtschaft",
       "title": "Prämiensparen: So fordern Sie zu wenig gezahlte Zinsen zurück",
@@ -1568,17 +1594,6 @@
       "summary": "Union und SPD haben sich nicht vor dem Jahreswechsel auf die Einkommensteuerreform geeinigt. Was das für Ihren Lohnzettel bedeutet und wann Sie das Geld zurückbekommen.",
       "url": "https://www.t-online.de/finanzen/aktuelles/verbraucher/id_101592422/nettogehalt-im-januar-2027-wird-ihnen-zu-viel-steuer-abgezogen.html",
       "image": "https://images.t-online.de/2026/12/oBX2DMXaEeZN/0x70:2120x1192/fit-in/1200x0/eine-frau-rechnet-die-steuerreform-kommt-nicht-puenktlich-zum-jahreswechsel.jpg"
-    },
-    {
-      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/steuern-recht/steuererklaerung/id_87746358/steuererklaerung-2026-selber-machen-tipps-zum-geld-sparen.html",
-      "topic": "Wirtschaft",
-      "title": "Steuererklärung 2026 selber machen: Tipps zum Geld sparen",
-      "source": "t-online Wirtschaft",
-      "feed": "t-online Wirtschaft",
-      "date": "2026-12-28T11:12:06.000Z",
-      "summary": "Wer muss eine Steuererklärung abgeben? Wann muss ich die Steuererklärung für 2026 abgeben? Was kann ich absetzen? Welche Formulare muss ich ausfüllen?",
-      "url": "https://www.t-online.de/finanzen/ratgeber/steuern-recht/steuererklaerung/id_87746358/steuererklaerung-2026-selber-machen-tipps-zum-geld-sparen.html",
-      "image": "https://images.t-online.de/2025/03/rMgu7lSogU20/0x49:2140x1204/fit-in/1200x0/paar-erledigt-seine-steuererklaerung-die-meisten-arbeitnehmer-benoetigen-beim-ausfuellen-keine-professionelle-hilfe.jpg"
     },
     {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
@@ -1856,15 +1871,70 @@
       "image": "https://images.t-online.de/2026/10/xtMVOSQVRV55/0x15:2048x1152/fit-in/1200x0/fuer-den-einstieg-ein-sparbuch-kann-kindern-helfen-den-umgang-mit-geld-zu-lernen-die-verzinsung-ist-jedoch-gering.jpg"
     },
     {
-      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Gewinne-chinesischer-Autobauer-brechen-um-30-Prozent-ein-id31680806.html",
-      "topic": "Wirtschaft",
-      "title": "Ruinöser Exportboom: Gewinne chinesischer Autobauer brechen um 30 Prozent ein",
-      "source": "n-tv Wirtschaft",
-      "feed": "n-tv Wirtschaft",
-      "date": "2026-12-27T06:15:32.000Z",
-      "summary": "China exportiert so viele Autos wie nie zuvor. In den Büchern der Autobauer spiegelt sich der Boom jedoch nicht wider. Auf dem Heimatmarkt steckt die Branche in einer tiefen Krise. Eine Rabattschlacht hinterlässt tiefe Spuren.",
-      "url": "https://www.n-tv.de/wirtschaft/Gewinne-chinesischer-Autobauer-brechen-um-30-Prozent-ein-id31680806.html",
-      "image": "https://www.n-tv.de/img/31680808/1798353651/Img_4_3/250/521361188.jpg"
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMitgFBVV95cUxOV01tcFFmdmpLdnpVTVlzZDNfZUdHVW13VDRqN0d4UjhaUy1CQ0xBbUM2WHllN0VEakJSUXhpY1F5Sk9wZEhJMy0xR280TlFtNUVRNVVNRDhZQ0",
+      "topic": "Rente & Soziales",
+      "title": "Rente in Luxemburg: Bekommen Rentner dort mehr als in Deutschland?",
+      "source": "Main-Post",
+      "feed": "Google News Rente",
+      "date": "2026-12-28T12:56:48.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOV01tcFFmdmpLdnpVTVlzZDNfZUdHVW13VDRqN0d4UjhaUy1CQ0xBbUM2WHllN0VEakJSUXhpY1F5Sk9wZEhJMy0xR280TlFtNUVRNVVNRDhZQ09pZ0IwbjhmZmIwb2ZDdEhRSW84djdzZTdtTTJfbWVtUlYwU1BGRjFfZXg0UzdqM0NEd3VybmJKbThfQXJXamVhdkJYdWEtMmdtSHJkM29wS2tjYWdRY3pGX0RsUQ?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMirwFBVV95cUxONkd6ZTZ6OFRkSjkxZ1JLeWNUdmJ0YkRxSlVEaDA4RGYwcVluYklOUEQzLWtqRExWTGpUSVRIS1BTLXZkUXF0aWJieUQ3MlJlU2dWTWZKOTVRSj",
+      "topic": "Rente & Soziales",
+      "title": "Sozialverband: Regierung rechnet Grundsicherung klein",
+      "source": "Vodafone live",
+      "feed": "Google News Rente",
+      "date": "2026-12-28T12:54:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONkd6ZTZ6OFRkSjkxZ1JLeWNUdmJ0YkRxSlVEaDA4RGYwcVluYklOUEQzLWtqRExWTGpUSVRIS1BTLXZkUXF0aWJieUQ3MlJlU2dWTWZKOTVRSjVPSmhUN3VWeWo1SlpBOVJyWUF0Q1lFTy0tUnBCaFlubjdMSVlUaXBPN25CMmxyOE05V24wQ3E1bDZvM2M2bnl4OGxQdDNEcFVBMzZmcHh4OTk3ckww?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMixAFBVV95cUxNVlhKVUVHUUg2bXg3TXdrMTJnZVIwTUQ2SG1CUHNsNVlETExnNWNLQ0tQZklTa1YtR2l4MzF2V3ZkRXlGXzN3S1pkRmUzQnRoQzdzSGNRVHBfdT",
+      "topic": "Rente & Soziales",
+      "title": "Hilfen für Arme: Sozialverband: Regierung rechnet Grundsicherung klein",
+      "source": "STERN.de",
+      "feed": "Google News Rente",
+      "date": "2026-12-28T12:50:14.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVlhKVUVHUUg2bXg3TXdrMTJnZVIwTUQ2SG1CUHNsNVlETExnNWNLQ0tQZklTa1YtR2l4MzF2V3ZkRXlGXzN3S1pkRmUzQnRoQzdzSGNRVHBfdTBFODhxQjdzMFpydDJZbk9rYmxvRWdhNjlHY3k5WlpJUlduOE5BTFlyMGpkcDNNMXdIa19VcGNhWHFlRHBaSEtqMEhhRHljWU9hdVVpMUpnWk02eFBhMUUwcjluQmc2ZFVjc3BQRmRxNFVI?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUdVeXhaRk9jRlVxQW1NVTFEZk14bFJRRlhtN2tEQVZTSWJhQ0RidUJLWE1sQWRMZHgzMVhqZWhCY0tUTkljTkFtLVl6Q2RXNTdDUnhyeldmUG",
+      "topic": "Rente & Soziales",
+      "title": "Deutlich weniger Geflüchtete beziehen Grundsicherung",
+      "source": "WEB.DE",
+      "feed": "Google News Rente",
+      "date": "2026-12-28T12:46:15.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUdVeXhaRk9jRlVxQW1NVTFEZk14bFJRRlhtN2tEQVZTSWJhQ0RidUJLWE1sQWRMZHgzMVhqZWhCY0tUTkljTkFtLVl6Q2RXNTdDUnhyeldmUGJWYjRuanVFUG4yNy1Sa3ZQdXZIOC1wR1ZNMG1RTWVxQzdKZGRZaWtCZVRHS2ZsT3d1UWJGaG1NV0dsN2V3bw?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/40-jahre-zusammen-nie-geheiratet-keine-witwenrente-und-kein-gesetzliches-erbrecht",
+      "topic": "Rente & Soziales",
+      "title": "40 Jahre zusammen, nie geheiratet: Keine Witwenrente und kein gesetzliches Erbrecht",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-28T12:36:52.000Z",
+      "summary": "Für ein Paar, das seit Jahrzehnten zusammenlebt, macht ein Trauschein im Alltag womöglich kaum einen Unterschied. … „40 Jahre zusammen, nie geheiratet: Keine Witwenrente und kein gesetzliches Erbrecht“ weiterlesen Der Beitrag 40 Jahre zusammen, nie geheiratet:",
+      "url": "https://www.gegen-hartz.de/news/40-jahre-zusammen-nie-geheiratet-keine-witwenrente-und-kein-gesetzliches-erbrecht",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/witwenrente-kein-recht.jpeg"
+    },
+    {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/em-rente-nach-16-jahren-weg-alles-begann-mit-skifotos",
+      "topic": "Rente & Soziales",
+      "title": "EM-Rente nach 16 Jahren weg: Alles begann mit Skifotos",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-28T12:12:50.000Z",
+      "summary": "Im September 2017 erhielt die Rentenversicherung Fotos, die einen Erwerbsminderungsrentner beim Skifahren und Wandern zeigen sollten. … „EM-Rente nach 16 Jahren weg: Alles begann mit Skifotos“ weiterlesen Der Beitrag EM-Rente nach 16 Jahren weg: Alles begann m",
+      "url": "https://www.gegen-hartz.de/urteile/em-rente-nach-16-jahren-weg-alles-begann-mit-skifotos",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/em-rente-weg-fotos.jpeg"
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaDZHLUJWekVYNU9rZThIZlFMdlRmdjJ4cGFwNzk2Vm82UTFuT09qTEdORnRvQnZtcEhfczFyRW5nT293QlJzVGRkSVVaS1gtclJYWlVROXNxWH",
@@ -1878,6 +1948,17 @@
       "image": ""
     },
     {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rentenzuschlag-doppelt-angerechnet-em-rentner-sollten-jetzt-bescheid-pruefen",
+      "topic": "Rente & Soziales",
+      "title": "Rentenzuschlag doppelt angerechnet – EM-Rentner sollten jetzt Bescheid prüfen",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-28T11:52:50.000Z",
+      "summary": "Eine Erwerbsminderungsrentnerin aus Salzgitter sollte mehr als 200 Euro an das Jobcenter zurückzahlen, obwohl sie ihr … „Rentenzuschlag doppelt angerechnet – EM-Rentner sollten jetzt Bescheid prüfen“ weiterlesen Der Beitrag Rentenzuschlag doppelt angerechnet –",
+      "url": "https://www.gegen-hartz.de/news/rentenzuschlag-doppelt-angerechnet-em-rentner-sollten-jetzt-bescheid-pruefen",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/steuererklaerung-rentner-digital.jpeg"
+    },
+    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTdQeS1wZUk1RXRmT2diZXJuU0x1UHBfMFBKUThOR3VrdThaak9jdVg4dHJGVzQ0bzNPdXdCTHN1V3NWR3l1TzJkZWFDRE9LeUw4ak9TbG5NVH",
       "topic": "Rente & Soziales",
       "title": "Medieninterview - Nahles: Weniger Geflüchtete in Grundsicherung",
@@ -1886,6 +1967,17 @@
       "date": "2026-12-28T11:42:45.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOTdQeS1wZUk1RXRmT2diZXJuU0x1UHBfMFBKUThOR3VrdThaak9jdVg4dHJGVzQ0bzNPdXdCTHN1V3NWR3l1TzJkZWFDRE9LeUw4ak9TbG5NVHJ1U2ZZeWpxQ3ZTZ3g5U0U0ZzZOZEhncU5KZy1LN0FYeGlaTjRNOFhpLTI1aW9WMHdwTjln?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQWk5eXp3d2NhSXBrcmpQRkJJQkpuZVJ4Wmc0M1dJSlNIajVpaEtVOHZQUGhNOW1HMC1KblE4ajBweFJtNmRrYnZ2R2FLMTJGWUIyNkFjTlA5Vz",
+      "topic": "Rente & Soziales",
+      "title": "Einst acht Angestellte, heute 250 Euro Rente: Martina Buhr aus Hannover steht bei der Tafel in der Schlange",
+      "source": "HAZ",
+      "feed": "Google News Rente",
+      "date": "2026-12-28T11:35:32.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOQWk5eXp3d2NhSXBrcmpQRkJJQkpuZVJ4Wmc0M1dJSlNIajVpaEtVOHZQUGhNOW1HMC1KblE4ajBweFJtNmRrYnZ2R2FLMTJGWUIyNkFjTlA5VzJUNGN5UVU5RDBDRWg2MUMza014WUE2Vzc1ay00NExwekNMd1ozMUd5Rmx0akotWE55TnJSRGRLTG1YWTFxdENnMW1vUzNRNlZyVTRNcFpiYkluZllEZTdqUFJHclpXVmZuRXBNYTd6czVGOWhtUTRBeE5FQ2oxd3ZneFdjSnV5a2JSd2J0UkdTbW9zdGxrdkxraGlmOHktTC1MX3F30gGTAkFVX3lxTE5pYy1sNUNfZWUzbEFGeHlYWDNOUE9BZ1g0bGlQSmJRVDZMclY2cGM2TTZtZmxHSWtkTVZweGlXOE1GM0xKMkxWZFpxbzJuSTA0QTVuVXFvTWFkejF4czBLaXBNaGZfZ09Vc1pmNUdWdXRrcmxvOHRXZmVXbzAyODdaT1V0TC1mTzJxM1MteFluZ2phLTZOSGwxajFlZGFfNkxDcko5and6M3ZGMFJYTmhzYXpxRmtpZjBUMm9ocjBBZ0JYS2ZOMjRpTksyMEdEanBUZG1BeVVBZ2x2aHlzdGdSbUNvX25EQWJNTmZrWENfY25ycy1QUXN6dEo3X2NDWVVuVDd1LTVBRzJidTNUdWZScy04?oc=5",
       "image": ""
     },
     {
@@ -1922,50 +2014,6 @@
       "image": ""
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZkdwVDh5TExrRWNCcVV1Z054M2V3OWdYbGtUbDBva0h2cUZZSmkxWW1lZ0RjaHdxQzdxRjM5V1ZqN0VzVXN6ejhxaC1mTU5zX0Nmc0tBblRuQ1",
-      "topic": "Rente & Soziales",
-      "title": "Arm trotz Arbeit: Wie weit Frau Buhr mit 250 Euro Rente in Hannover kommt",
-      "source": "HAZ",
-      "feed": "Google News Rente",
-      "date": "2026-12-28T10:49:28.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQZkdwVDh5TExrRWNCcVV1Z054M2V3OWdYbGtUbDBva0h2cUZZSmkxWW1lZ0RjaHdxQzdxRjM5V1ZqN0VzVXN6ejhxaC1mTU5zX0Nmc0tBblRuQ1pyOFdMVWpZYUhVd3F0eGE5M0I5RG5ZVDR1dUMzMjl2SXFtUGlicTY4WkxmVGZpQUxIOWZscXZESm44RF92UGNDVHdkT192akQ2M2JFbEhNZmxXMkMyekpBUmNNSGpJWVFXS2dEWmJmMWh3Z1U2X0JZRHVRZ1UxZE5BRU52Y9IB8wFBVV95cUxNUVF6YXBxN19DU1BIelkzd3ZKdmEtbEJoT0pmZGlKTEQtdVc3Y2VKM0lIQVpURkc3TWplaHY1Z0RVY19VanA5TGoxV280bHQtcTNSdEVmVE5saVVJaFIzdGFTU3lJSEloX1JzT2J0NVFUNWJURWlfWkRzcEgzZ3hTMjhLZlI4MGVUcHhMSkpWMjQ2dElQU2NJUXRWR1RXUzk5SGJLcDRidV9VWDlXX2Y4RWp3XzRIS2k5SXBET0thX0swa2htczVVS25INVl2YzM5NVM3ZTVhQTBZM0lsRjZVak5ONm41N3h6NFE5dXFqemZhS2s?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMijgFBVV95cUxPYkY3Z2l3dUVJckIxS2hNMjRiUDRMeEkzOTJiaHpsRjBibjFCZHVhc1J0Zk5mM2FhZWRtTGozSkR2MlZIVEtzNTBlWVhna0pxdlB0RndfYmRsWl",
-      "topic": "Rente & Soziales",
-      "title": "Überprüfung des Grundrentenzuschlags",
-      "source": "Ihre Vorsorge",
-      "feed": "Google News Rente",
-      "date": "2026-12-28T10:48:28.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYkY3Z2l3dUVJckIxS2hNMjRiUDRMeEkzOTJiaHpsRjBibjFCZHVhc1J0Zk5mM2FhZWRtTGozSkR2MlZIVEtzNTBlWVhna0pxdlB0RndfYmRsWl9NSzduNk1PaElWUkdfYjhZVHVhbndoQmpnVkxTYWM0TWNTdHN3WnhRRHM1S1pqa21VOUln?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMia0FVX3lxTFBtY2IwbkpzN1pSLXBHRGNZZVY1dXJ1UHBmU1duZE9wSlR2SG5oWUhEZlRHMW5KX3E5dEZhMnMzaHQ0V2Rvc0RVNnJaNlZBTGI4VXNneUhZeWZZeF",
-      "topic": "Rente & Soziales",
-      "title": "Mehr Rente, höherer Mindestlohn, bessere Altersvorsorge: Was bei Arbeit und Soziales 2027 neu ist",
-      "source": "MDR.de",
-      "feed": "Google News Rente",
-      "date": "2026-12-28T10:45:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBtY2IwbkpzN1pSLXBHRGNZZVY1dXJ1UHBmU1duZE9wSlR2SG5oWUhEZlRHMW5KX3E5dEZhMnMzaHQ0V2Rvc0RVNnJaNlZBTGI4VXNneUhZeWZZeFV1MnVNSG1wTGxZN1JIOFQw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNWthaEwxUWF1aFVEZ0FMYVY0enJGeWl1RWFpaTMxejJULUJXeVIySElqemZjYS05TmFuZ292dlhkWHlDak16T0YtTzE1d0pWcU9fMFNTdTdHQV",
-      "topic": "Rente & Soziales",
-      "title": "Rente mit 67 war einmal: Ab Jahrgang 1968 soll das Rentenalter steigen, Jahrgang 1975 verliert 2,4 Prozent",
-      "source": "Merkur.de",
-      "feed": "Google News Rente",
-      "date": "2026-12-28T10:07:37.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNWthaEwxUWF1aFVEZ0FMYVY0enJGeWl1RWFpaTMxejJULUJXeVIySElqemZjYS05TmFuZ292dlhkWHlDak16T0YtTzE1d0pWcU9fMFNTdTdHQVRYNlNLR3kyY3VIS1Ryd0pDOVY0MzlHeFVYTlFrNEZ3V3dPV00yclQzNFdBTGNKRXlBTTJHZUphRmtWc3d6V1h2VVlvd2N1RHpCazZ5WHU4akZzeU0xZHg1TWdfeUs1dWpRNGd2cEFuUXQxamYyT1M1WHk2ZDJyTTEwQVdxMG41cUl6TzZTVEltRQ?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://rentenbescheid24.de/schwedens-kapitalrente-11-prozent-rendite-und-was-rentner-bekommen/",
       "topic": "Rente & Soziales",
       "title": "Schwedens Kapitalrente: 11 Prozent Rendite und was Rentner bekommen",
@@ -1977,17 +2025,6 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/schweden-rentensystem-1024x576.jpg"
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi4gFBVV95cUxObGcyZmgwN0tITUJFWHByYUpodzVLQnhxZEhyRm5uU3cyOF82WEtqRkR4aXR3N0Y0M3pxeTdETDFBbHoyU0FrU0RBYWtGVHlfUzdjT1N3NWpVRW",
-      "topic": "Rente & Soziales",
-      "title": "Neue Rente ab 2027: Warum ein vorschneller Vertragsabschluss ein Vermögen kosten kann",
-      "source": "WELT",
-      "feed": "Google News Rente",
-      "date": "2026-12-28T10:03:04.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObGcyZmgwN0tITUJFWHByYUpodzVLQnhxZEhyRm5uU3cyOF82WEtqRkR4aXR3N0Y0M3pxeTdETDFBbHoyU0FrU0RBYWtGVHlfUzdjT1N3NWpVRW1BdnZDRmN1amwtQXA0d1VGeWkyMExhbzNsVS1zd213cmgyR2c5akJwTHZHS2ZqNE5ZMHU5YmZqVnoyT2NQSlJLU1M3ci0xU1FoeTYxVGlKaDZzYUN3ZWZFbXFwRDJBa3Q3d0daRTkxbERzSDI3bmpUcVMwVXNhOHZDUG5FSEYzd1hQSXRoOTF3?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/sozialhilfe-mutter-soll-umziehen-doch-selbst-das-sozialamt-findet-keine-alternative",
       "topic": "Rente & Soziales",
       "title": "Sozialhilfe: Mutter soll umziehen, doch selbst das Sozialamt findet keine Alternative",
@@ -1996,8 +2033,7 @@
       "date": "2026-12-28T09:47:59.000Z",
       "summary": "Sozialamt muss Mutter 5.124,67 Euro für Mietschulden leihen Die Wohnung sei zu teuer, die alleinerziehende Mutter … „Sozialhilfe: Mutter soll umziehen, doch selbst das Sozialamt findet keine Alternative“ weiterlesen Der Beitrag Sozialhilfe: Mutter soll umziehe",
       "url": "https://www.gegen-hartz.de/news/sozialhilfe-mutter-soll-umziehen-doch-selbst-das-sozialamt-findet-keine-alternative",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/sozialhilfe-wohnung-alternative.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/sozialhilfe-wohnung-alternative.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/erwerbsminderungsrente-rentenversicherung-entschuldigt-sich-vor-gericht-muss-55-000-euro-nachzahlen",
@@ -2008,8 +2044,7 @@
       "date": "2026-12-28T09:19:23.000Z",
       "summary": "Erst riet die Deutsche Rentenversicherung einer gesundheitlich angeschlagenen Mutter zur Erwerbsminderungsrente, dann verweigerte sie deren Weiterzahlung. … „Erwerbsminderungsrente: Rentenversicherung entschuldigt sich vor Gericht muss 55.000 Euro nachzahlen“ ",
       "url": "https://www.gegen-hartz.de/urteile/erwerbsminderungsrente-rentenversicherung-entschuldigt-sich-vor-gericht-muss-55-000-euro-nachzahlen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erwerbsminderungsrente-entschuldigung-drv.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erwerbsminderungsrente-entschuldigung-drv.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/rente-gericht-uebersieht-ganze-11-jahre-zusaetzliche-rentenansprueche",
@@ -2020,8 +2055,7 @@
       "date": "2026-12-28T08:19:56.000Z",
       "summary": "Ein Fehler beim Versorgungsausgleich hätte eine geschiedene Frau langfristig einen erheblichen Teil ihrer Altersversorgung kosten können. … „Rente: Gericht übersieht ganze 11 Jahre zusätzliche Rentenansprüche“ weiterlesen Der Beitrag Rente: Gericht übersieht g",
       "url": "https://www.gegen-hartz.de/urteile/rente-gericht-uebersieht-ganze-11-jahre-zusaetzliche-rentenansprueche",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/10/jobcenter-buergergeld-gerichtsverhandlung.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/10/jobcenter-buergergeld-gerichtsverhandlung.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/buergergeld-bezieherin-in-der-probezeit-gekuendigt-mutter-muss-dem-jobcenter-5-282-euro-zahlen",
@@ -2032,8 +2066,7 @@
       "date": "2026-12-28T07:17:16.000Z",
       "summary": "Als die Mutter wieder eine Vollzeitstelle mit festen Arbeitszeiten hatte, stritt sie mit dem Jobcenter noch … „Bürgergeld-Bezieherin in der Probezeit gekündigt: Mutter muss dem Jobcenter 5.282 Euro zahlen“ weiterlesen Der Beitrag Bürgergeld-Bezieherin in der P",
       "url": "https://www.gegen-hartz.de/urteile/buergergeld-bezieherin-in-der-probezeit-gekuendigt-mutter-muss-dem-jobcenter-5-282-euro-zahlen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/probezeit-kuendigung.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/probezeit-kuendigung.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rente-das-prft-das-finanzamt-bei-rentnern-ab-dem-112027",
@@ -2044,8 +2077,7 @@
       "date": "2026-12-28T06:42:03.000Z",
       "summary": "Wer seine Steuererklärung weiterhin auf Papier abgibt, rechnet normalerweise auch mit einem Steuerbescheid im Briefkasten. Doch … „Rente: Das prüft das Finanzamt bei Rentnern ab dem 1.1.2027“ weiterlesen Der Beitrag Rente: Das prüft das Finanzamt bei Rentnern ",
       "url": "https://www.gegen-hartz.de/news/rente-das-prft-das-finanzamt-bei-rentnern-ab-dem-112027",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rente-finanzamt-januar-2027.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rente-finanzamt-januar-2027.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/brgergeld-ab-2027-alleinstehende-sollen-vollzeit-arbeiten-jobcenter-erhhen-jetzt-den-druck",
@@ -2056,8 +2088,7 @@
       "date": "2026-12-28T06:38:02.000Z",
       "summary": "Wer allein lebt, einen Minijob hat und den Rest seiner Miete mit Bürgergeld bezahlt, könnte 2027 … „Bürgergeld ab 2027: Alleinstehende sollen Vollzeit arbeiten – Jobcenter erhöhen jetzt den Druck“ weiterlesen Der Beitrag Bürgergeld ab 2027: Alleinstehende soll",
       "url": "https://www.gegen-hartz.de/news/brgergeld-ab-2027-alleinstehende-sollen-vollzeit-arbeiten-jobcenter-erhhen-jetzt-den-druck",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/vollzeitarbeit-buergergeld-2027.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/vollzeitarbeit-buergergeld-2027.jpeg"
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/rente-im-januar-2027-8-aenderungen-und-ein-termin/",
@@ -2079,8 +2110,7 @@
       "date": "2026-12-27T18:55:56.000Z",
       "summary": "Ein 84‑jähriger Rentner glaubte, seine Enkelin benötige nach einem Unfall dringend Geld. Am Telefon hatten ihm … „84-jähriger Rentner hebt 83.000 Euro in 90 Minuten ab – die Bank will davon nichts wissen“ weiterlesen Der Beitrag 84-jähriger Rentner hebt 83.000",
       "url": "https://www.gegen-hartz.de/news/84-jaehriger-rentner-hebt-83-000-euro-in-90-minuten-ab-die-bank-will-davon-nichts-wissen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/bank-abgehoben-enkeltrick.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/bank-abgehoben-enkeltrick.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/grundsicherung-jobcenter-verlangt-nachweis-muss-aber-den-stromzaehler-nicht-bezahlen",
@@ -2091,8 +2121,7 @@
       "date": "2026-12-27T17:28:29.000Z",
       "summary": "Wer vom Jobcenter mehr als die Warmwasserpauschale beansprucht, muss den Stromverbrauch des Durchlauferhitzers gesondert nachweisen. Den … „Grundsicherung: Jobcenter verlangt Nachweis, muss aber den Stromzähler nicht bezahlen“ weiterlesen Der Beitrag Grundsich",
       "url": "https://www.gegen-hartz.de/urteile/grundsicherung-jobcenter-verlangt-nachweis-muss-aber-den-stromzaehler-nicht-bezahlen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/jobcenter-stromkosten-stromzaehler.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/jobcenter-stromkosten-stromzaehler.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/erwerbsminderungsrente-gericht-haelt-an-altem-gutachten-fest-statt-auf-experten-zu-hoeren",
@@ -2103,8 +2132,7 @@
       "date": "2026-12-27T17:23:41.000Z",
       "summary": "Ein Mann beantragt eine Erwerbsminderungsrente. Seine Nervenerkrankung verschlimmert sich nach eigenen Angaben, er legt neue Arztberichte … „Erwerbsminderungsrente: Gericht hält an altem Gutachten fest statt auf Experten zu hören“ weiterlesen Der Beitrag Erwer",
       "url": "https://www.gegen-hartz.de/urteile/erwerbsminderungsrente-gericht-haelt-an-altem-gutachten-fest-statt-auf-experten-zu-hoeren",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/01/richter-schimpft.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/01/richter-schimpft.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/schwerbehinderung-und-gdb-das-ndert-sich-ab-1-januar-2027-bei-der-steuer-rente-und-ausweis",
@@ -2115,8 +2143,7 @@
       "date": "2026-12-27T16:39:39.000Z",
       "summary": "Für Menschen mit Schwerbehinderung wird der Jahreswechsel an einigen Stellen teurer, an anderen bringt er mehr … „Schwerbehinderung und GdB: Das ändert sich ab 1. Januar 2027 bei der Steuer, Rente und Ausweis“ weiterlesen Der Beitrag Schwerbehinderung und GdB:",
       "url": "https://www.gegen-hartz.de/news/schwerbehinderung-und-gdb-das-ndert-sich-ab-1-januar-2027-bei-der-steuer-rente-und-ausweis",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/schwerbehinderung-rente-gbd-ab-januar-2027.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/schwerbehinderung-rente-gbd-ab-januar-2027.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/alter-erbvertrag-kostet-rentner-die-sozialhilfe-fuers-pflegeheim",
@@ -2127,8 +2154,7 @@
       "date": "2026-12-27T16:36:02.000Z",
       "summary": "Einem Witwer fehlten monatlich 308,44 Euro fürs Pflegeheim. Das Sozialamt rechnete ihm einen Anspruch gegen seinen … „Alter Erbvertrag kostet Rentner die Sozialhilfe fürs Pflegeheim“ weiterlesen Der Beitrag Alter Erbvertrag kostet Rentner die Sozialhilfe fürs ",
       "url": "https://www.gegen-hartz.de/urteile/alter-erbvertrag-kostet-rentner-die-sozialhilfe-fuers-pflegeheim",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erbvertrag-pflegeheim-kosten.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erbvertrag-pflegeheim-kosten.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/monatlich-383-euro-mehr-rente-wenn-der-antrag-v0800-ausgefuellt-wird",
@@ -2139,8 +2165,7 @@
       "date": "2026-12-27T16:20:12.000Z",
       "summary": "Als sich die 63-jährige Sabine M. auf ihren Ruhestand vorbereitet, fällt ihr beim Durchsehen ihrer Rentenunterlagen … „Monatlich 383 Euro mehr Rente – wenn der Antrag V0800 ausgefüllt wird“ weiterlesen Der Beitrag Monatlich 383 Euro mehr Rente – wenn der Antra",
       "url": "https://www.gegen-hartz.de/news/monatlich-383-euro-mehr-rente-wenn-der-antrag-v0800-ausgefuellt-wird",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/v-80-antrag-rente.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/v-80-antrag-rente.jpeg"
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/rentner-fuenf-gute-nachrichten-die-hoffnung-fuer-2027-machen-koennen/",
@@ -2152,42 +2177,6 @@
       "summary": "Die Nachrichten über steigende Sozialabgaben, höhere Pflegekosten und drohende Einschnitte bei der Rente haben viele Menschen in den vergangenen Wochen verunsichert. Doch das Jahr 2027 […] Der Beitrag Rentner: Fünf gute Nachrichten, die Hoffnung für 2027 mache",
       "url": "https://rentenbescheid24.de/rentner-fuenf-gute-nachrichten-die-hoffnung-fuer-2027-machen-koennen/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/Rentner_Freude_Hoffnung_posiTive_Nachrichten_2027-1024x614.jpg"
-    },
-    {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rente-automatische-hochrechnung-der-altersrente-ab-januar-2027-nachzahlungen-sind-moeglich",
-      "topic": "Rente & Soziales",
-      "title": "Rente: Automatische Hochrechnung der Altersrente ab Januar 2027 – Nachzahlungen sind möglich",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-27T13:14:27.000Z",
-      "summary": "Wer im Dezember noch Weihnachtsgeld, eine Prämie oder ausgezahlte Überstunden erhält und zum 1. Januar 2027 … „Rente: Automatische Hochrechnung der Altersrente ab Januar 2027 – Nachzahlungen sind möglich“ weiterlesen Der Beitrag Rente: Automatische Hochrechnun",
-      "url": "https://www.gegen-hartz.de/news/rente-automatische-hochrechnung-der-altersrente-ab-januar-2027-nachzahlungen-sind-moeglich",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/hocrechnung-rente-neu.jpeg",
-      "cached": true
-    },
-    {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/pensionskasse-kuerzt-die-betriebsrente-frueherer-arbeitgeber-muss-nachzahlen",
-      "topic": "Rente & Soziales",
-      "title": "Pensionskasse kürzt die Betriebsrente: Früherer Arbeitgeber muss nachzahlen",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-27T13:03:58.000Z",
-      "summary": "Als ein Beschäftigter im August 2006 in den Ruhestand ging, zahlte ihm die Pensionskasse für die … „Pensionskasse kürzt die Betriebsrente: Früherer Arbeitgeber muss nachzahlen“ weiterlesen Der Beitrag Pensionskasse kürzt die Betriebsrente: Früherer Arbeitgeber",
-      "url": "https://www.gegen-hartz.de/news/pensionskasse-kuerzt-die-betriebsrente-frueherer-arbeitgeber-muss-nachzahlen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/pension-arbeigeber-nachzahlen.jpeg",
-      "cached": true
-    },
-    {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/9-512-euro-rentennachzahlung-rentner-bekam-keinen-cent-davon",
-      "topic": "Rente & Soziales",
-      "title": "9.512 Euro Rentennachzahlung: Rentner bekam keinen Cent davon",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-27T12:40:41.000Z",
-      "summary": "13 Jahre lang bezog ein Mann Hartz IV. Stand ihm wegen seiner Behinderung ein Mehrbedarf zu? … „9.512 Euro Rentennachzahlung: Rentner bekam keinen Cent davon“ weiterlesen Der Beitrag 9.512 Euro Rentennachzahlung: Rentner bekam keinen Cent davon erschien zuerst",
-      "url": "https://www.gegen-hartz.de/urteile/9-512-euro-rentennachzahlung-rentner-bekam-keinen-cent-davon",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentnenzahlung-kein-cent.jpeg",
-      "cached": true
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/7-569-euro-witwenrente-zurueckgefordert-gericht-weist-forderung-zurueck/",
@@ -2210,6 +2199,237 @@
       "summary": "Wer im Januar 2027 erstmals eine gesetzliche Altersrente bezieht, kann nach geltendem Steuerrecht mit durchschnittlich 1.442 Euro monatlicher Bruttorente unter bestimmten Voraussetzungen ohne Einkommensteuer bleiben. […] Der Beitrag Rente 2027: Bis zu dieser R",
       "url": "https://rentenbescheid24.de/rente-2027-bis-zu-dieser-rentenhoehe-zahlen-rentner-keine-steuern/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/Rentnerpaar_am_Kuechentisch_Steuern_Rente_2027-1024x683.jpg"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/xiaomi17tpro-gutschein-rabatt/news/108934.html",
+      "topic": "Digital",
+      "title": "Xiaomi 17T Pro: 512 GB günstiger als 256 GB - wie denn das?",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-28T13:15:00.000Z",
+      "summary": "Das Xiaomi 17T Pro kombiniert einen schnellen Dimensity-Prozessor, eine Leica-Kamera und einen ausdauernden 7000-mAh-Akku. Warum ausgerechnet die Version mit 512 GB Speicher derzeit besonders interessant ist und welches Angebot im Preisvergleich die Nase vorn ",
+      "url": "https://www.teltarif.de/nr0/xiaomi17tpro-gutschein-rabatt/news/108934.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/xiaomi17tpro-gutschein-rabatt-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Leak-Garmin-Instinct-4-Pro-kostet-weniger-als-die-Haelfte-der-Fenix-9.1490012.0.html",
+      "topic": "Digital",
+      "title": "Leak: Garmin Instinct 4 Pro kostet weniger als die Hälfte der Fenix 9",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T13:14:00.000Z",
+      "summary": "Der Launch der Garmin Instinct 4 und der Garmin Instinct 4 Pro rückt offenbar mit großen Schritten näher, denn eine zuverlässige Quelle konnte bereits erste Details zum Topmodell enthüllen, das offenbar weniger als halb so viel wie das Einstiegsmodell der Feni",
+      "url": "https://www.notebookcheck.com/Leak-Garmin-Instinct-4-Pro-kostet-weniger-als-die-Haelfte-der-Fenix-9.1490012.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Garmin-Instinct-4-Pro-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/fritzbox-5690pro-mediamarkt/news/108933.html",
+      "topic": "Digital",
+      "title": "Erst DSL, dann Glasfaser: Diese FritzBox für 329 Euro macht beides mit",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-28T13:10:00.000Z",
+      "summary": "Wer noch auf seinen Glasfaseranschluss wartet, kann diese FritzBox schon heute am DSL-Anschluss nutzen. MediaMarkt bietet sie günstiger an.",
+      "url": "https://www.teltarif.de/nr0/fritzbox-5690pro-mediamarkt/news/108933.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/fritzbox-5690pro-mediamarkt-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.t-online.de/digital/aktuelles/id_101594712/gesetz-gegen-elektroschrott-recht-auf-reparatur-was-viele-nicht-wissen.html",
+      "topic": "Digital",
+      "title": "Gesetz gegen Elektroschrott: Recht auf Reparatur – was viele nicht wissen",
+      "source": "t-online Digital",
+      "feed": "t-online Digital",
+      "date": "2026-12-28T13:07:59.000Z",
+      "summary": "Das Recht auf Reparatur ist in Deutschland gesetzlich verankert. Trotzdem hat die Hälfte der Verbraucher kaum oder keine Kenntnis davon.",
+      "url": "https://www.t-online.de/digital/aktuelles/id_101594712/gesetz-gegen-elektroschrott-recht-auf-reparatur-was-viele-nicht-wissen.html",
+      "image": "https://images.t-online.de/2026/12/Wu57XPyrA2sP/0x130:2048x1152/fit-in/1200x0/hersteller-sind-verpflichtet-produkte-wie-smartphones-tablets-kaffee-oder-waschmaschinen-zu-einem-angemessenen-preis-zu-reparieren-sofern-dies-technisch-moeglich-ist.jpg"
+    },
+    {
+      "id": "Digital:https://www.golem.de/news/hintertuer-in-debian-und-ubuntu-google-findet-ein-jahr-alte-luecke-in-anacron-2612-216772.html",
+      "topic": "Digital",
+      "title": "Hintertür in Debian und Ubuntu: Google findet ein Jahr alte Lücke in Anacron",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-28T13:01:02.000Z",
+      "summary": "Den Schadcode für die Hintertür schleust ein Unbekannter über eine angebliche Fehlerkorrektur in den Quellcode von Anacron ein. ( Backdoor , Ubuntu )",
+      "url": "https://www.golem.de/news/hintertuer-in-debian-und-ubuntu-google-findet-ein-jahr-alte-luecke-in-anacron-2612-216772.html",
+      "image": "https://www.golem.de/2612/216772-616107-616105_rc.jpg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/waeschetrockner-eu-energielabel-zeigt-ab-2027-die-reparierbarkeit/",
+      "topic": "Digital",
+      "title": "Wäschetrockner: EU-Energielabel zeigt ab 2027 die Reparierbarkeit",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-28T13:00:48.000Z",
+      "summary": "Wer ab dem 1. Januar 2027 einen neuen Wäschetrockner kauft, kann direkt am EU-Energielabel ablesen, wie gut sich das Ding reparieren lässt. Das teilt das Bundesumweltministerium... Zum Beitrag: Wäschetrockner: EU-Energielabel zeigt ab 2027 die Reparierbarkeit ",
+      "url": "https://stadt-bremerhaven.de/waeschetrockner-eu-energielabel-zeigt-ab-2027-die-reparierbarkeit/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/waschmaschine-laundry-room-scene-720x540.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11550479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "heise-Angebot: iX-Workshop: Microsoft 365 Copilot für IT-Administratoren",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-28T13:00:00.000Z",
+      "summary": "Lernen Sie, wie Sie Microsoft 365 Copilot sicher und datenschutzkonform implementieren.",
+      "url": "https://www.heise.de/news/iX-Workshop-Microsoft-365-Copilot-fuer-IT-Administratoren-11550479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/2/6/microsoft_365_copilot_fuer_it-administratoren_ticker-1920x1080px-e55a0d0e8757b3e3.png"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/tagesschau-ard-fernsehen-streaming-nachfolger/news/108821.html",
+      "topic": "Digital",
+      "title": "tagesschau live: Das läuft beim tagesschau24-Nachfolger",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-28T13:00:00.000Z",
+      "summary": "tagesschau24 hat den Sendebetrieb eingestellt. Ein digitaler Nachfolger geht jedoch schon bald on air. Wir verraten, wann das neue Angebot startet, wo es verbreitet wird und wie die Inhalte aussehen.",
+      "url": "https://www.teltarif.de/nr0/tagesschau-ard-fernsehen-streaming-nachfolger/news/108821.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw52/tagesschau24-ard-fernsehen-streaming-nachfolger-2s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Duesterer-Stealth-Shooter-mit-93-positiven-Reviews-fuer-unter-2-Euro-auf-Steam.1490014.0.html",
+      "topic": "Digital",
+      "title": "Düsterer Stealth-Shooter mit 93 % positiven Reviews für unter 2 Euro auf Steam",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T12:58:00.000Z",
+      "summary": "In Hitman: Absolution lernen Spieler die menschliche Seite von Agent 47 kennen: Statt im Auftrag seiner Organisation zu töten, muss der Auftragskiller ein junges Mädchen beschützen. Der wohl actionlastigste Teil der Reihe ist auf Steam noch bis zum 4. Januar u",
+      "url": "https://www.notebookcheck.com/Duesterer-Stealth-Shooter-mit-93-positiven-Reviews-fuer-unter-2-Euro-auf-Steam.1490014.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Hitman-Absolution-Steam-Deal-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Neue-Alternative-zu-DJI-Drohnen-startet-mit-Waermebildkamera-80-Minuten-Flugzeit-und-VIO-Navigation.1489975.0.html",
+      "topic": "Digital",
+      "title": "Neue Alternative zu DJI-Drohnen startet mit Wärmebildkamera, 80 Minuten Flugzeit und VIO-Navigation",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T12:51:00.000Z",
+      "summary": "Eine neue Drohne könnte eine attraktive Alternative zu vergleichbaren DJI-Modellen sein. Die X8T 2027 verfügt über mehrere Kameras und ermöglicht auch Aufnahmen außerhalb des sichtbaren Spektrums.",
+      "url": "https://www.notebookcheck.com/Neue-Alternative-zu-DJI-Drohnen-startet-mit-Waermebildkamera-80-Minuten-Flugzeit-und-VIO-Navigation.1489975.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/fimix8t2027-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "40C3: Unsichere eID-Wallets, Router-Bugs und DSGVO-Aushöhlung",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-28T12:48:00.000Z",
+      "summary": "Auf dem 40C3 zeigen Forscher fatale Lücken in digitalen Identitäten, anfällige Router-Chipsätze und Risiken für den Datenschutz.",
+      "url": "https://www.heise.de/news/40C3-Unsichere-eID-Wallets-Router-Bugs-und-DSGVO-Aushoehlung-11572385.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/7/9/_DSC6470-78fb40969119ca72.jpeg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Core-Ultra-7-32-GB-RAM-1-TB-SSD-Samsung-Convertible-im-Angebot.1489971.0.html",
+      "topic": "Digital",
+      "title": "Core Ultra 7, 32 GB RAM, 1 TB SSD: Samsung Convertible im Angebot",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T12:48:00.000Z",
+      "summary": "Das Galaxy Book5 Pro 360 kommt mit Core Ultra 7, 32 GB RAM, einer 1-TB-SSD, einer beleuchteten Tastatur, WiFi 7, Thunderbolt 4, Power Delivery, einem Active Stylus und einem 16-Zoll-Bildschirm (2.880 x 1.800 Pixel, 16:10, OLED, DCI-P3, 120 Hz, Multi-Touch).",
+      "url": "https://www.notebookcheck.com/Core-Ultra-7-32-GB-RAM-1-TB-SSD-Samsung-Convertible-im-Angebot.1489971.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/4zu3_Samsung_Galaxy_Book5_Pro_360-q82-w738-h.webp"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Lenovo-Guenstige-Gaming-Maeuse-mit-drei-Verbindungsmodi-gelauncht.1489965.0.html",
+      "topic": "Digital",
+      "title": "Lenovo: Günstige Gaming-Mäuse mit drei Verbindungsmodi gelauncht",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T12:46:00.000Z",
+      "summary": "Lenovo hat vier neue Gaming-Mäuse der Legion-Serie auf den Markt gebracht. Sie zeichnen sich durch ein schlankes, leichtes Design, eine hohe Performance und erschwingliche Preise aus. So kostet die Lenovo Legion Y5 Pro mit einer Abfragerate von 8.000 Hz umgere",
+      "url": "https://www.notebookcheck.com/Lenovo-Guenstige-Gaming-Maeuse-mit-drei-Verbindungsmodi-gelauncht.1489965.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Lenovo-has-launched-multiple-different-Legion-gaming-mice-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html",
+      "topic": "Digital",
+      "title": "KI: Mistral erleidet Hackerangriff auf Sandboxes von Kunden",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-28T12:44:02.000Z",
+      "summary": "Bei Mistral AI hat es einen Sicherheitsvorfall gegeben. Welche Daten kopiert wurden, kann das Unternehmen nicht genau feststellen. ( Mistral , KI )",
+      "url": "https://www.golem.de/news/ki-mistral-erleidet-hackerangriff-auf-sandboxes-von-kunden-2612-216771.html",
+      "image": "https://www.golem.de/2612/216771-616101-616099_rc.jpg"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "GitHub-Projekt startet macOS 27 nativ auf dem Raspberry Pi 5",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-28T12:38:00.000Z",
+      "summary": "Entwickler haben nach eigenen Angaben macOS 27.2.1 auf einem Raspberry Pi 5 zum Laufen gebracht. Der Port läuft ohne VM, aber mit deutlichen Einschränkungen.",
+      "url": "https://www.heise.de/news/GitHub-Projekt-startet-macOS-27-nativ-auf-dem-Raspberry-Pi-5-11572479.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/2/6/pi_5_hero-ed3e48222b71f8f3-a339946ccd573717.jpeg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/samsung-isocell-hpu-neuer-200-megapixel-sensor-mit-groesseren-pixeln-vorgestellt/",
+      "topic": "Digital",
+      "title": "Samsung ISOCELL HPU: Neuer 200-Megapixel-Sensor mit größeren Pixeln vorgestellt",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-28T12:30:21.000Z",
+      "summary": "Samsung hat mit dem ISOCELL HPU einen neuen Kamerasensor für Smartphones vorgestellt. 200 Megapixel, Format 1/1,1 Zoll und damit ein ziemlicher Brocken. Laut den Koreanern läuft... Zum Beitrag: Samsung ISOCELL HPU: Neuer 200-Megapixel-Sensor mit größeren Pixel",
+      "url": "https://stadt-bremerhaven.de/samsung-isocell-hpu-neuer-200-megapixel-sensor-mit-groesseren-pixeln-vorgestellt/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/icelock-technology-720x240.webp"
+    },
+    {
+      "id": "Digital:https://www.golem.de/news/codeberg-grok-und-github-im-vergleich-drei-plattformen-drei-strategien-fuer-die-ki-integration-2612-216767.html",
+      "topic": "Digital",
+      "title": "(g+) Codeberg, Grok und Github im Vergleich: Drei Plattformen, drei Strategien für die ...",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-28T12:30:02.000Z",
+      "summary": "Clevere Coding-Agenten schreiben und warten Software fast im Alleingang. Wir vergleichen, wie drei beliebte Entwicklungsplattformen KI integrieren. Eine Analyse von Tim Schürmann ( Softwareentwicklung , KI )",
+      "url": "https://www.golem.de/news/codeberg-grok-und-github-im-vergleich-drei-plattformen-drei-strategien-fuer-die-ki-integration-2612-216767.html",
+      "image": "https://www.golem.de/2612/216767-616079-616077_rc.jpg"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/dazn-disney-verkauf-streaming/news/108932.html",
+      "topic": "Digital",
+      "title": "DAZN vor dem Verkauf? Offenbar Gespräche mit Disney",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-28T12:30:00.000Z",
+      "summary": "DAZN prüft einem Insiderbericht zufolge verschiedene Optionen für seine Zukunft. Dazu gehören ein Verkauf, ein Börsengang und eine mögliche Partnerschaft mit Disney.",
+      "url": "https://www.teltarif.de/nr0/dazn-disney-verkauf-streaming/news/108932.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/dazn-disney-verkauf-streaming-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Honor-X90-Pro-Max-mit-Rekord-Akku-und-breitem-7-Zoll-Display-vorbestellbar-erste-Hands-on-Bilder-aufgetaucht.1489963.0.html",
+      "topic": "Digital",
+      "title": "Honor X90 Pro Max mit Rekord-Akku und breitem 7-Zoll-Display vorbestellbar – erste Hands-on-Bilder aufgetaucht",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-28T12:30:00.000Z",
+      "summary": "Honors nächstes Smartphone der X-Serie verzichtet zugunsten eines breiteren Displays auf schlanke Proportionen und soll ohne softwareseitige Begrenzung der Akkukapazität auskommen. In Kombination mit dem bislang größten Akku in einem herkömmlichen Smartphone d",
+      "url": "https://www.notebookcheck.com/Honor-X90-Pro-Max-mit-Rekord-Akku-und-breitem-7-Zoll-Display-vorbestellbar-erste-Hands-on-Bilder-aufgetaucht.1489963.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Honor-X90-Pro-Max24-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.netzwelt.de/news/262575-ces-2027-marktfuehrer-wischsaugern-kuendigt-naechste-tineco-generation-vier-produktreihen-betroffen.html",
+      "topic": "Digital",
+      "title": "CES 2027: Marktführer bei Wischsaugern kündigt nächste Tineco-Generation an - vier Produktreihen betroffen",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-28T12:30:00.000Z",
+      "summary": "Tineco gibt einen Ausblick darauf, was das Unternehmen auf der CES 2027 zeigt. In gleich vier Produktkategorien will der hierzulande führende Wischsauger-Hersteller Neuheiten vorstellen. Dieser Artikel wurde einsortiert unter Technology , Smart Home .",
+      "url": "https://www.netzwelt.de/news/262575-ces-2027-marktfuehrer-wischsaugern-kuendigt-naechste-tineco-generation-vier-produktreihen-betroffen.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw0_sh0_sx0_sy0_sr1x1_nu0/picture/original/2026/10/tineco-floor-one-s9-artist-boost-steam-premium-geraeteaufnahmen-4-475012.jpg"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-28T12:29:00.000Z",
+      "summary": "Hamburger Forscher dämpfen Erwartungen an zweibeinige Roboter: Zwischen Fußballplatz, Haushalt und Fabrikhalle fehlen noch Daten, Safety und offene Hardware.",
+      "url": "https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/5/0/9/roboter-romeo-6ce7f031b90cd864.png"
     },
     {
       "id": "Digital:https://www.golem.de/news/slate-truck-produktion-des-e-pickups-ab-24-950-dollar-laeuft-2612-216770.html",
@@ -2311,235 +2531,15 @@
       "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/06/congstar-logo-schwarzer-hintergrund-720x405.jpg"
     },
     {
-      "id": "Digital:https://www.teltarif.de/nr0/darts-darts-wm-pdc-niko-springer/news/108930.html",
-      "topic": "Digital",
-      "title": "Darts-WM: Springer kämpft um das Achtelfinale – live im Free-TV",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-28T11:30:00.000Z",
-      "summary": "Niko Springer könnte am Montag erstmals das Achtelfinale einer Darts-Weltmeisterschaft erreichen. Mit Gary Anderson und Luke Humphries sind zudem zwei ehemalige Weltmeister gefordert.",
-      "url": "https://www.teltarif.de/nr0/darts-darts-wm-pdc-niko-springer/news/108930.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/darts-darts-wm-pdc-niko-springer-1s.jpg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/nothing-phone-3a-und-4a-nothing-chef-will-mit-nutzern-ursache-fuer-naechtlichen-akkuverlust-finden-2612-216768.html",
-      "topic": "Digital",
-      "title": "Nothing Phone 3a und 4a: Nothing-Chef will mit Nutzern Ursache für nächtlichen Akkuverlust finden",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-28T11:18:01.000Z",
-      "summary": "Betroffene Nothing-Nutzer sollen drei Nächte lang 5G, LTE und Flugmodus vergleichen. Eine Lösung steht noch aus. ( Nothing , Smartphone )",
-      "url": "https://www.golem.de/news/nothing-phone-3a-und-4a-nothing-chef-will-mit-nutzern-ursache-fuer-naechtlichen-akkuverlust-finden-2612-216768.html",
-      "image": "https://www.golem.de/2612/216768-616087-616085_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.t-online.de/digital/aktuelles/id_101594602/whatsapp-imessage-signal-threema-sicherheitsluecke-in-gruppenchats.html",
-      "topic": "Digital",
-      "title": "WhatsApp, iMessage, Signal, Threema: Sicherheitslücke in Gruppenchats",
-      "source": "t-online Digital",
-      "feed": "t-online Digital",
-      "date": "2026-12-28T11:13:52.000Z",
-      "summary": "Verschlüsselung schützt Gruppenchats vor fremden Blicken. Gegen Täuschung durch die eigenen Mitglieder hilft sie nicht, wie eine Studie zu vier beliebten Messengern zeigt.",
-      "url": "https://www.t-online.de/digital/aktuelles/id_101594602/whatsapp-imessage-signal-threema-sicherheitsluecke-in-gruppenchats.html",
-      "image": "https://images.t-online.de/2026/12/stD6I-sfZY0y/10x392:4000x2250/fit-in/1200x0/image.jpg"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/microsoft-baut-die-copilot-app-um-alte-chats-ziehen-nicht-einfach-von-allein-um/",
-      "topic": "Digital",
-      "title": "Microsoft baut die Copilot-App um – alte Chats ziehen nicht einfach von allein um",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-28T11:00:41.000Z",
-      "summary": "Die Copilot-App von Microsoft zieht auf eine neue Umgebung um, und wenn ihr eure bisherigen Chats behalten möchtet, habt ihr dafür nur noch bis zum 31.... Zum Beitrag: Microsoft baut die Copilot-App um – alte Chats ziehen nicht einfach von allein um Dir gefäll",
-      "url": "https://stadt-bremerhaven.de/microsoft-baut-die-copilot-app-um-alte-chats-ziehen-nicht-einfach-von-allein-um/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2025/10/copilot-2-720x405.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "heise-Angebot: Webinar: Der Q-Tag rückt näher – jetzt quantensicher werden!",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-28T11:00:00.000Z",
-      "summary": "Krypto-Bestandsaufnahme, TLS-Dienste umstellen und Bibliotheken auf Post-Quanten-Verfahren migrieren - unser Webinar zeigt, wie Sie diese Aufgaben angehen.",
-      "url": "https://www.heise.de/news/Webinar-Der-Q-Tag-rueckt-naeher-jetzt-quantensicher-werden-11565984.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/2/2/7/3/Quanten-sicher_ticker_1920x1080-c4cbe0709febb8b5.png"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/spritpreisdeckel-spritpreise-diesel-tanken-2027/news/108929.html",
-      "topic": "Digital",
-      "title": "Spritpreisdeckel 2027: Diesel könnte bis zu 2,38 Euro kosten",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-28T11:00:00.000Z",
-      "summary": "Der Spritpreisdeckel soll am 6. Januar in Kraft treten. Nach Berechnungen des Bundesverbands Freier Tankstellen könnten die Höchstpreise für Benzin und Diesel deutlich über der Zwei-Euro-Marke liegen.",
-      "url": "https://www.teltarif.de/nr0/spritpreisdeckel-spritpreise-diesel-tanken-2027/news/108929.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/spritpreisdeckel-spritpreise-diesel-tanken-2027-1s.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Frueher-als-geplant-und-kleiner-als-erwartet-SK-Hynix-startet-HBM4E-Produktion.1489710.0.html",
-      "topic": "Digital",
-      "title": "Früher als geplant und kleiner als erwartet: SK Hynix startet HBM4E-Produktion",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-28T10:59:00.000Z",
-      "summary": "SK Hynix hat die Serienproduktion seiner nächsten Generation von KI-Speicher früher als geplant gestartet. Überraschend ist dabei aber nicht nur der Zeitpunkt, sondern auch die Wahl der Speicherkapazität.",
-      "url": "https://www.notebookcheck.com/Frueher-als-geplant-und-kleiner-als-erwartet-SK-Hynix-startet-HBM4E-Produktion.1489710.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/SK-Hynix-HBM4E-Production-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "iPhone Duo: Apple warnt vor Dingen, die Nutzer nicht tun sollten",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-28T10:54:00.000Z",
-      "summary": "Apples teuerstes iPhone überhaupt ist teilweise recht empfindlich. Die entsprechenden Bereiche trägt Apple in einem offiziellen Hilfsdokument zusammen.",
-      "url": "https://www.heise.de/news/iPhone-Duo-Apple-warnt-vor-Dingen-die-Nutzer-nicht-tun-sollten-11572279.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/2/6/sstk-4215453729-bangkok-thailand-23-oktober-2026-mehrere-neue-ap-55b62d6b7199a1ff.jpeg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html",
-      "topic": "Digital",
-      "title": "Playstation 5: Sonys Pläne zum KI-Training mit Nutzerdaten erregen Kritik",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-28T10:49:01.000Z",
-      "summary": "Ob Sony auch Daten aus Offline-Spielsitzungen mit der Playstation 5 für das KI-Training nutzen will, bleibt unklar. ( Playstation 5 , Sony )",
-      "url": "https://www.golem.de/news/playstation-5-sonys-plaene-zum-ki-training-mit-nutzerdaten-erregen-kritik-2612-216766.html",
-      "image": "https://www.golem.de/2612/216766-616083-616081_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.t-online.de/digital/aktuelles/id_100305764/neujahrsgruesse-fuer-whatsapp-lustige-silvester-sprueche-zum-weiterschicken.html",
-      "topic": "Digital",
-      "title": "Neujahrsgrüße für WhatsApp: Lustige Silvester-Sprüche zum Weiterschicken",
-      "source": "t-online Digital",
-      "feed": "t-online Digital",
-      "date": "2026-12-28T10:47:13.000Z",
-      "summary": "Neujahr ist die Zeit für WhatsApp-Grüße. Wir zeigen Ihnen Sätze, mit denen Sie Ihre Freunde, Familie und Kollegen zum Schmunzeln bringen.",
-      "url": "https://www.t-online.de/digital/aktuelles/id_100305764/neujahrsgruesse-fuer-whatsapp-lustige-silvester-sprueche-zum-weiterschicken.html",
-      "image": "https://images.t-online.de/2026/12/nZW4Lih-vnsF/0x293:5600x3150/fit-in/1200x0/goldene-folienballonzahlen-2027-in-einer-horizontalen-reihe-eingerahmt-von-hell-leuchtenden-sternfoermigen-lichterketten-auf-einem-schimmernden-goldenen-glitzerhintergrund-festliche-neujahrsgrusskarte-als-flatlay-golden-foil-balloon-numbers-2027-in-a-horizontal-series-framed-from-bright-shining-star-light-chains-at-a-shimmering-golden-glitter-background-festive-neujahrsgrusskarte-as-flatlay-1102843055.jpg"
-    },
-    {
-      "id": "Digital:https://www.netzwelt.de/news/262573-wetten-zdf-intendant-spricht-ueber-fortsetzung-kaulitz-spektakel.html",
-      "topic": "Digital",
-      "title": "\"Wetten, dass..?\": ZDF-Intendant spricht über Fortsetzung nach Kaulitz-Spektakel",
-      "source": "Netzwelt",
-      "feed": "Netzwelt",
-      "date": "2026-12-28T10:44:43.000Z",
-      "summary": "Bill und Tom Kaulitz haben \"Wetten, dass..?\" mit mehr als zehn Millionen Zuschauern zu einem überraschenden Quotenhit gemacht. Jetzt äußert sich ZDF-Intendant Norbert Himmler zur Zukunft des Formats. Dieser Artikel wurde einsortiert unter Download , ZDF , TV-S",
-      "url": "https://www.netzwelt.de/news/262573-wetten-zdf-intendant-spricht-ueber-fortsetzung-kaulitz-spektakel.html",
-      "image": "https://img.netzwelt.de/dw400_dh400_sw1080_sh1080_sx218_sy0_sr1x1_nu0/picture/original/2026/11/bill-tom-kaulitz-moderieren-wetten--479818.jpeg"
-    },
-    {
-      "id": "Digital:https://www.pcwelt.de/article/2933906/microsoft-365-family-30-prozent-rabatt-office-paket-deal.html",
-      "topic": "Digital",
-      "title": "Microsoft 365 Family: Office-Paket jetzt 30 Prozent günstiger",
-      "source": "PC-WELT",
-      "feed": "PC-WELT",
-      "date": "2026-12-28T10:42:00.000Z",
-      "summary": "-30 % Microsoft 365 Family für bis zu 6 Personen günstiger Nur 90,29 Euro statt 129 Euro UVP Jetzt ansehen (function () { document.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) { const debug = document.location.host.search(/lndo.",
-      "url": "https://www.pcwelt.de/article/2933906/microsoft-365-family-30-prozent-rabatt-office-paket-deal.html",
-      "image": "https://www.pcwelt.de/wp-content/uploads/2026/08/Microsoft-365-Family.jpeg?quality=50&strip=all"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Neues-5G-Smartphone-kommt-mit-6-9-Zoll-Display-120-Hz-5-200-mAh-Akku-und-microSD-Unterstuetzung-bis-1-TB.1489955.0.html",
-      "topic": "Digital",
-      "title": "Neues 5G-Smartphone kommt mit 6,9-Zoll-Display, 120 Hz, 5.200-mAh-Akku und microSD-Unterstützung bis 1 TB",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-28T10:32:00.000Z",
-      "summary": "Ein neues Smartphone verspricht eine für den Alltag wohl ausreichende Leistung und bietet einen gewissen Schutz vor Schäden durch eindringendes Wasser und eindringenden Staub. Das Umidigi G100x 5G ist mit einer 32-Megapixel-Kamera ausgestattet.",
-      "url": "https://www.notebookcheck.com/Neues-5G-Smartphone-kommt-mit-6-9-Zoll-Display-120-Hz-5-200-mAh-Akku-und-microSD-Unterstuetzung-bis-1-TB.1489955.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/umidigig100x5g-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/nothing-phone-4c-neues-einsteigermodell-ist-offiziell/",
-      "topic": "Digital",
-      "title": "Nothing Phone (4c): Neues Einsteigermodell ist offiziell",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-28T10:30:13.000Z",
-      "summary": "Nothing hat in Indien das Phone (4c) vorgestellt und eröffnet damit eine neue, günstigere c-Serie. Auf die transparente Rückseite und die Glyph-Lichter wird dabei verzichtet. Stattdessen... Zum Beitrag: Nothing Phone (4c): Neues Einsteigermodell ist offiziell ",
-      "url": "https://stadt-bremerhaven.de/nothing-phone-4c-neues-einsteigermodell-ist-offiziell/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/flipkart-phone-4c-sale-720x448.webp"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/vierschanzentournee-skispringen-zdf-ard/news/108928.html",
-      "topic": "Digital",
-      "title": "Vierschanzentournee live: Jubiläum und historische Premiere im Free-TV",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-28T10:30:00.000Z",
-      "summary": "Die Vierschanzentournee feiert ihr Jubiläum und schreibt zugleich Geschichte: Erstmals bestreiten auch die Frauen alle vier Stationen. Der Auftakt in Oberstdorf läuft live im Free-TV.",
-      "url": "https://www.teltarif.de/nr0/vierschanzentournee-skispringen-zdf-ard/news/108928.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/vierschanzentournee-skispringen-zdf-ard-1s.jpg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
-      "topic": "Digital",
-      "title": "Windows, MacOS: Anthropic gibt zu, Trojaner in Claude Desktop eingebaut zu haben",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-28T10:15:04.000Z",
-      "summary": "Die Datei kann diverse Informationen an Anthropic senden. Laut dem Unternehmen handelte es sich dabei um einen Test. ( Anthropic , Virus )",
-      "url": "https://www.golem.de/news/windows-macos-anthropic-gibt-zu-trojaner-in-claude-desktop-eingebaut-zu-haben-2612-216765.html",
-      "image": "https://www.golem.de/2612/216765-616074-616072_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/40C3-Warum-ein-geknackter-Bahnfunk-noch-keinen-Zug-steuert-11572289.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "40C3: Warum ein geknackter Bahnfunk noch keinen Zug steuert",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-28T10:10:00.000Z",
-      "summary": "Die GSM-R-Verschlüsselung ist geknackt, Fahrbefehle lassen sich damit nicht fälschen. Auf dem 40C3 erklären Forschende, warum – und was das für FRMCS heißt.",
-      "url": "https://www.heise.de/news/40C3-Warum-ein-geknackter-Bahnfunk-noch-keinen-Zug-steuert-11572289.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/3/1/gsm-r-cac1a24e159a1d71.png"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Vivo-Neues-Smartphone-mit-12-300-mAh-Akku-Aluminiumrahmen-und-separater-Taschenlampe.1489864.0.html",
-      "topic": "Digital",
-      "title": "Vivo: Neues Smartphone mit 12.300-mAh-Akku, Aluminiumrahmen und separater Taschenlampe",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-28T10:07:00.000Z",
-      "summary": "Vivo bringt das Y700 Pro Max am 5. Januar in China auf den Markt. Das neue Smartphone verfügt über einen 12.300-mAh-Akku, einen Aluminiumrahmen, verstärktes Glas und eine separate Taschenlampe auf der Rückseite.",
-      "url": "https://www.notebookcheck.com/Vivo-Neues-Smartphone-mit-12-300-mAh-Akku-Aluminiumrahmen-und-separater-Taschenlampe.1489864.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/new-vivo-y700-pro-max-smartphone-png-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Trump will Gesetz zu Chip-Exporten doch nicht unterzeichnen",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-28T10:02:00.000Z",
-      "summary": "Der Kongress will Peking von den besten KI-Chips abschneiden. Trump bangt um die Beziehung zu China und macht bei dem Gesetzespaket einen Rückzieher.",
-      "url": "https://www.heise.de/news/Trump-will-Gesetz-zu-Chip-Exporten-doch-nicht-unterzeichnen-11572415.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/9/4/shutterstock_2344284257-43370c96f69602c1.jpeg"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/amazon-elf-anbieter-von-fake-bewertungen-geben-2026-auf/",
-      "topic": "Digital",
-      "title": "Amazon: Elf Anbieter von Fake-Bewertungen geben 2026 auf",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-28T10:00:05.000Z",
-      "summary": "Amazon meldet neue Erfolge im Kampf gegen gekaufte Rezensionen. Elf Anbieter haben in diesem Jahr in Deutschland nach rechtlichen Schritten ihre Angebote eingestellt. Drei Websites sind... Zum Beitrag: Amazon: Elf Anbieter von Fake-Bewertungen geben 2026 auf D",
-      "url": "https://stadt-bremerhaven.de/amazon-elf-anbieter-von-fake-bewertungen-geben-2026-auf/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2025/02/amazon-logo-720x405.jpeg"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/reise-pass-einreise/news/108927.html",
-      "topic": "Digital",
-      "title": "Reisepass: Dieser harmlose Fehler kann den Urlaub ruinieren",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-28T10:00:00.000Z",
-      "summary": "Souvenirstempel sehen harmlos aus – im Reisepass können sie an der Grenze zum Problem werden.",
-      "url": "https://www.teltarif.de/nr0/reise-pass-einreise/news/108927.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/reise-pass-einreise-1s.jpg"
+      "id": "Honor Huawei:https://www.huaweiblog.de/news/duckdik-sense-test-das-etwas-andere-smartband-fuer-die-guten-vorsaetze-2027/",
+      "topic": "Honor Huawei",
+      "title": "DuckDik Sense Test – das etwas andere Smartband für die guten Vorsätze 2027",
+      "source": "Huawei Blog",
+      "feed": "Huawei Blog",
+      "date": "2026-12-28T11:33:16.000Z",
+      "summary": "Ein Vergleich mit HUAWEI WATCH 6 und Garmin Forerunner 970 – Blick über den Tellerrand Einleitung Dies ist das erste Mal, dass ich ein Smartband ohne Display teste – ein Konzept, das mich vor allem deshalb gereizt hat, weil es sich unauffällig in den Alltag in",
+      "url": "https://www.huaweiblog.de/news/duckdik-sense-test-das-etwas-andere-smartband-fuer-die-guten-vorsaetze-2027/",
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/10-laufstrecke-messe-muenchen-riem.jpg"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiekFVX3lxTFBGNXZCdG5CWmlhbVVzY204NTJhTDd1TWpKZU42OC0xRC1hTUZ2SUYtRWpqdng5ZDlzQmZFRW1La0FlXzF6cXVNN3B6OWg1MjFBVHlPNFhBWlRTQ3dwS0",
@@ -2608,15 +2608,15 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzBYaFVBakdXSklKN1BOOEFLVnRfc0xxSWplanJ0RnNUMHdpOUJyb2ZSZ1VHdjVkbnhHcGE4bzRubFlwanZQMjYyNTc2YVdFN1lBWGxROUhqU0pJNW",
+      "id": "Honor Huawei:https://www.huaweiblog.de/news/emui-16-beta-startet-in-deutschland-huawei-pura-80-pro-und-pura-80-ultra-sind-dabei/",
       "topic": "Honor Huawei",
       "title": "EMUI 16 Beta startet heute in Deutschland: HUAWEI Pura 80 Pro und Pura 80 Ultra sind dabei",
-      "source": "HUAWEI.blog",
-      "feed": "Huawei",
+      "source": "Huawei Blog",
+      "feed": "Huawei Blog",
       "date": "2026-12-22T16:56:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzBYaFVBakdXSklKN1BOOEFLVnRfc0xxSWplanJ0RnNUMHdpOUJyb2ZSZ1VHdjVkbnhHcGE4bzRubFlwanZQMjYyNTc2YVdFN1lBWGxROUhqU0pJNW13LVBIZnlvVFFJUkJtazYwbERyQjJNU1hySEF4MFVaOXd1MjZQNDcwMFUwWDI0N2RxNTRIa0hoNXYwSWI0Z1EyTUM0bmJ1TnJkeDBsNlE3bEFrSXYwNG1jUQ?oc=5",
-      "image": ""
+      "summary": "Das Warten hat ein Ende: Seit heute, dem 22. Dezember 2026, steht die erste Beta von EMUI 16 zum Download bereit. Wer mit einem HUAWEI Pura 80 Pro oder Pura 80 Ultra am deutschen Betatest teilnimmt, kann jetzt nachsehen, ob das Update schon da ist. Die Anmelde",
+      "url": "https://www.huaweiblog.de/news/emui-16-beta-startet-in-deutschland-huawei-pura-80-pro-und-pura-80-ultra-sind-dabei/",
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/Pura-80-Pro-Android-16-Geraeteinfo.jpg"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHdMX3lodllYek5GWmhTRUQwNzUwU3ZXVFRFOTlITVFfbThlLUlWQTJKWFNWMTI3X0RDdFBkV2NkY3RTZWFwZnVjNk90Y0FjbFV5Z1YyZjJ5QXpYXz",
@@ -2729,26 +2729,26 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMidkFVX3lxTFBiVWs4cFhnM0dQZFo3dnZ5WHBvMW1KQmx0ZE1RcC1rN09KMkRDbHI2WVdKQzVvcFpaVE42Nms3LXgzMHFncXhTbGtMZjZRdTdrLWt2WHRGbE5aMlI3d2",
+      "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-mate-x7-update-dezember-2026/",
       "topic": "Honor Huawei",
       "title": "HUAWEI Mate X7: Update bringt den Dezember-Sicherheitspatch",
-      "source": "HUAWEI.blog",
-      "feed": "Huawei",
+      "source": "Huawei Blog",
+      "feed": "Huawei Blog",
       "date": "2026-12-18T06:28:26.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiVWs4cFhnM0dQZFo3dnZ5WHBvMW1KQmx0ZE1RcC1rN09KMkRDbHI2WVdKQzVvcFpaVE42Nms3LXgzMHFncXhTbGtMZjZRdTdrLWt2WHRGbE5aMlI3d2U3aEhDSzlPRkVLYjl0Zm51b3NMVHBMSXc?oc=5",
-      "image": ""
+      "summary": "Kurz vor den Feiertagen legt HUAWEI nochmal nach und versorgt sein Foldable-Flaggschiff mit frischer Software. Für das HUAWEI Mate X7 wird ab sofort ein neues Update ausgerollt, das das Gerät auf den aktuellen Sicherheitsstand bringt. Die Eckdaten im Überblick",
+      "url": "https://www.huaweiblog.de/news/huawei-mate-x7-update-dezember-2026/",
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/HUAWEI-Mate-X7-Firmwareupdate-Dezember-2026-453x1024.jpg"
     },
     {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDhDN3hZVGxsRDJVT0d6dTRFSDNEWlJJT0pSQ3p3VjF0S0E2dXlQaVF3WFVhTEVSZjZhUF9fVnl4VHROMnZwbkxWX2VyS0xIdkZTdXpXTUhHUHZKX0",
+      "id": "Honor Huawei:https://www.huaweiblog.de/firmware/huawei-pura-70-ultra-erhaelt-den-sicherheitspatch-dezember-2026/",
       "topic": "Honor Huawei",
       "title": "HUAWEI Pura 70 Ultra erhält den Sicherheitspatch Dezember 2026",
-      "source": "HUAWEI.blog",
-      "feed": "Huawei",
+      "source": "Huawei Blog",
+      "feed": "Huawei Blog",
       "date": "2026-12-17T17:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDhDN3hZVGxsRDJVT0d6dTRFSDNEWlJJT0pSQ3p3VjF0S0E2dXlQaVF3WFVhTEVSZjZhUF9fVnl4VHROMnZwbkxWX2VyS0xIdkZTdXpXTUhHUHZKX0lxOEZWalpTaWNfem5Vd3J4a2dkbEZ4Y2pWWHZlaWwtRGtscTRFWFBiZWNCR2gtbkUxUkhwd25DeHdMTlgtWmltU3V4?oc=5",
-      "image": ""
+      "summary": "Heute hat uns die Nachricht zur neuen Firmware des HUAWEI Pura 70 Ultra erreicht: EMUI 14.2.0.255 ist da und bringt die Sicherheitspatches vom Dezember 2026. Mit 337 MB ist das Paket schnell geladen. Ein WLAN empfehle ich trotzdem. Denkt auch an eure sensiblen",
+      "url": "https://www.huaweiblog.de/firmware/huawei-pura-70-ultra-erhaelt-den-sicherheitspatch-dezember-2026/",
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/EMUI_Update_400x1000.jpg"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMizgFBVV95cUxPMHZmeTNlQzN1SWFOZDVHSGd6b3RfX1FqTmx6Ni1FNmRBWEtKeDRhdnRVN1YyeUw4NlVDeXdmQnB0elRzR0xiTzhsTC1ETHhpdGcyemdMY05kN0xNZ0",
@@ -2803,8 +2803,7 @@
       "date": "2026-12-15T12:10:24.000Z",
       "summary": "Bis zu 21 Tage Akkulaufzeit – damit wirbt HUAWEI ganz oben auf der Produktseite der Watch GT 7 Pro. In unserem fünfwöchigen Test kam sie im Alltag tatsächlich auf 14 Tage. Klingt nach Knockout für Apple. Aber eine GT mit einer Apple Watch zu vergleichen, heißt",
       "url": "https://www.huaweiblog.de/news/zwei-wochen-akku-bei-huawei-uhren-aber-zu-welchem-preis/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2025/10/Titelbild_HUAWEI_WatchGT6_Test-1024x591.jpg",
-      "cached": true
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2025/10/Titelbild_HUAWEI_WatchGT6_Test-1024x591.jpg"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXp6MzFic1Zpa0FET18xTEJrSEZabHdIQXQ3LXo4R3F5b1JacEl4U2xlNFpWQk1JZzVWVGNxbUhPVWltNXM0ZFAwNnR3cHA1VUpPa3R6X05pN1lzU0",
@@ -2862,14 +2861,14 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0N5RnVXQmZrMHZMbmZacHRYbVlGbXdIQ0RjRUhwOEpjdnEybEs3MXZaLWlON0w4TS1fVlJkR1gxSE5TblBxOWc3bW8teVEyWWZpaktjQ2tNYjladU",
-      "topic": "Honor Huawei",
-      "title": "Ich habe die dünnste Smartwatch von Huawei ausprobiert: Die Huawei Watch Air überrascht nicht nur mit ihrer Bauhöhe",
-      "source": "GameStar",
-      "feed": "Huawei",
-      "date": "2026-12-13T08:00:00.000Z",
+      "id": "E-Bike:https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVJHZjB6NXN5RE5hRFc3TXNySHo1Rk5UWE5ZUExsZkoxeTUweWJnRGtxSU1rNW5vTGtPSEZCMmFlR2xhNTJFQnlaenp4NFpHMmFYWlVBUXhyQXVMalNFY3dv",
+      "topic": "E-Bike",
+      "title": "Polizei findet gestohlenes E-Bike in Riesaer Wohnung",
+      "source": "Die Sachsen News",
+      "feed": "Google News E-Bike",
+      "date": "2026-12-28T12:15:00.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ0N5RnVXQmZrMHZMbmZacHRYbVlGbXdIQ0RjRUhwOEpjdnEybEs3MXZaLWlON0w4TS1fVlJkR1gxSE5TblBxOWc3bW8teVEyWWZpaktjQ2tNYjladUtTZDcxQm5QN1BrSlA1UFkwNHZzZ2o4Y2hNbG5jb21VZ0JKRkNNcWZVVXBL?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVJHZjB6NXN5RE5hRFc3TXNySHo1Rk5UWE5ZUExsZkoxeTUweWJnRGtxSU1rNW5vTGtPSEZCMmFlR2xhNTJFQnlaenp4NFpHMmFYWlVBUXhyQXVMalNFY3dva3RHMEsxWUpqa3JXTmdnZHNGcHlhSWRDdTJEbHh4UGpZQlBZbzRRSjZ0M3d0eVZKUzIyNUY0TjhrMmRfdm9v?oc=5",
       "image": ""
     },
     {
@@ -2991,17 +2990,6 @@
       "date": "2026-12-25T07:35:57.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOEVXeUk5R2NHMnZMUlJaNzFxOVB6QTI4a3BQS3hpa25JRW43a1ZqOEtlSXR6MGplSTZ3dVFsRDZYbEFTUHllWGZEWmFrcnltdmdTZHFDUFZUa3FGNjR3RUxIVndKZXFHU2tYYWhWRVRYSUxtb25IWW9BdmFlRmt5R1V1T1U4WEF4Y3ZCVUhQSmtSZE14TUpXRk5JdXNlZnFIOUVsZ1VwR2ZYV09UQWRtTm9BMUdVWXpp?oc=5",
-      "image": ""
-    },
-    {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVRBakthcFVrQUZSQnNaZTZJOFBXZGVvLWw1bzgwT1ZhaTBRZTFKTVVUejREbVI1QXpQTWNQcU1XWGdMX1hORUdOWHQ0bDdyeWd0VUcyaEtvUGlLdjdQZ2tP",
-      "topic": "E-Bike",
-      "title": "Dreister Coup in Neckarsulm: Einbrecher schneiden einfach die Wand auf und klauen teure E-Bikes",
-      "source": "SWR",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-24T23:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTVRBakthcFVrQUZSQnNaZTZJOFBXZGVvLWw1bzgwT1ZhaTBRZTFKTVVUejREbVI1QXpQTWNQcU1XWGdMX1hORUdOWHQ0bDdyeWd0VUcyaEtvUGlLdjdQZ2tPblNUa3lQSDNQbDJTQkdHS1JjREgwbWUxS1ZYZDdldl9hSjBiX3BycEZzVm0tTTZsRjZWR1ljV2RwTkF0b01PZjBRT0JvVUh0ang4T2RyZE95cmhsSzBPZkVSRmRfWFdVa3hlTFhNX1M1cFhxVGE3Um05Sg?oc=5",
       "image": ""
     },
     {
@@ -3266,8 +3254,7 @@
       "date": "2026-12-27T08:44:05.000Z",
       "summary": "------- Der Beitrag 20 einfache Rezepte für deinen perfekten Silvester-Abend stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/20-einfache-rezepte-fur-silvester/",
-      "image": "https://www.einfachmalene.de/wp-content/uploads/2023/09/Laugenstangen-ueberbacken_0077.jpg",
-      "cached": true
+      "image": "https://www.einfachmalene.de/wp-content/uploads/2023/09/Laugenstangen-ueberbacken_0077.jpg"
     },
     {
       "id": "Kochen:https://news.google.com/rss/articles/CBMickFVX3lxTFA3a3lPQ0RBR25keEd0VTg2VVBZcUNHOF9iVHdFVlZKdW5pX1hJZU11WUZNbkstTUdsaFYxaU5Tamp1bnlwLS1BQ0FRc2liWlp1VTBpRFJaTzU5RDJEeVRuRzAy",
@@ -3520,8 +3507,7 @@
       "date": "2026-12-23T13:25:22.000Z",
       "summary": "Mein Sonntagsbrötchen-Rezept sorgt für herrlichen Brötchenduft und ein leckeres Frühstück – ganz gemütlich zu Hause. The post Sonntagsbrötchen selber backen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/sonntagsbroetchen/",
-      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg",
-      "cached": true
+      "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg"
     },
     {
       "id": "Kochen:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbUsweVFBVVptVFNHclBTZGRvdTU5YzRxZWFqc0wwVUdRR2RhbXVJa0VKQnBVZGFTNFFoSVdJQW0ybW5yUHdBQTZjczE0WjU1a0c2NGM0alJyYU0xZTJPbkw5",
@@ -4354,17 +4340,6 @@
       "image": ""
     },
     {
-      "id": "Smart Home:https://news.google.com/rss/articles/CBMid0FVX3lxTE0yenFYYk5tN1cxMllidUdvSTN2VmEyOXlvLS1YLXZrVUdzcHZWQnBUalhUVzBNUV9QcGdSdkxfaFNrN04xNVBFM0pSOC1tc280NTFkTWxxSV9UcjhlTE95",
-      "topic": "Smart Home",
-      "title": "Heizung in Home Assistant | Homeward sagt lokal voraus, wann jemand heimkommt",
-      "source": "SmarthomeAssistent",
-      "feed": "Google News Smart Home",
-      "date": "2026-12-26T07:46:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0yenFYYk5tN1cxMllidUdvSTN2VmEyOXlvLS1YLXZrVUdzcHZWQnBUalhUVzBNUV9QcGdSdkxfaFNrN04xNVBFM0pSOC1tc280NTFkTWxxSV9UcjhlTE95aWdQZ1RRQ3Z6cHZBcV9DR2FuOUhNZHVR?oc=5",
-      "image": ""
-    },
-    {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiugFBVV95cUxOX055cWRzeGhwVW9RWVBJS1VIN3Y2OEFZc21Vb1lOb1hBakk4T1Y2SmZCTUlES0tacWhQaHU0dnY4OGJNZkw1QVEyMmMydTVuME4teFpIM2k3b29kWEZC",
       "topic": "Smart Home",
       "title": "Elstar: automatische Dashboards für Home Assistant",
@@ -4618,15 +4593,37 @@
       "image": ""
     },
     {
+      "id": "Smart Home:https://news.google.com/rss/articles/CBMifEFVX3lxTE52em5kQjJYRkpMZlJINWhPbkFINHVGb05OVk9pTDdXVENDYkFaYm9ldnhtdVo1YXVObjh1eDVNR1lSSG9aRjdGenEtU2hDOUtmNVctV3pZSk1ObVV6cHhr",
+      "topic": "Smart Home",
+      "title": "SmartThings: Home Assistant braucht Abo für 4,99 Dollar",
+      "source": "Netz Trends",
+      "feed": "Google News Smart Home",
+      "date": "2026-12-15T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE52em5kQjJYRkpMZlJINWhPbkFINHVGb05OVk9pTDdXVENDYkFaYm9ldnhtdVo1YXVObjh1eDVNR1lSSG9aRjdGenEtU2hDOUtmNVctV3pZSk1ObVV6cHhrbEdMTXNaQ2pZeXY4WUQwVFE1d2FkMG1oakRBQjI?oc=5",
+      "image": ""
+    },
+    {
       "id": "Android Auto:https://www.googlewatchblog.de/2026/12/android-auto-so-koennt-ihr-youtube-auf-dem-display-schon-jetzt-freischalten-aawireless-macht-es-moeglich/",
       "topic": "Android Auto",
-      "title": "Android Auto: So könnt ihr YouTube auf dem Display schon jetzt freischalten – AAWireless macht es möglich",
+      "title": "Android Auto: So könnt ihr YouTube auf dem Display schon jetzt freischalten – Dongle macht es möglich",
       "source": "GoogleWatchBlog",
       "feed": "GoogleWatchBlog",
       "date": "2026-12-28T11:44:57.000Z",
       "summary": "Google wird vielen Nutzern der Infotainment-Plattform Android Auto schon bald die Möglichkeit bieten, das Videostreaming direkt auf dem Display zu nutzen. Aktuell ist die Verfügbarkeit noch stark eingeschränkt, doch mit einem kleinen Trick (sowie einem Zusatzg",
       "url": "https://www.googlewatchblog.de/2026/12/android-auto-so-koennt-ihr-youtube-auf-dem-display-schon-jetzt-freischalten-aawireless-macht-es-moeglich/",
       "image": "https://www.googlewatchblog.de/wp-content/uploads/android-automotive-youtube-1024x575.jpg"
+    },
+    {
+      "id": "Android Auto:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZTZpdU0zcUtfTWV0STZHZm5hWVFLR0xiOVRGTjJZSEY3TFRCcDdiVWo1Z0NfdjZLR1owT0FiczJrQXQ0Z2RTXzdDaVVISDVnSlgxSVh3ZHZEXzQ0a0",
+      "topic": "Android Auto",
+      "title": "Android Auto: So könnt ihr YouTube auf dem Display schon jetzt freischalten - AAWireless macht es möglich",
+      "source": "GoogleWatchBlog",
+      "feed": "Google News Android Auto",
+      "date": "2026-12-28T11:44:57.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZTZpdU0zcUtfTWV0STZHZm5hWVFLR0xiOVRGTjJZSEY3TFRCcDdiVWo1Z0NfdjZLR1owT0FiczJrQXQ0Z2RTXzdDaVVISDVnSlgxSVh3ZHZEXzQ0a0hIUTdmb0VfTXJzcGZhS0dnZTk5bFlVQ3VvRmRUVmhleG5UVW1iY2dNZmE2WlJBWlhOMG5BMVhoeDNyTFBZcjJMbmQ1dG9Eek8wZkNFU0VHOE9Ic1liN0pSSkRhMG1wcU9QYXY0VDVqWkNSNFlYU3E5QW1veHBVN1FEOXN1b0VI0gHiAUFVX3lxTE1uYjRia3I5Y1BENjRfbE9mTkRvRzVkczc4WVdtRnYwTE51U3NmYWZ6cmY3YURXNHQ1MjlBN1JwRUZtbGYxeF9kcnpFVmhzdmNPRWNRUGE3NjRwRnMtMVJOOVNBWHBUMnlyOU5IX0RKUm1idi1ZYml3MHowVlhjOU1rUnJRLVpRZEdxc2EybnpycDVMLTFieDgxR1U2MS1oakE4NTAwakdpeHZPclVXNUI3R09IRG56dzZkd0M3R2U4WUlqX3RaLUFGdHczZDNubUpfQWo2T01HcHQyaFk4Ulp2aEE?oc=5",
+      "image": ""
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUUdYU0hTd29WRUhuVnZLMDZmaE81a2I1aWw4U1NRMU5UdTlGR3ZyMGRuUEVFaDRUV3FFWGdGY0VtOXVEcDZleWhzcjNWOVh0aEpoVExucGw0c2UwbU",
@@ -4868,17 +4865,6 @@
       "date": "2026-12-19T14:00:25.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSklIQ2pndDZEbVRsT1JxRWtnd1dLaTZRTVBkU1FDSFVQUVZUdXdRNWlET1B3OFJKZDZXUkN2ZGs2SHlfcktwa3J4WHdCb2NZYjNTQlIzU181Y3BUMVBmTFpkclNUWjNuWkhDdWZjNEZDbE5TOFVISlZsdUVXSzViVWJ5SXR0ZUpROFN1anVPX3RseGdBdHIxcFB5b09sOERwelZRZlp0NU1mMlQ1b1BtWFdGaUhvYnpoTENXMkJGREEyWDJHZUJFVFF1Wi0yN1ZCTjBiRzB30gHbAUFVX3lxTE5rS0dWQkU5ejF1ZFEwVlp1VUxhSUg1bkZ1Qk5QdDJuNkN6aFVxMDdZM2U1OTVJdjBxb2NQN25CSzJLTC1KWFBybm1OMnUyT0tuTW9WMWZsbi05TVFMREZsRnVWODhpWXY3MVVFTm02N2Jka0tuZ3haOUo0Ym1LZ01XSkIwa2x0dnhOeWdHOURGWFlzS1F1ZXJYb28xaHZoYjBQLUdneFU4S1huRWR3cmtpem8zd1hsRnpsY2lZMEpyNXZlVFhOVjZ4b3RqcGtuaVRpRmk5RnY4MlFzTQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdnA3VmZqSnIydlozem1ROUhFM0dRUjVveXNheU1Ca1pxVGdpODVQcUZsNksxWm5MTGxkRnVuTDhlSkZaWnRRZGxDQ01HYzdERG1wYWtlOUVzSFlfUE",
-      "topic": "Android Auto",
-      "title": "Android Auto: Google startet großes Update mit neuem Launcher, Design und Funktionen (Galerie + Videos)",
-      "source": "GoogleWatchBlog",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-19T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdnA3VmZqSnIydlozem1ROUhFM0dRUjVveXNheU1Ca1pxVGdpODVQcUZsNksxWm5MTGxkRnVuTDhlSkZaWnRRZGxDQ01HYzdERG1wYWtlOUVzSFlfUEpQNlJZS2RoWXJoZktKTXIyNEd0YUg4LTRxNTNOeVJRUEZnYWFwazdYTi1wR1dKRWFhaGZUMnhTZzJBdEctendYa3RzakJSOFIzWXBDc1M3S0dBMXV6b3lUSzk3X3MxUXZGZVpvZWhZY3h1c2VfUkhHdzZicjZ0SNIB2gFBVV95cUxNQzc3V1l1TF9HMXV6VHVfRENLazFhWjIyXzZxTWY4Y3dZZTg0VFR5ejhwUGJlNjM5cW8wV2l5ajdrekowQXQ5NWhyUS14VDVRMmRINmFOWG1ObjZINUlYd3VvZ2tJcmRwbXMySjNmNV9pbkRZRnYxUHFyVl92bElZVHZFOFJnM193UTVhZFFWZUdHRnhoand0X3I0aTVwaEEtcG4yZVBMUUQ5Y2lqaGt4NFlBR21CRTU0WWxwMVM0cDZpM0QwdlJEaUZMRzU1MUg0V0g5THh3akhkdw?oc=5",
       "image": ""
     },
     {
