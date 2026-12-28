@@ -146,17 +146,19 @@ test('Schlagzeilen: frische echte Artikel gehen vor altem oder übernommenem Ang
  assert.equal(pickArticles([row(1,'A',1),row(2,'B',2)],'Schlagzeilen',now).length,2);
 });
 
-test('Kochen: echte Rezeptkategorien, Tagesrezepte und keine medizinischen Rezepte',async()=>{
+test('Kochen: echte Rezeptkategorien, alternative Originalfeeds und keine medizinischen Rezepte',async()=>{
  const {FEEDS}=await import('../scripts/build-news.mjs');
  const gaumen=FEEDS.Kochen.find(s=>s.name==='Gaumenfreundin');
- const chef=FEEDS.Kochen.find(s=>s.name==='Chefkoch – Tagesrezepte');
+ const skueche=FEEDS.Kochen.find(s=>s.name==='S-Küche');
+ const madame=FEEDS.Kochen.find(s=>s.name==='Madame Cuisine');
  const recipe=item('Kartoffelsalat','https://www.gaumenfreundin.de/kartoffelsalat/',date,'<category>Rezepte</category><media:thumbnail url="https://www.gaumenfreundin.de/salat.jpg"/>');
  assert.equal(parseFeedXml(rss(recipe),'Kochen',gaumen,now).articles.length,1);
  assert.equal(parseFeedXml(rss(recipe),'Kochen',src,now).articles.length,0);
  assert.equal(parseFeedXml(rss(item('E-Rezept in der Apotheke')),'Kochen',src,now).articles.length,0);
- const daily=item('Kartoffelsalat','https://www.chefkoch.de/rezepte/123/kartoffelsalat.html',date,'<media:thumbnail url="https://img.chefkoch-cdn.de/salat.jpg"/>');
- assert.equal(parseFeedXml(rss(daily),'Kochen',chef,now).articles[0].image,'https://img.chefkoch-cdn.de/salat.jpg');
- assert.equal(parseFeedXml(rss(item('Kartoffelsalat','https://www.chefkoch.de/werbung')),'Kochen',chef,now).articles.length,0);
+ const daily=item('Kartoffelsalat','https://www.s-kueche.com/kartoffelsalat/',date,'<category>Salate</category><media:thumbnail url="https://www.s-kueche.com/salat.jpg"/>');
+ assert.equal(parseFeedXml(rss(daily),'Kochen',skueche,now).articles[0].image,'https://www.s-kueche.com/salat.jpg');
+ assert.equal(parseFeedXml(rss(item('Hotels in Paris','https://www.madamecuisine.de/paris/',date,'<category>Reisen</category>')),'Kochen',madame,now).articles.length,0);
+ assert.equal(parseFeedXml(rss(item('Vegane Blätterteigschnecken','https://www.madamecuisine.de/schnecken/',date,'<category>Herzhaft bis Deftig</category>')),'Kochen',madame,now).articles.length,1);
 });
 test('E-Bike: E-MTB und E-Enduro statt Unfall- und Gewinnspielmeldungen',()=>{
  const rows=['E-MTB Innovation','E-Enduro Testfahrt','E-Bike Unfall','E-Bike Gewinnspiel','E-Bikes gestohlen'].map((t,i)=>item(t,'https://example.test/'+i));

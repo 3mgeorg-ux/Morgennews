@@ -1,0 +1,48 @@
+name: Isolated recipe source verification
+on:
+  push:
+    branches: [dot/recipe-runner-test-20261228]
+    paths: ['.github/workflows/dot-recipe-source-test.yml']
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/dot/recipe-runner-test-20261228'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Run existing and added logic tests
+        run: node --test tests/build-news.test.mjs
+      - name: Test real recipe sources without writing or publishing any news
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          import assert from 'node:assert/strict';
+          import {build, FEEDS, enrichArticleImages} from './scripts/build-news.mjs';
+          const previous=JSON.parse(await fs.readFile('news.json','utf8'));
+          const feeds={Kochen:FEEDS.Kochen};
+          const result=await build({previous,feeds});
+          const images=await enrichArticleImages(result.articles,{previous:previous.articles,feeds,maxRequests:12,maxPerHost:3});
+          const summary=images.articles.reduce((acc,a)=>{const k=a.feed||a.source;acc[k]??={selected:0,images:0};acc[k].selected++;if(a.image)acc[k].images++;return acc;},{});
+          console.log('RECIPE_CHECK '+JSON.stringify({before:previous.articles.filter(a=>a.topic==='Kochen'&&a.image).length,count:images.articles.length,images:images.articles.filter(a=>a.image).length,sourceStatus:result.sourceStatus,selected:summary,added:images.added,attempts:images.attempts}));
+          assert.equal(result.generatedAt,result.checkedAt);
+          assert.equal(images.articles.length,30);
+          assert.equal(new Set(images.articles.map(a=>a.id)).size,30);
+          assert.ok(images.articles.every(a=>a.topic==='Kochen'));
+          const alternate=new Set(['S-Küche','Madame Cuisine','Maltes Kitchen','MakeItSweet']);
+          for(const a of images.articles.filter(a=>alternate.has(a.feed||a.source)&&a.image)){
+            try{
+              const response=await fetch(a.image,{signal:AbortSignal.timeout(10000),headers:{'User-Agent':'Morgenblick RSS Reader/1.0','Accept':'image/*'}});
+              const bytes=new Uint8Array(await response.arrayBuffer());
+              const signature=Buffer.from(bytes.subarray(0,12));
+              const ok=response.ok&&(signature[0]===255&&signature[1]===216||signature.subarray(0,4).toString('hex')==='89504e47'||signature.subarray(0,4).toString()==='RIFF'&&signature.subarray(8,12).toString()==='WEBP'||signature.subarray(0,3).toString()==='GIF'||signature.subarray(4,8).toString()==='ftyp');
+              console.log('RECIPE_IMAGE '+JSON.stringify({feed:a.feed||a.source,status:response.status,bytes:bytes.length,validSignature:ok,image:a.image}));
+            }catch(e){console.log('RECIPE_IMAGE '+JSON.stringify({feed:a.feed||a.source,error:String(e.message||e),image:a.image}));}
+          }
+          JS
