@@ -284,6 +284,30 @@ function unique(items){
 const recentFirst=(a,b)=>(Date.parse(b.date)||0)-(Date.parse(a.date)||0);
 export function pickArticles(items,topic,now=Date.now()){
   const candidates=unique(items.filter(a=>fresh(a,now)&&!badItem(a)&&relevant(a)).sort(recentFirst));
+  // Schlagzeilen: zunächst die neueste Ausgabe der letzten 24 Stunden
+  // ausgewogen über alle verfügbaren Verlage verteilen. Kein Verlag erhält
+  // eine Sonderbehandlung. Bei wenigen Treffern flexibel auffüllen, ohne
+  // die bestehende Altersgrenze oder das 30er-Limit zu überschreiten.
+  if(topic==="Schlagzeilen") {
+    const chosen=[], counts=new Map();
+    const groups=[
+      candidates.filter(a=>!a.cached&&Date.parse(a.date)>=now-DAY),
+      candidates.filter(a=>!a.cached&&Date.parse(a.date)<now-DAY),
+      candidates.filter(a=>a.cached)
+    ];
+    for(const group of groups){
+      for(let cap=1;cap<=15&&chosen.length<MAX_PER_TOPIC;cap++){
+        for(const a of group){
+          if(chosen.length>=MAX_PER_TOPIC)break;
+          if(chosen.includes(a))continue;
+          const key=sourceKey(a.source);
+          if((counts.get(key)||0)>=cap)continue;
+          chosen.push(a);counts.set(key,(counts.get(key)||0)+1);
+        }
+      }
+    }
+    return chosen.sort(recentFirst);
+  }
   const guides=topic==="Ninja Küche"?candidates.filter(a=>a.evergreen):[];
   const sorted=candidates.filter(a=>!a.evergreen);
   // Fachrubriken: frische Originalquellen vor Google-Suchtreffern, danach wieder chronologisch.

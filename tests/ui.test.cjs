@@ -69,3 +69,32 @@ test('Quellenfehler und undatierter Ninja-Ratgeber sind sichtbar',async()=>{
   assert.match(app.doc.querySelector('#sourceErrorsList').textContent,/HTTP 429/);
  }finally{app.dom.window.close();}
 });
+
+test('Kompaktkarten: vollständige Überschrift, keine Vorschautexte, Quelle, Datum und Merken bleiben',async()=>{
+ const payload={...data,articles:data.articles.map(a=>({...a,summary:'EINDEUTIGER VORSCHAUTEXT'}))};
+ const app=setup({payload});
+ try{
+  await settle();
+  const card=app.doc.querySelector('article.card');
+  assert.equal(card.querySelector('h3').textContent,payload.articles.find(a=>a.topic==='Schlagzeilen').title);
+  assert.equal(card.querySelectorAll('.card-body p').length,0);
+  assert.ok(!card.textContent.includes('EINDEUTIGER VORSCHAUTEXT'));
+  assert.ok(card.querySelector('.card-meta').textContent.trim());
+  assert.ok(card.querySelector('.toggle-save'));assert.ok(card.querySelector('.card-foot a'));
+  const search=app.doc.querySelector('input[type=search]');search.value='EINDEUTIGER VORSCHAUTEXT';search.dispatchEvent(new app.dom.window.Event('input'));
+  assert.equal(app.doc.querySelectorAll('article.card').length,30);
+ }finally{app.dom.window.close();}
+});
+
+test('Schlagzeilen mischen gleichzeitige Verlage, ältere Zeitfenster bleiben dahinter',async()=>{
+ const payload={...data,articles:[
+ ...['A','A','A','B','C','B','D'].map((source,i)=>({id:String(i),topic:'Schlagzeilen',source,title:'Nachricht '+i,url:'https://example.test/'+i,date:new Date(Date.UTC(2026,11,28,10,30-i)).toISOString()})),
+ {id:'old',topic:'Schlagzeilen',source:'E',title:'Älter',url:'https://example.test/old',date:'2026-12-28T09:00:00Z'}]};
+ const app=setup({payload});
+ try{
+  await settle();
+  const ids=[...app.doc.querySelectorAll('article.card')].map(a=>a.dataset.id);
+  assert.equal(ids.length,8);assert.equal(ids[0],'0');assert.equal(ids[1],'3');assert.equal(ids[2],'4');assert.equal(ids[3],'6');assert.equal(ids.at(-1),'old');
+  assert.equal(new Set(ids).size,8);
+ }finally{app.dom.window.close();}
+});

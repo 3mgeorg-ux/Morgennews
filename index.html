@@ -165,7 +165,7 @@
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
-      gap: 0.9rem;
+      gap: 0.65rem;
     }
 
     article.card {
@@ -174,7 +174,8 @@
       border-radius: var(--radius);
       overflow: hidden;
       display: flex;
-      flex-direction: column;
+      flex-direction: row;
+      align-items: flex-start;
     }
 
     article.card.read {
@@ -182,7 +183,10 @@
     }
 
     .card-media {
-      aspect-ratio: 16 / 9;
+      flex: 0 0 clamp(88px, 12vw, 128px);
+      aspect-ratio: 4 / 3;
+      margin: .65rem 0 .65rem .65rem;
+      border-radius: 6px;
       background: #ece7dc;
       display: flex;
       align-items: center;
@@ -200,18 +204,21 @@
     }
 
     .card-body {
-      padding: 0.8rem;
+      padding: .6rem .65rem;
       display: flex;
       flex-direction: column;
-      gap: 0.45rem;
+      gap: .3rem;
       flex: 1;
+      min-width: 0;
+      align-self: stretch;
     }
 
     .card-meta {
       display: flex;
       justify-content: space-between;
-      gap: 0.5rem;
-      font-size: 0.78rem;
+      gap: .2rem .5rem;
+      font-size: .75rem;
+      flex-wrap: wrap;
       color: var(--muted);
     }
 
@@ -219,6 +226,8 @@
       margin: 0;
       font-size: 1rem;
       line-height: 1.3;
+      font-weight: 600;
+      overflow-wrap: anywhere;
     }
 
     .card h3 a {
@@ -230,26 +239,23 @@
       text-decoration: underline;
     }
 
-    .card p {
-      margin: 0;
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
     .card-foot {
       margin-top: auto;
-      padding-top: 0.5rem;
+      padding-top: .15rem;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 0.5rem;
-      font-size: 0.8rem;
+      gap: .2rem .35rem;
+      font-size: .78rem;
       flex-wrap: wrap;
     }
 
-    .card-foot button {
-      padding: 0.25rem 0.55rem;
-      font-size: 0.78rem;
+    .card-foot button, .card-foot a {
+      min-height: 44px;
+      padding: .2rem .35rem;
+      font-size: .75rem;
+      display: inline-flex;
+      align-items: center;
     }
 
     .saved { background: var(--accent-soft); border-color: var(--accent); }
@@ -257,7 +263,7 @@
     .source-errors summary { cursor: pointer; }
     .source-errors ul { margin: .4rem 0 0; padding-left: 1.4rem; overflow-wrap: anywhere; }
     .cached-label { color: var(--warn); font-size: .78rem; }
-    /* Kompakte Smartphone-Ansicht. Das bisherige Tablet-/Desktop-Layout bleibt unverändert. */
+    /* Kompakte Smartphone-Ansicht; Karten bleiben auf allen Breiten ohne Vorschautext. */
     @media (max-width: 599px) {
       header.masthead { padding: .4rem .65rem; }
       .masthead-top { gap: .3rem; }
@@ -290,15 +296,6 @@
       .card-body { min-width: 0; align-self: stretch; padding: .55rem; gap: .25rem; }
       .card-meta { font-size: .72rem; line-height: 1.25; gap: .25rem; flex-wrap: wrap; }
       .card h3 { font-size: .92rem; line-height: 1.3; overflow-wrap: anywhere; }
-      .card p {
-        font-size: .78rem;
-        line-height: 1.35;
-        display: -webkit-box;
-        -webkit-box-orient: vertical;
-        -webkit-line-clamp: 2;
-        overflow: hidden;
-        overflow-wrap: anywhere;
-      }
       .card-foot { gap: .15rem .35rem; padding-top: .1rem; font-size: .75rem; }
       .card-foot button, .card-foot a {
         min-height: 44px;
@@ -435,10 +432,40 @@
       });
     }
 
+    // In den Schlagzeilen möglichst verschiedene Verlage direkt nebeneinander.
+    // Nur innerhalb von 15-Minuten-Zeitfenstern mischen; ältere Gruppen bleiben
+    // dahinter. Die tatsächlichen Veröffentlichungszeiten bleiben unverändert.
+    function mixHeadlineDisplay(items) {
+      const remaining = [...items];
+      const mixed = [];
+      while (remaining.length) {
+        const first = remaining.shift();
+        const timestamp = Date.parse(first.date);
+        if (!Number.isFinite(timestamp)) { mixed.push(first); continue; }
+        const group = [first];
+        while (remaining.length && Date.parse(remaining[0].date) >= timestamp - 15*60000) {
+          group.push(remaining.shift());
+        }
+        let lastSource = mixed.at(-1)?.source;
+        while (group.length) {
+          const seen = new Set();
+          const round = group.length;
+          for (let i=0; i<round; i++) {
+            let index = group.findIndex(a => !seen.has(a.source) && a.source !== lastSource);
+            if (index < 0) index = group.findIndex(a => !seen.has(a.source));
+            if (index < 0) break;
+            const next = group.splice(index, 1)[0];
+            mixed.push(next); seen.add(next.source); lastSource = next.source;
+          }
+        }
+      }
+      return mixed;
+    }
+
     function getFilteredArticles() {
       const q = searchQuery.trim().toLowerCase();
       const items = activeTopic === "Merkliste" ? [...saved.values()] : allArticles;
-      return items.filter((a) => {
+      const filtered = items.filter((a) => {
         if (!a || !safeUrl(a.url)) return false;
         if (activeTopic !== "Merkliste" && a.topic !== activeTopic) return false;
         if (onlyUnread && readIds.has(a.id)) return false;
@@ -448,6 +475,7 @@
         }
         return true;
       });
+      return activeTopic === "Schlagzeilen" ? mixHeadlineDisplay(filtered) : filtered;
     }
 
     function renderTopics() {
@@ -505,13 +533,12 @@
             <article class="card ${isRead ? "read" : ""}" data-id="${escapeHtml(a.id)}">
               ${media ? `<div class="card-media">${media}</div>` : ""}
               <div class="card-body">
+                <h3><a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title || "")}</a></h3>
                 <div class="card-meta">
                   <span>${escapeHtml(a.source || "")}</span>
                   <span>${a.evergreen ? "Rezept / Tipp" : formatTime(a.date)}</span>
                 </div>
                 ${a.evergreen ? '<span class="cached-label">Dauerhafter Ratgeber · ohne Aktualitätsdatum</span>' : a.cached ? '<span class="cached-label">Vorherige Ausgabe</span>' : ""}
-                <h3><a href="${escapeHtml(safeUrl(a.url))}" target="_blank" rel="noopener noreferrer">${escapeHtml(a.title || "")}</a></h3>
-                ${a.summary ? `<p>${escapeHtml(a.summary)}</p>` : ""}
                 <div class="card-foot">
                   <button type="button" class="toggle-read">${isRead ? "Als ungelesen" : "Gelesen"}</button>
                   <button type="button" class="toggle-save ${isSaved ? "saved" : ""}" aria-pressed="${isSaved}">${isSaved ? "Gemerkt" : "Merken"}</button>

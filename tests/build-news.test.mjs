@@ -129,3 +129,19 @@ test('Direktfeed hat Vorrang vor anbieterspezifischer Google-Suche',async()=>{
  await build({now,feeds,fetchImpl:async url=>{calls.push(url);return url===direct.url?new Response('',{status:503}):response(rss(item('Nachricht',url+'/artikel')));}});
  assert.ok(calls.includes(fallback.url));
 });
+
+test('Schlagzeilen: acht verfügbare Quellen gleichmäßig, ohne Deutschlandfunk-Vorrang',()=>{
+ const rows=Array.from({length:8},(_,source)=>Array.from({length:20},(_,i)=>({topic:'Schlagzeilen',source:source===0?'Deutschlandfunk':'Verlag '+source,title:'Nachricht '+source+' '+i,url:'https://example.test/'+source+'/'+i,date:new Date(now-(source*30+i)*60000).toISOString()}))).flat();
+ const out=pickArticles(rows,'Schlagzeilen',now);
+ const counts={};for(const a of out)counts[a.source]=(counts[a.source]||0)+1;
+ assert.equal(out.length,30);assert.equal(Object.keys(counts).length,8);
+ assert.ok(Object.values(counts).every(n=>n===3||n===4));
+ assert.ok(out.every((a,i)=>i===0||Date.parse(out[i-1].date)>=Date.parse(a.date)));
+});
+test('Schlagzeilen: frische echte Artikel gehen vor altem oder übernommenem Angebot',()=>{
+ const row=(i,source,age,cached=false)=>({topic:'Schlagzeilen',source,title:'Nachricht '+i,url:'https://example.test/'+i,date:new Date(now-age*3600000).toISOString(),cached});
+ const rows=[...Array.from({length:30},(_,i)=>row(i,i%2?'A':'B',2)),row(31,'C',25),row(32,'D',1,true),row(33,'E',80)];
+ const out=pickArticles(rows,'Schlagzeilen',now);
+ assert.equal(out.length,30);assert.ok(out.every(a=>['A','B'].includes(a.source)));
+ assert.equal(pickArticles([row(1,'A',1),row(2,'B',2)],'Schlagzeilen',now).length,2);
+});
