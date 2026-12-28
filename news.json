@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T21:24:09.380Z",
-  "checkedAt": "2026-12-28T21:24:09.380Z",
+  "generatedAt": "2026-12-28T22:24:30.917Z",
+  "checkedAt": "2026-12-28T22:24:30.917Z",
   "maxPerTopic": 30,
   "totalArticles": 425,
   "topics": [
@@ -41,8 +41,8 @@
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 186,
-          "accepted": 184
+          "entries": 188,
+          "accepted": 186
         },
         {
           "name": "n-tv",
@@ -59,8 +59,8 @@
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 38,
-          "accepted": 38
+          "entries": 33,
+          "accepted": 33
         },
         {
           "name": "WELT",
@@ -114,14 +114,14 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 68,
-          "accepted": 34
+          "entries": 70,
+          "accepted": 35
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 85
+          "accepted": 84
         }
       ]
     },
@@ -146,7 +146,7 @@
           "name": "n-tv Politik",
           "ok": true,
           "entries": 30,
-          "accepted": 20
+          "accepted": 21
         },
         {
           "name": "NIUS",
@@ -210,7 +210,7 @@
     {
       "topic": "Rente & Soziales",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Rentenbescheid24",
@@ -220,9 +220,8 @@
         },
         {
           "name": "Gegen Hartz",
-          "ok": true,
-          "entries": 24,
-          "accepted": 13
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Google News Rente",
@@ -290,18 +289,17 @@
     {
       "topic": "Honor Huawei",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Huawei Blog",
-          "ok": true,
-          "entries": 10,
-          "accepted": 7
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Honor",
           "ok": true,
-          "entries": 31,
+          "entries": 32,
           "accepted": 15
         },
         {
@@ -315,7 +313,7 @@
     {
       "topic": "E-Bike",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "wattmoves",
@@ -331,9 +329,8 @@
         },
         {
           "name": "eMTB-News",
-          "ok": true,
-          "entries": 20,
-          "accepted": 10
+          "ok": false,
+          "error": "HTTP 403"
         },
         {
           "name": "Nimms Rad",
@@ -345,14 +342,14 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 54
+          "accepted": 56
         }
       ]
     },
     {
       "topic": "Kochen",
       "count": 30,
-      "failed": 0,
+      "failed": 2,
       "feeds": [
         {
           "name": "Gaumenfreundin",
@@ -362,15 +359,13 @@
         },
         {
           "name": "Einfach Malene",
-          "ok": true,
-          "entries": 10,
-          "accepted": 10
+          "ok": false,
+          "error": "HTTP 415"
         },
         {
           "name": "Emmi kocht einfach",
-          "ok": true,
-          "entries": 10,
-          "accepted": 10
+          "ok": false,
+          "error": "HTTP 415"
         },
         {
           "name": "S-Küche",
@@ -399,8 +394,8 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 79,
-          "accepted": 63
+          "entries": 81,
+          "accepted": 62
         }
       ]
     },
@@ -443,7 +438,7 @@
         {
           "name": "Ninja CREAMi",
           "ok": true,
-          "entries": 30,
+          "entries": 29,
           "accepted": 0
         },
         {
@@ -486,8 +481,8 @@
         {
           "name": "Kita Verpflegung",
           "ok": true,
-          "entries": 47,
-          "accepted": 31
+          "entries": 48,
+          "accepted": 32
         },
         {
           "name": "Kita Fachquellen",
@@ -523,8 +518,8 @@
         {
           "name": "Google News Smart Home",
           "ok": true,
-          "entries": 43,
-          "accepted": 27
+          "entries": 44,
+          "accepted": 28
         }
       ]
     },
@@ -581,6 +576,127 @@
   ],
   "articles": [
     {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/medien-und-film/neue-harry-potter-serie-hat-weltweit-46-8-mio-zuschauer-201811269.html",
+      "topic": "Schlagzeilen",
+      "title": "NEuer Rekord: „Harry Potter“-Serie hat weltweit knapp 47 Millionen Zuschauer",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T22:16:25.000Z",
+      "summary": "Die Serie des US-Streamingdienst HBO Max übertrifft damit den bisherigen Rekord. Die nächsten Folgen erscheinen nun jeden Sonntag.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/neue-harry-potter-serie-hat-weltweit-46-8-mio-zuschauer-201811269.html",
+      "image": "https://media0.faz.net/image/3734df838edf/w3000h1687x0y0/202612/f6eb7fcd-6a46-4daa-b44d-c40cb05f6971/die-neue-serie-ist-am-25.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog zu US-Angriff: ++ Díaz-Canel schwört Bevölkerung auf Widerstand ein ++",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T22:12:21.000Z",
+      "summary": "Bei einer Demonstration in Havanna hat Kubas Präsident Díaz-Canel seine Landsleute auf Widerstand gegen die USA eingeschworen. Der UN-Sicherheitsrat will am Dienstag zu einer Sondersitzung zusammenkommen.",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
+      "image": "https://images.tagesschau.de/image/48dfafac-f1f0-4d8a-a88f-ff9fb2b88526/AAABor6Me-U/AAABnSSvrFg/16x9-big/havanna-demonstration-100.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-diaz-canel-schwoert-kubaner-auf-widerstand-gegen-die-usa-ein-faz-19444916.html",
+      "topic": "Schlagzeilen",
+      "title": "USA unter Trump: „Hier ergibt sich niemand, verdammt noch mal!“",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T22:04:13.000Z",
+      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-diaz-canel-schwoert-kubaner-auf-widerstand-gegen-die-usa-ein-faz-19444916.html",
+      "image": "https://media0.faz.net/image/9e81fd7ecb6f/w5000h2813x0y255/202612/ae486c24-1155-4a9c-b611-9adaabe61050/kubas-praesident-miguel-d-az.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595378/putin-entschuldigt-sich-bei-finnland-fuer-rakete-im-luftraum.html",
+      "topic": "Schlagzeilen",
+      "title": "Putin entschuldigt sich bei Finnland für Rakete im Luftraum",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-28T22:00:39.000Z",
+      "summary": "Ein russischer Marschflugkörper in Finnland sorgt für Spannungen zwischen Helsinki und Moskau. Völlig unerwartet kommt jetzt eine Entschuldigung.",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101595378/putin-entschuldigt-sich-bei-finnland-fuer-rakete-im-luftraum.html",
+      "image": "https://images.t-online.de/2026/12/8brz8n2j0kC3/0x87:2048x1152/fit-in/1200x0/der-russische-praesident-wladimir-putin-entschuldigt-sich-bei-finnland-zu-dpa-putin-bedauert-marschflugkoerper-einflug-nach-finnland.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/sport/mehr-sport/darts-wm-humphries-locker-im-achtelfinale-201811265.html",
+      "topic": "Schlagzeilen",
+      "title": "Darts WM: Humphries locker im Achtelfinale",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-28T21:52:54.000Z",
+      "summary": "Der Weltmeister von 2024 kommt ohne einen Satzverlust in die nächste Runde. Im Achtelfinale wartet nun der Niederländer Jermaine Wattimena.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/darts-wm-humphries-locker-im-achtelfinale-201811265.html",
+      "image": "https://media0.faz.net/image/33afc6d1e858/w5568h3132x0y338/202612/41b99143-a632-4808-8d7c-e68f77308ec3/luke-humphries.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T21:50:00.000Z",
+      "summary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Infos im Liveblog,",
+      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
+      "image": "https://images.tagesschau.de/image/49b28aa4-f624-4794-82ad-d42730d3f8f2/AAABor4uq4E/AAABnSSvrFg/16x9-big/leverkusen-hauseinsturz-100.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/video/politik-kuba-angriff-miami-reaktion-exil-kubaner-video-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Exil-Kubaner in Miami feiern US-Angriff",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T21:42:00.000Z",
+      "summary": "Nach dem US-Militärschlag gegen Kuba haben sich in Miamis Viertel Little Havana zahlreiche Exil-Kubaner versammelt, um zu feiern. Sie hoffen auf einen Regimewechsel.",
+      "url": "https://www.zdfheute.de/video/politik-kuba-angriff-miami-reaktion-exil-kubaner-video-100.html",
+      "image": "https://www.zdfheute.de/assets/miami-little-havana-freude-angriff-usa-kuba-100~384x216?cb=1798492115343"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T21:38:00.000Z",
+      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Proteste in Kuba - Präsident: Werden USA \"niemals angreifen\"",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T21:32:00.000Z",
+      "summary": "Liveblog zum US-Angriff auf Kuba: Präsident Díaz-Canel schließt einen Schlag auf die USA aus, man werde sie \"niemals angreifen\". Alle aktuellen Entwicklungen im News-Ticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+      "image": "https://www.zdfheute.de/assets/kuba-us-botschaft-havanna-102~384x216?cb=1798488480516"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/usa-kuba-exil-florida-trump-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Jubelschreie in Miami: Exil-Kubaner feiern US-Angriff",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-28T21:25:00.000Z",
+      "summary": "\"Cuba libre\": Nach dem US-Militärschlag gegen Kuba haben in Miami Exil-Kubaner auf den Straßen gefeiert. Viele hoffen auf einen politischen Umbruch. Doch Experten sind skeptisch.",
+      "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-exil-florida-trump-100.html",
+      "image": "https://www.zdfheute.de/assets/usa-miami-kubanischstaemmige-amerikaner-feiern-102~384x216?cb=1798484059104"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-neuen-protesten-gegen-regierung-von-gadi-eisenkot-auf-a-f1f147b0-d668-4923-96dd-c395a1847cac#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Israel: Benjamin Netanyahu ruft zu neuen Protesten gegen Regierung von Gadi Eisenkot auf",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T21:24:00.000Z",
+      "summary": "Der israelische Inlandsgeheimdienst warnt, Iran versucht die angespannte innenpolitische Lage auszunutzen. Benjamin Netanyahu ficht das offenbar nicht an. Er ruft zu mehr Protest gegen Neu-Premier Gadi Eisenkot auf.",
+      "url": "https://www.spiegel.de/ausland/israel-benjamin-netanyahu-ruft-zu-neuen-protesten-gegen-regierung-von-gadi-eisenkot-auf-a-f1f147b0-d668-4923-96dd-c395a1847cac#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/66dc147b-cb2f-420d-9c30-05263c076388_w520_r2.08_fpx31.32_fpy55.jpg"
+    },
+    {
       "id": "Schlagzeilen:https://www.spiegel.de/ausland/israel-heer-marine-luftwaffe-und-nun-roboter-armee-richtet-neuen-zweig-ein-a-e205713c-5632-4c7a-a51c-e8497bee466e#ref=rss",
       "topic": "Schlagzeilen",
       "title": "Israel: Heer, Marine, Luftwaffe – und nun Roboter: Armee richtet neuen Zweig ein",
@@ -636,50 +752,6 @@
       "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-dringlichkeitssitzung-des-un-sicherheitsrats-am-dienstag-faz-19444916.html",
-      "topic": "Schlagzeilen",
-      "title": "USA unter Trump: Dringlichkeitssitzung des UN-Sicherheitsrats am Dienstag",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T21:10:14.000Z",
-      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-dringlichkeitssitzung-des-un-sicherheitsrats-am-dienstag-faz-19444916.html",
-      "image": "https://media0.faz.net/image/8d28789711a1/w6000h3375x0y458/202612/e709266d-c68d-44dc-aa38-666dd8097058/ein-blick-in-den-sitzungssaal.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Proteste in Kuba - Präsident: Werden USA \"niemals angreifen\"",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T21:09:00.000Z",
-      "summary": "Liveblog zum US-Angriff auf Kuba: Präsident Díaz-Canel schließt einen Schlag auf die USA aus, man werde sie \"niemals angreifen\". Alle aktuellen Entwicklungen im News-Ticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-      "image": "https://www.zdfheute.de/assets/kuba-us-botschaft-havanna-102~384x216?cb=1798488480516"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog zu US-Angriff: ++ Díaz-Canel greift \"Minderheit in Florida\" an ++",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T21:08:53.000Z",
-      "summary": "Der kubanischen Präsident Díaz-Canel hat einer \"Minderheit in Florida\" vorgeworfen, über den Umgang der USA mit seinem Land bestimmen zu wollen. EU-Kommissionschefin von der Leyen hat nach dem US-Angriff die Einhaltung des Völkerrechts gefordert.",
-      "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html",
-      "image": "https://images.tagesschau.de/image/655d6b81-d82b-4513-afed-d6a786d8dfc6/AAABor3ms8g/AAABnSSvrFg/16x9-big/diaz-canel-124.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog: Ermittler gehen nach Hauseinsturz in Leverkusen von Vorsatz oder Fahrlässigkeit aus",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-28T21:05:00.000Z",
-      "summary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Die Ermittler gehen nach WDR-Informationen von Vorsatz oder Fahrlässigkeit aus. Bisher gibt es mindestens zwei Tote und vier Verletzte. Alle Infos im Liveblog,",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "image": "https://images.tagesschau.de/image/49b28aa4-f624-4794-82ad-d42730d3f8f2/AAABor4uq4E/AAABnSSvrFg/16x9-big/leverkusen-hauseinsturz-100.jpg?width=1920"
-    },
-    {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/musik-und-buehne/oper/der-opernball-von-richard-heuberger-an-der-volksoper-wien-accg-201751965.html",
       "topic": "Schlagzeilen",
       "title": "Volksoper Wien: Ein Fest an Witz und Sprachgewandtheit",
@@ -689,50 +761,6 @@
       "summary": "Die Operette „Der Opernball“ von Richard Heuberger ist eine brillante Alternative zur „Fledermaus“ und zur „Lustigen Witwe“. Wer sich derzeit auf hohem Niveau amüsieren will, kann das in der Volksoper Wien.",
       "url": "https://www.faz.net/aktuell/feuilleton/musik-und-buehne/oper/der-opernball-von-richard-heuberger-an-der-volksoper-wien-accg-201751965.html",
       "image": "https://media0.faz.net/image/03524bed16c1/w5854h3293x0y600/202612/e7ca1755-03a6-4227-a4c9-86b2d425b7e3/annette-dasch-margu-rite-und.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/kuba-us-angriff-interview-jochen-beckmann-proteste-havanna-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Kuba: Wie die Menschen auf den US-Angriff reagieren",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T20:55:00.000Z",
-      "summary": "Nach dem US-Angriff auf Havanna berichtet der Journalist Jochen Beckmann von Sorge vor weiteren Militärschlägen. Er schildert, wie Menschen in Kuba auf den Angriff reagieren.",
-      "url": "https://www.zdfheute.de/politik/ausland/kuba-us-angriff-interview-jochen-beckmann-proteste-havanna-100.html",
-      "image": "https://www.zdfheute.de/assets/kuba-us-botschaft-havanna-100~384x216?cb=1798488265381"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-scheitert-beim-six-kings-slam-an-novak-djokovic-201811228.html",
-      "topic": "Schlagzeilen",
-      "title": "Saudi-Arabien: Alexander Zverev scheitert an Novak Djokovic",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T20:46:33.000Z",
-      "summary": "Das Showturnier Six Kings Slam endet für Zverev im Halbfinale. Die deutsche Nummer eins im Tennis muss sich einem Altmeister geschlagen geben.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/alexander-zverev-scheitert-beim-six-kings-slam-an-novak-djokovic-201811228.html",
-      "image": "https://media0.faz.net/image/6ff4106a1894/w2005h1128x0y86/202612/dc04c108-ac3a-4df5-b722-6c4b354c1049/alexander-zverev-im-match.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/video/politik-trump-kuba-ziele-einordnung-video-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Was Trump mit dem Kuba-Angriff erreichen will",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T20:43:00.000Z",
-      "summary": "Die USA haben in der Nacht zu Montag Kuba angegriffen. Dabei geht es US-Präsident Trump nicht nur um militärische Ziele, erklärt ZDF-Korrespondentin Katharina Schuster.",
-      "url": "https://www.zdfheute.de/video/politik-trump-kuba-ziele-einordnung-video-100.html",
-      "image": "https://www.zdfheute.de/assets/donal-trump-pressekonferenz-kuba-angriff-100~384x216?cb=1798489590289"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/menschen/madeleine-dellamonica-aelteste-franzoesin-mit-114-jahren-gestorben-201811216.html",
-      "topic": "Schlagzeilen",
-      "title": "1912 geboren: Älteste Französin mit 114 Jahren gestorben",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-28T20:38:50.000Z",
-      "summary": "Madeleine Dellamonica wurde im Jahr 1912 geboren. Sie galt seit Februar als die älteste bekannte Französin.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/madeleine-dellamonica-aelteste-franzoesin-mit-114-jahren-gestorben-201811216.html",
-      "image": "https://media0.faz.net/image/61fb56ca009d/w4335h2438x0y344/202610/43601.0.2776946164/der-aelteste-mensch-der-welt.webp"
     },
     {
       "id": "Schlagzeilen:https://www.n-tv.de/leute/Cora-Schumacher-will-Sohn-David-enterben-id31684889.html",
@@ -790,17 +818,6 @@
       "image": "https://www.n-tv.de/img/31684856/1798490297/Img_4_3/250/imago0203080759h.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-premiere-oberstdorf-reaktionen-100.html",
-      "topic": "Schlagzeilen",
-      "title": "\"Es ist ein großer Schritt für den Frauen-Sport\"",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-28T20:15:00.000Z",
-      "summary": "Oberstdorf erlebt am Montag das erste Frauen-Springen in der Geschichte der Vierschanzentournee. Die Protagonistinnen sind von der Kulisse und von der Stimmung begeistert.",
-      "url": "https://www.zdfheute.de/sport/wintersport/skispringen-vierschanzentournee-premiere-oberstdorf-reaktionen-100.html",
-      "image": "https://www.zdfheute.de/assets/norwegen-frauen-jubel-100~384x216?cb=1798482679086"
-    },
-    {
       "id": "Schlagzeilen:https://www.welt.de/politik/ausland/plus6b32b7542fe7910fa7981875/us-militaerschlag-trumps-eigene-bilder-wecken-zweifel-an-der-begruendung-fuer-den-angriff-auf-kuba.htm",
       "topic": "Schlagzeilen",
       "title": "Trumps eigene Bilder wecken Zweifel an der Begründung für den Angriff auf Kuba",
@@ -834,26 +851,15 @@
       "image": "https://images.tagesschau.de/image/2bb068d4-b4b9-4a92-a276-6c1dfe8656e7/AAABor4v_Ho/AAABnSSvrFg/16x9-big/sendungsbild-1849162.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/kuba-news-moskau-und-peking-fordern-sondersitzung-des-uno-sicherheitsrats-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33",
       "topic": "Schlagzeilen",
       "title": "Kuba-News: Uno-Chef Antonio Guterres verurteilt US-Luftschläge auf Havanna als Verstoß gegen das Völkerrecht",
       "source": "DER SPIEGEL",
       "feed": "DER SPIEGEL",
       "date": "2026-12-28T19:32:00.000Z",
-      "summary": "Chuck Schumer ist entsetzt über die Planlosigkeit: Der US-Demokrat fordert von der Trump-Regierung eine Erklärung für den Waffengang. Und: Experten stufen die zerstörten Waffen in Kuba teilweise als Drohnen »in Hobbyqualität« ein. Alle Entwicklungen in der Liv",
-      "url": "https://www.spiegel.de/ausland/kuba-news-moskau-und-peking-fordern-sondersitzung-des-uno-sicherheitsrats-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/fde74963-3757-40ef-beee-4d6147e24fcd_w520_r2.08_fpx39.99_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Ukraine: Spezialeinheiten sollen beim Sturm auf Aleppo in Syrien mitgekämpft haben",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-28T19:25:00.000Z",
-      "summary": "Elitesoldaten, Drohnenspezialisten, Geheimdienstler: Die Ukraine hat laut einem Bericht der »New York Times« aktiv beim Sturz der Assad-Diktatur mitgeholfen. Auch russische Stützpunkte haben sie demnach in Syrien angegriffen.",
-      "url": "https://www.spiegel.de/ausland/ukraine-spezialeinheiten-sollen-beim-sturm-auf-aleppo-in-syrien-mitgekaempft-haben-a-5363be6e-bec3-41ee-8cfe-4b34e0ef41f5#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/cb5fd3f8-57a4-48f6-a051-e93748a00950_w520_r2.08_fpx57.98_fpy50.jpg"
+      "summary": "»Hier ergibt sich niemand, verdammt noch mal!«: Kubas Präsident schwört die Bevölkerung auf Widerstand ein. Mexikos Präsidentin kritisiert den Angriff, US-Senator Mark Warner die Kommunikation. Alle Entwicklungen in der Liveanalyse.",
+      "url": "https://www.spiegel.de/ausland/kuba-news-uno-chef-antonio-guterres-verurteilt-us-luftschlaege-auf-havanna-als-verstoss-gegen-das-voelkerrecht-a-414461d5-238e-4c4c-ac33-1651d8a139c1#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/81ab95c0-8d4d-4530-b040-6261f438d652_w520_r2.08_fpx50.58_fpy49.87.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.welt.de/vermischtes/kriminalitaet/article6b32b11f2fe7910fa798183a/brief-aus-dem-iranischen-gefaengnis-grausamkeit-luegen-und-ungerechtigkeit-inhaftierter-d",
@@ -900,15 +906,26 @@
       "image": "https://images.welt.de/6b3218065a25007e0a36deae/468ffb146eced62e236e8da182d459ee/ci23x11-w1200/1798472223610-afp-e3jd9nr-jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-kretschmer-will-wieder-russisches-gas-und-oel-beziehen.html",
-      "topic": "Schlagzeilen",
-      "title": "Ukraine-Krieg: Kretschmer will wieder russisches Gas und Öl beziehen",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-28T18:12:16.000Z",
-      "summary": "Sachsens Ministerpräsident Michael Kretschmer hält die Sanktionen gegen Russland für schädlich. Ein neuer Gefangenenaustausch steht bevor. Alle Nachrichten im Newsblog.",
-      "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-kretschmer-will-wieder-russisches-gas-und-oel-beziehen.html",
-      "image": "https://images.t-online.de/2026/12/edE64mUQfS4v/0x93:738x415/fit-in/1200x0/michael-kretschmer-cdu-der-ministerpraesident-von-sachsen-wagt-einen-energiepolitischen-vorschlag.jpg"
+      "id": "Lokales:https://wiesbadenaktuell.de/2026/12/28/weihnachtsgeschaeft-enttaeuscht-auch-wiesbadens-einzelhandel-hofft-auf-jahresendspurt/",
+      "topic": "Lokales",
+      "title": "Weihnachtsgeschäft enttäuscht – Auch Wiesbadens Einzelhandel hofft auf Jahresendspurt",
+      "source": "Wiesbaden aktuell",
+      "feed": "Wiesbaden aktuell",
+      "date": "2026-12-28T22:24:30.000Z",
+      "summary": "Der erhoffte große Schlussspurt im Weihnachtsgeschäft ist ausgeblieben. Trotz einer leichten Belebung kurz vor den Feiertagen zieht der Handelsverband Hessen eine verhaltene Bilanz. Die Kaufzurückhaltung der vergangenen Wochen konnte durch die zusätzlichen Ums",
+      "url": "https://wiesbadenaktuell.de/2026/12/28/weihnachtsgeschaeft-enttaeuscht-auch-wiesbadens-einzelhandel-hofft-auf-jahresendspurt/",
+      "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Fussgaengerzone_Wiesbaden_Symbolbild.jpg"
+    },
+    {
+      "id": "Lokales:https://wiesbadenaktuell.de/2026/12/28/hallenmasters-in-wiesbaden-14-teams-jagen-den-titel-der-u15-juniorinnen/",
+      "topic": "Lokales",
+      "title": "Hallenmasters in Wiesbaden: 14 Teams jagen den Titel der U15-Juniorinnen",
+      "source": "Wiesbaden aktuell",
+      "feed": "Wiesbaden aktuell",
+      "date": "2026-12-28T21:37:46.000Z",
+      "summary": "Das neue Fußballjahr beginnt in Wiesbaden mit Hallenfußball. 14 U15-Juniorinnen Teams spielen am Samstag und Sonntag, 2. und 3. Januar 2027, in der Horst-Bundschuh-Halle um den Turniersieg. Laut Veranstalter ist es das zweitgrößte Mädchenfußballturnier in dies",
+      "url": "https://wiesbadenaktuell.de/2026/12/28/hallenmasters-in-wiesbaden-14-teams-jagen-den-titel-der-u15-juniorinnen/",
+      "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/11_Wiesbaden_Hallenmasters_U15_Juniorinnen_2_3_Januar_2027.jpg"
     },
     {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/28/es-wimmelte-im-buch-und-im-parlament-besucherrekord-und-221-plenarstunden-im-hessischen-landtag-2026/",
@@ -1076,17 +1093,6 @@
       "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Silvester-Events_Wiesbaden_Party_Bild_01.jpg"
     },
     {
-      "id": "Lokales:https://wiesbadenaktuell.de/2026/12/28/silvesterfeierlichkeiten-in-wiesbaden-sperrungen-rund-um-das-kurhaus/",
-      "topic": "Lokales",
-      "title": "Silvesterfeierlichkeiten in Wiesbaden: Sperrungen rund um das Kurhaus",
-      "source": "Wiesbaden aktuell",
-      "feed": "Wiesbaden aktuell",
-      "date": "2026-12-28T10:18:42.000Z",
-      "summary": "Anlässlich der Silvesterfeierlichkeiten vor dem Kurhaus kommt es rund um den Jahreswechsel 2026/2027 zu umfangreichen Verkehrssperrungen in der Wiesbadener Innenstadt. Betroffen sind die Wilhelmstraße - im Abschnitt von der Einmündung Burgstraße bis zur Einmün",
-      "url": "https://wiesbadenaktuell.de/2026/12/28/silvesterfeierlichkeiten-in-wiesbaden-sperrungen-rund-um-das-kurhaus/",
-      "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Absperrung_rotes-Warnlicht_Polizeistreifenwagen_Wiesbaden_Nacht_01.jpg"
-    },
-    {
       "id": "Lokales:https://www.merkurist.de/wiesbaden/gesellschaft/silvester-in-wiesbaden-hier-kannst-du-ins-neue-jahr-tanzen-art-29890",
       "topic": "Lokales",
       "title": "Silvester in Wiesbaden: Hier kannst du ins neue Jahr tanzen",
@@ -1217,17 +1223,6 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZU8tbV95TU9QVW5UbnpIdWhMQ3NycXYwclh0NnNpZHdCYnFIYXpueDc2cDI1d1lXcjJULV85VjJxOHdLRVRhZVAyYU9fSlNoWWdBRFphUEZWcHFPeUdjUGZpSmFKR1lhVlFOWHQ3TGFXMGZuX0lRWnMteTdkY3hXQ0JlQW9qZXN2UExwbXhxZWF1THN0MjZjbmxYQjJCZVd1QWYwNm5udlZnWWpucnA2eA?oc=5",
       "image": ""
-    },
-    {
-      "id": "Lokales:https://wiesbadenaktuell.de/2026/12/27/muenzbehaelter-automaten-aufgebrochen-und-geld-gestohlen/",
-      "topic": "Lokales",
-      "title": "Münzbehälter Automaten aufgebrochen und Geld gestohlen",
-      "source": "Wiesbaden aktuell",
-      "feed": "Wiesbaden aktuell",
-      "date": "2026-12-27T10:12:48.000Z",
-      "summary": "Am frühen Freitagmorgen wurden in Wiesbaden-Klarenthal zwei Staubsaugerautomaten aufgebrochen und das Münzgeld entwendet. Um 03:47 Uhr nutze ein männlicher Täter die Gelegenheit und brach zwei Staubsaugerautomaten in der Klarenthaler Straße auf. Er entnahm das",
-      "url": "https://wiesbadenaktuell.de/2026/12/27/muenzbehaelter-automaten-aufgebrochen-und-geld-gestohlen/",
-      "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Polizei_Streifenwagen_Blaulicht_Nacht_Wiesbadern_04.jpg"
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMifEFVX3lxTE9LMXZzZm9SUnpmbW8yZkNYV3NoWHh1b0Ezc19sMWZaYlNTa3cxNTZ4aTZsSFdwbVFLWnVHMU0yRXY5WXN1cmZnMW5Wa2xZOG9hM1pNbjFlY21xS1c0b053VXp",
@@ -1472,6 +1467,17 @@
       "image": "https://www.n-tv.de/img/31683056/1798453566/Img_4_3/250/641401570.jpg"
     },
     {
+      "id": "Politik:https://www.n-tv.de/politik/23-00-Bundesregierung-erlaesst-Reisewarnung-fuer-Kuba-id31683018.html",
+      "topic": "Politik",
+      "title": "US-Angriff auf Kuba im Ticker: +++ 23:00 Bundesregierung erlässt Reisewarnung für Kuba +++",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-28T09:20:19.000Z",
+      "summary": "",
+      "url": "https://www.n-tv.de/politik/23-00-Bundesregierung-erlaesst-Reisewarnung-fuer-Kuba-id31683018.html",
+      "image": "https://www.n-tv.de/img/31683039/1798453206/Img_4_3/250/641408914.jpg"
+    },
+    {
       "id": "Politik:https://www.compact-online.de/bomben-auf-havanna-trump-greift-kuba-an/",
       "topic": "Politik",
       "title": "Bomben auf Havanna: Trump greift Kuba an!",
@@ -1558,17 +1564,6 @@
       "summary": "Viel Zeit wird in die Planung einer Krankenhausreform investiert. Vor allem von einer Spezialisierung von Kliniken ist immer wieder die Rede. Laut des Spitzenverbands der gesetzlichen Krankenkassen tut sich bei der Umsetzung aber so gut wie gar nichts.",
       "url": "https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-Umsetzung-der-Krankenhausreform-ein-Trauerspiel-id31681936.html",
       "image": "https://www.n-tv.de/img/31681937/1798419960/Img_4_3/250/639801526.jpg"
-    },
-    {
-      "id": "Politik:https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html",
-      "topic": "Politik",
-      "title": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
-      "source": "n-tv Politik",
-      "feed": "n-tv Politik",
-      "date": "2026-12-27T23:02:00.000Z",
-      "summary": "Ende Juli entlässt Kanzler Merz seinen Verkehrsminister Schnieder. Für diesen kommt der Schritt nach eigenen Worten unerwartet. Die genauen Gründe kennt er bis heute nicht, auch nach einem Gespräch mit dem Kanzler kurz vor Weihnachten. Für die Lage im Sommer f",
-      "url": "https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html",
-      "image": "https://www.n-tv.de/img/31681499/1798382498/Img_4_3/250/620758693.jpg"
     },
     {
       "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101595474/art-of-chocolate-schokoladen-kette-schliesst-alle-filialen.html",
@@ -1931,7 +1926,8 @@
       "date": "2026-12-28T19:34:19.000Z",
       "summary": "Wer vom ersten Monat an zu wenig private Rente bekommt, sieht auf dem Kontoauszug womöglich nie … „Rente: BGH-Urteil – Drei Versicherer geben nach, jetzt kann mehr Rente verlangt werden“ weiterlesen Der Beitrag Rente: BGH-Urteil – Drei Versicherer geben nach, ",
       "url": "https://www.gegen-hartz.de/news/rente-bgh-urteil-drei-versicherer-geben-nach-jetzt-kann-mehr-rente-verlangt-werden",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/gerichtsurteil-bringt-mehr-rente.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/gerichtsurteil-bringt-mehr-rente.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/witwenrente-2027-marias-rente-sinkt-von-1-800-auf-837-euro",
@@ -1942,7 +1938,8 @@
       "date": "2026-12-28T18:55:05.000Z",
       "summary": "Als ihr Mann im September 2026 stirbt, muss Maria aus Gelsenkirchen die Miete für die gemeinsame … „Witwenrente 2027: Marias Rente sinkt von 1.800 auf 837 Euro“ weiterlesen Der Beitrag Witwenrente 2027: Marias Rente sinkt von 1.800 auf 837 Euro erschien zuerst",
       "url": "https://www.gegen-hartz.de/news/witwenrente-2027-marias-rente-sinkt-von-1-800-auf-837-euro",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/witwenrente-sinken-2027.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/witwenrente-sinken-2027.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiekFVX3lxTFAyTDlpQzFnZzcweUk4LWhOQmFqRTJOOFlMc1NnYkg5MXNqTFBwSjh6ekZmUjNGMl8zNDRfQWNJclQ5ZHEyYm1SYzQzNkFVQjB0akx0LTFEVWNmYl",
@@ -1967,15 +1964,15 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/em-rente-fahrkosten_urteil-1024x576.jpg"
     },
     {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/erwerbsminderungsrente-fehler-des-arbeitgebers-kann-dauerhaft-rente-kosten",
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnQzYWdlSGhjcERrdy12c054aERmaWtvMFpQNG02MmVBUWVpQXFHejJ2T0d6cFRGTkJaaHoyb3VnZF9VaWF6ZUY3N1ZvTGdLTGxBSnZRSTBjNU",
       "topic": "Rente & Soziales",
       "title": "Erwerbsminderungsrente: Fehler des Arbeitgebers kann dauerhaft Rente kosten",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
+      "source": "Gegen-Hartz",
+      "feed": "Google News Rente",
       "date": "2026-12-28T17:24:34.000Z",
-      "summary": "Ein schwerbehinderter Erwerbsminderungsrentner machte seinen früheren Arbeitgeber für eine zu niedrige Rente verantwortlich. Doch obwohl sich … „Erwerbsminderungsrente: Fehler des Arbeitgebers kann dauerhaft Rente kosten“ weiterlesen Der Beitrag Erwerbsminderu",
-      "url": "https://www.gegen-hartz.de/urteile/erwerbsminderungsrente-fehler-des-arbeitgebers-kann-dauerhaft-rente-kosten",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erwerbsminderung-fehler-arbeitgeber.jpeg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMnQzYWdlSGhjcERrdy12c054aERmaWtvMFpQNG02MmVBUWVpQXFHejJ2T0d6cFRGTkJaaHoyb3VnZF9VaWF6ZUY3N1ZvTGdLTGxBSnZRSTBjNUsxeVkwTmR1V2FreWRCUVhCWWtWNWJ0c0k1WEhrdjdRRVNpSHpPTkZEbzF5d0dkRkduRDM0T2RtX2NRVE5mblIxZUN2WTdBaTFyY2JzLUUzNV9qWEE?oc=5",
+      "image": ""
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMivgFBVV95cUxQU1VqRkFESGxoak5DZGxReVQ2N3dFYmp3NzdUT2NwakVBUGwtOWp4a191akRCd2JoVnJKazM0THhFdy10UGV4eG4tVERFZGJ0dG56eVBPWlBTMm",
@@ -2030,7 +2027,8 @@
       "date": "2026-12-28T15:22:50.000Z",
       "summary": "71 Jahrgänge im Vergleich – für wen sich die Rentenbeiträge besonders lohnen Auf der ersten Seite … „Rentengewinner: Für diese Jahrgänge lohnen sich die Rentenbeiträge am meisten“ weiterlesen Der Beitrag Rentengewinner: Für diese Jahrgänge lohnen sich die Rent",
       "url": "https://www.gegen-hartz.de/news/rentengewinner-fuer-diese-jahrgaenge-lohnen-sich-die-rentenbeitraege-am-meisten",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentengewinner-rentenjahrgaenge.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentengewinner-rentenjahrgaenge.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi6wFBVV95cUxQR0pTR1FDUWwzeXVINF9QQXZXR3VsM0NyYkd3Smw0dmdrRE9sM29BLXRQSk1qYkhrc1ZpWm5HOTdkQnY4REpxQ04yLWpidGdSLW1IMzBSbVBXT3",
@@ -2074,7 +2072,8 @@
       "date": "2026-12-28T14:28:19.000Z",
       "summary": "Eine junge Mutter aus Bulgarien putzte zweimal in der Woche einen Drogeriemarkt und verdiente in den … „Jobcenter verweigert Bürgergeld, weil Mutter nur 4 Stunden arbeitet“ weiterlesen Der Beitrag Jobcenter verweigert Bürgergeld, weil Mutter nur 4 Stunden arbe",
       "url": "https://www.gegen-hartz.de/urteile/jobcenter-verweigert-buergergeld-weil-mutter-nur-4-stunden-arbeitet",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2025/10/jobcenter-doppelrolle.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2025/10/jobcenter-doppelrolle.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/em-rente-2027-eine-sonderzahlung-kann-600-euro-rente-kosten/",
@@ -2121,6 +2120,17 @@
       "image": ""
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUdVeXhaRk9jRlVxQW1NVTFEZk14bFJRRlhtN2tEQVZTSWJhQ0RidUJLWE1sQWRMZHgzMVhqZWhCY0tUTkljTkFtLVl6Q2RXNTdDUnhyeldmUG",
+      "topic": "Rente & Soziales",
+      "title": "Deutlich weniger Geflüchtete beziehen Grundsicherung",
+      "source": "WEB.DE",
+      "feed": "Google News Rente",
+      "date": "2026-12-28T12:46:15.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUUdVeXhaRk9jRlVxQW1NVTFEZk14bFJRRlhtN2tEQVZTSWJhQ0RidUJLWE1sQWRMZHgzMVhqZWhCY0tUTkljTkFtLVl6Q2RXNTdDUnhyeldmUGJWYjRuanVFUG4yNy1Sa3ZQdXZIOC1wR1ZNMG1RTWVxQzdKZGRZaWtCZVRHS2ZsT3d1UWJGaG1NV0dsN2V3bw?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/40-jahre-zusammen-nie-geheiratet-keine-witwenrente-und-kein-gesetzliches-erbrecht",
       "topic": "Rente & Soziales",
       "title": "40 Jahre zusammen, nie geheiratet: Keine Witwenrente und kein gesetzliches Erbrecht",
@@ -2129,18 +2139,19 @@
       "date": "2026-12-28T12:36:52.000Z",
       "summary": "Für ein Paar, das seit Jahrzehnten zusammenlebt, macht ein Trauschein im Alltag womöglich kaum einen Unterschied. … „40 Jahre zusammen, nie geheiratet: Keine Witwenrente und kein gesetzliches Erbrecht“ weiterlesen Der Beitrag 40 Jahre zusammen, nie geheiratet:",
       "url": "https://www.gegen-hartz.de/news/40-jahre-zusammen-nie-geheiratet-keine-witwenrente-und-kein-gesetzliches-erbrecht",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/witwenrente-kein-recht.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/witwenrente-kein-recht.jpeg",
+      "cached": true
     },
     {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/em-rente-nach-16-jahren-weg-alles-begann-mit-skifotos",
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzdBcXJNZFE2SndjSmZfbmpFNXlRV2ZIbkkwN3BOamd5TkFCdEZUOWhYMHNuaTc0eW40ekxtcld1bUZvTlNNX1FPNVUySkhOVEs5ajQzNlB4Sz",
       "topic": "Rente & Soziales",
       "title": "EM-Rente nach 16 Jahren weg: Alles begann mit Skifotos",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
+      "source": "Gegen-Hartz",
+      "feed": "Google News Rente",
       "date": "2026-12-28T12:12:50.000Z",
-      "summary": "Im September 2017 erhielt die Rentenversicherung Fotos, die einen Erwerbsminderungsrentner beim Skifahren und Wandern zeigen sollten. … „EM-Rente nach 16 Jahren weg: Alles begann mit Skifotos“ weiterlesen Der Beitrag EM-Rente nach 16 Jahren weg: Alles begann m",
-      "url": "https://www.gegen-hartz.de/urteile/em-rente-nach-16-jahren-weg-alles-begann-mit-skifotos",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/em-rente-weg-fotos.jpeg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNXzdBcXJNZFE2SndjSmZfbmpFNXlRV2ZIbkkwN3BOamd5TkFCdEZUOWhYMHNuaTc0eW40ekxtcld1bUZvTlNNX1FPNVUySkhOVEs5ajQzNlB4SzBZVjJGM0E2cTdzTlZTSGxoSFlJc0ZTUHQyNFE3eURaUmtkaURLWTc2aU1Falk0Q3lOSGcwQUstdw?oc=5",
+      "image": ""
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rentenzuschlag-doppelt-angerechnet-em-rentner-sollten-jetzt-bescheid-pruefen",
@@ -2151,7 +2162,8 @@
       "date": "2026-12-28T11:52:50.000Z",
       "summary": "Eine Erwerbsminderungsrentnerin aus Salzgitter sollte mehr als 200 Euro an das Jobcenter zurückzahlen, obwohl sie ihr … „Rentenzuschlag doppelt angerechnet – EM-Rentner sollten jetzt Bescheid prüfen“ weiterlesen Der Beitrag Rentenzuschlag doppelt angerechnet –",
       "url": "https://www.gegen-hartz.de/news/rentenzuschlag-doppelt-angerechnet-em-rentner-sollten-jetzt-bescheid-pruefen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/steuererklaerung-rentner-digital.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/steuererklaerung-rentner-digital.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/schwedens-kapitalrente-11-prozent-rendite-und-was-rentner-bekommen/",
@@ -2173,7 +2185,8 @@
       "date": "2026-12-28T09:47:59.000Z",
       "summary": "Sozialamt muss Mutter 5.124,67 Euro für Mietschulden leihen Die Wohnung sei zu teuer, die alleinerziehende Mutter … „Sozialhilfe: Mutter soll umziehen, doch selbst das Sozialamt findet keine Alternative“ weiterlesen Der Beitrag Sozialhilfe: Mutter soll umziehe",
       "url": "https://www.gegen-hartz.de/news/sozialhilfe-mutter-soll-umziehen-doch-selbst-das-sozialamt-findet-keine-alternative",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/sozialhilfe-wohnung-alternative.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/sozialhilfe-wohnung-alternative.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/erwerbsminderungsrente-rentenversicherung-entschuldigt-sich-vor-gericht-muss-55-000-euro-nachzahlen",
@@ -2184,7 +2197,8 @@
       "date": "2026-12-28T09:19:23.000Z",
       "summary": "Erst riet die Deutsche Rentenversicherung einer gesundheitlich angeschlagenen Mutter zur Erwerbsminderungsrente, dann verweigerte sie deren Weiterzahlung. … „Erwerbsminderungsrente: Rentenversicherung entschuldigt sich vor Gericht muss 55.000 Euro nachzahlen“ ",
       "url": "https://www.gegen-hartz.de/urteile/erwerbsminderungsrente-rentenversicherung-entschuldigt-sich-vor-gericht-muss-55-000-euro-nachzahlen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erwerbsminderungsrente-entschuldigung-drv.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/erwerbsminderungsrente-entschuldigung-drv.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/rente-gericht-uebersieht-ganze-11-jahre-zusaetzliche-rentenansprueche",
@@ -2195,7 +2209,8 @@
       "date": "2026-12-28T08:19:56.000Z",
       "summary": "Ein Fehler beim Versorgungsausgleich hätte eine geschiedene Frau langfristig einen erheblichen Teil ihrer Altersversorgung kosten können. … „Rente: Gericht übersieht ganze 11 Jahre zusätzliche Rentenansprüche“ weiterlesen Der Beitrag Rente: Gericht übersieht g",
       "url": "https://www.gegen-hartz.de/urteile/rente-gericht-uebersieht-ganze-11-jahre-zusaetzliche-rentenansprueche",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/10/jobcenter-buergergeld-gerichtsverhandlung.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/10/jobcenter-buergergeld-gerichtsverhandlung.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/buergergeld-bezieherin-in-der-probezeit-gekuendigt-mutter-muss-dem-jobcenter-5-282-euro-zahlen",
@@ -2206,18 +2221,8 @@
       "date": "2026-12-28T07:17:16.000Z",
       "summary": "Als die Mutter wieder eine Vollzeitstelle mit festen Arbeitszeiten hatte, stritt sie mit dem Jobcenter noch … „Bürgergeld-Bezieherin in der Probezeit gekündigt: Mutter muss dem Jobcenter 5.282 Euro zahlen“ weiterlesen Der Beitrag Bürgergeld-Bezieherin in der P",
       "url": "https://www.gegen-hartz.de/urteile/buergergeld-bezieherin-in-der-probezeit-gekuendigt-mutter-muss-dem-jobcenter-5-282-euro-zahlen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/probezeit-kuendigung.jpeg"
-    },
-    {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rente-das-prft-das-finanzamt-bei-rentnern-ab-dem-112027",
-      "topic": "Rente & Soziales",
-      "title": "Rente: Das prüft das Finanzamt bei Rentnern ab dem 1.1.2027",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-28T06:42:03.000Z",
-      "summary": "Wer seine Steuererklärung weiterhin auf Papier abgibt, rechnet normalerweise auch mit einem Steuerbescheid im Briefkasten. Doch … „Rente: Das prüft das Finanzamt bei Rentnern ab dem 1.1.2027“ weiterlesen Der Beitrag Rente: Das prüft das Finanzamt bei Rentnern ",
-      "url": "https://www.gegen-hartz.de/news/rente-das-prft-das-finanzamt-bei-rentnern-ab-dem-112027",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rente-finanzamt-januar-2027.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/probezeit-kuendigung.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/rente-im-januar-2027-8-aenderungen-und-ein-termin/",
@@ -2229,6 +2234,17 @@
       "summary": "Höhere Hinzuverdienstgrenzen, neue Rentenabschläge, steigende Pflegebeiträge und der Verlust des Krankengeldanspruchs für viele Teilrentner. Zum 1. Januar 2027 stehen zahlreiche Änderungen an, die sich unmittelbar […] Der Beitrag Rente im Januar 2027: 8 Änderu",
       "url": "https://rentenbescheid24.de/rente-im-januar-2027-8-aenderungen-und-ein-termin/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/rente-aenderungen-termin-januar-1024x576.jpg"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Geheimdienstreform ist „Traum für autoritäre Regierungen“: Klagen angekündigt",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-28T21:17:00.000Z",
+      "summary": "Kurz vor Inkrafttreten der Reform des Nachrichtendienstrechts kritisieren GFF und Reporter ohne Grenzen massive Grundrechtseingriffe und prüfen Beschwerden.",
+      "url": "https://www.heise.de/news/Geheimdienstreform-ist-Traum-fuer-autoritaere-Regierungen-Klagen-angekuendigt-11572792.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/8/3/Bildschirmfoto_2026-12-28_um_13.47.26_ausschnitt-af5bb1fabeb4b0b1.png"
     },
     {
       "id": "Digital:https://www.notebookcheck.com/Leica-zeigt-Maestro-die-erste-spiegellose-Systemkamera-der-Welt.1490399.0.html",
@@ -2550,26 +2566,15 @@
       "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/OM-Pen21-q82-w672-h.webp"
     },
     {
-      "id": "Digital:https://stadt-bremerhaven.de/spartacus-house-of-ashur-amazon-rettet-die-serie-vor-dem-aus/",
-      "topic": "Digital",
-      "title": "Spartacus: House Of Ashur: Amazon rettet die Serie vor dem Aus",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-28T17:00:11.000Z",
-      "summary": "\"Spartacus: House Of Ashur\" ist eine Art \"Was wäre wenn...\"-Serie aus dem \"Spartacus\"-Universum. Die Originalserie hat mir anno dazumal richtig gut gefallen und auch der neue... Zum Beitrag: Spartacus: House Of Ashur: Amazon rettet die Serie vor dem Aus Dir ge",
-      "url": "https://stadt-bremerhaven.de/spartacus-house-of-ashur-amazon-rettet-die-serie-vor-dem-aus/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/Spartacus-Ashur-720x407.webp"
-    },
-    {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/dezember-update-fuer-huawei-pura-80-pro-ultra-emui-15-0-0-195-ist-da/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiogFBVV95cUxQcm1SS1h5RWJjbmN1bGRWMVdoWUg1MV9GdEZPU2FINXdGcml1bXE0ZnZMeWdYVjNMa3JpajdJQ2lUQnZhcGwyRGthUFMxNU5JYWR1VGlHR3dhOUY2Wk",
       "topic": "Honor Huawei",
       "title": "Dezember-Update für HUAWEI Pura 80 Pro & Ultra: EMUI 15.0.0.195 ist da",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2026-12-28T14:13:28.000Z",
-      "summary": "Kurz vor dem Jahreswechsel gibt es noch einmal Post von HUAWEI: Das Pura 80 Pro und das Pura 80 Ultra bekommen mit EMUI 15.0.0.195 den Sicherheitspatch für Dezember 2026. Den Hinweis haben wir gleich doppelt aus der Community bekommen: Valentin hat uns das Upd",
-      "url": "https://www.huaweiblog.de/news/dezember-update-fuer-huawei-pura-80-pro-ultra-emui-15-0-0-195-ist-da/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/pura-80-ultra-emui-15-0-0-195-update.jpg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcm1SS1h5RWJjbmN1bGRWMVdoWUg1MV9GdEZPU2FINXdGcml1bXE0ZnZMeWdYVjNMa3JpajdJQ2lUQnZhcGwyRGthUFMxNU5JYWR1VGlHR3dhOUY2Wk1DaXg5MWdHdE1ZVS1fWjlQUlRMOVZzU2JIX0ZGT2U3REtPNk1jdUdMUl9pRFJSMU9tVGViczlBbVpIZVFGVjVFZkxnQUE?oc=5",
+      "image": ""
     },
     {
       "id": "Honor Huawei:https://www.huaweiblog.de/news/duckdik-sense-test-das-etwas-andere-smartband-fuer-die-guten-vorsaetze-2027/",
@@ -2580,7 +2585,8 @@
       "date": "2026-12-28T11:33:16.000Z",
       "summary": "Ein Vergleich mit HUAWEI WATCH 6 und Garmin Forerunner 970 – Blick über den Tellerrand Einleitung Dies ist das erste Mal, dass ich ein Smartband ohne Display teste – ein Konzept, das mich vor allem deshalb gereizt hat, weil es sich unauffällig in den Alltag in",
       "url": "https://www.huaweiblog.de/news/duckdik-sense-test-das-etwas-andere-smartband-fuer-die-guten-vorsaetze-2027/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/10-laufstrecke-messe-muenchen-riem.jpg"
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/10-laufstrecke-messe-muenchen-riem.jpg",
+      "cached": true
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiekFVX3lxTFBGNXZCdG5CWmlhbVVzY204NTJhTDd1TWpKZU42OC0xRC1hTUZ2SUYtRWpqdng5ZDlzQmZFRW1La0FlXzF6cXVNN3B6OWg1MjFBVHlPNFhBWlRTQ3dwS0",
@@ -2671,15 +2677,15 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/emui-16-beta-startet-in-deutschland-huawei-pura-80-pro-und-pura-80-ultra-sind-dabei/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzBYaFVBakdXSklKN1BOOEFLVnRfc0xxSWplanJ0RnNUMHdpOUJyb2ZSZ1VHdjVkbnhHcGE4bzRubFlwanZQMjYyNTc2YVdFN1lBWGxROUhqU0pJNW",
       "topic": "Honor Huawei",
       "title": "EMUI 16 Beta startet heute in Deutschland: HUAWEI Pura 80 Pro und Pura 80 Ultra sind dabei",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2026-12-22T16:56:00.000Z",
-      "summary": "Das Warten hat ein Ende: Seit heute, dem 22. Dezember 2026, steht die erste Beta von EMUI 16 zum Download bereit. Wer mit einem HUAWEI Pura 80 Pro oder Pura 80 Ultra am deutschen Betatest teilnimmt, kann jetzt nachsehen, ob das Update schon da ist. Die Anmelde",
-      "url": "https://www.huaweiblog.de/news/emui-16-beta-startet-in-deutschland-huawei-pura-80-pro-und-pura-80-ultra-sind-dabei/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/Pura-80-Pro-Android-16-Geraeteinfo.jpg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzBYaFVBakdXSklKN1BOOEFLVnRfc0xxSWplanJ0RnNUMHdpOUJyb2ZSZ1VHdjVkbnhHcGE4bzRubFlwanZQMjYyNTc2YVdFN1lBWGxROUhqU0pJNW13LVBIZnlvVFFJUkJtazYwbERyQjJNU1hySEF4MFVaOXd1MjZQNDcwMFUwWDI0N2RxNTRIa0hoNXYwSWI0Z1EyTUM0bmJ1TnJkeDBsNlE3bEFrSXYwNG1jUQ?oc=5",
+      "image": ""
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHdMX3lodllYek5GWmhTRUQwNzUwU3ZXVFRFOTlITVFfbThlLUlWQTJKWFNWMTI3X0RDdFBkV2NkY3RTZWFwZnVjNk90Y0FjbFV5Z1YyZjJ5QXpYXz",
@@ -2803,26 +2809,26 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-mate-x7-update-dezember-2026/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMidkFVX3lxTFBiVWs4cFhnM0dQZFo3dnZ5WHBvMW1KQmx0ZE1RcC1rN09KMkRDbHI2WVdKQzVvcFpaVE42Nms3LXgzMHFncXhTbGtMZjZRdTdrLWt2WHRGbE5aMlI3d2",
       "topic": "Honor Huawei",
       "title": "HUAWEI Mate X7: Update bringt den Dezember-Sicherheitspatch",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2026-12-18T06:28:26.000Z",
-      "summary": "Kurz vor den Feiertagen legt HUAWEI nochmal nach und versorgt sein Foldable-Flaggschiff mit frischer Software. Für das HUAWEI Mate X7 wird ab sofort ein neues Update ausgerollt, das das Gerät auf den aktuellen Sicherheitsstand bringt. Die Eckdaten im Überblick",
-      "url": "https://www.huaweiblog.de/news/huawei-mate-x7-update-dezember-2026/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/HUAWEI-Mate-X7-Firmwareupdate-Dezember-2026-453x1024.jpg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiVWs4cFhnM0dQZFo3dnZ5WHBvMW1KQmx0ZE1RcC1rN09KMkRDbHI2WVdKQzVvcFpaVE42Nms3LXgzMHFncXhTbGtMZjZRdTdrLWt2WHRGbE5aMlI3d2U3aEhDSzlPRkVLYjl0Zm51b3NMVHBMSXc?oc=5",
+      "image": ""
     },
     {
-      "id": "Honor Huawei:https://www.huaweiblog.de/firmware/huawei-pura-70-ultra-erhaelt-den-sicherheitspatch-dezember-2026/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDhDN3hZVGxsRDJVT0d6dTRFSDNEWlJJT0pSQ3p3VjF0S0E2dXlQaVF3WFVhTEVSZjZhUF9fVnl4VHROMnZwbkxWX2VyS0xIdkZTdXpXTUhHUHZKX0",
       "topic": "Honor Huawei",
       "title": "HUAWEI Pura 70 Ultra erhält den Sicherheitspatch Dezember 2026",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2026-12-17T17:00:00.000Z",
-      "summary": "Heute hat uns die Nachricht zur neuen Firmware des HUAWEI Pura 70 Ultra erreicht: EMUI 14.2.0.255 ist da und bringt die Sicherheitspatches vom Dezember 2026. Mit 337 MB ist das Paket schnell geladen. Ein WLAN empfehle ich trotzdem. Denkt auch an eure sensiblen",
-      "url": "https://www.huaweiblog.de/firmware/huawei-pura-70-ultra-erhaelt-den-sicherheitspatch-dezember-2026/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/EMUI_Update_400x1000.jpg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcDhDN3hZVGxsRDJVT0d6dTRFSDNEWlJJT0pSQ3p3VjF0S0E2dXlQaVF3WFVhTEVSZjZhUF9fVnl4VHROMnZwbkxWX2VyS0xIdkZTdXpXTUhHUHZKX0lxOEZWalpTaWNfem5Vd3J4a2dkbEZ4Y2pWWHZlaWwtRGtscTRFWFBiZWNCR2gtbkUxUkhwd25DeHdMTlgtWmltU3V4?oc=5",
+      "image": ""
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMizgFBVV95cUxPMHZmeTNlQzN1SWFOZDVHSGd6b3RfX1FqTmx6Ni1FNmRBWEtKeDRhdnRVN1YyeUw4NlVDeXdmQnB0elRzR0xiTzhsTC1ETHhpdGcyemdMY05kN0xNZ0",
@@ -2877,7 +2883,8 @@
       "date": "2026-12-15T12:10:24.000Z",
       "summary": "Bis zu 21 Tage Akkulaufzeit – damit wirbt HUAWEI ganz oben auf der Produktseite der Watch GT 7 Pro. In unserem fünfwöchigen Test kam sie im Alltag tatsächlich auf 14 Tage. Klingt nach Knockout für Apple. Aber eine GT mit einer Apple Watch zu vergleichen, heißt",
       "url": "https://www.huaweiblog.de/news/zwei-wochen-akku-bei-huawei-uhren-aber-zu-welchem-preis/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2025/10/Titelbild_HUAWEI_WatchGT6_Test-1024x591.jpg"
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2025/10/Titelbild_HUAWEI_WatchGT6_Test-1024x591.jpg",
+      "cached": true
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXp6MzFic1Zpa0FET18xTEJrSEZabHdIQXQ3LXo4R3F5b1JacEl4U2xlNFpWQk1JZzVWVGNxbUhPVWltNXM0ZFAwNnR3cHA1VUpPa3R6X05pN1lzU0",
@@ -2924,6 +2931,17 @@
       "image": ""
     },
     {
+      "id": "E-Bike:https://news.google.com/rss/articles/CBMieEFVX3lxTFBadThrV2hwWExpM3hxMXUwSUs2ZW5SRlVlWUdNUFpOTjdnV0x4LTM1eW5DR2NCWHJfZzhKblN5VlByQnVIWEh0V0JPSEVxV1lKY2lXaEJCZ1Z2bFFTZWlCS1Fq",
+      "topic": "E-Bike",
+      "title": "48,5 Prozent Strafzoll: Warum so viele Bikes erst in Europa fertig werden",
+      "source": "MTB-News.de",
+      "feed": "Google News E-Bike",
+      "date": "2026-12-28T10:02:04.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBadThrV2hwWExpM3hxMXUwSUs2ZW5SRlVlWUdNUFpOTjdnV0x4LTM1eW5DR2NCWHJfZzhKblN5VlByQnVIWEh0V0JPSEVxV1lKY2lXaEJCZ1Z2bFFTZWlCS1FqM3FxeGFXVUhsbjRGMmpoQWFHZXhTYw?oc=5",
+      "image": ""
+    },
+    {
       "id": "E-Bike:https://www.emtb-news.de/news/fahrradproduktion-europa-2025-statistik/",
       "topic": "E-Bike",
       "title": "EU-Fahrradproduktion 2025: Auf ein E-Bike kommen über fünf Fahrräder!",
@@ -2932,7 +2950,8 @@
       "date": "2026-12-28T10:00:56.000Z",
       "summary": "10,4 Mio. Räder aus der EU: Rumänien führt, und „produziert“ heißt meist nur montiert.",
       "url": "https://www.emtb-news.de/news/fahrradproduktion-europa-2025-statistik/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/fahrradproduktion-europa-2025-statistik/",
@@ -2976,7 +2995,8 @@
       "date": "2026-12-27T09:00:50.000Z",
       "summary": "Mit Pivot-E-MTBs und ortskundigen Guides geht’s für Bernard Kerr und seine Freunde auf die Trails von Finale Ligure.",
       "url": "https://www.emtb-news.de/news/bernard-kerr-finale-ligure-e-mtb/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMipwFBVV95cUxOTFdXN3p4QnlOaFlWdURLdm1hWmRNSG9wY0lZbHZmYnJXSWpxYkg4bzFQcEFIbVRNTVUtV29IYXBsT0FHcmZNanNtLVlWV0JIZm5YM3kwYzlnMWRhVUM5NXpn",
@@ -3009,18 +3029,8 @@
       "date": "2026-12-26T09:00:03.000Z",
       "summary": "Bergauf zieht Hayden Cavanah ein zweites Bike, bergab wartet im Bikepark Kanuga ein rund 15 Meter weiter Sprung.",
       "url": "https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg"
-    },
-    {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMid0FVX3lxTFBpQzMwcGNxYkpsRFRfVzdKc3hOdVF1eEJHbC1CdVQ3MGo4Z1lJZ2dySjdwMWtvZ3BJWDZYc2dxVkpkTVF5SlVxbVR4M1FSTFNSMmFJVjBWUFh5M2V6SGp0d3Rp",
-      "topic": "E-Bike",
-      "title": "Vom Prüfbericht zum Pedelec",
-      "source": "openPR.de",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-25T11:16:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpQzMwcGNxYkpsRFRfVzdKc3hOdVF1eEJHbC1CdVQ3MGo4Z1lJZ2dySjdwMWtvZ3BJWDZYc2dxVkpkTVF5SlVxbVR4M1FSTFNSMmFJVjBWUFh5M2V6SGp0d3RpSUdkOVVLcGhZY3JkdFMwcmFKSXpZ?oc=5",
-      "image": ""
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
@@ -3031,7 +3041,8 @@
       "date": "2026-12-25T09:00:24.000Z",
       "summary": "Matt und Jono Jones stellen sich fünf Aufgaben auf Brendan Faircloughs Hometrails. Schon die erste Kurve hat es in sich.",
       "url": "https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
@@ -3042,7 +3053,8 @@
       "date": "2026-12-24T09:00:59.000Z",
       "summary": "Am Klínovec fahren Lukas Knopf und Danny zwei unpräparierte Skipisten hinunter. Der Schnee reicht bis zur Bremsscheibe.",
       "url": "https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
@@ -3053,7 +3065,8 @@
       "date": "2026-12-23T10:25:28.000Z",
       "summary": "Die Forx Nox wiegt rund 90 g mehr als die gleich lange Hex 2. Was bringen die geschlossenen Kurbelarme?",
       "url": "https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
@@ -3064,7 +3077,8 @@
       "date": "2026-12-23T07:47:00.000Z",
       "summary": "In der neuen TQ-App vergleicht ihr die drei Fahrmodi direkt. Der Ride-Screen zeigt jetzt auch die Tageskilometer.",
       "url": "https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/tq-praesentiert-neue-e-bike-app-2-0-fuer-alle-aktuellen-antriebssysteme/673570/",
@@ -3086,7 +3100,8 @@
       "date": "2026-12-22T09:00:54.000Z",
       "summary": "Nach den Craft Bike Days baut Dedicated die ersten 25 Faster. Das E-Enduro aus Siegen kostet ab 12.899 €.",
       "url": "https://www.emtb-news.de/news/dedicated-faster-serie-infos-preise/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/kellys-drei-jahre-garantie-auf-panasonic-gxm-antriebe/673567/",
@@ -3108,7 +3123,8 @@
       "date": "2026-12-22T06:00:34.000Z",
       "summary": "Wasserbremse, Linkage-Federgabel, Druckluft-Schaltung & Co.: Diese Bike-Innovationen sind von der Bildfläche verschwunden.",
       "url": "https://www.emtb-news.de/news/14-verrueckte-irrwege-der-bike-industrie/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/atherton-bikes-brand-neustart-produktion/",
@@ -3119,7 +3135,8 @@
       "date": "2026-12-21T09:34:58.000Z",
       "summary": "Atherton will ab Februar 2027 wieder E-MTBs verschicken. Im März soll die MTB-Produktion anlaufen.",
       "url": "https://www.emtb-news.de/news/atherton-bikes-brand-neustart-produktion/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/cb81f4b4f958926bd309b13e05c0f4a896c949c4-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/cb81f4b4f958926bd309b13e05c0f4a896c949c4-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/moenchsweg-mit-dem-e-bike-durch-den-norden-deutschlands/673533/",
@@ -3266,7 +3283,8 @@
       "summary": "------- Der Beitrag 20 einfache Rezepte für deinen perfekten Silvester-Abend stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/20-einfache-rezepte-fur-silvester/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2023/09/Laugenstangen-ueberbacken_0077.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.s-kueche.com/2026/12/lachsroellchen-mit-frischkaese/",
@@ -3314,7 +3332,8 @@
       "summary": "Mein Sonntagsbrötchen-Rezept sorgt für herrlichen Brötchenduft und ein leckeres Frühstück – ganz gemütlich zu Hause. The post Sonntagsbrötchen selber backen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/sonntagsbroetchen/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.gaumenfreundin.de/mini-thunfisch-sandwiches/",
@@ -3350,7 +3369,8 @@
       "summary": "Meine Zwiebelmarmelade aus roten Zwiebeln überzeugt mit karamelliger Süße, fruchtiger Säure und einem wunderbar feinen Aroma. The post Zwiebelmarmelade selber machen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/zwiebelmarmelade/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Zwiebelmarmelade-Rezept-2.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.gaumenfreundin.de/blaetterteig-haeppchen/",
@@ -3398,7 +3418,8 @@
       "summary": "------- Der Beitrag Nachtisch für Weihnachten: 12 einfache Desserts zum Vorbereiten stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/nachtisch-weihnachten/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2023/10/Lotus-Cheesecake-16.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.s-kueche.com/2026/12/festliche-sossen/",
@@ -3422,7 +3443,8 @@
       "summary": "Bratapfel mit Marzipan aus der Heißluftfritteuse: kleine Äpfel mit einer Füllung aus Marzipan, Mandeln und Zimt, bei 160 °C in 20 bis 25 Minuten gegart. Dazu selbstgemachte Vanillesoße. ------- Der Beitrag Bratapfel aus dem Airfryer – mit Marzipan-Mandel-Füllu",
       "url": "https://www.einfachmalene.de/bratapfel-airfryer-marzipan/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Bratapfel-mit-Marzipan-13-683x1024.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.malteskitchen.de/eierpunsch-weihnachtsmarkt/",
@@ -3470,7 +3492,8 @@
       "summary": "Weihnachts-Crunch aus Popcorn, weißer Schokolade, Brezeln und Schokolinsen: ohne Backen, schnell fest und in Tüten ein Geschenk aus der Küche. ------- Der Beitrag Weihnachts-Crunch – Popcorn mit weißer Schokolade stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/weihnachts-crunch-popcorn/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Weihnachts-Crunch-Popcorn-mit-weisser-Schokolade-1-683x1024.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://emmikochteinfach.de/himbeertraum/",
@@ -3482,7 +3505,8 @@
       "summary": "Der süße Himbeertraum, ein geschichtetes Dessert im Glas, ist der perfekte Abschluss nach einer herzhaften Mahlzeit. The post Himbeertraum – fruchtiges Schichtdessert appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/himbeertraum/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Himbeertraum-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.s-kueche.com/2026/12/daenische-karamellisierte-kartoffeln/",
@@ -3518,7 +3542,8 @@
       "summary": "Aus einem Mürbeteig backst du zehn Sorten Plätzchen: mit Prägerolle, Mehrfachausstecher und Teigrad formen, dann tauchen, bestreuen und verzieren. ------- Der Beitrag Mürbeteig Plätzchen Grundrezept – 1 Teig, 10 Sorten stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/muerbeteig-plaetzchen-10-sorten/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Muerbeteig-Plaetzchen-Auswahl-86-1024x683.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://emmikochteinfach.de/gluehweinkuchen/",
@@ -3530,7 +3555,8 @@
       "summary": "Saftiger Glühweinkuchen mit Rotwein, Schokolade und winterlichen Gewürzen – ein herrlich aromatischer Genuss zur Weihnachtszeit! The post Glühweinkuchen mit Zuckerguss appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/gluehweinkuchen/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Gluehweinkuchen-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.s-kueche.com/2026/12/franzoesischer-kartoffelsalat-mit-senf-vinaigrette/",
@@ -3554,7 +3580,8 @@
       "summary": "Wenn durch den ganzen Raum der Duft von geschmolzenem Käse zieht, kehrt mit einem großen Topf Käsefondue die Gemütlichkeit ein. The post Schweizer Käsefondue selber machen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/kaesefondue/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Kaesefondue-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.einfachmalene.de/kinderschokolade-dessert/",
@@ -3566,7 +3593,8 @@
       "summary": "Kinderschokolade Dessert für Weihnachten: Mascarpone-Quark-Creme mit geschmolzener Kinderschokolade, im Glas geschichtet. Ohne Backen, in 25 Minuten fertig. ------- Der Beitrag Schnelle Idee für Weihnachten – Kinderschokolade Dessert im Glas stammt vom Blog Ei",
       "url": "https://www.einfachmalene.de/kinderschokolade-dessert/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Kinderschokolade-Dessert-10-683x1024.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://emmikochteinfach.de/vitello-tonnato/",
@@ -3578,7 +3606,8 @@
       "summary": "Diese feine Vorspeise kannst du ganz einfach zu Hause selber machen, deine Gäste werden garantiert begeistert sein. The post Vitello Tonnato – italienischer Vorspeisen-Klassiker appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/vitello-tonnato/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/11/Vitello-Tonnato-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/champagnerroggenbrot/id=67e2dfaf3a515908a211bb6a",
@@ -4356,6 +4385,17 @@
       "image": "https://i0.wp.com/www.mobiflip.de/wp-content/uploads/2026/12/shelly-gen4.jpg?fit=690%2C431&ssl=1"
     },
     {
+      "id": "Smart Home:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnY5bG9iYzRCREEzYkhLM2R6cUNvMkNNbng1ekxZRk9ZNUJTblJLZTBpU0RTRGt0Tk9aeVNnc0NKTndjUGtWY3pxT2U3X1VleUVLNXVYRWVsZFBSaTlW",
+      "topic": "Smart Home",
+      "title": "Ledvance Smart+ | Über HACS steuerst du WLAN-Lampen jetzt lokal mit Home Assistant",
+      "source": "SmarthomeAssistent",
+      "feed": "Google News Smart Home",
+      "date": "2026-12-28T14:37:12.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnY5bG9iYzRCREEzYkhLM2R6cUNvMkNNbng1ekxZRk9ZNUJTblJLZTBpU0RTRGt0Tk9aeVNnc0NKTndjUGtWY3pxT2U3X1VleUVLNXVYRWVsZFBSaTlWdDhMUkdqcU00d2tzRnczLUFqUDlTYU4wR3J1Qm5Ja0xwTGZmZ0MzamFa?oc=5",
+      "image": ""
+    },
+    {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMidEFVX3lxTFBNU01PMTJYeThySkxLRTdtRGZPNkxBVURMby1TUkNQeEFDcU9oa09seFdUdXhTck1Xd3BtMlVPX2U5b0hxT0Y3c2VteVNSRnZKeHhDeDNSX3dTQjZZZEF6",
       "topic": "Smart Home",
       "title": "Smart Home mit MCP steuern: Homey & Home Assistant",
@@ -4628,17 +4668,6 @@
       "date": "2026-12-16T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVnhTNWR2NmJnakZKRVlMNlRiT2dadUVVMFg0ZW9YUnVNTTJDenVZam52eVEtVy1UTGJFeTUyNGUtMS1hRFRxblI5VThGa053TFBsbnNyQ0tldzZuNDFKWmJkSzkwUUZiemRoM3lZOWF5NDZYbFRER3hZb0l2bHBYbURzMGTSAYoBQVVfeXFMTXJxQV9XSFVLRHdoVEFSSndyWHUyLS01bV8xNlZ2ckpqRjJiZEYzQ0lnRmkyY25ST2tfbHNzTTc3WVQ1c0JpUF9Sck1FM0dFRmttRDA0cXcwRGY0MGt3VXZjaVdIbFExWGRjVmxNMkxfZGx6VzlQeHpGVXdycEw5M0hiOTVMWDlDUkFR?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Smart Home:https://news.google.com/rss/articles/CBMiekFVX3lxTFB3Ny1CS3FJNXktLWFyQkw2TkdGRE5hdUR4UFlnWlR4UzlLbTJpRkxXdXgyd1RPY0l2MlZleGlicTZOVG9zZUhEaFRGb1dVWG1tOGNsVnBQeGFCaFB6THRx",
-      "topic": "Smart Home",
-      "title": "Home Assistant: SmartThings nur noch mit bezahltem Samsung-Tarif",
-      "source": "Pokipsie Network",
-      "feed": "Google News Smart Home",
-      "date": "2026-12-16T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3Ny1CS3FJNXktLWFyQkw2TkdGRE5hdUR4UFlnWlR4UzlLbTJpRkxXdXgyd1RPY0l2MlZleGlicTZOVG9zZUhEaFRGb1dVWG1tOGNsVnBQeGFCaFB6THRxT0JpWEZsLVJpeFpMQkd4aVNDRTRRSmJEQW1R?oc=5",
       "image": ""
     },
     {
