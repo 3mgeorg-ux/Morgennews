@@ -49,7 +49,7 @@ export const FEEDS = {
   "Digital": [HEISE,GOLEM,feed("Teltarif","https://www.teltarif.de/feed/news/20.rss2"),feed("Notebookcheck","https://www.notebookcheck.com/News.37.100.html"),feed("Netzwelt","https://feeds.feedburner.com/netzwelt"),feed("PC-WELT","https://www.pcwelt.de/feed?story_types=news%2Cfeature"),feed("Caschys Blog","https://stadt-bremerhaven.de/feed/"),feed("t-online Digital","https://www.t-online.de/digital/feed.rss")],
   "Honor Huawei": [feed("Huawei Blog","https://www.huaweiblog.de/feed/"),google("Honor","(Honor Smartphone OR Honor Tablet OR Honor Magic) when:30d"),google("Huawei","(Huawei Smartphone OR Huawei MatePad OR Huawei Watch) when:30d")],
   "E-Bike": [feed("wattmoves","https://wattmoves.de/feed/"),feed("Pedelec & Elektro-Fahrrad","https://www.pedelec-elektro-fahrrad.de/feed/"),feed("eMTB-News","https://www.emtb-news.de/news/feed/"),feed("Nimms Rad","https://www.nimms-rad.de/news/feed/"),google("Google News E-Bike","(E-Bike OR Pedelec OR Brose E-Bike) when:14d")],
-  "Kochen": [feed("Gaumenfreundin","https://www.gaumenfreundin.de/feed/"),feed("Einfach Malene","https://www.einfachmalene.de/feed/"),feed("Emmi kocht einfach","https://emmikochteinfach.de/feed/"),feed("Chefkoch – Tagesrezepte","https://www.chefkoch.de/recipe-of-the-day/rss"),google("Google News Kochen","(Kochrezept OR Rezepte OR Kochtechnik) when:14d")],
+  "Kochen": [feed("Gaumenfreundin","https://www.gaumenfreundin.de/feed/"),feed("Einfach Malene","https://www.einfachmalene.de/feed/"),feed("Emmi kocht einfach","https://emmikochteinfach.de/feed/"),feed("S-Küche","https://www.s-kueche.com/feed/"),feed("Madame Cuisine","https://www.madamecuisine.de/feed/"),feed("Maltes Kitchen","https://www.malteskitchen.de/feed/"),feed("MakeItSweet","https://makeitsweet.de/feed/"),google("Google News Kochen","(Kochrezept OR Rezepte OR Kochtechnik) when:14d")],
   "Brot backen": [feed("Plötzblog","https://www.ploetzblog.de/feed"),feed("Brotbackliebe und mehr","https://brotbackliebeundmehr.com/feed/"),google("Google News Brot backen","(Sauerteig OR Brot backen OR Brötchen backen) when:30d")],
   "Ninja Küche": [
     google("Ninja Combi",'"Ninja Combi" (Rezept OR Tipps OR Anleitung OR Video)'),
@@ -263,10 +263,10 @@ export function parseFeedXml(xml,topic,src,now=Date.now()){
     if(src.google&&[titleKey(title),titleKey(title+" "+publisher)].includes(titleKey(summary)))summary="";
     const item={id:(topic+":"+url).slice(0,180),topic,title,source:publisher,feed:src.name,date:new Date(date).toISOString(),summary,url,image:extractImage(block,src.url)};
     if(topic==="Kochen"&&!src.google&&FEEDS.Kochen.some(s=>!s.google&&s.url===src.url&&s.name===src.name)){
-      // Rezeptkategorien echter Originalfeeds und der ausdrücklich als Tagesrezept
-      // veröffentlichte Chefkoch-Feed; dessen Datum bezeichnet die Tagesempfehlung.
-      const daily=src.url==="https://www.chefkoch.de/recipe-of-the-day/rss"&&/^https:\/\/www\.chefkoch\.de\/rezepte\/\d+\//i.test(url);
-      if(daily||categories.some(c=>/rezepte?/i.test(c)))item.recipeCategory=true;
+      // Anerkannte Rezeptkategorien ausschließlich in diesen eigenen RSS-Feeds.
+      const sourceCategories=src.name==="S-Küche"?/^(Dips|Aufstriche|Fisch|Party Food|Desserts|Saucen|Gemüse|Salate|Gebäck|Fleisch|Herzhaftes Soulfood)$/i:
+        src.name==="Madame Cuisine"?/^(Herzhaft bis Deftig|Kuchen|Weihnachtsplätzchen & Gebäck|Vegetarisch|Quiche & Tarte|Suppen & Eintöpfe)$/i:null;
+      if(categories.some(c=>/rezepte?/i.test(c)||(sourceCategories&&sourceCategories.test(c))))item.recipeCategory=true;
     }
     if(topic==="Ninja Küche")item.device=ninjaDevice(item);
     if(!badItem(item)&&relevant(item))articles.push(item);
