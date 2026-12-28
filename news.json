@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-27T22:45:10.170Z",
-  "checkedAt": "2026-12-27T22:45:10.170Z",
+  "generatedAt": "2026-12-28T02:27:46.471Z",
+  "checkedAt": "2026-12-28T02:27:46.471Z",
   "maxPerTopic": 30,
-  "totalArticles": 428,
+  "totalArticles": 426,
   "topics": [
     "Schlagzeilen",
     "Lokales",
@@ -29,20 +29,20 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 55,
-          "accepted": 55
+          "entries": 57,
+          "accepted": 57
         },
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 28,
-          "accepted": 28
+          "entries": 21,
+          "accepted": 21
         },
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 172,
-          "accepted": 170
+          "entries": 173,
+          "accepted": 171
         },
         {
           "name": "n-tv",
@@ -59,8 +59,8 @@
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 31,
-          "accepted": 31
+          "entries": 34,
+          "accepted": 34
         },
         {
           "name": "WELT",
@@ -114,14 +114,14 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 70,
+          "entries": 71,
           "accepted": 33
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 84
+          "accepted": 82
         }
       ]
     },
@@ -146,19 +146,19 @@
           "name": "n-tv Politik",
           "ok": true,
           "entries": 30,
-          "accepted": 17
+          "accepted": 20
         },
         {
           "name": "NIUS",
           "ok": true,
           "entries": 50,
-          "accepted": 17
+          "accepted": 16
         },
         {
           "name": "COMPACT",
           "ok": true,
           "entries": 10,
-          "accepted": 3
+          "accepted": 4
         },
         {
           "name": "NIUS (Google News)",
@@ -184,8 +184,8 @@
         {
           "name": "Tagesschau Wirtschaft",
           "ok": true,
-          "entries": 27,
-          "accepted": 27
+          "entries": 28,
+          "accepted": 28
         },
         {
           "name": "Deutschlandfunk Wirtschaft",
@@ -227,8 +227,8 @@
         {
           "name": "Google News Rente",
           "ok": true,
-          "entries": 99,
-          "accepted": 95
+          "entries": 100,
+          "accepted": 96
         }
       ]
     },
@@ -308,7 +308,7 @@
           "name": "Huawei",
           "ok": true,
           "entries": 100,
-          "accepted": 62
+          "accepted": 60
         }
       ]
     },
@@ -369,14 +369,14 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 98,
-          "accepted": 85
+          "entries": 96,
+          "accepted": 83
         }
       ]
     },
     {
       "topic": "Brot backen",
-      "count": 29,
+      "count": 27,
       "failed": 0,
       "feeds": [
         {
@@ -395,7 +395,7 @@
           "name": "Google News Brot backen",
           "ok": true,
           "entries": 36,
-          "accepted": 14
+          "accepted": 13
         }
       ]
     },
@@ -413,7 +413,7 @@
         {
           "name": "Ninja CREAMi",
           "ok": true,
-          "entries": 32,
+          "entries": 31,
           "accepted": 0
         },
         {
@@ -433,12 +433,13 @@
     {
       "topic": "Gastro/Kita",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "Gourmet Report",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 10,
+          "accepted": 8
         },
         {
           "name": "Gastro.de",
@@ -450,7 +451,7 @@
           "name": "Gastro Fachmedien",
           "ok": true,
           "entries": 100,
-          "accepted": 25
+          "accepted": 22
         },
         {
           "name": "Kita Verpflegung",
@@ -511,8 +512,8 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 49,
-          "accepted": 33
+          "entries": 48,
+          "accepted": 32
         }
       ]
     },
@@ -543,341 +544,341 @@
           "name": "Google News ChatGPT",
           "ok": true,
           "entries": 100,
-          "accepted": 95
+          "accepted": 94
         }
       ]
     }
   ],
   "articles": [
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/video-1707430.html",
-      "topic": "Schlagzeilen",
-      "title": "Der Winter nach der Flutkatastrophe in Nepal",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-27T22:36:30.000Z",
-      "summary": "Der Winter nach der Flutkatastrophe in Nepal",
-      "url": "https://www.tagesschau.de/tagesthemen/video-1707430.html",
-      "image": "https://images.tagesschau.de/image/b94b1cd0-87a9-47dd-ab07-8cf8329a2ab4/AAABormliMc/AAABnSSvrFg/16x9-big/sendungsbild-1848638.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/tt-13068.html",
-      "topic": "Schlagzeilen",
-      "title": "tagesthemen",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-27T22:36:01.000Z",
-      "summary": "tagesthemen",
-      "url": "https://www.tagesschau.de/tagesthemen/tt-13068.html",
-      "image": "https://images.tagesschau.de/image/c5187776-10f8-46a8-89a4-fee44d2ed908/AAABormlFJA/AAABnSSvrFg/16x9-big/sendungsbild-1848636.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Schlagzeilen",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-27T22:34:00.000Z",
-      "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
-      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
-      "image": "https://www.zdfheute.de/assets/zdfheute-keyvisual-100~384x216?cb=1695027601231"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/video-1707428.html",
-      "topic": "Schlagzeilen",
-      "title": "Erneut Ausschreitungen bei Protesten gegen Israels neue Regierung",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-27T22:33:59.000Z",
-      "summary": "Erneut Ausschreitungen bei Protesten gegen Israels neue Regierung",
-      "url": "https://www.tagesschau.de/tagesthemen/video-1707428.html",
-      "image": "https://images.tagesschau.de/image/87b5a082-f293-4bb5-beba-68be9fd308dc/AAABormiths/AAABnSSvrFg/16x9-big/sendungsbild-1848632.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-102.html",
       "topic": "Schlagzeilen",
       "title": "Abstimmung - Studentenlisten-Kandidat Saicic gewinnt Präsidentenwahl in Serbien",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "In Serbien wird der Hochschulprofessor Saicic von der Studentenliste neuer Präsident des Landes. Nach Angaben des Wahlforschungsinstituts CRTA erhielt er knapp 84 Prozent der Stimmen. Mehr als 6,4 Millionen Menschen waren zur Wahl aufgerufen.",
-      "url": "https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-100.html",
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "In Serbien steht der Präsidentschaftskandidat der Studentenliste, Saičić, vor einem deutlichen Wahlsieg. Laut offiziellen Teilergebnissen kann der 65-jährige Chemieprofessor mit rund 84 Prozent der Stimmen rechnen.",
+      "url": "https://www.deutschlandfunk.de/studentenlisten-kandidat-saicic-gewinnt-praesidentenwahl-in-serbien-102.html",
       "image": "https://bilder.deutschlandfunk.de/c8/7c/57/05/c87c5705-23bf-4c78-9111-00b24a0f6916/saicic-serbien-100-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/aussenminister-wadephul-fordert-von-israel-mehr-hilfslieferungen-fuer-die-bevoelkerung-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/gruene-planen-abstimmung-zu-afd-pruefung-im-bundestag-union-und-spd-droht-belastungstest-100.html",
       "topic": "Schlagzeilen",
-      "title": "Gazastreifen - Außenminister Wadephul fordert von Israel mehr Hilfslieferungen für die Bevölkerung",
+      "title": "Parteienverbot - Grüne planen Abstimmung zu AfD-Prüfung im Bundestag - Union und SPD droht Belastungstest",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Außenminister Wadephul hat die neue israelische Regierung aufgefordert, ihre Zusagen für mehr humanitäre Hilfe im Gazastreifen schnell umzusetzen.",
-      "url": "https://www.deutschlandfunk.de/aussenminister-wadephul-fordert-von-israel-mehr-hilfslieferungen-fuer-die-bevoelkerung-100.html",
-      "image": "https://bilder.deutschlandfunk.de/4b/f8/f3/85/4bf8f385-e322-4100-beac-4be7647a4720/bundesaussenminister-wadephul-102-1920x1920.jpg"
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Die Grünen im Bundestag treffen Vorbereitungen für eine Abstimmung über die Prüfung eines AfD-Verbots. Nach Angaben der Deutschen Presse-Agentur erklärte Fraktionschefin Dröge, den Abgeordneten der Partei sei signalisiert worden, dass der Zeitpunkt gekommen se",
+      "url": "https://www.deutschlandfunk.de/gruene-planen-abstimmung-zu-afd-pruefung-im-bundestag-union-und-spd-droht-belastungstest-100.html",
+      "image": "https://bilder.deutschlandfunk.de/62/13/94/8a/6213948a-329b-49b9-9aac-ebdbd3869153/katharina-droege-108-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/abgeschossenes-flugobjekt-war-russischer-marschflugkoerper-vom-typ-kh-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/wahlforscher-jung-wirft-kanzler-merz-schwere-fuehrungsfehler-vor-100.html",
       "topic": "Schlagzeilen",
-      "title": "Ermittlungen in Finnland - Abgeschossenes Flugobjekt war russischer Marschflugkörper vom Typ KH-101",
+      "title": "CDU - Wahlforscher Jung wirft Kanzler Merz schwere Führungsfehler vor",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Bei dem am Mittwoch über Finnland abgeschossenen Flugobjekt handelt es sich um einen russischen Marschflugkörper vom Typ KH-101.",
-      "url": "https://www.deutschlandfunk.de/abgeschossenes-flugobjekt-war-russischer-marschflugkoerper-vom-typ-kh-100.html",
-      "image": "https://bilder.deutschlandfunk.de/fb/71/fb/2a/fb71fb2a-aaa2-4f73-91fc-218e31716ae2/finnlands-praesident-stubb-marschflugkoerper-100-1920x1920.jpg"
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "CDU/Wahlforscher Jung wirft Kanzler Merz schwere Führungsfehler vor",
+      "url": "https://www.deutschlandfunk.de/wahlforscher-jung-wirft-kanzler-merz-schwere-fuehrungsfehler-vor-100.html",
+      "image": "https://bilder.deutschlandfunk.de/bc/a2/b8/b0/bca2b8b0-ad10-4215-9b04-1774cb917c70/merz-208-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/rosskopf-gdp-bundespolizei-verstaerkt-grenzkontrollen-vor-silvester-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/vonovia-chef-mucic-lehnt-gespraeche-mit-die-linke-vorerst-ab-100.html",
       "topic": "Schlagzeilen",
-      "title": "Illegale Feuerwerkskörper - Roßkopf (GdP): \"Bundespolizei verstärkt Grenzkontrollen vor Silvester\"",
+      "title": "Geplante Enteignungen - Vonovia-Chef Mucic lehnt Gespräche mit Die Linke vorerst ab",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Die Bundespolizei und der Zoll verstärken vor dem Jahreswechsel ihre Kontrollen an den Grenzen, um die Einfuhr illegaler Feuerwerkskörper einzudämmen.",
-      "url": "https://www.deutschlandfunk.de/rosskopf-gdp-bundespolizei-verstaerkt-grenzkontrollen-vor-silvester-100.html",
-      "image": "https://bilder.deutschlandfunk.de/08/f5/54/4b/08f5544b-58f0-415a-b1f7-dd3f8ed41f6f/rosskopf-gewerkschaft-der-polizei-100-1920x1920.jpg"
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Der Vorstandsvorsitzende des größten deutschen Immobilienkonzerns Vonovia, Mucic, hat weitere Gespräche mit der Partei Die Linke über die Wohnungspolitik in Berlin vorerst abgelehnt.",
+      "url": "https://www.deutschlandfunk.de/vonovia-chef-mucic-lehnt-gespraeche-mit-die-linke-vorerst-ab-100.html",
+      "image": "https://bilder.deutschlandfunk.de/00/c7/25/96/00c72596-cad3-450b-8e38-1ab2c79f51f6/vonovia-mucic-100-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/ausschreitungen-vor-geplanter-rueckkehr-hasinas-nach-bangladesch-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/bildungsurlaub-ab-januar-auch-in-sachsen-wirtschaftsminister-panter-nennt-regelung-fair-und-zeitgema-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Arbeitsmarkt - Bildungsurlaub ab Januar auch in Sachsen: Wirtschaftsminister Panter nennt Regelung fair und zeitgemäß",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Sachsens Wirtschaftsminister Panter hat den gesetzlichen Anspruch auf Bildungsurlaub ab dem 1. Januar als ausgewogenen Schritt für Arbeitnehmer und Betriebe bezeichnet.",
+      "url": "https://www.deutschlandfunk.de/bildungsurlaub-ab-januar-auch-in-sachsen-wirtschaftsminister-panter-nennt-regelung-fair-und-zeitgema-100.html",
+      "image": "https://bilder.deutschlandfunk.de/5d/9d/7c/66/5d9d7c66-8f2e-4ff6-b4ac-0ec2cb3737bc/dirk-panter-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/immer-nur-whatsapp-chaos-computer-club-raet-elterngruppen-zur-alternative-100.html",
+      "topic": "Schlagzeilen",
+      "title": "CCC - Immer nur WhatsApp? Chaos Computer Club rät Elterngruppen zur Alternative",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Die Sprecherin des Chaos Computer Clubs, Eickstädt, hat vor der weiteren Machtkonzentration bei großen Technologiekonzernen gewarnt.",
+      "url": "https://www.deutschlandfunk.de/immer-nur-whatsapp-chaos-computer-club-raet-elterngruppen-zur-alternative-100.html",
+      "image": "https://bilder.deutschlandfunk.de/32/c0/c3/9a/32c0c39a-9125-4744-b7b0-425590c9911a/chaos-computer-club-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/endometriose-modellregion-saarland-zwischenbilanz-faellt-gemischt-aus-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Frauengesundheit - Endometriose-Modellregion Saarland: Zwischenbilanz fällt gemischt aus",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Rund ein Jahr nach dem Landtagsbeschluss zum Ausbau des Saarlands zur Endometriose-Modellregion fällt die Zwischenbilanz gemischt aus.",
+      "url": "https://www.deutschlandfunk.de/endometriose-modellregion-saarland-zwischenbilanz-faellt-gemischt-aus-100.html",
+      "image": "https://bilder.deutschlandfunk.de/b5/37/03/2f/b537032f-b511-4a27-83d8-52d763bd6c32/frauen-maenner-gesundheit-endometriose-menopause-ungleichheit-forschung-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/graeueltaten-an-christen-mutmassliche-dschihadisten-enthaupten-nach-ueberfall-auf-gottesdienst-minde-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Mosambik - Gräueltaten an Christen: Mutmaßliche Dschihadisten enthaupten nach Überfall auf Gottesdienst mindestens 34 Menschen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "In Mosambik haben offenbar dschihadistische Terroristen Gräueltaten an Christen verübt.",
+      "url": "https://www.deutschlandfunk.de/graeueltaten-an-christen-mutmassliche-dschihadisten-enthaupten-nach-ueberfall-auf-gottesdienst-minde-100.html",
+      "image": "https://bilder.deutschlandfunk.de/37/55/4e/c9/37554ec9-110e-4769-b39e-e40644325238/mosambik-104-768x768.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/foltervorwuerfe-im-kongo-militaer-verwehrt-ermittlern-zutritt-zu-mutmasslichen-geheimgefaengnissen-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Strafanzeige in Belgien - Foltervorwürfe im Kongo: Militär verwehrt Ermittlern Zutritt zu mutmaßlichen Geheimgefängnissen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "In der Demokratischen Republik Kongo erschwert das Militär offenbar die Aufklärung schwerer Foltervorwürfe gegen staatliche Sicherheitskräfte.",
+      "url": "https://www.deutschlandfunk.de/foltervorwuerfe-im-kongo-militaer-verwehrt-ermittlern-zutritt-zu-mutmasslichen-geheimgefaengnissen-100.html",
+      "image": "https://bilder.deutschlandfunk.de/78/e8/90/20/78e89020-7ea5-4c99-80c0-05ff0bd4b22b/felix-tshisekedi-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/malediven-heben-verbot-von-weihnachts-und-neujahrsfeiern-wieder-auf-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Nach internationaler Kritik - Malediven heben Verbot von Weihnachts- und Neujahrsfeiern wieder auf",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Die Malediven haben ein Verbot von Weihnachts- und Neujahrsfeiern wieder aufgehoben.",
+      "url": "https://www.deutschlandfunk.de/malediven-heben-verbot-von-weihnachts-und-neujahrsfeiern-wieder-auf-100.html",
+      "image": "https://bilder.deutschlandfunk.de/94/d1/27/f4/94d127f4-6544-437e-abc4-8a001e4c4e8f/malediven-israel-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/ausschreitungen-vor-geplanter-rueckkehr-hasinas-nach-bangladesch-102.html",
       "topic": "Schlagzeilen",
       "title": "Asien - Ausschreitungen vor geplanter Rückkehr Hasinas nach Bangladesch",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Kurz vor der angekündigten Rückkehr von Ex-Regierungschefin Hasina nach Bangladesch ist es zu Ausschreitungen gekommen.",
-      "url": "https://www.deutschlandfunk.de/ausschreitungen-vor-geplanter-rueckkehr-hasinas-nach-bangladesch-100.html",
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Die zum Tode verurteilte frühere Regierungschefin von Bangladesch, Hasina, will heute aus dem indischen Exil in ihre Heimat zurückkehren.",
+      "url": "https://www.deutschlandfunk.de/ausschreitungen-vor-geplanter-rueckkehr-hasinas-nach-bangladesch-102.html",
       "image": "https://bilder.deutschlandfunk.de/4e/c5/f2/f7/4ec5f2f7-2c53-453e-ad12-62c60aff1e52/bangladesch-ex-regierungschefin-hasina-100-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Nach den erneuten Protesten in Israel hat Regierungschef Eisenkot ein entschiedenes Vorgehen gegen gewalttätige Demonstranten und Unruhestifter angekündigt. Eisenkot sagte vor einer Sitzung des Kabinetts, Vertreter des gesamten politischen Spektrums seien aufg",
-      "url": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-102.html",
-      "image": "https://bilder.deutschlandfunk.de/f7/3f/91/3f/f73f913f-46ec-4d50-a75e-e87f56b8b525/telavviv-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/drei-tote-bei-unglueck-von-fluechtlingsschiff-vor-kreta-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Griechenland - Drei Tote bei Unglück von Flüchtlingsschiff vor Kreta",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Vor der griechischen Insel Kreta ist ein Schiff mit Dutzenden Flüchtlingen an Bord gesunken.",
-      "url": "https://www.deutschlandfunk.de/drei-tote-bei-unglueck-von-fluechtlingsschiff-vor-kreta-102.html",
-      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/ukraine-meldet-zwoelf-tote-nach-russischen-angriffen-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach Ende der Waffenruhe - Ukraine meldet zwölf Tote nach russischen Angriffen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Bei russischen Angriffen in der Ukraine sind nach Angaben der dortigen Behörden zehn Menschen getötet worden. In der frontnahen Region Donezk starben nach Angaben der Regionalverwaltung vier Menschen. Die Angriffe hätten zwei Hochhäuser teilweise zerstört und ",
-      "url": "https://www.deutschlandfunk.de/ukraine-meldet-zwoelf-tote-nach-russischen-angriffen-100.html",
-      "image": "https://bilder.deutschlandfunk.de/88/e5/22/e8/88e522e8-764b-47d6-8d1e-f783c64c10ea/kiew-ukraine-angriff-wohnhaus-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Libanon - Hisbollah warnt nach Tod von Generalstabschef vor gefährlichen Konsequenzen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Die islamistische Hibollah-Miliz hat nach der Tötung eines hochrangigen Kommandeurs durch Israel vor einer Eskalation gewarnt. In einer Erklärung hieß es, der Angriff werde gefährliche Konsequenzen für den Libanon und die gesamte Region haben. Auch der Iran ve",
-      "url": "https://www.deutschlandfunk.de/hisbollah-warnt-nach-tod-von-generalstabschef-vor-gefaehrlichen-konsequenzen-100.html",
-      "image": "https://bilder.deutschlandfunk.de/19/c3/ed/fb/19c3edfb-662a-40b3-9799-7aeb3f0adaa0/libanon-israel-angriffe-102-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-102.html",
       "topic": "Schlagzeilen",
       "title": "Karibik - Widerstand von Republikanern und Demokraten gegen möglichen US-Einsatz in Kuba",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
+      "date": "2026-12-28T02:20:04.000Z",
       "summary": "In den USA mehren sich die Stimmen, die vor einem möglichen US-Einsatz gegen Kuba warnen. Wie die britische Zeitung \"The Guardian\" berichtet, gibt es aus den Reihen sowohl der Republikaner als auch der Demokraten kritische Stimmen. Zuletzt hatte die Armee Tank",
-      "url": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-100.html",
+      "url": "https://www.deutschlandfunk.de/widerstand-von-republikanern-und-demokraten-gegen-moeglichen-us-einsatz-in-kuba-102.html",
       "image": "https://bilder.deutschlandfunk.de/5f/9c/96/49/5f9c9649-5097-4411-ae21-dc4795ca7861/515875901-100-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/anwesen-von-charles-de-gaulle-zu-historischem-denkmal-erklaert-102.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-doch-nicht-unterschreiben-102.html",
       "topic": "Schlagzeilen",
-      "title": "\"La Boisserie\" - Anwesen von Charles de Gaulle zu historischem Denkmal erklärt",
+      "title": "Wirtschaft - Trump will Exportkontrollgesetz doch nicht unterschreiben",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Das ehemalige Wohnhaus des früheren französischen Präsidenten de Gaulle ist zum historischen Denkmal erklärt worden.",
-      "url": "https://www.deutschlandfunk.de/anwesen-von-charles-de-gaulle-zu-historischem-denkmal-erklaert-102.html",
-      "image": "https://bilder.deutschlandfunk.de/ab/b4/07/85/abb40785-392c-49ff-bc1f-8fb9115aa4a7/la-boisserie-de-gaulle-100-1920x1920.jpg"
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "US-Präsident Trump verweigert seine Unterschrift unter das Exportkontrollgesetz für Hochleistungs-Computerchips.",
+      "url": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-doch-nicht-unterschreiben-102.html",
+      "image": "https://bilder.deutschlandfunk.de/0c/7c/7f/de/0c7c7fde-ef68-47e4-90db-7164edcab014/trump-match-act-100-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/weiterer-astronauten-einsatz-an-der-aussenseite-der-raumstation-iss-108.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-112.html",
       "topic": "Schlagzeilen",
-      "title": "Weltall - Weiterer Astronauten-Einsatz an der Außenseite der Raumstation ISS",
+      "title": "Proteste in Tel Aviv - Eisenkot kündigt entschiedenes Vorgehen gegen Gewalttäter an",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Zwei Astronauten der Internationalen Raumstation ISS haben einen weiteren Außeneinsatz begonnen.",
-      "url": "https://www.deutschlandfunk.de/weiterer-astronauten-einsatz-an-der-aussenseite-der-raumstation-iss-108.html",
-      "image": "https://bilder.deutschlandfunk.de/NO/VA/_c/37/NOVA_c372626304b85da25ffb86ffdcab0557/craft-13587369-asset-100-1920x1920.jpg"
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Nach den erneuten Protesten in Israel hat Regierungschef Eisenkot ein entschiedenes Vorgehen gegen gewalttätige Demonstranten und Unruhestifter angekündigt. Eisenkot sagte vor einer Sitzung des Kabinetts, Vertreter des gesamten politischen Spektrums seien aufg",
+      "url": "https://www.deutschlandfunk.de/eisenkot-kuendigt-entschiedenes-vorgehen-gegen-gewalttaeter-an-112.html",
+      "image": "https://bilder.deutschlandfunk.de/f7/3f/91/3f/f73f913f-46ec-4d50-a75e-e87f56b8b525/telavviv-100-1920x1920.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/bauernpraesident-wirbt-fuer-tierische-erzeugnisse-aus-der-region-102.html",
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/drei-tote-bei-unglueck-von-fluechtlingsschiff-vor-kreta-104.html",
       "topic": "Schlagzeilen",
-      "title": "Ernährung - Bauernpräsident wirbt für tierische Erzeugnisse aus der Region",
+      "title": "Griechenland - Drei Tote bei Unglück von Flüchtlingsschiff vor Kreta",
       "source": "Deutschlandfunk",
       "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "Der Präsident des Deutschen Bauernverbandes, Rukwied, hat dafür geworben, tierische Erzeugnisse aus der Umgebung zu beziehen.",
-      "url": "https://www.deutschlandfunk.de/bauernpraesident-wirbt-fuer-tierische-erzeugnisse-aus-der-region-102.html",
-      "image": "https://bilder.deutschlandfunk.de/NO/VA/_4/97/NOVA_497ad534d6416886bcc99aa848dd4060/craft-12807890-asset-100-1920x1920.jpg"
+      "date": "2026-12-28T02:20:04.000Z",
+      "summary": "Vor der griechischen Insel Kreta ist ein Schiff mit Dutzenden Flüchtlingen an Bord gesunken.",
+      "url": "https://www.deutschlandfunk.de/drei-tote-bei-unglueck-von-fluechtlingsschiff-vor-kreta-104.html",
+      "image": "https://bilder.deutschlandfunk.de/e1/06/7d/e2/e1067de2-6230-41ae-943b-92085b1ff504/die-nachrichten-kachel-2176-zu1224-100-768x768.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/chaos-computer-club-kongress-in-hamburg-begonnen-100.html",
+      "id": "Schlagzeilen:https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
       "topic": "Schlagzeilen",
-      "title": "Hacker-Szene - Chaos Computer Club Kongress in Hamburg begonnen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "In Hamburg hat der viertägige Jahreskongress des Chaos Computer Clubs begonnen.",
-      "url": "https://www.deutschlandfunk.de/chaos-computer-club-kongress-in-hamburg-begonnen-100.html",
-      "image": "https://bilder.deutschlandfunk.de/32/c0/c3/9a/32c0c39a-9125-4744-b7b0-425590c9911a/chaos-computer-club-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/viele-tote-und-verletzte-bei-gedraenge-vor-konzert-regierung-spricht-von-tragoedie-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Kamerun - Viele Tote und Verletzte bei Gedränge vor Konzert - Regierung spricht von Tragödie",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-27T22:31:55.000Z",
-      "summary": "In Kameruns Hauptstadt Jaunde sind bei einer Massenpanik vor einem Konzert mindestens 21 Menschen ums Leben gekommen.",
-      "url": "https://www.deutschlandfunk.de/viele-tote-und-verletzte-bei-gedraenge-vor-konzert-regierung-spricht-von-tragoedie-100.html",
-      "image": "https://bilder.deutschlandfunk.de/ea/aa/04/85/eaaa0485-822a-4346-a494-3263e75900a0/rapper-tiakola-frankreich-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/video-1707426.html",
-      "topic": "Schlagzeilen",
-      "title": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
+      "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
       "source": "Tagesschau",
       "feed": "Tagesschau",
-      "date": "2026-12-27T22:29:46.000Z",
-      "summary": "Sorgen vor einer möglichen Invasion des US-Militärs in Kuba",
-      "url": "https://www.tagesschau.de/tagesthemen/video-1707426.html",
-      "image": "https://images.tagesschau.de/image/c3a83995-20e8-4bbe-b8db-543454befa44/AAABormfma4/AAABnSSvrFg/16x9-big/sendungsbild-1848630.jpg?width=1920"
+      "date": "2026-12-28T02:17:21.000Z",
+      "summary": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.",
+      "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+      "image": "https://images.tagesschau.de/image/c635c7ba-ab83-4c69-a3af-c01990c33491/AAABoroqoEU/AAABnSSvrFg/16x9-big/kraene-104.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b31c1835a25007e0a36da3a/ukraine-krieg-russland-will-offenbar-an-waffenruhe-zu-neujahr-festhalten.html",
       "topic": "Schlagzeilen",
-      "title": "Aktuelles zum Krieg in der Ukraine",
+      "title": "Russland will offenbar an Waffenruhe zu Neujahr festhalten",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-28T02:12:07.000Z",
+      "summary": "An Weihnachten blieb das Hinterland der Ukraine weitgehend ruhig. Obwohl beide Seiten sich Verstöße an der Front vorwerfen, plane Russland weiterhin die nächste Feuerpause zu Silvester, heißt es aus dem Kreml.",
+      "url": "https://www.welt.de/politik/ausland/article6b31c1835a25007e0a36da3a/ukraine-krieg-russland-will-offenbar-an-waffenruhe-zu-neujahr-festhalten.html",
+      "image": "https://images.welt.de/6b31c1835a25007e0a36da3a/2e0783584c659d27f740e6decbb9154f-master/ci23x11-w1200/dpa-com-261228-935-1832550-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Kandidat der Studentenliste Saičić gewinnt Präsidentenwahl in Serbien",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-28T02:05:24.000Z",
+      "summary": "Im Oktober hatte die Studentenliste schon die Parlamentswahl in Serbien gewonnen, nun siegte ihr Kandidat Saičić bei der Präsidentschaftswahl. Nach vielen Jahren unter Machthaber Vucic hoffen viele Serben nun auf einen Neuanfang. Von Verena Fücker.",
+      "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html",
+      "image": "https://images.tagesschau.de/image/8aee4fb1-ddc9-45f4-a0b8-acd7d1fdc456/AAABorpW9qE/AAABnSSvrFg/16x9-big/saicic-104.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Kind-stuerzt-aus-Fahrgeschaeft-und-stirbt-id31682004.html",
+      "topic": "Schlagzeilen",
+      "title": "Tragisches Unglück in Frankreich: Kind stürzt aus Fahrgeschäft und stirbt",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-28T01:52:30.000Z",
+      "summary": "Eine siebenjährige kommt in einem Fahrgeschäft in Frankreich ums Leben. Die Polizei befragt mehrere Menschen zu dem Unglück. Weitere Hinweise sollen technische Untersuchungen geben.",
+      "url": "https://www.n-tv.de/panorama/Kind-stuerzt-aus-Fahrgeschaeft-und-stirbt-id31682004.html",
+      "image": "https://www.n-tv.de/img/31682005/1798426060/Img_4_3/250/430363639.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/oberstes-gericht-bestaetigt-verwaltungshaft-fuer-palaestinensischen-aktivisten-a-efd9c14c-924c-464d-90ca-0c3bed95c798#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Oberstes Gericht bestätigt Verwaltungshaft für palästinensischen Aktivisten",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T01:25:00.000Z",
+      "summary": "Der Palästinenser Mahdi Tunsi soll sechs Monate im Gefängnis bleiben. Laut Oberstem Gericht stellt der 26-jährige Student eine Gefahr für die Sicherheit Israels dar. Menschenrechtsorganisationen halten seine Inhaftierung für unrechtmäßig.",
+      "url": "https://www.spiegel.de/ausland/oberstes-gericht-bestaetigt-verwaltungshaft-fuer-palaestinensischen-aktivisten-a-efd9c14c-924c-464d-90ca-0c3bed95c798#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/4666ccc4-c35f-4fd6-bb0f-27e61d72e11f_w520_r2.08_fpx61.36_fpy50.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
       "source": "ZDFheute",
       "feed": "ZDFheute",
-      "date": "2026-12-27T22:26:00.000Z",
-      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
+      "date": "2026-12-28T01:16:00.000Z",
+      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/video-1707424.html",
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101589998/usa-news-trump-warnt-vor-kubas-raketen-und-drohnen.html",
       "topic": "Schlagzeilen",
-      "title": "Andreas Herz, ARD Wien, zzt. Belgrad, zum Ergebnis der serbischen Präsidentschaftswahl",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-27T22:21:27.000Z",
-      "summary": "Andreas Herz, ARD Wien, zzt. Belgrad, zum Ergebnis der serbischen Präsidentschaftswahl",
-      "url": "https://www.tagesschau.de/tagesthemen/video-1707424.html",
-      "image": "https://images.tagesschau.de/image/70aca412-b49a-4bd1-bea7-ef8822d3c993/AAABormYFvE/AAABnSSvrFg/16x9-big/sendungsbild-1848628.jpg?width=1920"
+      "title": "USA-News | Trump warnt vor Kubas Raketen und Drohnen",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-28T00:53:43.000Z",
+      "summary": "Sorgen vor einem US-Angriff auf Kuba wachsen. Präsident Trump warnt nun vor dem Waffenarsenal des Inselstaats. Alle Entwicklungen im Newsblog.",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101589998/usa-news-trump-warnt-vor-kubas-raketen-und-drohnen.html",
+      "image": "https://images.t-online.de/2026/12/9T2IRUxEKUGw/0x241:4632x2606/fit-in/1200x0/dc-trump-departs-to-new-jersey-jared-isaacman-administrator-national-aeronautics-and-space-administration-nasa-left-and-natalie-harp-executive-assistant-to-the-president-right-walk-to-board-marine-one-on-the-south-lawn-of-the-white-house-in-washington-dc-usa-en-route-the-127th-army-navy-football-game-in-east-rutherford-new-jersey-on-saturday-december-12-2026-credit-cnp-admedia-13-dec-2026-pictured-united-states-president-donald-j-trump-speaks-to-members-of-the-media-on-the-south-lawn-of.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/video-1707422.html",
+      "id": "Schlagzeilen:https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html",
       "topic": "Schlagzeilen",
-      "title": "Präsidentschaftswahl in Serbien: Radomir Saicic gewinnt mit deutlichem Vorsprung",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-27T22:20:33.000Z",
-      "summary": "Präsidentschaftswahl in Serbien: Radomir Saicic gewinnt mit deutlichem Vorsprung",
-      "url": "https://www.tagesschau.de/tagesthemen/video-1707422.html",
-      "image": "https://images.tagesschau.de/image/b8c50c32-395d-4df5-b1c9-99e72660d86c/AAABormXS9Q/AAABnSSvrFg/16x9-big/sendungsbild-1848626.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/juelich-explosion-haus-sprengstoff-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Explosion in Jülich: Wollte der Vermisste Böller bauen?",
+      "title": "Was Wirtschaftsverbände für 2027 erwarten",
       "source": "ZDFheute",
       "feed": "ZDFheute",
-      "date": "2026-12-27T22:00:00.000Z",
-      "summary": "Eine Explosion hat an Heiligabend ein Haus in Jülich zerstört. Jetzt haben die Ermittler eine selbst hergestellte Substanz in der Ruine entdeckt - und kontrolliert gesprengt.",
-      "url": "https://www.zdfheute.de/panorama/juelich-explosion-haus-sprengstoff-100.html",
-      "image": "https://www.zdfheute.de/assets/explodiertes-haus-juelich-100~384x216?cb=1798385209356"
+      "date": "2026-12-28T00:39:00.000Z",
+      "summary": "Zum Jahreswechsel überwiegt in der Wirtschaft laut einer Umfrage die Zuversicht. Viele Branchen rechnen mit mehr Produktion. Am Arbeitsmarkt trübt sich der Ausblick dagegen.",
+      "url": "https://www.zdfheute.de/wirtschaft/umfrage-wirtschaft-verband-iw-arbeitsmarkt-100.html",
+      "image": "https://www.zdfheute.de/assets/industrie-mtu-brandenburg-100~384x216?cb=1798417358407"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Klinikreform laut Krankenkassen teuer und praktisch wirkungslos",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-28T00:29:00.000Z",
+      "summary": "Die Krankenhausreform soll die Versorgung verbessern – doch die gesetzlichen Krankenkassen sehen ihre Ziele verfehlt. Die Patientenversorgung verbessere sich nicht, die bisherige Umsetzung sei ein »Trauerspiel«.",
+      "url": "https://www.spiegel.de/wirtschaft/klinikreform-laut-krankenkassen-teuer-und-praktisch-wirkungslos-a-d11d428f-1a36-422c-a9f3-e391655e0df6#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/7c5a0961-bd7e-4e4c-b607-71a9ab6f82c5_w520_r2.08_fpx66.67_fpy50.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-halten-Umsetzung-der-Krankenhausreform-fuer-Trauerspiel-id31681936.html",
+      "topic": "Schlagzeilen",
+      "title": "\"Es ändert sich genau: nichts.\": Gesetzliche Krankenkassen halten Umsetzung der Krankenhausreform für Trauerspiel",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-28T00:13:59.000Z",
+      "summary": "Viel Zeit wird in die Planung einer Krankenhausreform investiert. Vor allem von einer Spezialisierung von Kliniken ist immer wieder die Rede. Laut des Spitzenverbands der gesetzlichen Krankenkassen tut sich bei der Umsetzung aber so gut wie gar nichts.",
+      "url": "https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-halten-Umsetzung-der-Krankenhausreform-fuer-Trauerspiel-id31681936.html",
+      "image": "https://www.n-tv.de/img/31681937/1798419960/Img_4_3/250/639801526.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b31a101a11b8fcd3184b1af/kuba-ueber-das-ganze-land-verteilt-trump-warnt-vor-raketen-und-drohnen-des-inselstaats.html",
+      "topic": "Schlagzeilen",
+      "title": "„Über das ganze Land verteilt“ – Trump warnt vor Kubas Raketen und Drohnen",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-27T23:58:11.000Z",
+      "summary": "Der US-Präsident stört sich an Kubas Waffenarsenal, erklärte er im Interview mit Fox News. Zugleich sehe er eine Chance, die Insel zu „befreien“. Havanna kündigt Widerstand gegen jeden Angriff an.",
+      "url": "https://www.welt.de/politik/ausland/article6b31a101a11b8fcd3184b1af/kuba-ueber-das-ganze-land-verteilt-trump-warnt-vor-raketen-und-drohnen-des-inselstaats.html",
+      "image": "https://images.welt.de/6b31a101a11b8fcd3184b1af/978202adbd4f9d3ff00b6302d9f6ebd3-master/ci23x11-w1200/dpa-com-261227-935-1832531-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/sport/darts-wm-london-runde-drei-martin-schindler-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Schindler steht im WM-Achtelfinale",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-27T23:45:00.000Z",
+      "summary": "Dartsprofi Schindler hat den Londoner \"Ally Pally\" mit dem ersten deutschen Neundarter der WM-Geschichte in Ekstase versetzt und das Achtelfinale der Weltmeisterschaft erreicht.",
+      "url": "https://www.zdfheute.de/sport/darts-wm-london-runde-drei-martin-schindler-100.html",
+      "image": "https://www.zdfheute.de/assets/darts-wm-martin-schindler-ratajski-100~384x216?cb=1798411116806"
     },
     {
       "id": "Schlagzeilen:https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
       "topic": "Schlagzeilen",
-      "title": "Saicic gewinnt laut Prognose Serbiens Präsidentenwahl",
+      "title": "Saicic gewinnt laut Teilergebnis Serbiens Präsidentenwahl",
       "source": "Tagesschau",
       "feed": "Tagesschau",
-      "date": "2026-12-27T21:56:32.000Z",
+      "date": "2026-12-27T23:36:34.000Z",
       "summary": "Vor zwei Monaten triumphierte die Studentenliste bei Serbiens Parlamentswahlen über Langzeitmachthaber Vucic. Nun hat ihr Kandidat offenbar auch die Wahl für das höchste Staatsamt gewonnen.",
       "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html",
       "image": "https://images.tagesschau.de/image/bf207a77-7b7d-44aa-beb6-560ca97ea374/AAABorlixGg/AAABnSSvrFg/16x9-big/radomir-saicic-108.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.n-tv.de/politik/Auch-Republikaner-warnen-Trump-eindringlich-vor-Angriff-auf-Kuba-id31681886.html",
+      "id": "Schlagzeilen:https://www.n-tv.de/sport/Beste-Spielerin-und-bester-Spieler-der-Welt-bleiben-bei-Darts-WM-auf-Kollisionskurs-id31681909.html",
       "topic": "Schlagzeilen",
-      "title": "\"Bitte keinen neuen Krieg\": Auch Republikaner warnen Trump eindringlich vor Angriff auf Kuba",
+      "title": "Greaves und Littler in Runde 4: Beste Spielerin und bester Spieler der Welt bleiben bei Darts-WM auf Kollisionskurs",
       "source": "n-tv",
       "feed": "n-tv",
-      "date": "2026-12-27T21:55:28.000Z",
-      "summary": "Möglicherweise steht ein Angriff der USA auf Kuba bevor. Abgeordnete des Kongresses warnen davor, einen solchen ohne parlamentarische Zustimmung durchzuführen. Zu den Mahnern gehören auch Mitglieder aus Trumps Partei.",
-      "url": "https://www.n-tv.de/politik/Auch-Republikaner-warnen-Trump-eindringlich-vor-Angriff-auf-Kuba-id31681886.html",
-      "image": "https://www.n-tv.de/img/31681891/1798411831/Img_4_3/250/640525504.jpg"
+      "date": "2026-12-27T23:33:09.000Z",
+      "summary": "Beau Greaves und Luke Littler haben bei der Darts-WM das Achtelfinale erreicht. Nach einer denkwürdigen Session am Sonntagabend wird das Aufeinandertreffen zwischen der Besten und dem Besten immer wahrscheinlicher.",
+      "url": "https://www.n-tv.de/sport/Beste-Spielerin-und-bester-Spieler-der-Welt-bleiben-bei-Darts-WM-auf-Kollisionskurs-id31681909.html",
+      "image": "https://www.n-tv.de/img/31681920/1798417343/Img_4_3/250/imago1087555629h.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_20_uhr/ts-82838.html",
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33#ref=rss",
       "topic": "Schlagzeilen",
-      "title": "tagesschau",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-27T21:54:08.000Z",
-      "summary": "tagesschau",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82838.html",
-      "image": "https://images.tagesschau.de/image/a36b6e19-ec7b-471d-bf66-97acfb4c5530/AAABorj3-pw/AAABnSSvrFg/16x9-big/sendungsbild-1848586.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/sport/mehr-sport/six-kings-zverev-trifft-im-halbfinale-auf-djokovic-accg-201808250.html",
-      "topic": "Schlagzeilen",
-      "title": "Bei Six Kings Slam: Zverev zieht ins Halbfinale ein",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-27T21:44:47.000Z",
-      "summary": "Alexander Zverev bezwingt beim Showturnier Six Kings Slam in Saudi-Arabien den Norweger Casper Ruud. Nun wartet Rekordchampion Novak Djokovic im Halbfinale auf ihn.",
-      "url": "https://www.faz.net/aktuell/sport/mehr-sport/six-kings-zverev-trifft-im-halbfinale-auf-djokovic-accg-201808250.html",
-      "image": "https://media0.faz.net/image/657b59e3e424/w2893h1627x0y55/202612/7406660d-0c25-4051-8fa5-c1a1a5700ba2/alexander-zverev-feiert-seinen.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/sport/fussball/United-schafft-Befreiungsschlag-Havertz-Tor-zu-wenig-fuer-Arsenal-id31681866.html",
-      "topic": "Schlagzeilen",
-      "title": "Nicht mehr Letzter: United schafft Befreiungsschlag - Havertz-Tor zu wenig für Arsenal",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-27T21:32:01.000Z",
-      "summary": "Durchatmen bei den Red Devils: Durch einen Heimsieg gegen Nottingham Forest gibt Manchester United die Rote Laterne in der Premier League ab. Arsenal wiederum patzt trotz eines Jubiläumstreffers von Kai Havertz.",
-      "url": "https://www.n-tv.de/sport/fussball/United-schafft-Befreiungsschlag-Havertz-Tor-zu-wenig-fuer-Arsenal-id31681866.html",
-      "image": "https://www.n-tv.de/img/31681864/1798409357/Img_4_3/250/image.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Pariser-Konsum-Tempel-BHV-schliesst-nach-170-Jahren-seine-Pforten-id31681845.html",
-      "topic": "Schlagzeilen",
-      "title": "Deal mit Shein als Sargnagel?: Pariser Konsum-Tempel BHV schließt nach 170 Jahren seine Pforten",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-27T21:28:02.000Z",
-      "summary": "Seit Mitte des 19. Jahrhunderts ist das Bazar de l'Hôtel de Ville gegenüber dem Pariser Rathaus die Einkaufsinstitution schlechthin. Doch in den letzten Jahren gerät das Kaufhaus in Schwierigkeiten. Eine umstrittene Partnerschaft mit einem asiatischen Billig-O",
-      "url": "https://www.n-tv.de/wirtschaft/Pariser-Konsum-Tempel-BHV-schliesst-nach-170-Jahren-seine-Pforten-id31681845.html",
-      "image": "https://www.n-tv.de/img/31681852/1798408712/Img_4_3/250/618553456.jpg"
+      "title": "Donald Trump verzichtet auf Veto und Unterschrift – US-Gesetz zu KI-Chips tritt in Kraft",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-27T23:24:00.000Z",
+      "summary": "Der US-Präsident lehnt das Exportkontrollgesetz über KI-Chips ab und will es nicht unterschreiben. Weil Donald Trump zugleich auf ein Veto verzichtet, tritt es trotzdem in Kraft. China hat bereits Gegenmaßnahmen angedroht.",
+      "url": "https://www.spiegel.de/ausland/donald-trump-verzichtet-auf-veto-und-unterschrift-us-gesetz-zu-ki-chips-tritt-in-kraft-a-09a8aade-0795-42d5-b2d1-fa74eabf7a33#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/7db0332a-370e-425b-b20a-723a9c50fa7b_w520_r2.08_fpx33.32_fpy49.99.jpg"
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMiuAFBVV95cUxQREpnQjk1bmZkMzlIeUJxR0ptNnZBRDZRdklMUkhEQm5XTy1jVnNEeENfbzdvdEdHYVc5aU1LTlkwcV9waTVrc0xoNTMxZ0p6V0FyeFVPR1FfLTI3U2Zyejd",
@@ -888,6 +889,17 @@
       "date": "2026-12-27T17:31:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQREpnQjk1bmZkMzlIeUJxR0ptNnZBRDZRdklMUkhEQm5XTy1jVnNEeENfbzdvdEdHYVc5aU1LTlkwcV9waTVrc0xoNTMxZ0p6V0FyeFVPR1FfLTI3U2ZyejdQTTdGVXFVQ25paHpLYk5Fbm15Qi1GMFBJRHEtOUJIeEg1RnZxU2ZXNmJHcmJKSGctOU45cVRGS0NoYmw3Uzl5b2xRN05EQldlcWpfMGJxbng2bEN3TjBP?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMidEFVX3lxTE9hUExqbm5yWV9QWWctUTV0UTBRVWFubU40V00yS25ISjEzQ2tJNzY5V181djNoUjhyUjdOdkFGeE8wZi1fWldsUFhmQ19nVXFRWTJLNkR3dk1tVzVZRGp6cTJ",
+      "topic": "Lokales",
+      "title": "Wetter Eltville am Rhein 7 Tage: Vorhersage für die Woche",
+      "source": "wetter.net",
+      "feed": "Rheingau und Walluf",
+      "date": "2026-12-27T17:05:12.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hUExqbm5yWV9QWWctUTV0UTBRVWFubU40V00yS25ISjEzQ2tJNzY5V181djNoUjhyUjdOdkFGeE8wZi1fWldsUFhmQ19nVXFRWTJLNkR3dk1tVzVZRGp6cTJ4ZWtzY19RcHJMZ3FlYjZ6M3J0?oc=5",
       "image": ""
     },
     {
@@ -1155,17 +1167,6 @@
       "image": "https://www.merkurist.de/storage/image/2/3/9/1/61932_absperrung_teaser-zweier_1GTSov_UMgW49.jpg"
     },
     {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMizgFBVV95cUxOVUF2NFNFUlZHNjN1M3FPUV92NjhWSy0tMllwa0hPVzc0MGZTYlQ4ajhCTXJ2UE9RYnNVOHFsQWx5SGV6eXB2bUthd0Fpb2lRYk5iNW15aV9VMXp6VkRQUVl",
-      "topic": "Lokales",
-      "title": "Mann stürzt in Bach: VG Rüdesheim: Wehren rücken an Weihnachten zweimal aus",
-      "source": "Rhein-Zeitung",
-      "feed": "Rheingau und Walluf",
-      "date": "2026-12-26T10:40:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVUF2NFNFUlZHNjN1M3FPUV92NjhWSy0tMllwa0hPVzc0MGZTYlQ4ajhCTXJ2UE9RYnNVOHFsQWx5SGV6eXB2bUthd0Fpb2lRYk5iNW15aV9VMXp6VkRQUVlKQzVLX2JueXd5a1Z6WTZERFp5V3VxYUdObmRnWWoyQXJfOHZIZEhDaWtlaGZmLXcwVW4xZG10U2pLdUpnVDVWQzNUU3h1Rk9ab3FWM1dwbUxYRjdZdEJnZHhCZWg0YlNoMWlsREZha0JJV2dKdw?oc=5",
-      "image": ""
-    },
-    {
       "id": "Lokales:https://www.merkurist.de/wiesbaden/gesellschaft/grundschule-in-wiesbaden-bekommt-neue-klassenraeume-und-sporthalle-art-29849",
       "topic": "Lokales",
       "title": "Grundschule in Wiesbaden bekommt neue Klassenräume und Sporthalle",
@@ -1208,6 +1209,50 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oRWJkQ2NaNGFtUmEtRFVmc1hPa1ZOQUZMU2JsUFV0REJteHdfTV9mTHl0TVBiLVJmLWkxU0l3dGxBUkR6Z2cweV9PeGVaRERQcEZyTng5cEg?oc=5",
       "image": ""
+    },
+    {
+      "id": "Politik:https://nius.de/energie/ulrich-graeber-energiewende-fortsetzung-wider-jegliche-vernunft",
+      "topic": "Politik",
+      "title": "Die Energiewende wird unbeirrt fortgesetzt – wider jegliche Vernunft und Einsicht",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-28T02:00:01.000Z",
+      "summary": "Weihnachten 2026 wird uns leider nicht mit der erhofften Einsicht bescheren, dass die Energiewende ein teurer Irrweg ist, an dessen Ende die Deindustrialisierung Deutschlands steht.",
+      "url": "https://nius.de/energie/ulrich-graeber-energiewende-fortsetzung-wider-jegliche-vernunft",
+      "image": "https://api.nius.de/api/assets/office-hr/42046d2c-aa35-4427-bad3-1b2cbc6b10ba?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-halten-Umsetzung-der-Krankenhausreform-fuer-Trauerspiel-id31681936.html",
+      "topic": "Politik",
+      "title": "\"Es ändert sich genau: nichts.\": Gesetzliche Krankenkassen halten Umsetzung der Krankenhausreform für Trauerspiel",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-28T00:13:59.000Z",
+      "summary": "Viel Zeit wird in die Planung einer Krankenhausreform investiert. Vor allem von einer Spezialisierung von Kliniken ist immer wieder die Rede. Laut des Spitzenverbands der gesetzlichen Krankenkassen tut sich bei der Umsetzung aber so gut wie gar nichts.",
+      "url": "https://www.n-tv.de/politik/Gesetzliche-Krankenkassen-halten-Umsetzung-der-Krankenhausreform-fuer-Trauerspiel-id31681936.html",
+      "image": "https://www.n-tv.de/img/31681937/1798419960/Img_4_3/250/639801526.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html",
+      "topic": "Politik",
+      "title": "\"Unwürdig\" und \"unerträglich\": Schnieder weiß noch immer nicht, warum Merz ihn entlassen hat",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-27T23:02:00.000Z",
+      "summary": "Ende Juli entlässt Kanzler Merz seinen Verkehrsminister Schnieder. Für diesen kommt der Schritt nach eigenen Worten unerwartet. Die genauen Gründe kennt er bis heute nicht, auch nach einem Gespräch mit dem Kanzler kurz vor Weihnachten. Für die Lage im Sommer f",
+      "url": "https://www.n-tv.de/politik/Schnieder-weiss-noch-immer-nicht-warum-Merz-ihn-entlassen-hat-id31681497.html",
+      "image": "https://www.n-tv.de/img/31681499/1798382498/Img_4_3/250/620758693.jpg"
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Trump-will-Gesetz-fuer-schaerfere-Chip-Exportkontrollen-doch-nicht-unterzeichnen-id31681900.html",
+      "topic": "Politik",
+      "title": "Es tritt wohl trotzdem in Kraft: Trump will Gesetz für schärfere Chip-Exportkontrollen doch nicht unterzeichnen",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-27T22:49:46.000Z",
+      "summary": "Donald Trump spricht sich aus Sorge vor einer schlechteren Beziehung zu China gegen schärfere Exportkontrollen aus, will aber trotzdem ein entsprechendes Gesetz unterzeichnen. Nun hat der US-Präsident es sich zwar wieder anders überlegt, das Vorhaben wird aber",
+      "url": "https://www.n-tv.de/politik/Trump-will-Gesetz-fuer-schaerfere-Chip-Exportkontrollen-doch-nicht-unterzeichnen-id31681900.html",
+      "image": "https://www.n-tv.de/img/31681906/1798415310/Img_4_3/250/imago0369721014h.jpg"
     },
     {
       "id": "Politik:https://www.n-tv.de/politik/Auch-Republikaner-warnen-Trump-eindringlich-vor-Angriff-auf-Kuba-id31681886.html",
@@ -1419,28 +1464,6 @@
       "image": "https://www.n-tv.de/img/31668691/1797865159/Img_4_3/250/639539236.jpg"
     },
     {
-      "id": "Politik:https://www.n-tv.de/politik/Gruene-bereiten-Abstimmung-zu-AfD-Verbot-im-Bundestag-vor-id31680784.html",
-      "topic": "Politik",
-      "title": "Stresstest für die Koalition: Grüne bereiten Abstimmung zu AfD-Verbot im Bundestag vor",
-      "source": "n-tv Politik",
-      "feed": "n-tv Politik",
-      "date": "2026-12-27T06:01:17.000Z",
-      "summary": "In der Auseinandersetzung um den Umgang mit der AfD gibt es in der Union unterschiedliche Meinungen. Die Grünen schlagen einen Gruppenantrag im Bundestag vor. Für die Koalition könnte das zum Belastungstest werden.",
-      "url": "https://www.n-tv.de/politik/Gruene-bereiten-Abstimmung-zu-AfD-Verbot-im-Bundestag-vor-id31680784.html",
-      "image": "https://www.n-tv.de/img/31680792/1798352751/Img_4_3/250/641298223.jpg"
-    },
-    {
-      "id": "Politik:https://www.n-tv.de/politik/Kluessendorf-verkuendet-SPD-Kurswechsel-bei-Verteidigung-und-Aussenpolitik-id31680730.html",
-      "topic": "Politik",
-      "title": "\"Mehr über Frieden sprechen\": Klüssendorf verkündet SPD-Kurswechsel bei Verteidigung und Außenpolitik",
-      "source": "n-tv Politik",
-      "feed": "n-tv Politik",
-      "date": "2026-12-27T04:15:43.000Z",
-      "summary": "Für die schwarz-rote Koalition dürfte der Januar zu einem Schicksalsmonat werden. Auf ihrem Parteitag werden sich die Sozialdemokraten bei Verteidigung, Außenpolitik und Vergesellschaftung neu positionieren, erklärt SPD-Generalsekretär Klüssendorf.",
-      "url": "https://www.n-tv.de/politik/Kluessendorf-verkuendet-SPD-Kurswechsel-bei-Verteidigung-und-Aussenpolitik-id31680730.html",
-      "image": "https://www.n-tv.de/img/31680743/1798348223/Img_4_3/250/640335865.jpg"
-    },
-    {
       "id": "Politik:https://nius.de/gesellschaft/ich-sehe-da-eine-gefahr-auf-uns-zukommen",
       "topic": "Politik",
       "title": "„Ich sehe da eine Gefahr auf uns zukommen”",
@@ -1450,17 +1473,6 @@
       "summary": "Sollte die AfD im nächsten Jahr verboten werden? NIUS hat sich vor dem Hauptbahnhof umgehört, wie die Menschen in der Hauptstadt zu einem möglichen Verbotsverfahren stehen.",
       "url": "https://nius.de/gesellschaft/ich-sehe-da-eine-gefahr-auf-uns-zukommen",
       "image": "https://api.nius.de/api/assets/office-hr/a03d96c7-9771-4879-b3e4-eadf8d04aa51?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://www.n-tv.de/politik/Netanjahu-Aufruf-entfacht-neue-Ausschreitungen-in-Tel-Aviv-id31680640.html",
-      "topic": "Politik",
-      "title": "Israel an Araber \"verkauft\": Netanjahu-Aufruf entfacht neue Ausschreitungen in Tel Aviv",
-      "source": "n-tv Politik",
-      "feed": "n-tv Politik",
-      "date": "2026-12-27T02:43:39.000Z",
-      "summary": "Die dritte Woche in Folge erlebt Tel Aviv schwere Ausschreitungen bei Protesten gegen die Regierung Eisenkot. Der abgelöste Premier Netanjahu stachelt die Demonstranten auf, während er formell Gewaltverzicht verlangt.",
-      "url": "https://www.n-tv.de/politik/Netanjahu-Aufruf-entfacht-neue-Ausschreitungen-in-Tel-Aviv-id31680640.html",
-      "image": "https://www.n-tv.de/img/31680644/1798343710/Img_4_3/250/641279593.jpg"
     },
     {
       "id": "Politik:https://nius.de/ausland/russische-drohne-dringt-in-polnischen-luftraum-ein-militaer-sucht-nach-truemmern",
@@ -1529,15 +1541,37 @@
       "image": "https://bilder.deutschlandfunk.de/65/36/77/fc/653677fc-5ec2-4095-86ef-e451ee03d468/serbien-praesidentschaftswahl-100-1920x1920.jpg"
     },
     {
-      "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-      "topic": "Politik",
-      "title": "Künstliche Intelligenz: Wildberger warnt vor Abhängigkeit von USA und China",
-      "source": "Tagesschau Politik",
-      "feed": "Tagesschau Politik",
-      "date": "2026-12-26T06:21:22.000Z",
-      "summary": "Bei KI-Entwicklung legen die USA und China ein hohes Tempo vor. Digitalminister Wildberger warnte aber davor, durch zu viel Regulierung die Entwicklung in Europa auszubremsen. Dann verliere man den Anschluss - und gefährde Jobs.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/wildberger-ki-regulierung-100.html",
-      "image": "https://images.tagesschau.de/image/fc713915-273c-41b9-8971-2b65213589a8/AAABorEC1E0/AAABnSSvrFg/16x9-big/karsten-wildberger-112.jpg?width=1920"
+      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+      "topic": "Wirtschaft",
+      "title": "Wirtschaft rechnet mit mehr Produktion, aber mit kaum mehr Jobs",
+      "source": "Tagesschau Wirtschaft",
+      "feed": "Tagesschau Wirtschaft",
+      "date": "2026-12-28T02:17:21.000Z",
+      "summary": "Das Institut der deutschen Wirtschaft hat 50 Verbände zu ihren Aussichten für das kommende Jahr befragt. Die Hälfte geht von einer höheren Produktion aus. Doch nur fünf Verbände rechnen damit, dass zusätzliche Jobs entstehen.",
+      "url": "https://www.tagesschau.de/wirtschaft/iw-konjunktur-zuversicht-100.html",
+      "image": "https://images.tagesschau.de/image/c635c7ba-ab83-4c69-a3af-c01990c33491/AAABoroqoEU/AAABnSSvrFg/16x9-big/kraene-104.jpg?width=1920"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Netzagentur-Chef-erwartet-kraeftige-Gaspreis-Aufschlaege-id31681761.html",
+      "topic": "Wirtschaft",
+      "title": "\"Es wird teurer werden\": Netzagentur-Chef erwartet kräftige Gaspreis-Aufschläge",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-27T23:02:58.000Z",
+      "summary": "Trotz niedriger Speicherstände hält der Chef der Bundesnetzagentur-Chef die Gasversorgung für gesichert. Allerdings rechnet Müller mit steigenden Preisen. Sorgen wegen der Abhängigkeit von Flüssiggas aus den USA hält er für unbegründet.",
+      "url": "https://www.n-tv.de/wirtschaft/Netzagentur-Chef-erwartet-kraeftige-Gaspreis-Aufschlaege-id31681761.html",
+      "image": "https://www.n-tv.de/img/31681770/1798397575/Img_4_3/250/633312817.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101594058/zypern-bank-of-cyprus-schaltet-dienste-nach-moeglichem-cyberangriff-ab.html",
+      "topic": "Wirtschaft",
+      "title": "Zypern: Bank of Cyprus schaltet Dienste nach möglichem Cyberangriff ab",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-27T22:49:08.000Z",
+      "summary": "Die Bank of Cyprus hat nach verdächtigen Aktivitäten mehrere digitale Dienste abgeschaltet. Ein Datenverlust soll bislang nicht eingetreten sein.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101594058/zypern-bank-of-cyprus-schaltet-dienste-nach-moeglichem-cyberangriff-ab.html",
+      "image": "https://images.t-online.de/2023/04/rH7Szl8QOaEp/0x208:4000x2250/fit-in/1200x0/image.jpg"
     },
     {
       "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Pariser-Konsum-Tempel-BHV-schliesst-nach-170-Jahren-seine-Pforten-id31681845.html",
@@ -1694,17 +1728,6 @@
       "image": "https://www.n-tv.de/img/31672567/1798368382/Img_4_3/250/imago0058882440h.jpg"
     },
     {
-      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101593520/reinhold-wuerth-optimistisch-unternehmer-rechnet-mit-rekord-umsatz.html",
-      "topic": "Wirtschaft",
-      "title": "Reinhold Würth optimistisch: Unternehmer rechnet mit Rekord-Umsatz",
-      "source": "t-online Wirtschaft",
-      "feed": "t-online Wirtschaft",
-      "date": "2026-12-27T08:34:49.000Z",
-      "summary": "Elektronik und Chemie haben bei Würth besonders stark zugelegt. Für 2027 rechnet Reinhold Würth mit weiterem Wachstum und blickt auch auf die Stimmung im Land.",
-      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101593520/reinhold-wuerth-optimistisch-unternehmer-rechnet-mit-rekord-umsatz.html",
-      "image": "https://images.t-online.de/2026/12/SFR68duCsGFi/0x47:800x450/fit-in/1200x0/reinhold-wuerth-der-unternehmer-hat-aus-dem-gleichnamigen-unternehmen-einen-weltkonzern-gemacht.jpg"
-    },
-    {
       "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Deutsche-Schiffbauer-beklagen-globale-Wettbewerbsverzerrung-id31680953.html",
       "topic": "Wirtschaft",
       "title": "Subventionen greifen um sich: Deutsche Schiffbauer beklagen globale Wettbewerbsverzerrung",
@@ -1826,17 +1849,6 @@
       "image": "https://www.n-tv.de/img/31643001/1797245069/Img_4_3/250/601252055.jpg"
     },
     {
-      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/SPD-Ministerpraesident-Lies-gibt-Soeder-bei-Steuerentlastung-recht-id31679624.html",
-      "topic": "Wirtschaft",
-      "title": "Kalte Progression ein Problem: SPD-Ministerpräsident Lies gibt Söder bei Steuerentlastung recht",
-      "source": "n-tv Wirtschaft",
-      "feed": "n-tv Wirtschaft",
-      "date": "2026-12-26T07:56:26.000Z",
-      "summary": "Die Bundesregierung ist angetreten, um die Bürger zu entlasten. Beim Ausgleich der Kalten Progression, den unter anderem Ministerpräsident Söder fordert, mauert sie jedoch. Niedersachsens Landeschef Lies springt nun dem Bayern bei - allerdings stellt er eine B",
-      "url": "https://www.n-tv.de/wirtschaft/SPD-Ministerpraesident-Lies-gibt-Soeder-bei-Steuerentlastung-recht-id31679624.html",
-      "image": "https://www.n-tv.de/img/31679640/1798270725/Img_4_3/250/565984922.jpg"
-    },
-    {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/japanischer-wein-export-100.html",
       "topic": "Wirtschaft",
       "title": "Edle Tropfen aus Fernost: Japans Winzer wollen klimaresistente Weine produzieren",
@@ -1859,17 +1871,6 @@
       "image": "https://images.t-online.de/2025/10/qtWlQsCxpHjQ/0x96:2121x1193/fit-in/1200x0/rentnerin-und-enkelin-pruefen-unterlagen-bleibt-man-unter-dem-grundfreibetrag-sind-auch-zinsen-ueber-1000-euro-steuerfrei.jpg"
     },
     {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-      "topic": "Wirtschaft",
-      "title": "Harry Potter kehrt zurück - diesmal als Serie",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-25T07:17:33.000Z",
-      "summary": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
-      "url": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-      "image": "https://images.tagesschau.de/image/57b7b4ee-ef41-443a-85c7-523ca8c894bb/AAABoqLvDp8/AAABnSSvrFg/16x9-big/harry-potter-plakat-100.jpg?width=1920"
-    },
-    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiogJBVV95cUxQbHg2RUhITXRacHlKT1ZjT1p2OG9JY3EzSHNIV092YTAzM1hONzVJekJ1dS1uRWJ6UFVtaEYxR2U3MTNGUDB4SHdaVjdsb3V6Y2p5MEZQMVRkR1",
       "topic": "Rente & Soziales",
       "title": "Mit 41 schon 4520 Euro Rente, ab 63 noch zusätzlich 2856 Euro? Wir müssen über das Beamtengesetz reden",
@@ -1878,6 +1879,17 @@
       "date": "2026-12-27T22:24:36.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQbHg2RUhITXRacHlKT1ZjT1p2OG9JY3EzSHNIV092YTAzM1hONzVJekJ1dS1uRWJ6UFVtaEYxR2U3MTNGUDB4SHdaVjdsb3V6Y2p5MEZQMVRkR1B5N1pGenRqRG41WmJjY0tHeUFLUjE3MW5yNWVscHBmVUxMZGlDY1k3RHFOd19hbm5wNDlWaC1teHdwZVE4aEVrSERoVmhFeEJWa0NHczdfYXlSNHhORzIzQVBwV2w2V0FadF9BRnIycTZGRm5EVkxyZ1dLamtvTmFyWXBhOXBpZ2dBU0hKVnVFa3B0aGZtVmZzNm9kQlkwMGtrZEt6dnA0MmhaSXRQMk9rR2ZkSVhJYUhMWjZrakNHb2FGNlBrNHNPekhTb2JvZw?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREttbW5JQkR3NHJhUXdSeUpMenBvUm5lMllsWnZEaXNDVHlyQkNWSVBGRVN2bXVxb1QzeEVRUzRPby1neG84dVhKcGdjVk9DUk96TnNqUzRDWW",
+      "topic": "Rente & Soziales",
+      "title": "Rente nach der Scheidung: Ratgeber erläutert die Einzelheiten",
+      "source": "Capital.de",
+      "feed": "Google News Rente",
+      "date": "2026-12-27T21:31:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREttbW5JQkR3NHJhUXdSeUpMenBvUm5lMllsWnZEaXNDVHlyQkNWSVBGRVN2bXVxb1QzeEVRUzRPby1neG84dVhKcGdjVk9DUk96TnNqUzRDWWQ4ZEpTU0NxUnBIUnk0UHZuN0JrMXF1Xy1uWTVzWlRLZXQxYktqNmpfaDkwZU1LN0dEMV9KbF9DRnlXRk9lb2lqM2U0cUJpMHJhQXplSTZPUlZaUjM2dXdVakRxS0tsY3d3?oc=5",
       "image": ""
     },
     {
@@ -2035,17 +2047,6 @@
       "image": ""
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmMyVkZSM2dOeTVfYkd4cEo4MHI5MzBmeVYwa2ZKXzlRMEE1eE1ZRFhPNlZSU29oMmk5NGZoOUFCdFFfZDBySldXb1RhTmtIYkRXLTNhMjNQUH",
-      "topic": "Rente & Soziales",
-      "title": "2027 bis zu 2.000 Euro steuerfrei dazuverdienen: Was Senioren mit der neuen Aktivrente netto bleibt",
-      "source": "HNA",
-      "feed": "Google News Rente",
-      "date": "2026-12-27T15:49:31.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRmMyVkZSM2dOeTVfYkd4cEo4MHI5MzBmeVYwa2ZKXzlRMEE1eE1ZRFhPNlZSU29oMmk5NGZoOUFCdFFfZDBySldXb1RhTmtIYkRXLTNhMjNQUHdOcXAtSTlKdU9OaHp0UnN6RTR2aHZlcXlxLXpEN0pyNEtpakVHbjhxbXFaMjFwekswTmRKRDhnWU9FLTNVMVB6SmxWUG0wZEE?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://rentenbescheid24.de/rentner-fuenf-gute-nachrichten-die-hoffnung-fuer-2027-machen-koennen/",
       "topic": "Rente & Soziales",
       "title": "Rentner: Fünf gute Nachrichten, die Hoffnung für 2027 machen können",
@@ -2198,6 +2199,17 @@
       "summary": "Aktualisiert am 21.12.2026. Eine Rentnerin bekommt 1.300 Euro brutto im Monat und muss für 2026 eine Steuererklärung abgeben. Trotzdem zahlt sie im Beispiel keinen Cent […] Der Beitrag Keine Steuererklärung mehr – wann Rentner davon befreit werden können ersch",
       "url": "https://rentenbescheid24.de/keine-steuererklaerung-mehr-wann-rentner-davon-befreit-werden-koennen/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/09/rentner-steuer-einkommenssteuer-steuernachweis-befreit-1024x576.jpg"
+    },
+    {
+      "id": "Digital:https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html",
+      "topic": "Digital",
+      "title": "Eudi-Wallet D-You: Wie sich digitale Identitäten stehlen lassen",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-28T00:22:01.000Z",
+      "summary": "Die geplante digitale Brieftasche D-You lässt sich auch von Kriminellen übernehmen. Das ist nach Ansicht des CCC ohne großen Aufwand möglich. Ein Bericht von Friedhelm Greis ( EUDI-Wallet , Datenschutz )",
+      "url": "https://www.golem.de/news/eudi-wallet-d-you-wie-sich-digitale-identitaeten-stehlen-lassen-2612-216754.html",
+      "image": "https://www.golem.de/2612/216754-616003-616001_rc.jpg"
     },
     {
       "id": "Digital:https://www.notebookcheck.com/Entwicklerplatine-fuer-nur-1-Dollar-Seeed-Studio-macht-eigene-Projekte-besonders-guenstig.1489486.0.html",
@@ -2519,17 +2531,6 @@
       "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Visor-VR-blanco-sobre-fondo-ndigo-png-q82-w672-h.webp"
     },
     {
-      "id": "Digital:https://www.teltarif.de/nr0/lidl-plus-app-tankrabatt-shell-spritpreise/news/103180.html",
-      "topic": "Digital",
-      "title": "Spritpreise steigen zum Jahreswechsel: Diese Lidl-Aktion gilt noch",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-27T14:59:56.000Z",
-      "summary": "Bis Anfang Januar 2027 sparen Autofahrer und E-Auto-Fahrer bei Lidl und Shell zusätzlich: auf Sprit und Ladestrom.",
-      "url": "https://www.teltarif.de/nr0/lidl-plus-app-tankrabatt-shell-spritpreise/news/103180.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw17/lidl-plus-app-tankrabatt-shell-aktion-3s.jpg"
-    },
-    {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiekFVX3lxTE9JTTkycVFkNkVpMlczTUVaVzRmMmVKQmhKelBMM25rSE4zSGdNRzlUQmUyTk54eEZVX3NveHZHVkxwQmhKWjlkb05mQ2o4Q2pKd3dWbHdMWFFDZFY4c0",
       "topic": "Honor Huawei",
       "title": "Honor plant ein Widscreen-Foldable",
@@ -2634,7 +2635,7 @@
       "title": "Fit ins neue Jahr: Starke Angebote auf Huawei Smartwatches | Fit 5 Pro + gratis Kopfhörer für unter 250€!",
       "source": "China-Gadgets",
       "feed": "Huawei",
-      "date": "2026-12-22T07:01:47.000Z",
+      "date": "2026-12-22T06:56:57.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnWnZsYWo2ZXprVktwaEZ0SXFlcjc3Z2xnZERrUWhoM3BVVUt5LXB0bWxWTVNmdVZwWkZzZmVrZGZtY0hLNUc0RFNXQjlET09QMkFDUVFJMnRocnFWRjhaWDdLMW4?oc=5",
       "image": ""
@@ -2860,14 +2861,14 @@
       "image": ""
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMiygFBVV95cUxPczktOWRORVlwTVp3OTNPVkxlR20tQXBvYnM4M213LU1RNFpuNmVELWFLZ0Z6bF9WNXk5b24yYjhDUzNxMFV1amZsaTlaNlJHYllhMUxyWTAwY09WZ25tR0FM",
+      "id": "E-Bike:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjZTV1d6Z2lzMkJtWkVYWDNsd28zd1VENlZNODdOemwzN3J5Y0thZ1pKSjJJdnJGS0VKMkNLYVY2bU91VWNGOGE0T281bVJiYzNCRTdsT3BSTUltTHdGVFNw",
       "topic": "E-Bike",
       "title": "Spezialeinsatzkommando: E-Bike-Fahrer schießt auf Auto - Festnahme",
-      "source": "Augsburger Allgemeine",
+      "source": "Main-Post",
       "feed": "Google News E-Bike",
       "date": "2026-12-27T15:01:20.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPczktOWRORVlwTVp3OTNPVkxlR20tQXBvYnM4M213LU1RNFpuNmVELWFLZ0Z6bF9WNXk5b24yYjhDUzNxMFV1amZsaTlaNlJHYllhMUxyWTAwY09WZ25tR0FMZ2kzaDF3UEtrZEJzeXd4c0MzN1dqQmRTd1dZVGQyTXl4Mi1EYmpobUk2X0gzdS16d2tVRnYybzA0SDIxaUZXX2NLeGJMU21iRU02eUl0MUpMNENFZ3hHdnd0SnNGT0dEenBnci1hQ3N3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSjZTV1d6Z2lzMkJtWkVYWDNsd28zd1VENlZNODdOemwzN3J5Y0thZ1pKSjJJdnJGS0VKMkNLYVY2bU91VWNGOGE0T281bVJiYzNCRTdsT3BSTUltTHdGVFNwVE1HT2JFNmJTUnZ6UExPSWZzejBlYW9kOUU5bXZlekVIVjd6VFMtV0htYWxOaUxzM0FRaHNjbnBNeVV4aEI3MXdmeEtsZjFHVzA2RmZPWmFJN1g3b08w?oc=5",
       "image": ""
     },
     {
@@ -3192,7 +3193,7 @@
     {
       "id": "Kochen:https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWTRUdkIwNl9XY2w0cnhwNmF5SzItT1NWbFROVTZrcjVmVTVVek9uZkl4LWpyZjN4SllUOXZZZUFucC0tZWhWS3hOc2gwdEhTYWEzSVBQMVBnM1BHWlFOUG1R",
       "topic": "Kochen",
-      "title": "Weihnachtsgans-Reste verwerten: Kreative Rezepte vom Münchner Profi-Koch",
+      "title": "Weihnachtsgans-Reste verwerten: Rezepte vom Münchner Profi-Koch für Braten & Knödel",
       "source": "Abendzeitung München",
       "feed": "Google News Kochen",
       "date": "2026-12-27T18:38:00.000Z",
@@ -3276,6 +3277,17 @@
       "summary": "Ihr habt entschieden: Das sind die 10 beliebtesten Rezepte 2026 von meinem Blog! Eine bunte Mischung aus Feierabendküche, neuen Airfryer-Lieblingen, saisonalen Favoriten und einfachen Wohlfühlgerichten. Diese 10 Rezepte habt ihr in 2026 am meisten geklickt, na",
       "url": "https://www.gaumenfreundin.de/die-besten-rezepte-2026/",
       "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Kartoffelsalat-mit-Bruehe-Rezept-Kommentar.jpg"
+    },
+    {
+      "id": "Kochen:https://news.google.com/rss/articles/CBMiigJBVV95cUxORmlkbWUyQUxXUnE3S1VvS1V5TDNNU3c0blp6b3VXSDc3XzMtOGtPRzFtd2NScFZOR2NlcW1fclFjd0pvN2JGY21pV1hWU2pwZWR5U3A5cXVqXzNqNU0xZEx2",
+      "topic": "Kochen",
+      "title": "Rezepte für den Osterbrunch: Hefezopf, Osterbrot, Marmelade, Aufstrich, Eier, Quiche, Kuchen u.v.m.",
+      "source": "SWR",
+      "feed": "Google News Kochen",
+      "date": "2026-12-25T05:25:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxORmlkbWUyQUxXUnE3S1VvS1V5TDNNU3c0blp6b3VXSDc3XzMtOGtPRzFtd2NScFZOR2NlcW1fclFjd0pvN2JGY21pV1hWU2pwZWR5U3A5cXVqXzNqNU0xZEx2UG0wR1VsakV1dTczelZ4cjZFaldKVnNQWTljWVNVbktkNjdhZk9JY3E0ZEVPT2hQM2tIa0oxazNiRTJNM0tsRHRBYTVTWjNPZnZoYmlBTktpX3hpc3E0S214cU80MHhIUmJUX3MtdXVNekMtaEJidmdna2dVZ0dGc3BURmRZWDlLaG5jUkhxNXJZOXBqSkx3bnRKcjJZbXhRTFphUVZhbXRnVlIweXR1dw?oc=5",
+      "image": ""
     },
     {
       "id": "Kochen:https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNmF6ZTJPVmdXZDMxS1hDN25ZMnJvMWhUOTJYX0FHNmtzd0tJXzZIdjlYaC1QV01WVm1IX013LWFWc1l4c2xILXQ4MlJzYkhzOC1SS3dpMFJGRndmNmQ3N092",
@@ -3509,17 +3521,6 @@
       "image": ""
     },
     {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS0NMVEVHUTktWC01dDJSVEdheFVzNzRuVER1MGQ0cVZfYzl5ZnFqSS12VmRmeHlDT3dHTFdCVkVuYzFxdV9DREdOblpJYXBfZld4WnZ4ZktDVmpGdUhZV2sz",
-      "topic": "Kochen",
-      "title": "Die Küchenschlacht heute: Alle Rezepte als PDF (23.12.26)",
-      "source": "swp.de",
-      "feed": "Google News Kochen",
-      "date": "2026-12-23T05:09:04.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNS0NMVEVHUTktWC01dDJSVEdheFVzNzRuVER1MGQ0cVZfYzl5ZnFqSS12VmRmeHlDT3dHTFdCVkVuYzFxdV9DREdOblpJYXBfZld4WnZ4ZktDVmpGdUhZV2szNFBJcm5WaDh6cE56ZFk2bW5PM2sxcDFzeGpuSzQ2WFJ2aXAxTW0tbkFVNmtkTG9OTG5HaDVRY0J5TTBwUkpxb3RKQ1dnTFlmeTQ?oc=5",
-      "image": ""
-    },
-    {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/champagnerroggenbrot/id=67e2dfaf3a515908a211bb6a",
       "topic": "Brot backen",
       "title": "Champagnerroggenbrot",
@@ -3707,17 +3708,6 @@
       "image": ""
     },
     {
-      "id": "Brot backen:https://news.google.com/rss/articles/CBMihwJBVV95cUxNWE84WF9jQmFrX2g1YktQZUE3Rmg0emZNemVYTHZTWmxaelF1YXdsc3ZRa2ZTRkgwRTZqTzRtMUI5dy12WkVQMElPTkdpeVR6UE9FSmFHYl9CYlN6ZlN",
-      "topic": "Brot backen",
-      "title": "Ansturm in Norderstedt: Sauerteigbrot schon nach zweieinhalb Stunden ausverkauft",
-      "source": "Hamburger Abendblatt",
-      "feed": "Google News Brot backen",
-      "date": "2026-12-08T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWE84WF9jQmFrX2g1YktQZUE3Rmg0emZNemVYTHZTWmxaelF1YXdsc3ZRa2ZTRkgwRTZqTzRtMUI5dy12WkVQMElPTkdpeVR6UE9FSmFHYl9CYlN6ZlNIbzhMMUUyUzBjZE9GbXo4N0tiWHdqVG0xOTFqd0h4SkNCMnNGd2k2SGR2a3Y1NTFMTHlWdTQ3TnVGcEJHV19KZDRzSWk0cElJUU1mYXUyNWs0Q2IzVXJNOG5jOW5oVTZzb3JNZFVPTGlmMGFIQkVDSnQzSWcwS08xa1F6UXpnWksxZ1hsZlJQdWxOUkFmYzE2dHJoUUNEc29kM0F1a1ZZUUNOcTBwWTdCYw?oc=5",
-      "image": ""
-    },
-    {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3RmYTNEUkt1d0w5aVRqY01yYVdrQ1JqV004TEFYN1FWVF9qakEyMzhpVGF6MHBPVGNFNkxtQW9UT19VdWtaNnMyWUFDSjI5NzFBa0p4TjJrWjVwYm9",
       "topic": "Brot backen",
       "title": "„Die KI wird kein Brot backen“: Aflenzer Bäcker übergibt an Söhne",
@@ -3826,17 +3816,6 @@
       "summary": "Dieser Beitrag enthält Werbung! Stollen ist ein Muss für Weihnachten. Am besten schmeckt er, wenn er einige Wochen vorher gebacken wird und richtig durchgezogen ist. Dazu ist es nötig ihn richtig luftdicht einzupacken und an einem kühlen Ort aufzubewahren. Der",
       "url": "https://brotbackliebeundmehr.com/2026/11/28/nuss-marzipan-stollen-mit-cranberries-brot-magazin-6-2023/",
       "image": "https://brotbackliebeundmehr.com/wp-content/uploads/2023/10/Foto-5-Nuss-Marzipan-Stollen-mit-Cranberries.jpg"
-    },
-    {
-      "id": "Brot backen:https://www.ploetzblog.de/rezepte/kastanienbrioche/id=67d2fd0c3a515908a211b708",
-      "topic": "Brot backen",
-      "title": "Kastanienbrioche",
-      "source": "Plötzblog",
-      "feed": "Plötzblog",
-      "date": "2026-11-27T23:00:00.000Z",
-      "summary": "Das Kastanienmehl wird über ein Mehlkochstück in den Teig eingebracht. Es bindet viel Wasser und ermöglicht es auch, den Teig mit Dinkel statt mit Weizen herzustellen. Der schnelle Vorteig bringt die Biohefe in Schwung. Der Teig wird über den Kühlschrank gefüh",
-      "url": "https://www.ploetzblog.de/rezepte/kastanienbrioche/id=67d2fd0c3a515908a211b708",
-      "image": "https://xahmz0tc.cloudimg.io/_we2p_/2/ploetzblog/entity/gallery/67d2fd0c3a515908a211b708/IMG_6580_bearbeitet_sw.jpg?p=w300"
     },
     {
       "id": "Ninja Küche:https://news.google.com/rss/articles/CBMivwFBVV95cUxObkMyblFPeXRNTU0xZlBOMkhHbjM4MzhlN1NtNDVuWjNTdjFEc1MzQk5ZYnlublZ5RDRtUG1xcWNfSDB0dXFRbXRDM1l3bllMZ2MycmN2WDhoeV9KWUV",
@@ -3954,6 +3933,17 @@
       "image": ""
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0ZMYmk0MDR4V29BbUpra3lOMjVlNG5EODM5SDBvUUVubWJ5QjdRYWJEZnJ6dm5TNmVaT1FrMy1veTJIMGpnR1BtUVZFbWZnRnBXQ2I0MWMybjZNbVp",
+      "topic": "Gastro/Kita",
+      "title": "Disponent – Service (w/m/d) – Gastronomie-Personal",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-27T23:34:01.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0ZMYmk0MDR4V29BbUpra3lOMjVlNG5EODM5SDBvUUVubWJ5QjdRYWJEZnJ6dm5TNmVaT1FrMy1veTJIMGpnR1BtUVZFbWZnRnBXQ2I0MWMybjZNbVpKU01RNlVyS3hqUmE2eW5ZeFBrZ0RNT1QtNUlvRTFJUGRxa1dxWEc3QlM0Z1lpRmZULXEybjloVnhR?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZWNxRFFfYWttTDg3RmJqSGFUcURzNDMyazVNcG00UmI4Qm9ncDZzSVpuWjJIVnVWOXRvck1paFRMdnN3TjNSb0JRRmhvYVZ0TU5mdDh4UXgxMDJkQWd",
       "topic": "Gastro/Kita",
       "title": "Kita, Hort, Schule in Oderberg: Warum Kinder in Oderberg zum Testen von Essen eingeladen wurden",
@@ -3973,29 +3963,17 @@
       "date": "2026-12-27T00:43:00.000Z",
       "summary": "Der neue Guide MICHELIN Ungarn 2026 ist veröffentlicht. Die Selektion umfasst 88 Restaurants, darunter ein Zwei-Sterne-Restaurant, acht Ein-Sterne-Restaurants und 17 Bib-Gourmand-Adressen. Der Beitrag MICHELIN Ungarn 2026: 14 neue Restaurants, 5 neue Bib Gourm",
       "url": "https://www.gourmet-report.de/artikel/422468/michelin-ungarn-2026-14-neue-restaurants-5-neue-bib-gourmand-und-vier-sonderpreise/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Stand-Budapest.avif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Stand-Budapest.avif"
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMic0FVX3lxTE9kRHA5dkJnX0ZHdGw1NUVtajQ3VGF2WXdVRVNraFl0NGk5Q3NGRTVRYnQxNEdORnlzY1JRMFd1R2Y5ZzRGTExXRGRsX3NTN1FjMWJ5RjBVbV84eVRxd05",
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMidkFVX3lxTE1PS1A1Zy1uM2h1Wk1KOHhpS2ZzaTF6QndwUEZXRHUzVEJGSHVTZkM2ajVlR2ZUTGJVdk9aZHZnZzJZNDdEaC13ZWFsMndCaVItVWs1NGI1bWRuMUJYWFM",
       "topic": "Gastro/Kita",
-      "title": "Kantinenkraft – (w/m/d) – GV Küche - Betriebsrestaurants",
+      "title": "Spüler – (w/m/d) - Küche - Messe Hannover",
       "source": "Hogapage",
       "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:39:59.000Z",
+      "date": "2026-12-26T23:42:00.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9kRHA5dkJnX0ZHdGw1NUVtajQ3VGF2WXdVRVNraFl0NGk5Q3NGRTVRYnQxNEdORnlzY1JRMFd1R2Y5ZzRGTExXRGRsX3NTN1FjMWJ5RjBVbV84eVRxd05PVTBLNUNtU0xZU2RaVVBLS2tidjQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMif0FVX3lxTFA4bTk4c3Rub0VCMlc2dmQ2STVLTmxHRFdNc1g0UHFubDlDVUxxZC1YRzd5NDhVTGRVVGhoVHlSZVlOdmF6VEpUOWVwV1NoclJBWnkyNmdmXy03X2JPcFZ",
-      "topic": "Gastro/Kita",
-      "title": "Verpflegungsassistent – (w/m/d) – Patienten-Service - Klinik",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:39:42.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4bTk4c3Rub0VCMlc2dmQ2STVLTmxHRFdNc1g0UHFubDlDVUxxZC1YRzd5NDhVTGRVVGhoVHlSZVlOdmF6VEpUOWVwV1NoclJBWnkyNmdmXy03X2JPcFZodk4zUGEwNEM2ZENGMWJmNS0zN1pUa0pFQkdLU2VBR0U?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1PS1A1Zy1uM2h1Wk1KOHhpS2ZzaTF6QndwUEZXRHUzVEJGSHVTZkM2ajVlR2ZUTGJVdk9aZHZnZzJZNDdEaC13ZWFsMndCaVItVWs1NGI1bWRuMUJYWFMydEFrY3BBR1YyNlFrODhxVjhDa1F3SHc?oc=5",
       "image": ""
     },
     {
@@ -4010,39 +3988,6 @@
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuAFBVV95cUxNblNVdGczZUZheDNiTVNCZDV3Rk1ER0pMaF9KR2thQjVQOW1BeVVlOTh2Vzh4ak1qNnI3ck8zLUVJVVBWb1BNcktGOVczRlZEbjF1TUdLZVNDNS1UcWs",
-      "topic": "Gastro/Kita",
-      "title": "Restaurantfachmann/-frau – Hotelfachmann/-frau – (w/m/d)",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:39:33.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNblNVdGczZUZheDNiTVNCZDV3Rk1ER0pMaF9KR2thQjVQOW1BeVVlOTh2Vzh4ak1qNnI3ck8zLUVJVVBWb1BNcktGOVczRlZEbjF1TUdLZVNDNS1UcWs3Z1ZYVUJqZ3JfMmotMkNBczM1VlJWcXJfQXdRSFQ1bHV0dFF2SlFBeWlhVXFPMjdKMnVfSmVPMm1GTTF2SlpCVVp6eGp1ZmNRZWFOT3NOYk9NSC1WUHVDb3BO?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMihgFBVV95cUxNcnkyMzBYekh4Skx5ZnQzRXdZTXBCajk3dXZLZkdvSkpLbkpVWVcyaHpvTmVKU2lnZjhXMWJFWGwzNUYzdEFuaVp0X29jSFlLVDBNTmZnNGVTMXVUZnB",
-      "topic": "Gastro/Kita",
-      "title": "Koch / Köchin – (w/m/d) – Events & Veranstaltungen",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:37:10.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcnkyMzBYekh4Skx5ZnQzRXdZTXBCajk3dXZLZkdvSkpLbkpVWVcyaHpvTmVKU2lnZjhXMWJFWGwzNUYzdEFuaVp0X29jSFlLVDBNTmZnNGVTMXVUZnB1WXp0Sm9pQ3ZFNEhNVlNVcUo5LVV4anRVWDQ4YXIyWDcyS2RfZGkzdw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMidEFVX3lxTE5aZHhrcC1WRDVXcDZxVW9rZG1FcnhQTzAzd3hDSmpwbzVlQVhPdTNKV0pjcXBmTWZrbnZPR1B6YzFvQWZrVFJJN2RqMTNSWWpJRDJfRUhtVVZaRlV2RWR",
-      "topic": "Gastro/Kita",
-      "title": "Küchenhilfe – (w/m/d)",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:35:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aZHhrcC1WRDVXcDZxVW9rZG1FcnhQTzAzd3hDSmpwbzVlQVhPdTNKV0pjcXBmTWZrbnZPR1B6YzFvQWZrVFJJN2RqMTNSWWpJRDJfRUhtVVZaRlV2RWRETGlMcG8zb21Oelg1NXpwZnZMVVVq?oc=5",
-      "image": ""
-    },
-    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMieEFVX3lxTE1qVFpzUi04TTl5SllFNTAtRGkwU0o2MU5SWTY1ZW9POXZNcXROUno3eXNPbGViRVd5cVh0aFZqd3BERkdOaHJYUjE5dUZxaW1DMUZMZWd1NnJ3SUpqQ0l",
       "topic": "Gastro/Kita",
       "title": "Cateringhilfe – (w/m/d) – Stadion – Millerntor – VIP-Bereich",
@@ -4051,6 +3996,17 @@
       "date": "2026-12-26T23:34:52.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qVFpzUi04TTl5SllFNTAtRGkwU0o2MU5SWTY1ZW9POXZNcXROUno3eXNPbGViRVd5cVh0aFZqd3BERkdOaHJYUjE5dUZxaW1DMUZMZWd1NnJ3SUpqQ0lTTnJDeE00X01Fc2Yxc29nTVFMa01WblBnXw?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMifkFVX3lxTE1sWmFNcVJMNmxWZjdYNDNNWmNMSHMyOWVnR2R3NkE3QnJ2c0d6RnVwRk1zNXg2V21jU0x2MFBjZE9NOEt2OFVMYko1UkxtWGNrRm9kNmVVZWZBMl9OVGF",
+      "topic": "Gastro/Kita",
+      "title": "Veranstaltungslogistiker – (w/m/d) – Catering - Eventgastronomie",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-26T23:33:29.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sWmFNcVJMNmxWZjdYNDNNWmNMSHMyOWVnR2R3NkE3QnJ2c0d6RnVwRk1zNXg2V21jU0x2MFBjZE9NOEt2OFVMYko1UkxtWGNrRm9kNmVVZWZBMl9OVGFkcVByaTgyUnRaalAydWFJN3dLRllpMVlUdkM3eXZUdw?oc=5",
       "image": ""
     },
     {
@@ -4076,36 +4032,25 @@
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMifEFVX3lxTFBUYkdkdHpSSUhOeW50VFJrWlJ3ckpla3pLNTQ2amlNVkI5YTJac3RHdlJNbnc2SnpkTDZmQjJlR0FnNzFJNnJJUGpobHc2aWNNTVJCRnlDMzctVW4yRkZ",
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMidEFVX3lxTE54eTJJZnFqUzRZeXRiRzZhT3FiMXVYVHBjY3JRMWV4UVB4UmlSek1OaGVHWGJUTEFsdVdrRzdabGJ4X0hHRjR3WENDMFFpNVVXU3NtUWtiX3lTZ2NHSHF",
       "topic": "Gastro/Kita",
       "title": "Studentenjob – (w/m/d) - Gastronomie",
       "source": "Hogapage",
       "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:29:25.000Z",
+      "date": "2026-12-26T23:30:23.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBUYkdkdHpSSUhOeW50VFJrWlJ3ckpla3pLNTQ2amlNVkI5YTJac3RHdlJNbnc2SnpkTDZmQjJlR0FnNzFJNnJJUGpobHc2aWNNTVJCRnlDMzctVW4yRkZQb3Btb01yMDhDc0I1S0NHTk1RdkRfaXRDMU9SSUg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54eTJJZnFqUzRZeXRiRzZhT3FiMXVYVHBjY3JRMWV4UVB4UmlSek1OaGVHWGJUTEFsdVdrRzdabGJ4X0hHRjR3WENDMFFpNVVXU3NtUWtiX3lTZ2NHSHFrSjlQY1RxbGN6NlM2VFc5MTF0Q3JL?oc=5",
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMifEFVX3lxTFAyUllPV0xZX3EtVWRwOFhPdTRhMHNocFVWcmktMkx2VENzRC1yUzZMWVhzdVNIYl9BWmZNbU9nYzZuMUtyZXNMYV96SkxXeS0tS0ZzREQtQVk4UTdJa0N",
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMib0FVX3lxTE1MQVNrem8yUzhRUW85OW1VbEFVRi10NjljdGNYUHliNDBoTXMzVVhHb2IxV2RPTWYzM3dWN2ktV1U0WmJMdGdkVFBvT2hjUVhFbXN2SThJaXF1RERJdkh",
       "topic": "Gastro/Kita",
-      "title": "Studentenjob – Stationskellner - (w/m/d) – Gastronomie",
+      "title": "Servicekraft – (w/m/d) – Stadion-Gastronomie - Heimspiele",
       "source": "Hogapage",
       "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:29:18.000Z",
+      "date": "2026-12-26T23:27:20.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAyUllPV0xZX3EtVWRwOFhPdTRhMHNocFVWcmktMkx2VENzRC1yUzZMWVhzdVNIYl9BWmZNbU9nYzZuMUtyZXNMYV96SkxXeS0tS0ZzREQtQVk4UTdJa0NHMWVIOUVhSzFXM2RfWDFaa0VRMG01LTR1Y0lycm0?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMifEFVX3lxTFA2am9yb1FMWUVZR0ZZZThJM3NXMFF3TnM5dnJfY2tjaV9MMjZLYWlsa3Q1QnkwQ0dISDhPbm9ZQmdwN0V1bFgzYzJVRHVMcWt3U1gxTzBoUlJxTG13VlJ",
-      "topic": "Gastro/Kita",
-      "title": "Servicekraft – (w/m/d) - Gastronomie",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:26:46.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2am9yb1FMWUVZR0ZZZThJM3NXMFF3TnM5dnJfY2tjaV9MMjZLYWlsa3Q1QnkwQ0dISDhPbm9ZQmdwN0V1bFgzYzJVRHVMcWt3U1gxTzBoUlJxTG13VlJtY3JrcVQ2a2NmZHluSEdYUjhsT21udmZOZ29KZmQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1MQVNrem8yUzhRUW85OW1VbEFVRi10NjljdGNYUHliNDBoTXMzVVhHb2IxV2RPTWYzM3dWN2ktV1U0WmJMdGdkVFBvT2hjUVhFbXN2SThJaXF1RERJdkhvQ1RzTFlJakR5dk93dDN6MA?oc=5",
       "image": ""
     },
     {
@@ -4128,8 +4073,7 @@
       "date": "2026-12-26T07:50:00.000Z",
       "summary": "Die Küche der Cook-Inseln: Ika Mata, Rukau, Brotfrucht und der Samstagsmarkt in Rarotonga. Hintergründe, Erlebnisse und beste Reisezeit. Der Beitrag Cook-Inseln: Gourmetreise zu Fisch, Taro und Kokos im Südpazifik erschien zuerst auf Gourmet Report - Branchenn",
       "url": "https://www.gourmet-report.de/artikel/421834/cook-inseln-gourmetreise-zu-fisch-taro-und-kokos-im-suedpazifik/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/11/Rarotonga-Cook-Inseln.avif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/11/Rarotonga-Cook-Inseln.avif"
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/421479/fuer-die-gen-z-gehoert-essen-zum-reiseerlebnis/",
@@ -4140,8 +4084,7 @@
       "date": "2026-12-25T07:28:00.000Z",
       "summary": "Für die Gen Z gehört Essen zum Reiseerlebnis: Weltweit sind die Buchungen von Food-Erlebnissen auf GetYourGuide im Jahresvergleich um 47 Prozent gestiegen, deutlich stärker als Buchungen von Erlebnissen rund um Kultur und historische Sehenswürdigkeiten (+16 Pr",
       "url": "https://www.gourmet-report.de/artikel/421479/fuer-die-gen-z-gehoert-essen-zum-reiseerlebnis/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2020/03/Mustafas-Vegetable-D%C3%B6ner-scaled.jpg",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2020/03/Mustafas-Vegetable-D%C3%B6ner-scaled.jpg"
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRndVc1VOdjlYelpXcjF1MERIQ1JoQkx4SGppdENFWHRtd29HVElyYWNlZU5aNkJEek51QldQVVc1QThYNUlhQjgwRllxV3dmbTBfUHUxZHNuNWJqcEx",
@@ -4174,8 +4117,7 @@
       "date": "2026-12-24T01:59:00.000Z",
       "summary": "Bernhard Steinmann im Restaurant Haerlin: Anfang Dezember waren wir noch einmal in Hamburg unterwegs. Fast zwangsläufig fiel unsere Restaurantwahl auf das „Haerlin“. Der Beitrag Bernhard Steinmann im Restaurant Haerlin erschien zuerst auf Gourmet Report - Bran",
       "url": "https://www.gourmet-report.de/artikel/422689/bernhard-steinmann-im-restaurant-haerlin/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Gaenseleber.gif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Gaenseleber.gif"
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHpvVGhfUHk5dUxhOGlLZkJBUXpDTmNZN3FXanRZTF9SRXZnblphbURGNlJGQ1Eydm1ZTlNVV2NaU1pVeU16SkQxN0pFaFVxY1BrWk1Xa0w1MTZUSm5",
@@ -4197,8 +4139,7 @@
       "date": "2026-12-22T07:44:00.000Z",
       "summary": "Katja Baum, Siegerin der 13. Staffel der Kochwettbewerbssendung „The Taste\", hat zum 1. Dezember 2026 die Gastropatenschaft im Clash KITCHENS & BAR des NYX Hotel Berlin Köpenick übernommen. Der Beitrag Katja Baum übernimmt Gastropatenschaft im Clash KITCHENS &",
       "url": "https://www.gourmet-report.de/artikel/422298/katja-baum-uebernimmt-gastropatenschaft-im-clash-kitchens-bar-in-berlin-koepenick/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/KatjaBaum.avif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/KatjaBaum.avif"
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMixAFBVV95cUxONFgzU3RTZVg4dS02S2RkNjUxVXNhTTdlLVVHZ2F1cjVNR2JaM2tFNFRxNGxaUVJiOGpGQkItZEdCem84Yk1lWWljTmxXT3ltY0R4MXpJOXlCd1RsbFl",
@@ -4256,6 +4197,28 @@
       "image": ""
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiqwFBVV95cUxORElrZUN6Y1hGLVdiRVVndDY2WEpFVl9wUkZyWm01ZlhPbnZTbl82T1l5N0o5MlExd0k1RUlONUI2RGJVeEluVUU0d01EcFB0Ujlkb18ycEQwTzZfNUZ",
+      "topic": "Gastro/Kita",
+      "title": "Gastro Innovation Award: Finalisten",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-21T08:31:43.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORElrZUN6Y1hGLVdiRVVndDY2WEpFVl9wUkZyWm01ZlhPbnZTbl82T1l5N0o5MlExd0k1RUlONUI2RGJVeEluVUU0d01EcFB0Ujlkb18ycEQwTzZfNUZ4ejYxOHdxcmZ4TXhqbXhhRnRQQVlTN1k2MmRhamtFNXVfRm1wRFBUQVlHZEY5U2FZMU15N1EtQ1c4Ymt1YmViMHYzd1RfOFhwa2lFS2c?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjktcEotNWZQZ3Bwd3o1eFFHVXd5ZU9kbHBKV3VTMllHWHp6YlltbkY2OG8zUVprOTd0SHlhemwxMDdUWC03eVFiR2xwVEIxVDFqZTF6Rk9GTjgzX2l",
+      "topic": "Gastro/Kita",
+      "title": "B&B Hotels kommt nach Landsberg",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-21T08:20:36.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTjktcEotNWZQZ3Bwd3o1eFFHVXd5ZU9kbHBKV3VTMllHWHp6YlltbkY2OG8zUVprOTd0SHlhemwxMDdUWC03eVFiR2xwVEIxVDFqZTF6Rk9GTjgzX2lBSE55aTRxZW4xNXRTME1SNHgxVF9jbUdEc2JzNnRrQjd3REx1VVplZU1YOFhDRmwxVlNJclZJVTMtT3JfbEVJd2llenJSdmVGZlo?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/422204/hoga-2027-in-nuernberg-bayerns-gastgebermesse-mit-fokus-auf-ki-nachhaltigkeit-und-nachwuchs/",
       "topic": "Gastro/Kita",
       "title": "HOGA 2027 in Nürnberg: Bayerns Gastgebermesse mit Fokus auf KI, Nachhaltigkeit und Nachwuchs",
@@ -4264,8 +4227,18 @@
       "date": "2026-12-21T07:03:00.000Z",
       "summary": "Die HOGA 2027 findet vom 17. bis 19. Januar 2027 in der Messe Nürnberg statt. Mehr als 500 Aussteller zeigen Angebote, Produkte, Lösungen und Innovationen für Hotellerie, Gastronomie und Großküche Der Beitrag HOGA 2027 in Nürnberg: Bayerns Gastgebermesse mit F",
       "url": "https://www.gourmet-report.de/artikel/422204/hoga-2027-in-nuernberg-bayerns-gastgebermesse-mit-fokus-auf-ki-nachhaltigkeit-und-nachwuchs/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hoga-Messe-NuernbergI.avif",
-      "cached": true
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hoga-Messe-NuernbergI.avif"
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWZiMjZrUk9wTGlZdnRoQnJ4cUZYUFVJcGhmcmxyNVQ0LWE0OFhRY3ZWcUFpUGdxd2Fab1lrMDhTS1IwTHltaDNraW8yRHFkOEVuVDdrblJTdEhSRE9",
+      "topic": "Gastro/Kita",
+      "title": "Le Clay holt Sternekoch aufs Dach",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-21T07:01:24.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWZiMjZrUk9wTGlZdnRoQnJ4cUZYUFVJcGhmcmxyNVQ0LWE0OFhRY3ZWcUFpUGdxd2Fab1lrMDhTS1IwTHltaDNraW8yRHFkOEVuVDdrblJTdEhSRE9rSzFScHl4VlpuR3Q4aERiN2ZKNWlqVm9lX29HMHVrQ05jZldJY1lrMkpJdVRONC0zOWlyLWtNNlE?oc=5",
+      "image": ""
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt",
@@ -4752,17 +4725,6 @@
       "image": ""
     },
     {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMivgFBVV95cUxPUExNZ1lSME93YWoxTVUtR0pxYkdWaGw3eHQ0TGE3bjR1b0YxazNkTW5pN0VXemRDdGI2TE1kbk52c2tITFZnYkxZc3dic0hMY0g0NFlwb1lEUVhIen",
-      "topic": "Android Auto",
-      "title": "Google built-in: Passkey-Anmeldung startet, Android Auto bleibt außen vor",
-      "source": "AD HOC NEWS",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-22T21:21:54.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPUExNZ1lSME93YWoxTVUtR0pxYkdWaGw3eHQ0TGE3bjR1b0YxazNkTW5pN0VXemRDdGI2TE1kbk52c2tITFZnYkxZc3dic0hMY0g0NFlwb1lEUVhIenRwSm9pT3NZVExfVUVuZ3liSldkSHZydlZqcEJKVkVzN1JTUkhOaFl3VXZjWktFbS1nMnQ5TnFGZVZzY2kySzYxVV9pMlZTQmktZktDMUZkLXBFWllwakRodmJKUVdQVzRB?oc=5",
-      "image": ""
-    },
-    {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkhKLW1nMWpSNGJmVWZZMDlsRllzMHZjSWZZUGZyeTQ4TXFnZnVtUmZJMHZJWGxsb2dWSHRkQmhQWVJ6a1N1aDlNc1ZVWGYwREtVMkY3b0QtcFVLU2",
       "topic": "Android Auto",
       "title": "YouTube für Android Auto: Die 7 Automarken sind bereits dabei",
@@ -4947,6 +4909,17 @@
       "date": "2026-12-16T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaUd6UXR5VlRyazRITlpDbzFlVDYwQlNJY29kWDY0VzloRDcybE1ubzE0dWlYdU5ZQ00wWTB2MjRma25wYnF2cWVrYzlfUVdXbDVJdHlFRmpfZ2hkU2tPX2V6TjRVMk9jSzY2dzNNekE0ekpiN2YzU2ZXODVwSzhkaEZLSS1TbGs?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Android Auto:https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTQyYk5HZTZHY0daNnlHNmQxYWtEaDRGNmZVOUlncFZHX1pFTUhKMVdGTWhzR0wyZFZaYU9RNmFPc0QzUi1xWEQ5VlVjclR2VWkxeWpFTEhUV2V4T1",
+      "topic": "Android Auto",
+      "title": "Android Auto Cielo: Beta jetzt offen, aber vier Voraussetzungen gelten",
+      "source": "BornCity",
+      "feed": "Google News Android Auto",
+      "date": "2026-12-15T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTQyYk5HZTZHY0daNnlHNmQxYWtEaDRGNmZVOUlncFZHX1pFTUhKMVdGTWhzR0wyZFZaYU9RNmFPc0QzUi1xWEQ5VlVjclR2VWkxeWpFTEhUV2V4T1M0Q0l2c1BJTzB3QUg2V2k0RDZnU3dsX2VuTDlkcFNDTUhMS0pFVzZHMTRXZk5ZNzJHS2tIX2JidTFwWTkyUQ?oc=5",
       "image": ""
     },
     {
@@ -5148,17 +5121,6 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1lieWI5QzAxd3JDdFlENUNwNFVFLVRLN0V1Rll0VnFqMXlqUUFmSXVIT3Vxd2hDek95U00tQ2RhSUlFNHlxODBfdWtQdlNIREdKNEphWmVxbFFzeVJiOEc",
-      "topic": "ChatGPT",
-      "title": "ChatGPT erzeugt Soundeffekte, Musik und Stimmen, aber nur in den kostenpflichtigen Tarifen",
-      "source": "Meteora Web",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-25T08:47:51.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNc1lieWI5QzAxd3JDdFlENUNwNFVFLVRLN0V1Rll0VnFqMXlqUUFmSXVIT3Vxd2hDek95U00tQ2RhSUlFNHlxODBfdWtQdlNIREdKNEphWmVxbFFzeVJiOEc2dnBQZms0OE45YjlzbGRRaFFGaGlOVklBNlpoVEU4cFd0NC1HVzdBRHk0WnF4LVhzdFRpVnU1RFlkbDhQbHFRcDVvZ3RwNkl3UHJBb3Nz?oc=5",
-      "image": ""
-    },
-    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMimwFBVV95cUxQRF94UVppMlhBNmVSQ05wQXc0RlktSEU4Z1hndWptRVFKV0toTU1LWlAwQTVlWmZVZmg0R1pqcjd0YW1TU1d5OS0xbHc4SE1xbGNaa3VSSEZYVFFSX1hnRW5",
       "topic": "ChatGPT",
       "title": "ChatGPT Voice kostenlos: GPT-Live-1.2 gegen 3 Rivalen",
@@ -5200,17 +5162,6 @@
       "date": "2026-12-24T18:26:13.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMmhNSXl3SkJtaFplX19jT0QtLXg4Z3lldko4ZGwyNkI4dWt6SjdpaHN0a0hZN0pfN0J0ZUZXdHd3bEN5TjV4MERuaGFXNlB5dGJOZzA0Q3JLSWJ0ckpXTE44dzVGd1JwdUVEcDNTWkp2N2xLdWtLUXFxY2UyNzN6TDBzemVBTkpaQ1F4M2tPWEZrYjh5?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEdGN19FS3RDX1RoSlBiTFFxcXZYTjBUV2dMd1Z3cW5nMjN2aXVWdWFFV2EwUG5QTU9CYmsyOVVjWXVkTy03dDlvaDZwRDJIdVhEOFNzM3I1cGNSbHB6OHl",
-      "topic": "ChatGPT",
-      "title": "OpenAI-Agenten komponieren Oper und feiern Hochzeit beim Optimieren von Chip-Software",
-      "source": "upday News",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-24T18:23:50.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEdGN19FS3RDX1RoSlBiTFFxcXZYTjBUV2dMd1Z3cW5nMjN2aXVWdWFFV2EwUG5QTU9CYmsyOVVjWXVkTy03dDlvaDZwRDJIdVhEOFNzM3I1cGNSbHB6OHl5eElfVzNIR3I2MzQ5UlhPN1pQOTl5SHNiWXB0SUM3ck43UzBvU0xMOXlUNzlkcFFGS09hOFhwWXhXajFaak1ucG1YbWo1NkhHQmlHZF82N1BjTDRHNlEyV0E?oc=5",
       "image": ""
     },
     {
@@ -5277,6 +5228,28 @@
       "date": "2026-12-24T14:12:26.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOElaSkZkVkVVRlRvNVpFdlBWUU1jWDBuMGFBaGUxTU9RSURtU094cFlTQnJhZC1nVXpQZXFTLUlIR0tRZHZLTEt2b3BhQmJGR2Zvc2RkQnBNakY1SFJoMGxOWmItU0hpRld0ZjNvbDhKak1mZndXUFhES3h5LVJSSXdTS181VzZndGFQUDBqaHNCRkx6UzhGQUZVcXF4ekNFQzB5dEg2UjNOMG5KTGJF?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "ChatGPT",
+      "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-24T12:35:00.000Z",
+      "summary": "Warnungen vor unkontrollierbarer KI häufen sich. OpenAI fordert nun eine US-Behörde, die Entwicklern Grenzen setzt.",
+      "url": "https://www.heise.de/news/OpenAI-Chef-will-US-Behoerde-zur-KI-Regulierung-11571543.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/0/5/5/hp-5c4716af408ced05.jpeg"
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbXAyUEo5OEVSR3FaTnlPNE1XMkk3cnprYUVmWEJsRmV4d3psWURidzNGNlB6X2E5R0poS2FlNHhvZ3dWbnM0d2V0R3JhYXVkMnZOdnJJQkpDaXg3NHN6VE4",
+      "topic": "ChatGPT",
+      "title": "NTLite 2026.12.13757: Claude und ChatGPT helfen künftig bei der Windows-Anpassung",
+      "source": "ComputerBase",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-24T12:17:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbXAyUEo5OEVSR3FaTnlPNE1XMkk3cnprYUVmWEJsRmV4d3psWURidzNGNlB6X2E5R0poS2FlNHhvZ3dWbnM0d2V0R3JhYXVkMnZOdnJJQkpDaXg3NHN6VE4yVjhHSmVyTDRCQkZWNkxMODcza29ZaHByckRzdzRITXVIWjQ0SVhFM05md0k5RE1raTFYQ1k1NnlFMDMxSTMxS3BuVjNlWmFRTC1vU0ZDYjYyX2xWMmZ5b0pXd2ZRbkd5VUtxa29OWF9tTjUtYktQeHR3OQ?oc=5",
       "image": ""
     }
   ]
