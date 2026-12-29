@@ -1,0 +1,41 @@
+name: Isolated original RSS source test
+on:
+  push:
+    branches: [dot/originalquellen-runner-test-20261229]
+permissions:
+  contents: read
+jobs:
+  verify-new-sources:
+    if: github.ref == 'refs/heads/dot/originalquellen-runner-test-20261229'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - name: Test build logic
+        run: node --test tests/build-news.test.mjs
+      - name: Verify the two original feeds only
+        run: |
+          node --input-type=module <<'JS'
+          import fs from 'node:fs/promises';
+          import {FEEDS,parseFeedXml,pickArticles,decodeXml} from './scripts/build-news.mjs';
+          const previous=JSON.parse(await fs.readFile('news.json','utf8')), now=Date.now();
+          for(const [topic,name] of [['Smart Home','SmarthomeAssistent'],['ChatGPT','The Decoder']]){
+            const source=FEEDS[topic].find(src=>src.name===name);
+            const res=await fetch(source.url,{signal:AbortSignal.timeout(18000),headers:{"User-Agent":"Morgenblick RSS Reader/1.0","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1"}});
+            console.log(name, 'HTTP',res.status);
+            if(!res.ok)throw Error('RSS unavailable; no retry');
+            const bytes=new Uint8Array(await res.arrayBuffer());
+            if(bytes.length>8000000)throw Error('Feed too large');
+            const r=parseFeedXml(decodeXml(bytes,res.headers.get('content-type')||''),topic,source,now);
+            const old=previous.articles.filter(a=>a.topic===topic);
+            const picked=pickArticles([...old,...r.articles],topic,now);
+            const added=picked.filter(a=>a.feed===name);
+            console.log(JSON.stringify({topic,valid:r.validEntries,selectedDirect:added.length,baselineCount:old.length,baselineImages:old.filter(a=>a.image).length,candidateCount:picked.length,candidateImages:picked.filter(a=>a.image).length}));
+            if(!r.validEntries||!added.length||picked.length>30)throw Error('No current relevant original article or limit exceeded');
+          }
+          JS

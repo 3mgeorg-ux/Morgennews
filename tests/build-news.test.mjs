@@ -253,3 +253,24 @@ test('HTTP-Datum und 15-Minuten-Ersatzfrist für Retry-After',async()=>{
  assert.equal(r.sourceBackoffUntil['other.test'],now+15*60000);
  assert.equal(r.articles.length,1);
 });
+
+test('Smart Home: der konkrete doppelte Hostpfad im Originalfeed wird korrigiert',()=>{
+ const feed={name:'SmarthomeAssistent',url:'https://www.smarthomeassistent.de/feed/'};
+ const good='https://www.smarthomeassistent.de/wp-content/uploads/2026/12/hue.jpg.webp';
+ const row=item('Home Assistant und Hue','https://www.smarthomeassistent.de/hue',date,'<description><![CDATA[<img src="www.smarthomeassistent.de/wp-content/uploads/2026/12/hue.jpg.webp">]]></description>');
+ assert.equal(parseFeedXml(rss(row),'Smart Home',feed,now).articles[0].image,good);
+ const other=item('Home Assistant und Hue','https://example.test/hue',date,'<media:content url="https://example.test/www.smarthomeassistent.de/wp-content/uploads/hue.jpg" type="image/jpeg"/>');
+ assert.equal(parseFeedXml(rss(other),'Smart Home',src,now).articles[0].image,'https://example.test/www.smarthomeassistent.de/wp-content/uploads/hue.jpg');
+ const ad=item('Smart Home Anzeige jetzt kaufen','https://www.smarthomeassistent.de/ad',date);
+ assert.equal(parseFeedXml(rss(ad),'Smart Home',feed,now).articles.length,0);
+});
+test('Neue Originalquellen: Fachthemen bleiben gefiltert, Google-Suche bleibt erhalten',async()=>{
+ const {FEEDS}=await import('../scripts/build-news.mjs');
+ for(const [topic,name,title] of [['Smart Home','SmarthomeAssistent','Matter-Standard: neue Zigbee-Geräte'],['ChatGPT','The Decoder','OpenAI veröffentlicht GPT-5']]){
+  const original=FEEDS[topic].find(s=>s.name===name);
+  assert.ok(original&&!original.google);
+  assert.ok(FEEDS[topic].some(s=>s.google));
+  const result=parseFeedXml(rss(item(title,'https://example.test/article'),item('Fußball heute','https://example.test/football')),topic,original,now);
+  assert.equal(result.articles.length,1);
+ }
+});
