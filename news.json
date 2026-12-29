@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-29T12:38:26.583Z",
-  "checkedAt": "2026-12-29T12:38:26.583Z",
+  "generatedAt": "2026-12-29T13:24:26.778Z",
+  "checkedAt": "2026-12-29T13:24:26.778Z",
   "maxPerTopic": 30,
-  "totalArticles": 425,
+  "totalArticles": 424,
   "topics": [
     "Schlagzeilen",
     "Lokales",
@@ -29,20 +29,20 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 59,
-          "accepted": 59
+          "entries": 60,
+          "accepted": 60
         },
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 35,
-          "accepted": 35
+          "entries": 37,
+          "accepted": 37
         },
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 162,
-          "accepted": 160
+          "entries": 161,
+          "accepted": 159
         },
         {
           "name": "n-tv",
@@ -53,20 +53,20 @@
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 164,
-          "accepted": 163
+          "entries": 165,
+          "accepted": 164
         },
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 40,
-          "accepted": 40
+          "entries": 41,
+          "accepted": 41
         },
         {
           "name": "WELT",
           "ok": true,
           "entries": 30,
-          "accepted": 29
+          "accepted": 30
         },
         {
           "name": "t-online",
@@ -115,13 +115,13 @@
           "name": "Rheingau und Walluf",
           "ok": true,
           "entries": 71,
-          "accepted": 36
+          "accepted": 35
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 88
+          "accepted": 89
         }
       ]
     },
@@ -152,7 +152,7 @@
           "name": "NIUS",
           "ok": true,
           "entries": 50,
-          "accepted": 18
+          "accepted": 19
         },
         {
           "name": "COMPACT",
@@ -247,7 +247,7 @@
           "name": "Golem",
           "ok": true,
           "entries": 40,
-          "accepted": 35
+          "accepted": 36
         },
         {
           "name": "Teltarif",
@@ -259,7 +259,7 @@
           "name": "Notebookcheck",
           "ok": true,
           "entries": 500,
-          "accepted": 483
+          "accepted": 482
         },
         {
           "name": "Netzwelt",
@@ -301,8 +301,8 @@
         {
           "name": "Honor",
           "ok": true,
-          "entries": 32,
-          "accepted": 15
+          "entries": 31,
+          "accepted": 14
         },
         {
           "name": "Huawei",
@@ -345,7 +345,7 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 49
+          "accepted": 51
         }
       ]
     },
@@ -501,8 +501,8 @@
     },
     {
       "topic": "Smart Home",
-      "count": 30,
-      "failed": 0,
+      "count": 29,
+      "failed": 1,
       "feeds": [
         {
           "name": "heise online",
@@ -520,13 +520,12 @@
           "name": "mobiFlip",
           "ok": true,
           "entries": 20,
-          "accepted": 1
+          "accepted": 0
         },
         {
           "name": "Google News Smart Home",
-          "ok": true,
-          "entries": 48,
-          "accepted": 30
+          "ok": false,
+          "error": "HTTP 429"
         }
       ]
     },
@@ -544,7 +543,8 @@
         {
           "name": "Google News Android Auto",
           "ok": false,
-          "error": "HTTP 429"
+          "error": "Pausiert nach HTTP 429; nächster planmäßiger Abruf",
+          "paused": true
         }
       ]
     },
@@ -557,7 +557,7 @@
           "name": "heise online",
           "ok": true,
           "entries": 150,
-          "accepted": 3
+          "accepted": 4
         },
         {
           "name": "Golem",
@@ -581,41 +581,272 @@
     }
   ],
   "sourceBackoffUntil": {
-    "news.google.com": 1798548806583
+    "news.google.com": 1798551566778
   },
   "articles": [
     {
-      "id": "Schlagzeilen:https://www.welt.de/debatte/article6b337d4ba11b8fcd3184d28a/regierungswechsel-jetzt-ist-der-moment-fuer-eine-engere-zusammenarbeit-zwischen-der-eu-und-israel.html",
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
       "topic": "Schlagzeilen",
-      "title": "Jetzt ist der Moment für eine engere Zusammenarbeit zwischen der EU und Israel",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-29T12:36:39.000Z",
-      "summary": "Nirgendwo liegen die Vorteile einer Kooperation so deutlich auf der Hand wie im Verteidigungsbereich und bei der Terrorabwehr, schreibt der Präsident der europäischen Rabbiner in einem Gastbeitrag.",
-      "url": "https://www.welt.de/debatte/article6b337d4ba11b8fcd3184d28a/regierungswechsel-jetzt-ist-der-moment-fuer-eine-engere-zusammenarbeit-zwischen-der-eu-und-israel.html",
-      "image": "https://images.welt.de/6b337d4ba11b8fcd3184d28a/c58e4b58c5427473dbd56329f8aefc35/ci23x11-w1200/apdpa-8825e4dd20ef43bcaa16e948bfcb1fa5-jpg"
+      "title": "London distanziert sich von US-Militäraktion gegen Kuba",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-29T13:21:00.000Z",
+      "summary": "Liveblog zum US-Angriff auf Kuba: Briten sehen Reformbedarf in Kuba, distanzieren sich aber vom US-Angriff auf den Karibikstaat. Alle aktuellen Entwicklungen im News-Ticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
+      "image": "https://www.zdfheute.de/assets/kuba-usa-angriff-havanna-100~384x216?cb=1798515354646"
     },
     {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/plus6b336d8ea11b8fcd3184d0d2/us-angriff-auf-havanna-besteht-das-risiko-dass-sich-das-zu-einem-fass-ohne-boden-entwickelt-rubios-ris",
+      "id": "Schlagzeilen:https://www.n-tv.de/sport/fussball/Legenden-ehren-Berti-Vogts-Einer-der-groessten-Fussballer-die-wir-je-hatten-id31686676.html",
       "topic": "Schlagzeilen",
-      "title": "„Besteht das Risiko, dass sich das zu einem Fass ohne Boden entwickelt“ – Rubios riskante Kuba-Wette",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-29T12:32:18.000Z",
-      "summary": "In Kuba scheint ein Wandel so nah wie seit Jahrzehnten nicht mehr. Ein Erfolg könnte US-Außenminister Marco Rubio den Weg ins Weiße Haus ebnen. Aber die Kritik wächst, auch in den eigenen Reihen.",
-      "url": "https://www.welt.de/politik/ausland/plus6b336d8ea11b8fcd3184d0d2/us-angriff-auf-havanna-besteht-das-risiko-dass-sich-das-zu-einem-fass-ohne-boden-entwickelt-rubios-riskante-kuba-wette.html",
-      "image": "https://images.welt.de/6b336d8ea11b8fcd3184d0d2/a074d0c010d8ea4925837fbc140b874c-master/ci23x11-w1200/641449324-jpg"
+      "title": "Zum 80. Geburtstag: Legenden ehren Berti Vogts: \"Einer der größten Fußballer, die wir je hatten\"",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-29T13:16:58.000Z",
+      "summary": "Legenden ehren eine Ikone: Als Fußballer gewann Berti Vogts etliche Titel, als DFB-Trainer wurde er Europameister. Anlässlich Vogts' 80. Geburtstag feiert Günther Netzer und Jürgen Klinsmann ihren Weggefährten - der selbst für den WM-Titel 2014 Mitverantwortun",
+      "url": "https://www.n-tv.de/sport/fussball/Legenden-ehren-Berti-Vogts-Einer-der-groessten-Fussballer-die-wir-je-hatten-id31686676.html",
+      "image": "https://www.n-tv.de/img/31686714/1798549564/Img_4_3/250/1300661.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/video/erdrutsche-zerstoeren-wichtige-kuestenstrasse-201812791.html",
+      "id": "Schlagzeilen:https://www.n-tv.de/sport/Noriaki-Kasai-54-jaehrige-Skisprung-Ikone-gibt-Tournee-Traum-nicht-auf-id31686731.html",
       "topic": "Schlagzeilen",
-      "title": "PERU: Erdrutsche zerstören wichtige Küstenstraße",
+      "title": "\"Für immer Superheld bleiben\": 54-jährige Skisprung-Ikone gibt Tournee-Traum nicht auf",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-29T13:15:55.000Z",
+      "summary": "Auch 38 Jahre nach seinem Weltcup-Debüt ist Noriaki Kasai noch nicht an dem Punkt angekommen, an dem er seine einmalige Karriere beenden wollen würde. Stattdessen träumt der 54-Jährige davon, 2030 bei den Olympischen Spielen an den Start zu gehen. Doch der Weg",
+      "url": "https://www.n-tv.de/sport/Noriaki-Kasai-54-jaehrige-Skisprung-Ikone-gibt-Tournee-Traum-nicht-auf-id31686731.html",
+      "image": "https://www.n-tv.de/img/31686766/1798550256/Img_4_3/250/imago1071290784h.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/woidke-macht-treffen-von-kurs-der-afd-regierung-in-sachsen-anhalt-abhaengig-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Ministerpräsidentenkonferenz Ost - Woidke macht Treffen von Kurs der AfD-Regierung in Sachsen-Anhalt abhängig",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-29T13:15:19.000Z",
+      "summary": "Brandenburgs Regierungschef Woidke knüpft den Fortbestand der Ministerpräsidentenkonferenz Ost nach dem Start der AfD-Regierung in Sachsen-Anhalt an Bedingungen. Die regelmäßigen informellen Treffen setzten voraus, dass es den Anspruch gebe, gemeinsame Ziele z",
+      "url": "https://www.deutschlandfunk.de/woidke-macht-treffen-von-kurs-der-afd-regierung-in-sachsen-anhalt-abhaengig-102.html",
+      "image": "https://bilder.deutschlandfunk.de/53/53/98/f6/535398f6-ca82-4b5b-a732-5669c3159a9a/woidke-potsdam-pk-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/welche-funktion-die-ministerpraesidentenkonferenz-ost-hat-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Zukunft ungewiss - Welche Funktion die Ministerpräsidentenkonferenz Ost hat",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-29T13:15:19.000Z",
+      "summary": "Nach der Wahl des ersten Ministerpräsidenten aus der AfD in Sachsen-Anhalt ist die Zukunft der Ministerpräsidentenkonferenz Ost offen. Der aktuelle Vorsitzende Woidke sieht die \"MPK-Ost\" vor einer ungewissen Zukunft. Wer in dem Gremium sitzt und welche Funktio",
+      "url": "https://www.deutschlandfunk.de/welche-funktion-die-ministerpraesidentenkonferenz-ost-hat-100.html",
+      "image": "https://bilder.deutschlandfunk.de/4a/4f/75/89/4a4f7589-461a-4ee0-93b0-de338a60eadc/mpk-ost-2026-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-29T13:15:19.000Z",
+      "summary": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. Man fordere beide Seiten zur maximalen Zurückhaltung auf, sagte die EU-Außenbeauftragte Kallas. Das Völkerrecht müsse unter allen Umständen eingeha",
+      "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
+      "image": "https://bilder.deutschlandfunk.de/01/4b/8e/63/014b8e63-b24d-4e80-8b33-efa0f6a6e324/kaja-kallas-bruessel-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Nach US-Angriff - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-29T13:15:19.000Z",
+      "summary": "Der UNO-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen. Das teilte die russische Vertretung bei den Vereinten Nationen mit. Anlass ist der Angriff der USA auf Ziele in Kuba. Beantragt wurde die Sitzung von Russland und China, die den US-Mil",
+      "url": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
+      "image": "https://bilder.deutschlandfunk.de/15/bb/5f/06/15bb5f06-e0fe-4bfb-9535-dc5f1ba5d4ec/kuba-krieg-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/finnland-regierung-reagiert-mit-radarsystem-auf-russische-luftraumverstoesse-a-787ce78f-7bfd-4580-9075-8507910f80c8#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Finnland: Regierung reagiert mit Radarsystem auf russische Luftraumverstöße",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-29T13:11:00.000Z",
+      "summary": "Kurz vor Weihnachten hatten die finnischen Luftstreitkräfte einen russischen Marschflugkörper abgeschossen. Nun stärkt Helsinki seine Fähigkeiten zur Abwehr von Drohnen.",
+      "url": "https://www.spiegel.de/ausland/finnland-regierung-reagiert-mit-radarsystem-auf-russische-luftraumverstoesse-a-787ce78f-7bfd-4580-9075-8507910f80c8#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/964c130f-7292-4c8c-a0f1-0ba7dac16662_w520_r2.08_fpx48.65_fpy45.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/wirtschaft/plus6b3276955a25007e0a36ea6d/ruestungskonzerne-der-grosse-ansturm-auf-rheinmetall-und-co-der-ruestungsboom-erreicht-den-arbeitsmarkt.htm",
+      "topic": "Schlagzeilen",
+      "title": "Der große Ansturm auf Rheinmetall und Co. – Der Rüstungsboom erreicht den Arbeitsmarkt",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-29T13:10:01.000Z",
+      "summary": "Allein bei Rheinmetall gingen 2026 mehr als 400.000 Bewerbungen ein. Auch andere deutsche Rüstungskonzerne erleben einen Ansturm. Eine WELT-Umfrage zeigt, wie viele Menschen sie tatsächlich einstellen und welche Fachkräfte besonders gefragt sind.",
+      "url": "https://www.welt.de/wirtschaft/plus6b3276955a25007e0a36ea6d/ruestungskonzerne-der-grosse-ansturm-auf-rheinmetall-und-co-der-ruestungsboom-erreicht-den-arbeitsmarkt.html",
+      "image": "https://images.welt.de/6b3276955a25007e0a36ea6d/622d4f5d8b0d3819e581aa180dcad91a-master/ci23x11-w1200/615225883-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau/ts-82928.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-29T13:09:54.000Z",
+      "summary": "tagesschau",
+      "url": "https://www.tagesschau.de/tagesschau/ts-82928.html",
+      "image": "https://images.tagesschau.de/image/032ce59f-f55c-4f7d-be37-e93e31dea297/AAABosHrctk/AAABnSSvrFg/16x9-big/sendungsbild-1849506.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Warum-der-Kuba-Angriff-Taiwan-gefaehrlich-werden-koennte-id31686603.html",
+      "topic": "Schlagzeilen",
+      "title": "Fatales Signal an China?: Warum der Kuba-Angriff Taiwan gefährlich werden könnte",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-29T13:08:13.000Z",
+      "summary": "Kuba liegt 145 Kilometer vor Floridas Küste, Taiwan ähnlich weit entfernt vom chinesischen Festland. Für mehrere US-Senatoren drängt sich der Vergleich nach dem Militärschlag geradezu auf. Ein Streit um KI-Chips verschärft die Lage zusätzlich.",
+      "url": "https://www.n-tv.de/politik/Warum-der-Kuba-Angriff-Taiwan-gefaehrlich-werden-koennte-id31686603.html",
+      "image": "https://www.n-tv.de/img/31686798/1798550708/Img_4_3/250/640218868.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1708248.html",
+      "topic": "Schlagzeilen",
+      "title": "US-Angriff auf Kuba: China und Russland beantragen Dringlichkeitssitzung des UN-Sicherheitsrats",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-29T13:08:03.000Z",
+      "summary": "US-Angriff auf Kuba: China und Russland beantragen Dringlichkeitssitzung des UN-Sicherheitsrats",
+      "url": "https://www.tagesschau.de/video/video-1708248.html",
+      "image": "https://images.tagesschau.de/image/83028ddf-bf4c-4636-8f55-1001668474a6/AAABosHoCnE/AAABnSSvrFg/16x9-big/sendungsbild-1849500.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1708250.html",
+      "topic": "Schlagzeilen",
+      "title": "Hauseinsturz in Leverkusen: Rettungskräfte suchen weiterhin nach Überlebenden",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-29T13:08:01.000Z",
+      "summary": "Hauseinsturz in Leverkusen: Rettungskräfte suchen weiterhin nach Überlebenden",
+      "url": "https://www.tagesschau.de/video/video-1708250.html",
+      "image": "https://images.tagesschau.de/image/2f51cb0a-4132-4dc1-afcf-c0164983c56c/AAABosHoqrs/AAABnSSvrFg/16x9-big/sendungsbild-1849502.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1708252.html",
+      "topic": "Schlagzeilen",
+      "title": "Start des offiziellen Verkaufs von Feuerwerkskörpern für Silvester",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-29T13:08:00.000Z",
+      "summary": "Start des offiziellen Verkaufs von Feuerwerkskörpern für Silvester",
+      "url": "https://www.tagesschau.de/video/video-1708252.html",
+      "image": "https://images.tagesschau.de/image/e8ad77d2-7faa-4147-b7c5-09ad238af8b2/AAABosHo1bM/AAABnSSvrFg/16x9-big/sendungsbild-1849504.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-warum-der-us-angriff-auf-kuba-das-voelkerrecht-verletzt-faz-19444916.html",
+      "topic": "Schlagzeilen",
+      "title": "USA unter Trump: Warum der US-Angriff auf Kuba das Völkerrecht verletzt",
       "source": "FAZ",
       "feed": "FAZ",
-      "date": "2026-12-29T12:32:17.000Z",
-      "summary": "Wie die nationale Autobahnbehörde mitteilte, sind vier Abschnitte der südlichen Panamericana blockiert oder weggebrochen.",
-      "url": "https://www.faz.net/video/erdrutsche-zerstoeren-wichtige-kuestenstrasse-201812791.html",
-      "image": "https://media0.faz.net/image/880f2110c94a/w4652h2617x0y0/202612/839110e3-6c74-446b-a979-5e616cd43632/dpa.webp"
+      "date": "2026-12-29T13:07:26.000Z",
+      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-warum-der-us-angriff-auf-kuba-das-voelkerrecht-verletzt-faz-19444916.html",
+      "image": "https://media0.faz.net/image/2d7699aa6955/w2400h1350x0y47/202612/fbbe761e-8441-46fc-a04a-c9f7e47c9076/satellitenaufnahmen-des-hafens.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-feuerwehr-gibt-hoffnung-nicht-auf-accg-201811803.html",
+      "topic": "Schlagzeilen",
+      "title": "Leverkusen: Feuerwehr: „Wir geben die Hoffnung nicht auf“",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-29T13:07:18.000Z",
+      "summary": "Unter den Trümmern des in Leverkusen eingestürzten Wohnhauses werden noch sechs Menschen vermutet. Die Einsatzkräfte sprechen von einer „sehr schwierigen“ Lage – und geben dennoch nicht auf.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-feuerwehr-gibt-hoffnung-nicht-auf-accg-201811803.html",
+      "image": "https://media0.faz.net/image/d345b43b076c/w6144h3456x0y179/202612/ec61a0ab-197d-4398-9094-429da474369d/in-der-hoffnung-menschen.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/kultur/plus6b2a70ca5a25007e0a3678f0/die-operette-lebt-comeback-einer-geschmaehten-form.html",
+      "topic": "Schlagzeilen",
+      "title": "Die Operette lebt!",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-29T13:04:55.000Z",
+      "summary": "Von wegen unsexy! Passau, München und Würzburg beleben die vermeintlich unzeitgemäße Operette wieder. Mit höchst unterschiedlichen Methoden, aber durchschlagendem Erfolg.",
+      "url": "https://www.welt.de/kultur/plus6b2a70ca5a25007e0a3678f0/die-operette-lebt-comeback-einer-geschmaehten-form.html",
+      "image": "https://images.welt.de/6b2a70ca5a25007e0a3678f0/31b9917d5774afb77142f69812cc2849-master/ci23x11-w1200/fan09-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-29T13:04:00.000Z",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/debatte/article6b337f0c5a25007e0a36f7f9/russland-der-krieg-wird-erst-enden-wenn-das-putin-regime-faellt.html",
+      "topic": "Schlagzeilen",
+      "title": "Der Krieg wird erst enden, wenn das Putin-Regime fällt",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-29T13:03:06.000Z",
+      "summary": "Krieg erfordert außergewöhnliche Maßnahmen. Die Regeln der Friedenszeit kann man nicht auf den heutigen Ausnahmezustand übertragen. Aber genau das versuchen die europäischen Entscheidungsträger.",
+      "url": "https://www.welt.de/debatte/article6b337f0c5a25007e0a36f7f9/russland-der-krieg-wird-erst-enden-wenn-das-putin-regime-faellt.html",
+      "image": "https://images.welt.de/6b337f0c5a25007e0a36f7f9/1bb7c09452efb5d09842a6df437b2f14/ci23x11-w1200/dwosb-gastbeitrag-kasparow-aw-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Schlagzeilen",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-29T13:03:00.000Z",
+      "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
+      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "image": "https://www.zdfheute.de/assets/zdfheute-keyvisual-100~384x216?cb=1695027601231"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/kriminalitaet/liz-mohn-opfer-eines-diebstahls-schmuck-im-millionenwert-gestohlen-accg-201812218.html",
+      "topic": "Schlagzeilen",
+      "title": "Einbruch bei Liz Mohn?: Schmuck im zweistelligen Millionenwert verschwunden",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-29T13:00:25.000Z",
+      "summary": "In Gütersloh kam es zu einem Diebstahl in einem gesicherten Anwesen. Die Polizei ermittelt und schweigt bisher über die Umstände und den Namen des bekannten Opfers.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/liz-mohn-opfer-eines-diebstahls-schmuck-im-millionenwert-gestohlen-accg-201812218.html",
+      "image": "https://media0.faz.net/image/86d76358fa3b/w6144h3456x0y320/202609/43601.0.2537105786/opfer-eines-einbruchs-im-haus.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-finnland-kuendigt-grosse-investition-in-drohnenabwehr-an-faz-110683325.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog Ukrainekrieg: Finnland kündigt große Investition in Drohnenabwehr an",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-29T12:55:34.000Z",
+      "summary": "Russland hatte finnischen Luftraum verletzt +++ Polnische Ermittler halten abgestürzte Drohne für russisch +++ Selenskyj: Russland plant Großangriffe auf ukrainische Infrastruktur +++ alle Neuigkeiten im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-finnland-kuendigt-grosse-investition-in-drohnenabwehr-an-faz-110683325.html",
+      "image": "https://media0.faz.net/image/224d440ba015/w5262h2960x0y780/202612/e0461384-960c-4238-be1f-c66a5e993879/soldaten-der.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/video6b33a315a4f50cb842f6c0da/nach-us-angriff-auf-kuba-genau-das-ist-jetzt-die-gefahr-fuer-trump-und-die-usa.html",
+      "topic": "Schlagzeilen",
+      "title": "„Genau das ist jetzt die Gefahr für Trump und die USA“",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-29T12:49:31.000Z",
+      "summary": "Ulrike Franke sieht nach dem US-Militärschlag gegen Kuba kaum einen militärischen Gewinn. Die Drohnenexpertin hält die Begründung mit einem angeblichen Raketenprogramm für wenig überzeugend und warnt vor Folgen für das Völkerrecht.",
+      "url": "https://www.welt.de/politik/ausland/video6b33a315a4f50cb842f6c0da/nach-us-angriff-auf-kuba-genau-das-ist-jetzt-die-gefahr-fuer-trump-und-die-usa.html",
+      "image": "https://images.welt.de/6b33a315a4f50cb842f6c0da/1e999b5d6c61f57a04c0dad193f58a27/ci16x9-w1200/photo-ulrike-franke-ecfr-jpeg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Warum-in-diesem-Cafe-Kuhmilch-teurer-ist-als-Haferdrink-id31635849.html",
+      "topic": "Schlagzeilen",
+      "title": "\"Oatlycino\" und \"Caffè Oh La La\": Warum in diesem Café Kuhmilch teurer ist als Haferdrink",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-29T12:38:06.000Z",
+      "summary": "Normalerweise kosten Kaffeespezialitäten mit Hafer- statt Kuhmilch in Cafés mehr. In Freiburg dreht ein Lokal den Spieß um. Der Landwirtschaftsverband spricht von einem \"Schlag ins Gesicht\".",
+      "url": "https://www.n-tv.de/panorama/Warum-in-diesem-Cafe-Kuhmilch-teurer-ist-als-Haferdrink-id31635849.html",
+      "image": "https://www.n-tv.de/img/31635895/1796992462/Img_4_3/250/638740225.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.spiegel.de/politik/deutschland/spd-leitantrag-zur-aussenpolitik-offenbart-orientierungslosigkeit-kommentar-a-eb5dc686-85f9-460e-ab73-05f5a99a7376#ref=rss",
@@ -629,94 +860,6 @@
       "image": "https://cdn.prod.www.spiegel.de/images/565923d5-83e1-4a75-84cc-8051b6cd9a91_w520_r2.08_fpx30_fpy55.01.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/technik-motor/eu-verhindert-ki-funktionen-standortnachteil-made-in-eu-201797364.html",
-      "topic": "Schlagzeilen",
-      "title": "EU-Regulierung: Müssen leider draußen bleiben",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-29T12:30:50.000Z",
-      "summary": "Immer diese Nerds. Die regen sich auf, weil ein paar KI-Funktionen nicht in die EU kommen. An dieser Aussage ist alles falsch.",
-      "url": "https://www.faz.net/aktuell/technik-motor/eu-verhindert-ki-funktionen-standortnachteil-made-in-eu-201797364.html",
-      "image": "https://media0.faz.net/image/26b8b6dff791/w3696h2079x0y270/202612/535e8d60-cfea-4939-b92a-cf75e3eb197e/standortnachteil-made-in-eu.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/woidke-macht-treffen-von-kurs-der-afd-regierung-in-sachsen-anhalt-abhaengig-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Ministerpräsidentenkonferenz Ost - Woidke macht Treffen von Kurs der AfD-Regierung in Sachsen-Anhalt abhängig",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-29T12:27:17.000Z",
-      "summary": "Brandenburgs Regierungschef Woidke knüpft den Fortbestand der Ministerpräsidentenkonferenz Ost nach dem Start der AfD-Regierung in Sachsen-Anhalt an Bedingungen. Die regelmäßigen informellen Treffen setzten voraus, dass es den Anspruch gebe, gemeinsame Ziele z",
-      "url": "https://www.deutschlandfunk.de/woidke-macht-treffen-von-kurs-der-afd-regierung-in-sachsen-anhalt-abhaengig-102.html",
-      "image": "https://bilder.deutschlandfunk.de/53/53/98/f6/535398f6-ca82-4b5b-a732-5669c3159a9a/woidke-potsdam-pk-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/welche-funktion-die-ministerpraesidentenkonferenz-ost-hat-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Zukunft ungewiss - Welche Funktion die Ministerpräsidentenkonferenz Ost hat",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-29T12:27:17.000Z",
-      "summary": "Nach der Wahl des ersten Ministerpräsidenten aus der AfD in Sachsen-Anhalt ist die Zukunft der Ministerpräsidentenkonferenz Ost offen. Der aktuelle Vorsitzende Woidke sieht die \"MPK-Ost\" vor einer ungewissen Zukunft. Wer in dem Gremium sitzt und welche Funktio",
-      "url": "https://www.deutschlandfunk.de/welche-funktion-die-ministerpraesidentenkonferenz-ost-hat-100.html",
-      "image": "https://bilder.deutschlandfunk.de/4a/4f/75/89/4a4f7589-461a-4ee0-93b0-de338a60eadc/mpk-ost-2026-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach US-Angriff auf Ziele in Kuba - EU-Länder fordern Deeskalation - Nouripour kritisiert Reaktion der Bundesregierung",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-29T12:27:17.000Z",
-      "summary": "Die Europäische Union hat angesichts des militärischen Vorgehens der USA gegen Kuba zur Deeskalation aufgerufen. Man fordere beide Seiten zur maximalen Zurückhaltung auf, sagte die EU-Außenbeauftragte Kallas. Das Völkerrecht müsse unter allen Umständen eingeha",
-      "url": "https://www.deutschlandfunk.de/eu-laender-fordern-deeskalation-nouripour-kritisiert-reaktion-der-bundesregierung-100.html",
-      "image": "https://bilder.deutschlandfunk.de/01/4b/8e/63/014b8e63-b24d-4e80-8b33-efa0f6a6e324/kaja-kallas-bruessel-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach US-Angriff - Sondersitzung des UNO-Sicherheitsrats - Proteste gegen US-Militärschlag",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-29T12:27:17.000Z",
-      "summary": "Der UNO-Sicherheitsrat kommt heute zu einer Dringlichkeitssitzung zusammen. Das teilte die russische Vertretung bei den Vereinten Nationen mit. Anlass ist der Angriff der USA auf Ziele in Kuba. Beantragt wurde die Sitzung von Russland und China, die den US-Mil",
-      "url": "https://www.deutschlandfunk.de/sondersitzung-des-uno-sicherheitsrats-proteste-gegen-us-militaerschlag-102.html",
-      "image": "https://bilder.deutschlandfunk.de/15/bb/5f/06/15bb5f06-e0fe-4bfb-9535-dc5f1ba5d4ec/kuba-krieg-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-      "topic": "Schlagzeilen",
-      "title": "London distanziert sich von US-Militäraktion gegen Kuba",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-29T12:24:00.000Z",
-      "summary": "Liveblog zum US-Angriff auf Kuba: Briten sehen Reformbedarf in Kuba, distanzieren sich aber vom US-Angriff auf den Karibikstaat. Alle aktuellen Entwicklungen im News-Ticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html",
-      "image": "https://www.zdfheute.de/assets/kuba-usa-angriff-havanna-100~384x216?cb=1798515354646"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/multimedia/bilder/blickpunkte-10656.html",
-      "topic": "Schlagzeilen",
-      "title": "Chow-Chow namens Max, Winter-Schwimmen in China, Langur in Indien",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-29T12:23:15.000Z",
-      "summary": "Chow-Chow namens Max, Winter-Schwimmen in China, Langur in Indien",
-      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10656.html",
-      "image": "https://images.tagesschau.de/image/de58fe11-ac3a-415d-92ba-b2a718148b62/AAABosGtQx4/AAABnSSvrFg/16x9-big/papst-hund-100.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-      "topic": "Schlagzeilen",
-      "title": "KI-Boom treibt US-Konzerne voran - Europa verliert den Anschluss",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-29T12:22:59.000Z",
-      "summary": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
-      "image": "https://images.tagesschau.de/image/79857d6b-5316-4204-aa6f-4f1606059644/AAABlfyvF84/AAABnSSvrFg/16x9-big/boerse-143.jpg?width=1920"
-    },
-    {
       "id": "Schlagzeilen:https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html",
       "topic": "Schlagzeilen",
       "title": "Einsatzkräfte in Leverkusen: \"Geben die Hoffnung nicht auf\"",
@@ -726,39 +869,6 @@
       "summary": "Nach dem Hauseinsturz in Leverkusen werden weiter sechs Personen vermisst. Retter sind im Wettlauf gegen die Zeit. Derweil läuft auch die Suche nach der Ursache für die Tragödie.",
       "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html",
       "image": "https://www.zdfheute.de/assets/einsturz-wohnhaus-leverkusen-102~384x216?cb=1798546316585"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog: Noch sechs Vermisste nach Hauseinsturz in Leverkusen",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-29T12:19:00.000Z",
-      "summary": "Nach der Explosion in Leverkusen gehen die Rettungskräfte inzwischen noch von sechs Vermissten aus. Die Suche nach ihnen dauert an. Die zwei Toten sind identifiziert. Alle Informationen im Liveblog.",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html",
-      "image": "https://images.tagesschau.de/image/87d3c39a-456e-4308-8fd3-3ce5e121a82a/AAABosE5AG8/AAABnSSvrFg/16x9-big/leverkusen-414.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/ungluecke/boeller-unfall-in-luebeck-14-jaehriger-verliert-teile-der-hand-accg-201812398.html",
-      "topic": "Schlagzeilen",
-      "title": "Erste Böllerunglücke: Mann stirbt – Jugendlicher verliert Teile der Hand",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-29T12:18:03.000Z",
-      "summary": "Ein Mann stirbt beim Zünden einer Rohrbombe, ein Jugendlicher verliert beim Böllern Teile seiner Hand. Polizei und Ärzte mahnen kurz vor dem Jahreswechsel zur Vorsicht – und vor illegaler Pyrotechnik.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/boeller-unfall-in-luebeck-14-jaehriger-verliert-teile-der-hand-accg-201812398.html",
-      "image": "https://media0.faz.net/image/d25e93d17292/w4980h2801x0y49/202612/2a6dc0cc-b6d0-4b77-9052-ca847a2ee727/ein-rettungswagen-faehrt-mit.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/debatten/warum-die-haelfte-aller-sprachen-gefaehrdet-ist-und-was-sie-rettet-accg-201737890.html",
-      "topic": "Schlagzeilen",
-      "title": "Sprachensterben: Was mit Großmutters Sprache zu verstummen droht",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-29T12:17:08.000Z",
-      "summary": "Bis zu 90 Prozent der weltweit gesprochenen Sprachen könnten bis Ende des Jahrhunderts verschwinden. Was geht mit ihnen verloren? Und warum kämpfen gerade junge Menschen dagegen an?",
-      "url": "https://www.faz.net/aktuell/feuilleton/debatten/warum-die-haelfte-aller-sprachen-gefaehrdet-ist-und-was-sie-rettet-accg-201737890.html",
-      "image": "https://media0.faz.net/image/19005756fdd8/w5600h3150x0y294/202505/43601.0.1012231914/versteht-die-eine-noch-die.webp"
     },
     {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/krisen/id_101596178/us-angriff-auf-kuba-das-sagt-die-internationale-presse.html",
@@ -772,125 +882,15 @@
       "image": "https://images.t-online.de/2026/12/326KrK-2Frb4/0x199:3767x2119/fit-in/1200x0/us-praesident-donald-trump-haelt-waehrend-des-g20-gipfels-eine-pressekonferenz-im-golfclub-trump-national-doral-miami-er-glaubt-dem-ukrainischen-praesidenten-nicht.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.welt.de/wirtschaft/video6b339ffa5a25007e0a36fd4c/boersenausblick-2027-trump-und-die-geopolitik-werden-ein-thema-das-ueberraschungspotenzial-in-sich-traegt.",
-      "topic": "Schlagzeilen",
-      "title": "„Trump und die Geopolitik werden ein Thema, das Überraschungspotenzial in sich trägt“",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-29T12:10:17.000Z",
-      "summary": "Der US-Angriff auf Kuba, hohe Ölpreise und der KI-Boom beschäftigen die Börsen. Marktanalyst Jochen Stanzel erklärt im Gespräch mit Dietmar Deffner, welche Risiken und Chancen er für das Börsenjahr 2027 sieht.",
-      "url": "https://www.welt.de/wirtschaft/video6b339ffa5a25007e0a36fd4c/boersenausblick-2027-trump-und-die-geopolitik-werden-ein-thema-das-ueberraschungspotenzial-in-sich-traegt.html",
-      "image": "https://images.welt.de/6b339ffa5a25007e0a36fd4c/cbffb611c9a8487c3024904d89f5ee07/ci16x9-w1200/boerse-png"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-      "topic": "Schlagzeilen",
-      "title": "SPD-Politiker Wiese will geheime Kanzlerwahl abschaffen",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-29T12:03:54.000Z",
-      "summary": "Den Kanzler wählt der Bundestag bisher in geheimer Abstimmung. Bei der Wahl von Friedrich Merz sorgte das vergangenes Jahr zunächst für eine Überraschung. Nun bereitet die SPD offenbar einen Antrag vor, um die Regeln zu ändern.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
-      "image": "https://images.tagesschau.de/image/a5b7c746-4551-406a-a1a2-91fe0f655099/AAABor_dUf4/AAABnSSvrFg/16x9-big/dirk-wiese-112.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b339557a4f50cb842f6bed4/ukraine-krieg-russland-plant-laut-selenskyj-neue-grossangriffe-lage-ist-gefaehrlicher-denn-je-warnt",
-      "topic": "Schlagzeilen",
-      "title": "Russland plant laut Selenskyj neue Großangriffe – „Lage ist gefährlicher denn je“, warnt Ischinger",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-29T11:59:50.000Z",
-      "summary": "Nach dem Abschuss eines russischen Marschflugkörpers über Finnland wächst die Sorge vor einer Ausweitung des Ukraine-Kriegs. Sicherheitsexperte Wolfgang Ischinger fordert eine gemeinsame Reaktion der Nato.",
-      "url": "https://www.welt.de/politik/ausland/article6b339557a4f50cb842f6bed4/ukraine-krieg-russland-plant-laut-selenskyj-neue-grossangriffe-lage-ist-gefaehrlicher-denn-je-warnt-ischinger.html",
-      "image": "https://images.welt.de/6b339557a4f50cb842f6bed4/52ce51067963707fbf0c219a2eed06f7/ci23x11-w1200/dpa-com-261225-99-668538-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/panorama/14-Jaehriger-sprengt-sich-Teile-seiner-Hand-weg-id31686380.html",
-      "topic": "Schlagzeilen",
-      "title": "Schwerer Böller-Unfall in Lübeck: 14-Jähriger sprengt sich Teile seiner Hand weg",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-29T11:58:45.000Z",
-      "summary": "Kurz vor Silvester endet ein Böller-Spaß für einen 14-Jährigen im Krankenhaus. Die Explosion zerfetzt ihm Teile seiner Hand, sein 13-jähriger Begleiter wird im Gesicht verletzt. War es illegale Pyrotechnik?",
-      "url": "https://www.n-tv.de/panorama/14-Jaehriger-sprengt-sich-Teile-seiner-Hand-weg-id31686380.html",
-      "image": "https://www.n-tv.de/img/31686556/1798547380/Img_4_3/250/imago0086091477h.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/leute/Katy-Karrenbauer-plant-radikalen-Haarschnitt-id31686220.html",
-      "topic": "Schlagzeilen",
-      "title": "Zweite Chemo überstanden: Katy Karrenbauer plant radikalen Haarschnitt",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-29T11:54:50.000Z",
-      "summary": "Mit viel Mut stellt sich Katy Karrenbauer ihrer Krebserkrankung. Nach der zweiten Chemositzung steht für die Schauspielerin ein besonderer Termin an: der Gang zum Friseur. Auch eine Perücke spielt in ihren Plänen bereits eine Rolle.",
-      "url": "https://www.n-tv.de/leute/Katy-Karrenbauer-plant-radikalen-Haarschnitt-id31686220.html",
-      "image": "https://www.n-tv.de/img/31686309/1798543771/Img_4_3/250/621601180.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/sport/fussball/Beendet-die-Kriege-Ploetzlich-fleht-Ronaldo-Trump-und-Co-an-id31686462.html",
-      "topic": "Schlagzeilen",
-      "title": "CR7 überrascht mit Rede: \"Beendet die Kriege\": Plötzlich fleht Ronaldo Trump und Co. an",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-29T11:50:11.000Z",
-      "summary": "Cristiano Ronaldo erhält mal wieder eine goldene Trophäe. Der portugiesische Superstar spricht über seinen Traum von 1000 Toren - doch auf einmal auch über Krieg. CR7 sendet eine Botschaft an Donald Trump und Co., die er in Saudi-Arabien aber nicht verbreitet.",
-      "url": "https://www.n-tv.de/sport/fussball/Beendet-die-Kriege-Ploetzlich-fleht-Ronaldo-Trump-und-Co-an-id31686462.html",
-      "image": "https://www.n-tv.de/img/31686557/1798547390/Img_4_3/250/640884481.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/feuerwerk-silvester-boeller-unfall-pyrotechnik-gefahren-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Wie ein Silvesterböller Yannicks Leben dramatisch veränderte",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-29T11:50:00.000Z",
-      "summary": "Silvesternacht 2022/2023: Yannick feiert mit Freunden auf einem Parkplatz. Plötzlich explodiert ein Böller vor ihm - ein Splitter trifft sein Auge und verändert sein ganzes Leben.",
-      "url": "https://www.zdfheute.de/panorama/feuerwerk-silvester-boeller-unfall-pyrotechnik-gefahren-100.html",
-      "image": "https://www.zdfheute.de/assets/yannick-silvesterunfall-100~384x216?cb=1797847654070"
-    },
-    {
       "id": "Schlagzeilen:https://www.spiegel.de/kultur/kino/fuer-samantha-morton-hat-sich-durch-christopher-nolans-die-odyssee-ihr-leben-geaendert-a-1c445fb5-720a-46f0-aaf4-2eeb65bd0644#ref=rs",
       "topic": "Schlagzeilen",
-      "title": "Für Samantha Morton hat sich durch Christopher Nolans »Die Odyssee« ihr Leben geändert",
+      "title": "Samantha Morton: Wie »Die Odyssee« das Leben der Zirze-Darstellerin verändert hat",
       "source": "DER SPIEGEL",
       "feed": "DER SPIEGEL",
       "date": "2026-12-29T11:47:00.000Z",
       "summary": "Für die Rolle der Zirze in »Die Odyssee« wird sie bereits als Oscarkandidatin gehandelt. Dabei bekam die Working-Class-Schauspielerin Samantha Morton früher immer zu hören, dass sie kein Gesicht für historische Stoffe habe.",
       "url": "https://www.spiegel.de/kultur/kino/fuer-samantha-morton-hat-sich-durch-christopher-nolans-die-odyssee-ihr-leben-geaendert-a-1c445fb5-720a-46f0-aaf4-2eeb65bd0644#ref=rss",
       "image": "https://cdn.prod.www.spiegel.de/images/9fee54bb-93c7-491c-9e75-3871acf29288_w520_r2.08_fpx45.98_fpy44.98.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/sport/Wintersport/Deutschlands-Ski-Star-Aicher-frustet-nach-bitteren-Patzern-id31686476.html",
-      "topic": "Schlagzeilen",
-      "title": "Auf Doppel-Ausfall folgen Tränen: Deutschlands Ski-Star Aicher frustet nach bitteren Patzern",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-29T11:43:43.000Z",
-      "summary": "Zwei Ausfälle innerhalb von 24 Stunden hinterlassen bei Skirennfahrerin Emma Aicher Spuren. Die 23-Jährige steckt in einer Mini-Krise. Viel Zeit zum Nachdenken und Hadern bleibt nicht.",
-      "url": "https://www.n-tv.de/sport/Wintersport/Deutschlands-Ski-Star-Aicher-frustet-nach-bitteren-Patzern-id31686476.html",
-      "image": "https://www.n-tv.de/img/31686429/1798545318/Img_4_3/250/641406217.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/video/politik-lesch-lanz-precht-klimaschutz-video-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Harald Lesch: Ist Klimaschutz unsere größte Marktchance?",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-29T11:43:04.000Z",
-      "summary": "Harald Lesch ist zu Gast bei Markus Lanz und Richard David Precht. Sie fragen sich: Wie kann Deutschland Klimaschutz und Batterieentwicklung als wirtschaftliche Chance nutzen?",
-      "url": "https://www.zdfheute.de/video/politik-lesch-lanz-precht-klimaschutz-video-100.html",
-      "image": "https://www.zdfheute.de/assets/lesch-klima-104~384x216?cb=1798546346640"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/kultur/clint-eastwood-rita-suessmuth-und-co-von-diesen-prominenten-mussten-wir-uns-verabschieden-a-d97c0275-7e0f-4605-813b-da7198022134#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Clint Eastwood, Rita Süssmuth und Co.: Von diesen Prominenten mussten wir uns verabschieden",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-29T11:31:00.000Z",
-      "summary": "Ein Schlagerkönig und ein Kanzlerchauffeur, eine Raumfahrtpionierin und ein Supermodel – das sind nur einige der namhaften Persönlichkeiten, die in den vergangenen zwölf Monaten gestorben sind. Erinnerungen an die Toten des Jahres.",
-      "url": "https://www.spiegel.de/kultur/clint-eastwood-rita-suessmuth-und-co-von-diesen-prominenten-mussten-wir-uns-verabschieden-a-d97c0275-7e0f-4605-813b-da7198022134#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/ddbc47c2-dd41-4d35-8b71-78a4e9063f92_w520_r2.08_fpx51_fpy60.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101596138/us-angriff-auf-kuba-was-trump-wirklich-zerstoert-hat-vieles-bleibt-unklar.html",
@@ -913,6 +913,17 @@
       "summary": "Der frühere kubanische Machthaber hat offenbar Sorge vor einer US-Entführung. Außenminister Rubio soll vor dem US-Kongress aussagen. Alle Entwicklungen im Newsblog.",
       "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101589998/raul-castro-weist-familie-wohl-an-ihn-zu-toeten-bevor-usa-ihn-holen.html",
       "image": "https://images.t-online.de/2026/12/12e-tgtXPekv/51x254:3843x2162/fit-in/1200x0/may-20-2026-the-u-s-has-indicted-raul-castro-for-murder-and-conspiring-to-kill-u-s-nationals-in-an-attack-against-civilian-pilots-who-were-trying-to-rescue-people-fleeing-cuba-on-rafts-acting-attorney-general-todd-blanche-announced-file-image-shot-on-july-26-2009-holguin-cuba-cuba-s-president-raul-castro-greets-supporters-before-his-speech-in-holguin-northeast-of-cuba-cuba-s-day-of-national-rebellion-commemorates-the-anniversary-of-the-attack-against-moncada-military-complex-where-a-band-of-re.jpg"
+    },
+    {
+      "id": "Lokales:https://www.merkurist.de/wiesbaden/gastronomie/neues-schuetzenhaus-in-wiesbaden-wirtin-hoert-nach-20-jahren-auf-art-29916",
+      "topic": "Lokales",
+      "title": "Neues Schützenhaus in Wiesbaden: Wirtin hört nach 20 Jahren auf",
+      "source": "Merkurist Wiesbaden",
+      "feed": "Merkurist Wiesbaden",
+      "date": "2026-12-29T12:57:00.000Z",
+      "summary": "Nach fast 20 Jahren verabschiedet sich Tina Ramolla vom Neuen Schützenhaus in Wiesbaden. Ganz auf ihre Küche verzichten müssen die Stammgäste aber nicht.",
+      "url": "https://www.merkurist.de/wiesbaden/gastronomie/neues-schuetzenhaus-in-wiesbaden-wirtin-hoert-nach-20-jahren-auf-art-29916",
+      "image": "https://www.merkurist.de/storage/image/6/7/3/3/63376_neues-schuetzenhaus-wiesbaden_teaser-zweier_1HcWvS_TVKo9M.jpg"
     },
     {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/29/schmuck-fahrrad-und-auto-gestohlen-nach-weihnachten-schlagen-taeter-erneut-in-wiesbaden-zu/",
@@ -1234,15 +1245,26 @@
       "image": ""
     },
     {
-      "id": "Lokales:https://www.merkurist.de/wiesbaden/blaulicht/einsatz-wegen-verdaechtigem-gegenstand-am-wiesbadener-landgericht-art-29899",
-      "topic": "Lokales",
-      "title": "Einsatz wegen verdächtigen Gegenstands am Wiesbadener Landgericht",
-      "source": "Merkurist Wiesbaden",
-      "feed": "Merkurist Wiesbaden",
-      "date": "2026-12-28T12:46:00.000Z",
-      "summary": "Spezialkräfte, die den Gegenstand untersuchen sollen, sind noch auf dem Weg zum Einsatzort.",
-      "url": "https://www.merkurist.de/wiesbaden/blaulicht/einsatz-wegen-verdaechtigem-gegenstand-am-wiesbadener-landgericht-art-29899",
-      "image": "https://www.merkurist.de/storage/image/4/2/9/1/61924_polizei-polizist_teaser-zweier_1GTSol_2O3Xwg.jpg"
+      "id": "Politik:https://nius.de/kriminalitaet/sexualdelikte-deutsche-opfer-brandenburg",
+      "topic": "Politik",
+      "title": "Sexualdelikte: Mehr als doppelt so viele Frauen Opfer ausländischer Verdächtiger",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-29T13:23:14.000Z",
+      "summary": "224 deutsche Opfer in einem Jahr: Regierungszahlen zeigen, wie stark sich Brandenburg seit 2016 verändert hat.",
+      "url": "https://nius.de/kriminalitaet/sexualdelikte-deutsche-opfer-brandenburg",
+      "image": "https://api.nius.de/api/assets/office-hr/a8555486-2bae-4fdb-952e-0a08a7c65bee?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
+      "id": "Politik:https://nius.de/unterhaltung/harald-schmidt-sachsen-anhalt-regierung",
+      "topic": "Politik",
+      "title": "Harald Schmidt: „Man sollte Sachsen-Anhalt einmal fünf Millionen mehr überweisen”",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-29T13:03:30.000Z",
+      "summary": "Harald Schmidt spottet im NZZ-Interview über die Reaktionen auf die AfD-Regierung in Sachsen-Anhalt und freut sich auf 2027. „Man sollte dem Land fünf Millionen mehr überweisen.“",
+      "url": "https://nius.de/unterhaltung/harald-schmidt-sachsen-anhalt-regierung",
+      "image": "https://api.nius.de/api/assets/office-hr/4b312a7a-010c-4919-92a3-302edfdd2752?width=1400&height=1000&mode=CropUpsize"
     },
     {
       "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/spd-wiese-geheime-kanzlerwahl-100.html",
@@ -1553,26 +1575,15 @@
       "image": "https://api.nius.de/api/assets/office-hr/6fe4651e-ba7e-4bc7-8d4e-f1835ac7ee29?width=1400&height=1000&mode=CropUpsize"
     },
     {
-      "id": "Politik:https://www.deutschlandfunk.de/andy-burnham-obdachlosigkeit-grossbritannien-100.html",
-      "topic": "Politik",
-      "title": "Großbritannien: Wie Burnham die Obdachlosigkeit beenden will",
-      "source": "Deutschlandfunk Politik",
-      "feed": "Deutschlandfunk Politik",
-      "date": "2026-12-28T14:08:00.000Z",
-      "summary": "Der britische Premierminister Burnham hat ein großes Versprechen gemacht: Obdachlosigkeit soll der Vergangenheit angehören. Doch ob es seiner Regierung tatsächlich gelingt, die \"Rough Sleeper\" von der Straße zu holen, erscheint fraglich.",
-      "url": "https://www.deutschlandfunk.de/andy-burnham-obdachlosigkeit-grossbritannien-100.html",
-      "image": "https://bilder.deutschlandfunk.de/c9/cd/df/f4/c9cddff4-4e38-4fdc-9a70-44cd750697d0/grossbritannien-obdachlosigkeit-installation-100-1920x1920.jpg"
-    },
-    {
-      "id": "Politik:https://www.compact-online.de/opium-fuers-volk-die-drogenkriege-des-imperiums/",
-      "topic": "Politik",
-      "title": "Opium fürs Volk",
-      "source": "COMPACT",
-      "feed": "COMPACT",
-      "date": "2026-12-28T14:00:15.000Z",
-      "summary": "Die Drogenkriege des Imperiums. Amerika wurde mit Geldern groß, die aus dem illegalen Handel mit Schlafmohn nach Asien stammten. Washington und London erzwangen Chinas Öffnung zum Westen durch Krieg. _ von Tino Perlick Als Präsident Theodore Roosevelt am 17. M",
-      "url": "https://www.compact-online.de/opium-fuers-volk-die-drogenkriege-des-imperiums/",
-      "image": "https://www.compact-online.de/wp-content/uploads/2021/03/Destroying_Chinese_war_junks_by_E.jpg"
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101596176/mindestlohn-2027-diese-gruppe-sollte-2027-ihr-gehalt-pruefen.html",
+      "topic": "Wirtschaft",
+      "title": "Mindestlohn 2027: Diese Gruppe sollte 2027 ihr Gehalt prüfen",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-29T12:39:16.000Z",
+      "summary": "Der Mindestlohn steigt auf 14,60 Euro pro Stunde. Das hat auch Folgen für die Verdienstgrenze bei geringfügiger Beschäftigung.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101596176/mindestlohn-2027-diese-gruppe-sollte-2027-ihr-gehalt-pruefen.html",
+      "image": "https://images.t-online.de/2026/12/31mxn1yrLpv0/0x290:5568x3132/fit-in/1200x0/asylant-asylbewerber-fluechtling-farbiger-mann-schwarzer-auslaendischer-arbeiter-arbeitnehmer-kuechenhilfe-in-der-gastronomie-aushilfe-minijobber-jobber-1-euro-job-minijob.jpg"
     },
     {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
@@ -1584,17 +1595,6 @@
       "summary": "Apple, Alphabet, Microsoft und Co. dominieren die Börsen. Neun der zehn wertvollsten Unternehmen der Welt kommen aus den USA. Europas Konzerne verlieren dagegen an Wert. Auch Deutschland fällt zurück.",
       "url": "https://www.tagesschau.de/wirtschaft/finanzen/boersen-ranking-studie-100.html",
       "image": "https://images.tagesschau.de/image/79857d6b-5316-4204-aa6f-4f1606059644/AAABlfyvF84/AAABnSSvrFg/16x9-big/boerse-143.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/zusatzbeitrag-2027-das-sind-die-guenstigsten-krankenkassen.html",
-      "topic": "Wirtschaft",
-      "title": "Zusatzbeitrag 2027: Das sind die günstigsten Krankenkassen",
-      "source": "t-online Wirtschaft",
-      "feed": "t-online Wirtschaft",
-      "date": "2026-12-29T11:55:18.000Z",
-      "summary": "Mit der GKV-Reform wollte die Bundesregierung verhindern, dass die Zusatzbeiträge weiter steigen. Doch manche Krankenkasse hebt diesen trotzdem an.",
-      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/zusatzbeitrag-2027-das-sind-die-guenstigsten-krankenkassen.html",
-      "image": "https://images.t-online.de/2026/12/L8b8P6mGY6Fn/0x222:4252x2392/fit-in/1200x0/gesundheitskarte-einer-krankenkasse-zahlreiche-kassen-heben-zum-jahreswechsel-ihre-zusatzbeitraege-an-bei-anderen-kassen-sinken-sie-derweil.jpg"
     },
     {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
@@ -1641,15 +1641,15 @@
       "image": "https://images.t-online.de/2026/11/SUZk7YCw7fNo/0x0:2121x1193/fit-in/1200x0/rentnerpaar-liest-ein-dokument-das-arbeitsministerium-hat-einen-entwurf-fuer-die-rentenreform-vorgelegt.jpg"
     },
     {
-      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/versicherungen/id_101543972/zahnarzt-besuch-wird-teurer-das-kostet-ab-2027-mehr.html",
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/leben/id_101265466/eurojackpot-120-millionen-im-jackpot-alles-was-sie-jetzt-wissen-muessen.html",
       "topic": "Wirtschaft",
-      "title": "Zahnarzt-Besuch wird teurer: Das kostet ab 2027 mehr",
+      "title": "Eurojackpot: 120 Millionen im Jackpot – alles, was Sie jetzt wissen müssen",
       "source": "t-online Wirtschaft",
       "feed": "t-online Wirtschaft",
-      "date": "2026-12-29T10:29:41.000Z",
-      "summary": "Die Kassen sparen kommendes Jahr beim Zahnersatz, für Versicherte steigt der Eigenanteil. Doch es gibt Möglichkeiten, die Kosten zu dämpfen.",
-      "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/id_101543972/zahnarzt-besuch-wird-teurer-das-kostet-ab-2027-mehr.html",
-      "image": "https://images.t-online.de/2026/11/rnkamhwRjbXU/0x209:3954x2224/fit-in/1200x0/praxisschild-einer-zahnarztpraxis-symbolbild-fuer-gesetzlich-versicherte-wird-zahnersatz-im-kommenden-jahr-teurer.jpg"
+      "date": "2026-12-29T10:27:26.000Z",
+      "summary": "Man darf doch wohl noch träumen. Ist der Jackpot einer Lotterie rappelvoll, fragen sich die Menschen: Wird er geknackt? Die wichtigsten Fragen und Antworten.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/leben/id_101265466/eurojackpot-120-millionen-im-jackpot-alles-was-sie-jetzt-wissen-muessen.html",
+      "image": "https://images.t-online.de/2026/05/xWS1L-GjTbpr/0x209:4000x2250/fit-in/1200x0/eurojackpot-mit-kugelschreiber-und-geldscheinen-symbolfoto-in-nrw-hat-am-dienstagabend-ein-unbekannter-eine-millionensumme-gewonnen.jpg"
     },
     {
       "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Kaufpreise-fuer-Wohnungen-sinken-etwas-id31685632.html",
@@ -1910,9 +1910,64 @@
       "title": "„Es droht ein historisches Versagen“, warnt der Chef der Rentenkommission",
       "source": "WELT",
       "feed": "Google News Rente",
-      "date": "2026-12-29T12:24:52.000Z",
+      "date": "2026-12-29T13:21:30.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLXlDdWI4UzFJZGFzNDhqMjhtbS04S2ZyYjJSTS1BS1BRRlB5ZW15Yi1vVE0wcGhNODJzdUVucFdHV1NLUktiSm1uZFU1NzQzd1p0QmNTRU9lbldfTENrYTBnc1c0MTN4aWxlOWJLTGtqWGZBMTVqNE9TTzhReUF0eUdpZG5NaHhXNDNGbVFnOEFFWlpucnc5MFBUbUVIOFpXbnN2TmQ4U01jSXlYWVNKLVR2SHpkX3A2bVVsdVRVaWNQU0tTTHdZNFdCQWlXZWtxUUtMckdUR3NqcFY2VTFMTnFfLW5vZS10?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTgxUUVUa21TbnU2X3FscVpIYUdQQ0I5YnNfRGpIaGRRNW1nZ0ZVSi1HQWJGODhkck1GNENDaEJXbUZRSDNmalc0LV9WSk9MLUcxdzlEZUxTRk",
+      "topic": "Rente & Soziales",
+      "title": "Aus für die Rente nach 45 Beitragsjahren? Was die Kürzungspläne für Jahrgänge ab 1964 bedeuten",
+      "source": "Merkur.de",
+      "feed": "Google News Rente",
+      "date": "2026-12-29T13:20:16.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQTgxUUVUa21TbnU2X3FscVpIYUdQQ0I5YnNfRGpIaGRRNW1nZ0ZVSi1HQWJGODhkck1GNENDaEJXbUZRSDNmalc0LV9WSk9MLUcxdzlEZUxTRk9tOTl6aGxYSFRUWkR4ZFhPVkRfcENPai0tMkduQ0wxdTZ3cWJrelFiNjlPNlRvMEswamQyZGlpWnR3RmFRQ01LWmZ3RkV2Qlp4YUxyYmU?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rentnerin-89-soll-nach-27-jahren-die-abnutzungen-der-wohnung-zahlen",
+      "topic": "Rente & Soziales",
+      "title": "Rentnerin (89) soll nach 27 Jahren die Abnutzungen der Wohnung zahlen",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-29T13:16:00.000Z",
+      "summary": "Nach 27 Jahren zieht eine 89-jährige Mieterin in Weimar aus. Ihr neuer Vermieter verlangt 300 Euro … „Rentnerin (89) soll nach 27 Jahren die Abnutzungen der Wohnung zahlen“ weiterlesen Der Beitrag Rentnerin (89) soll nach 27 Jahren die Abnutzungen der Wohnung ",
+      "url": "https://www.gegen-hartz.de/news/rentnerin-89-soll-nach-27-jahren-die-abnutzungen-der-wohnung-zahlen",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/11/rentnerin-27-jahre-wohnung.jpeg"
+    },
+    {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/em-rente-abgelehnt-selbst-ein-brief-am-ersten-tag-haette-nicht-gereicht",
+      "topic": "Rente & Soziales",
+      "title": "EM-Rente abgelehnt: Selbst ein Brief am ersten Tag hätte nicht gereicht",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-29T13:13:29.000Z",
+      "summary": "Ein Mann aus Hessen wollte sich mit der Ablehnung seiner Erwerbsminderungsrente nicht abfinden. Nachdem er vor … „EM-Rente abgelehnt: Selbst ein Brief am ersten Tag hätte nicht gereicht“ weiterlesen Der Beitrag EM-Rente abgelehnt: Selbst ein Brief am ersten Ta",
+      "url": "https://www.gegen-hartz.de/urteile/em-rente-abgelehnt-selbst-ein-brief-am-ersten-tag-haette-nicht-gereicht",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/em-rente-abgelehnt.jpeg"
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOTFZLWY5VFlxLXV2RlU0TlJ5UnplVEw5R2djeHBUdW5tOXVxaW5lZmxoaU55cEY3VHRGblIya0RJakJZSlZSeHdCR0JMYnpibmNXVHNOWFo0Mk",
+      "topic": "Rente & Soziales",
+      "title": "\"Erzgebirgskrimi\"-Star Kai Scheve ehrlich: Wie steht es um die TV-Rente von Kommissar Winkler?",
+      "source": "Joyn",
+      "feed": "Google News Rente",
+      "date": "2026-12-29T12:43:44.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOTFZLWY5VFlxLXV2RlU0TlJ5UnplVEw5R2djeHBUdW5tOXVxaW5lZmxoaU55cEY3VHRGblIya0RJakJZSlZSeHdCR0JMYnpibmNXVHNOWFo0MkJHTWw0U0dVamoxWEs4UGtaS0x5WXd2WHk3MHRwdnZRbllVSFVMUE9FeUtGVzRwMzJrVVRoVWJtZjVOMHVDRmV4YjRLcE1CM1RUU0JzUVp6UG1TREQ1T195Q0RKOG9xSFo0S3htZlltbUs4aHlOamgwZklOa3Fjci1hLVlkMVg?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbi1oRkwyakFjT2hDNzJIVDR0Z0hRLVAyeUs4NVgwZjFGZWhseE83aGZZRC1PdUN4eVJRaElqVDBqTUQ1MlJxLUdtWlRDTzJtM1JocjBYcXpOdT",
+      "topic": "Rente & Soziales",
+      "title": "Grundsicherung in der Kritik: Warum die Regelsätze möglicherweise zu niedrig ausfallen",
+      "source": "ka-news",
+      "feed": "Google News Rente",
+      "date": "2026-12-29T12:34:57.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbi1oRkwyakFjT2hDNzJIVDR0Z0hRLVAyeUs4NVgwZjFGZWhseE83aGZZRC1PdUN4eVJRaElqVDBqTUQ1MlJxLUdtWlRDTzJtM1JocjBYcXpOdTRNVEVqREZDWk5kUjhIQ2dUdmtRbTdIdTRjQk9LaGFxdDY0SlJWZUYwMzBTS19XTkhPakpzS3k0X3puSEFqcWFldjIxcFMzbjJvTUZBdVJyZk5NS05BWU9wVC0zR1pELVUtcmNKTFF5QWtHWVUycXU0R21ITVl1MkxF?oc=5",
       "image": ""
     },
     {
@@ -1982,6 +2037,17 @@
       "image": ""
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZllNUDFoVHVjTG1aR0p5Y0pBSFUtdE1fMWY4OHF0NGJRN2FpUlVNRnRaYUVwRURVTHBvS0NnU2R0d29QS1d3dUZyVXpHOER0UWJsWEI4ZS1obU",
+      "topic": "Rente & Soziales",
+      "title": "Rente 2027: Vier Modellrechnungen zeigen, wer beim Immobilienkauf besonders profitieren kann",
+      "source": "WELT",
+      "feed": "Google News Rente",
+      "date": "2026-12-29T11:31:07.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZllNUDFoVHVjTG1aR0p5Y0pBSFUtdE1fMWY4OHF0NGJRN2FpUlVNRnRaYUVwRURVTHBvS0NnU2R0d29QS1d3dUZyVXpHOER0UWJsWEI4ZS1obUhSSjJnTVNhS2xOSV8tYzl2NEJsY1ZucGJUcGZ4cHFidHNvWEFKaU1uOV9lRGNXdnNoMFZGNmloWUhqcXJxajIwX0FwQXNqX18xM2daWWxxY0EzX1pSY0w0TF8zUFU0SUU5aEU5Y1ZCaDlqaDZnVEJtLXRGRkppYnBQczhGX1A5bHpDS1JhZl83YjRuU3l1?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rente-kommt-frueher-bei-einigen-kommt-jetzt-schon-weniger-an",
       "topic": "Rente & Soziales",
       "title": "Rente kommt früher: Bei einigen kommt jetzt schon weniger an",
@@ -2001,39 +2067,6 @@
       "date": "2026-12-29T11:20:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUUZpbUozWTU2cjFldF9CdzNEcjdHMzlNb2R1RTdoTnluaU93alFwLVNubjNXd1FvbWZqYTlLd1RPbkFIOThUbzZUR21wMzJvT2NLSHItazRCbzYxaGVobzZXb0Q2SEZQd184YVR2MHIyTDFkbTM5cjl4RVRrZDg3eUVnc3dLNzd3bzB2NUZjVVBOeDVEVzFPUXFNQlc2dUZaRXRhbmtRamZUQQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiygFBVV95cUxQRG5OYmFENzM2c3RHYm5BbG5oRkpVdmtqNGNfYUFobWtxeHFpdi11UU9EMlRYbWp0T3Vud1VFbnhOc3IwR3hxTTJBYWpkU0RMRmNKNHpCUmR6ZG",
-      "topic": "Rente & Soziales",
-      "title": "Grundsicherung: „Sonst reicht es nicht“ – Mutter arbeitet und muss zur Tafel",
-      "source": "Berliner Morgenpost",
-      "feed": "Google News Rente",
-      "date": "2026-12-29T11:01:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRG5OYmFENzM2c3RHYm5BbG5oRkpVdmtqNGNfYUFobWtxeHFpdi11UU9EMlRYbWp0T3Vud1VFbnhOc3IwR3hxTTJBYWpkU0RMRmNKNHpCUmR6ZGg4M0RWWk9wdnBCUDdIRllUcmFxUDEwWnVFaFVvOXpSeFZTc1RSRnJKa0hiWENJdlk2dWxVdnlsNFRvZThDY2pTVms4cVJ0X29WT0pZLS1pdnRTZC1kdDA0Z0F1SWNUalJZQW9HZE8yX3ZRUllNNTFR?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX0J1TFZkNHFXUUpkeGFhRkFrTW5SREt3N2wtVXRZZXI4YTZwejRWTm5kSmt5cHJkZFB0V1pyQ2ZhcmRYeUVUdWN3MTEtN3RoenNiYTBiOXVJWF",
-      "topic": "Rente & Soziales",
-      "title": "(m+) Altersvorsorgedepot für die Rente: Was Anleger beachten sollten",
-      "source": "Manager Magazin",
-      "feed": "Google News Rente",
-      "date": "2026-12-29T10:52:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQX0J1TFZkNHFXUUpkeGFhRkFrTW5SREt3N2wtVXRZZXI4YTZwejRWTm5kSmt5cHJkZFB0V1pyQ2ZhcmRYeUVUdWN3MTEtN3RoenNiYTBiOXVJWFJsQjZGMEdnU3lFSHhhN05sYzVXWlc4TEVTal9pY2RTQ0F5RDhoSlBNNG9CSWNQeExNdko2N1FWVjh5MEM5NjVKQ3NXZlQtUDRkUm1lVTM5ZkJMV0FHeTkwLTE4VlZLOWRPWFMwRUMyQU92U0tzdlVaTG94RlQzLWlvd3VPS08wQ0FaS080OWY4Mmh5MURC?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMipgFBVV95cUxPWldIdzhTZXJVMW9iUDQwSHpBRTRuMXNDN0djaXJhdE1TWjVJeEFpa0ZYdjlwanB5N1ROYU9ENk4zWnBzblhKNC1CdWZFOVhmdFNnRDhOYWk3bm",
-      "topic": "Rente & Soziales",
-      "title": "„Ich habe null Euro Einkommen“: Schwerkranke Tina (61) bekommt weder Rente noch Grundsicherung",
-      "source": "HNA",
-      "feed": "Google News Rente",
-      "date": "2026-12-29T10:30:16.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWldIdzhTZXJVMW9iUDQwSHpBRTRuMXNDN0djaXJhdE1TWjVJeEFpa0ZYdjlwanB5N1ROYU9ENk4zWnBzblhKNC1CdWZFOVhmdFNnRDhOYWk3bmFHdVo0cGh1SHZvNWhySEdxSDFtVTFEekRIUU92cFJUZ1oyTHA3LUhTTnBRX3NHbkw4MENDc0IxTjl2c1o5bWFoWkJ1TWdvUXNUVXVB?oc=5",
       "image": ""
     },
     {
@@ -2068,17 +2101,6 @@
       "summary": "Mehr Rente im Juli, höhere Freibeträge und eine niedrigere Stromsteuer: 2027 können Rentnerinnen und Rentner an … „Elf Entlastungen für Rentner ab 1. Januar 2027“ weiterlesen Der Beitrag Elf Entlastungen für Rentner ab 1. Januar 2027 erschien zuerst auf Gegen-",
       "url": "https://www.gegen-hartz.de/news/elf-entlastungen-fuer-rentner-ab-1-januar-2027-11",
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/11/11-entlastungen-rentner.jpeg"
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNTdsRmpIWjRZZHJuN2VXQ3dQd0ZIX0oya0dORVZzMzNFTWVqLWJUdnJFcHlqU2M0MFU5XzBJU09Yc2hRXzJDcHo0NUZVMkFTSUZkOHR3MUltVk",
-      "topic": "Rente & Soziales",
-      "title": "Rentenauszahlung 2027: Wann wird die Rente ausgezahlt? Alle Termine im Überblick",
-      "source": "Ruhr Nachrichten",
-      "feed": "Google News Rente",
-      "date": "2026-12-29T09:54:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNTdsRmpIWjRZZHJuN2VXQ3dQd0ZIX0oya0dORVZzMzNFTWVqLWJUdnJFcHlqU2M0MFU5XzBJU09Yc2hRXzJDcHo0NUZVMkFTSUZkOHR3MUltVklJcHZNOFphcGQ0MHVaUVBzZGlBOGg0QWx0dzNpOGxmM0kydFRObWFKTDV1Rkx1aDBIODBtdnJXRWxVU0E1NGtFa29DZk9UcmZlSTluR25KaHhYOG5veHFXbk9CU0J1bkNFNjR0eU9PNkpaYjhWZDl4RFBIWExESmlId0Z3RVlkUERm?oc=5",
-      "image": ""
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rente-40-jahre-krankenschwester-so-viel-zusatzrente-bekommt-karin-2027",
@@ -2213,26 +2235,147 @@
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/witwenrente-kein-recht.jpeg"
     },
     {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/em-rente-nach-16-jahren-weg-alles-begann-mit-skifotos",
-      "topic": "Rente & Soziales",
-      "title": "EM-Rente nach 16 Jahren weg: Alles begann mit Skifotos",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-28T12:12:50.000Z",
-      "summary": "Im September 2017 erhielt die Rentenversicherung Fotos, die einen Erwerbsminderungsrentner beim Skifahren und Wandern zeigen sollten. … „EM-Rente nach 16 Jahren weg: Alles begann mit Skifotos“ weiterlesen Der Beitrag EM-Rente nach 16 Jahren weg: Alles begann m",
-      "url": "https://www.gegen-hartz.de/urteile/em-rente-nach-16-jahren-weg-alles-begann-mit-skifotos",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/em-rente-weg-fotos.jpeg"
+      "id": "Digital:https://www.heise.de/news/Hue-Kameras-bekommen-HomeKit-Support-11568934.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Hue-Kameras bekommen HomeKit-Support",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-29T13:16:00.000Z",
+      "summary": "Signify bietet im Rahmen seiner Philips-Hue-Serie auch verschiedene Sicherheitskameras an. Die können nun erstmals ins Apple-Home eingebunden werden.",
+      "url": "https://www.heise.de/news/Hue-Kameras-bekommen-HomeKit-Support-11568934.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/3/7/6/6/aufmacher-1798390564223-9c2a0064add4b577.png"
     },
     {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rentenzuschlag-doppelt-angerechnet-em-rentner-sollten-jetzt-bescheid-pruefen",
-      "topic": "Rente & Soziales",
-      "title": "Rentenzuschlag doppelt angerechnet – EM-Rentner sollten jetzt Bescheid prüfen",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-28T11:52:50.000Z",
-      "summary": "Eine Erwerbsminderungsrentnerin aus Salzgitter sollte mehr als 200 Euro an das Jobcenter zurückzahlen, obwohl sie ihr … „Rentenzuschlag doppelt angerechnet – EM-Rentner sollten jetzt Bescheid prüfen“ weiterlesen Der Beitrag Rentenzuschlag doppelt angerechnet –",
-      "url": "https://www.gegen-hartz.de/news/rentenzuschlag-doppelt-angerechnet-em-rentner-sollten-jetzt-bescheid-pruefen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/steuererklaerung-rentner-digital.jpeg"
+      "id": "Digital:https://www.golem.de/news/systeme-abgeschaltet-cybersicherheitsvorfall-bei-wissenschaftsverlag-springer-nature-2612-216811.html",
+      "topic": "Digital",
+      "title": "Systeme abgeschaltet: Cybersicherheitsvorfall bei Wissenschaftsverlag Springer Nature",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-29T13:05:02.000Z",
+      "summary": "Auch die Website des Wissenschaftsmagazins Nature ist betroffen. Die Untersuchung des Vorfalls läuft noch. ( Wissenschaft , Cyberwar )",
+      "url": "https://www.golem.de/news/systeme-abgeschaltet-cybersicherheitsvorfall-bei-wissenschaftsverlag-springer-nature-2612-216811.html",
+      "image": "https://www.golem.de/2612/216811-616275-616273_rc.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Guenstiges-Smartphone-mit-2-Zoll-Zweitdisplay-auf-Rueckseite-und-7-000-mAh-Akku-gestartet.1490954.0.html",
+      "topic": "Digital",
+      "title": "Günstiges Smartphone mit 2-Zoll-Zweitdisplay auf Rückseite und 7.000-mAh-Akku gestartet",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-29T13:03:00.000Z",
+      "summary": "Das Honor X6f ist ab sofort in Kasachstan für 89.990 KZT (umgerechnet etwa 170 Euro) erhältlich. Es bietet einen Touchscreen neben der Rückkamera, ein 6,9 Zoll großes 120-Hz-Display, 45-W-Laden und einen microSD-Slot – verzichtet jedoch auf 5G.",
+      "url": "https://www.notebookcheck.com/Guenstiges-Smartphone-mit-2-Zoll-Zweitdisplay-auf-Rueckseite-und-7-000-mAh-Akku-gestartet.1490954.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/honor-x6f-teaser-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.pcwelt.de/article/2859997/ssk-externe-ssd-1-tb-usb-c-usb-a-15-prozent-guenstiger.html",
+      "topic": "Digital",
+      "title": "1 TB Speicher: USB-Stick mit zwei Anschlüssen jetzt 15 Prozent günstiger",
+      "source": "PC-WELT",
+      "feed": "PC-WELT",
+      "date": "2026-12-29T13:01:00.000Z",
+      "summary": "-15 % USB-Stick mit zwei Anschlüssen deutlich günstiger Nur 118,99 Euro statt 139,99 Euro UVP Jetzt ansehen (function () { document.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) { const debug = document.location.host.search(/lndo",
+      "url": "https://www.pcwelt.de/article/2859997/ssk-externe-ssd-1-tb-usb-c-usb-a-15-prozent-guenstiger.html",
+      "image": "https://www.pcwelt.de/wp-content/uploads/2025/08/SSK-Externer-SSD-Stick.png"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/ikea-weiterer-design-lautsprecher-spegelblankt-aufgetaucht/",
+      "topic": "Digital",
+      "title": "IKEA: Weiterer Design-Lautsprecher SPEGELBLANKT aufgetaucht (Update)",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-29T13:00:53.000Z",
+      "summary": "IKEA hat einen weiteren Bluetooth-Lautsprecher in der Pipeline. Spannend: Der kommt aus der SPEGELBLANKT-Reihe, da ist ja neulich erst eine tragbare Akkuleuchte aufgetaucht. Seit dem 29.12.2026... Zum Beitrag: IKEA: Weiterer Design-Lautsprecher SPEGELBLANKT au",
+      "url": "https://stadt-bremerhaven.de/ikea-weiterer-design-lautsprecher-spegelblankt-aufgetaucht/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2023/01/ikea-logo_-720x405.jpg"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "heise-Angebot: iX-Workshop: Mehr aus Wazuh herausholen – Detection, Compliance, Response",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-29T13:00:00.000Z",
+      "summary": "Machen Sie Wazuh zur maßgeschneiderten Detection- und Response-Plattform: eigene Detections entwickeln, Compliance prüfen und Reaktionen automatisieren.",
+      "url": "https://www.heise.de/news/iX-Workshop-Mehr-aus-Wazuh-herausholen-Detection-Compliance-Response-11550491.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/4/4/3/2/Wazuh-in-der-Praxis_ticker_1920x1080-9eac5b2f19c71982.png"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "OpenAI: Mitarbeiter ermutigte eigenwillige KI-Agenten",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-29T13:00:00.000Z",
+      "summary": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
+      "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/6/0/shutterstock_2719897265-9a00c5b6df474a73.jpeg"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/apple-airpods-pro-3-iphone-speicher-firmware/news/108962.html",
+      "topic": "Digital",
+      "title": "AirPods Pro 3: Apple-Fehler lässt iPhone-Speicher volllaufen",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-29T13:00:00.000Z",
+      "summary": "Besitzer der Apple AirPods Pro 3 berichten über unerklärlichen Speicherschwund auf dem iPhone. Ursache ist offenbar eine fehlerhafte Versionsangabe auf den Update-Servern von Apple.",
+      "url": "https://www.teltarif.de/nr0/apple-airpods-pro-3-iphone-speicher-firmware/news/108962.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/apple-airpods-pro-3-iphone-speicher-firmware-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/F10-160-km-h-schnelle-Starrfluegler-Drohne-mit-Roboter-Startrampe-und-120-Minuten-Flugzeit.1490895.0.html",
+      "topic": "Digital",
+      "title": "F10: 160 km/h schnelle Starrflügler-Drohne mit Roboter-Startrampe und 120 Minuten Flugzeit",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-29T12:57:00.000Z",
+      "summary": "Schnell und lange Flugzeit: Eine neue Drohne muss nicht die ganze Zeit gegen die Schwerkraft ankämpfen und soll damit Geschwindigkeiten von bis zu 160 km/h und eine besonders lange Flugzeit erreichen. Dabei richtet sich die F10 Lightrunner an Kunden mit ernste",
+      "url": "https://www.notebookcheck.com/F10-160-km-h-schnelle-Starrfluegler-Drohne-mit-Roboter-Startrampe-und-120-Minuten-Flugzeit.1490895.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/f10lightrunner-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Lenovo-ThinkBook-6-in-1-Leak-zeigt-Konzept-Laptop-mit-Dual-Screen-und-abnehmbarer-Tastatur.1490963.0.html",
+      "topic": "Digital",
+      "title": "Lenovo ThinkBook 6-in-1: Leak zeigt Konzept-Laptop mit Dual-Screen und abnehmbarer Tastatur",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-29T12:55:00.000Z",
+      "summary": "Durchgesickertes Werbematerial beschreibt einen Laptop mit zwei Bildschirmen, der 13,9 mm dick ist und 1,3 kg wiegt. Die beiden Bildschirme lassen sich wie zwei Monitore nebeneinander auf den Schreibtisch stellen. Lenovo hat das Gerät noch nicht bestätigt.",
+      "url": "https://www.notebookcheck.com/Lenovo-ThinkBook-6-in-1-Leak-zeigt-Konzept-Laptop-mit-Dual-Screen-und-abnehmbarer-Tastatur.1490963.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/lenovo-thinkbook-6-in-1-concept-illustration-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Lenovo-ThinkPad-T1g-mit-Core-Ultra-7-GeForce-RTX-5060-64-GB-RAM-4k-Display-im-Angebot.1490944.0.html",
+      "topic": "Digital",
+      "title": "Lenovo ThinkPad T1g mit Core Ultra 7, GeForce RTX 5060, 64 GB RAM, 4k-Display im Angebot",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-29T12:49:00.000Z",
+      "summary": "Das ThinkPad T1g hat einen Core Ultra 7, eine GeForce RTX 5060, 64 GB RAM (erweiterbar), eine 512-GB-SSD, zwei SSD-Slots, WiFi 7, eine beleuchtete Tastatur, Thunderbolt 5 und einen 16-Zoll-Bildschirm (3.840 x 2.400 Pixel, 16:10, IPS, DCI-P3, Dolby Vision) an B",
+      "url": "https://www.notebookcheck.com/Lenovo-ThinkPad-T1g-mit-Core-Ultra-7-GeForce-RTX-5060-64-GB-RAM-4k-Display-im-Angebot.1490944.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/Lenovo/ThinkPad_T1g_Gen_8_21TD003GE/thinkpad_t1g_g8_case_05-q82-w738-h.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Zahlen, bitte! Motorola 68000: 16/32-Bit-Herz von Amiga, Atari, Macintosh",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-29T12:37:00.000Z",
+      "summary": "Motorolas MC68000-Prozessor war der Grundstein für die 16/32-Bit-Generation der Homecomputer und wäre fast das Herz des IBM-PCs geworden.",
+      "url": "https://www.heise.de/hintergrund/Zahlen-bitte-Motorola-68000-16-32-Bit-Herz-von-Amiga-Atari-Macintosh-11572913.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/4/3/Overlay_Zahlenbitte_1_147_-6d03323b7633cf1e.png"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Samsung-Galaxy-Z-Fold-9-Serie-koennte-wichtiges-Features-zurueck-bringen.1489685.0.html",
+      "topic": "Digital",
+      "title": "Samsung Galaxy Z Fold 9 Serie könnte wichtiges Features zurück bringen",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-29T12:37:00.000Z",
+      "summary": "Samsung ist unter Zugzwang: Der traditionell wohl wichtigste Verfechter der Stiftbedienung in Smartphones hat ausgerechnet bei dieser Zielgruppe in den letzten Jahren an Glaubwürdigkeit eingebüßt. Sowohl die chinesische Konkurrenz als auch Apples iPhone Duo bi",
+      "url": "https://www.notebookcheck.com/Samsung-Galaxy-Z-Fold-9-Serie-koennte-wichtiges-Features-zurueck-bringen.1489685.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Samsung-Galaxy-Z-Fold-9-Serie-koennte-wichtiges-Feature-zurueck-bringen-q82-w672-h.webp"
     },
     {
       "id": "Digital:https://www.t-online.de/digital/aktuelles/id_101596308/iphone-duo-apple-warnt-vor-display-schutz-folie-auf-dem-innen-display.html",
@@ -2290,6 +2433,17 @@
       "image": "https://www.teltarif.de/img/arch/2026/kw18/youtube-premium-lite-werbung-livestream-2s.jpg"
     },
     {
+      "id": "Digital:https://www.netzwelt.de/news/262629-vorsicht-zahnarztrechnungen-datenleck-dzrkriminelle-koennten-taeuschend-echte-fakes-verschicken.html",
+      "topic": "Digital",
+      "title": "Vorsicht bei Zahnarztrechnungen: Datenleck beim DZR - Kriminelle könnten täuschend echte Fakes verschicken",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-29T12:30:00.000Z",
+      "summary": "Nach einem Cyberangriff auf drei Abrechnungsdienste wurden Daten aus rund 730.000 Rechnungen abgegriffen. Das DZR warnt vor gefälschten Zahlungsaufforderungen. Dieser Artikel wurde einsortiert unter Datenschutz , Schutz vor Malware, Trojanern & Spyware , Aktue",
+      "url": "https://www.netzwelt.de/news/262629-vorsicht-zahnarztrechnungen-datenleck-dzrkriminelle-koennten-taeuschend-echte-fakes-verschicken.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw1080_sh1080_sx532_sy0_sr1x1_nu0/picture/original/2026/12/datenleck-dzr-koennten-kriminelle-gefaelschte-zahnarztrechnungen-zahlungsaufforderungen-verschicken-483143.png"
+    },
+    {
       "id": "Digital:https://www.teltarif.de/nr0/mobilfunk/discounter/drillisch-aktionen.html?update=26535816",
       "topic": "Digital",
       "title": "Sylvester-Knaller: 100-GB-Rakete für unter 10 Euro",
@@ -2299,6 +2453,17 @@
       "summary": "Neujahrsgrüße von Drillisch: Zum Jahresende lässt es der Discounter nochmal preislich krachen. Bis zum 5. Januar gibt es bei sim24 eine volumenstarke Allnet-Flat mit 100 GB für 9,99 Euro - für 3 Euro mehr sogar mit 100 MBit/s.",
       "url": "https://www.teltarif.de/nr0/mobilfunk/discounter/drillisch-aktionen.html?update=26535816",
       "image": "https://www.teltarif.de/img/arch/2026/kw53/shortnews-6s.jpg"
+    },
+    {
+      "id": "Digital:https://www.netzwelt.de/news/262640-12000-euro-preisvorteil-hobby-feiert-60-geburtstag-starkem-camper.html",
+      "topic": "Digital",
+      "title": "12.000 Euro Preisvorteil: Hobby feiert 60. Geburtstag mit starkem Camper",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-29T12:24:26.000Z",
+      "summary": "2027 feiert Hobby sein 60. Firmenjubiläum. Das wird unter anderem mit dem kompakten Kastenwagen 60 Years Edition Van 600 FT gefeiert. Sowohl Preisvorteil als auch Ausstattung können sich sehen lassen. Dieser Artikel wurde einsortiert unter Mobility , Best of N",
+      "url": "https://www.netzwelt.de/news/262640-12000-euro-preisvorteil-hobby-feiert-60-geburtstag-starkem-camper.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw957_sh957_sx362_sy0_sr1x1_nu0/picture/original/2026/12/sondermodell-60-geburtstag-hobby-kommt-umfangreicher-ausstattung-483148.jpeg"
     },
     {
       "id": "Digital:https://stadt-bremerhaven.de/vmpal-remote-control-mac-windows-und-linux-vom-iphone-aus-steuern/",
@@ -2312,14 +2477,14 @@
       "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/vmpal-remote-720x387.webp"
     },
     {
-      "id": "Digital:https://www.pcwelt.de/article/3318122/topdon-tc002c-duo-waermebildkamera-test.html",
+      "id": "Digital:https://www.pcwelt.de/article/3318122/test-waermebildkamera-topdon-tc002c-duo.html",
       "topic": "Digital",
       "title": "Topdon TC002C Duo im Test: Dual-Wärmebildkamera für Handy & PC",
       "source": "PC-WELT",
       "feed": "PC-WELT",
-      "date": "2026-12-29T12:07:12.000Z",
+      "date": "2026-12-29T12:07:03.000Z",
       "summary": "Auf einen Blick Unsere Wertung Pro Weitwinkel mit 50 Grad Für iOS, Android und Windows Kein Akku nötig App-Installation per NFC Robuste Tasche, alle Kabel Kontra Kein optischer Zoom Kein manueller Fokus Umständliche Bildablage in App Samsung-Handys teils inkom",
-      "url": "https://www.pcwelt.de/article/3318122/topdon-tc002c-duo-waermebildkamera-test.html",
+      "url": "https://www.pcwelt.de/article/3318122/test-waermebildkamera-topdon-tc002c-duo.html",
       "image": "https://www.pcwelt.de/wp-content/uploads/2026/12/3318122-0-97664000-1798546031-Topdon-TC002C-Duo-am-iPhone-in-der-Hand-Warmebild-im-Garten-IMG_8353.jpg?quality=50&strip=all"
     },
     {
@@ -2398,171 +2563,6 @@
       "summary": "Die Telekom-Tochter startet zum Jahresende mit einer Aktion. Das Jahrespaket bietet 365 statt 240 GByte bei gleicher Grundgebühr. ( Congstar , Telekom )",
       "url": "https://www.golem.de/news/aktion-congstar-erhoeht-beim-prepaid-jahrespaket-das-datenvolumen-2612-216802.html",
       "image": "https://www.golem.de/2612/216802-616237-616235_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/neujahrsvorsaetze-lidl-fitnesstraining/news/108960.html",
-      "topic": "Digital",
-      "title": "Erst die Feiertage, dann das Training: Lidl bringt Sportartikel in die Filialen",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-29T11:40:56.000Z",
-      "summary": "Mit dem neuen Jahr kommen auch die guten Vorsätze zurück. Bei vielen steht mehr Bewegung auf dem Plan - sei es, um den Winterspeck loszuwerden oder die eigene Fitness zu verbessern. Passend dazu verkauft Lidl ab 4. Januar Fitnessgeräte, Sportkleidung und Zubeh",
-      "url": "https://www.teltarif.de/nr0/neujahrsvorsaetze-lidl-fitnesstraining/news/108960.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/neujahrsvorsaetze-lidl-fitnesstraining-2s.jpg"
-    },
-    {
-      "id": "Digital:https://www.pcwelt.de/article/3013211/windows-11-pro-upgraden-lizenz-bei-pc-welt-angebot.html",
-      "topic": "Digital",
-      "title": "Günstig auf Windows 11 Pro upgraden: Lizenz bei PC-WELT für 53 Euro",
-      "source": "PC-WELT",
-      "feed": "PC-WELT",
-      "date": "2026-12-29T11:39:00.000Z",
-      "summary": "Windows 11 Home ist für viele private Nutzer ausreichend, stößt aber spätestens dann an Grenzen, wenn Sie zusätzliche Verwaltungs-, Sicherheits- oder Netzwerkfunktionen benötigen. Wer seinen PC auch für Arbeit, Studium oder anspruchsvollere Aufgaben nutzt, pro",
-      "url": "https://www.pcwelt.de/article/3013211/windows-11-pro-upgraden-lizenz-bei-pc-welt-angebot.html",
-      "image": "https://www.pcwelt.de/wp-content/uploads/2026/06/Windows-11-Pro-Upgrade.jpeg?quality=50&strip=all"
-    },
-    {
-      "id": "Digital:https://www.pcwelt.de/article/3317867/solakon-one-pro-neuer-balkonkraftwerk-speicher.html",
-      "topic": "Digital",
-      "title": "Solakon ONE Pro: Neuer 2,64-kWh-Speicher für Balkonkraftwerke zum Einführungspreis",
-      "source": "PC-WELT",
-      "feed": "PC-WELT",
-      "date": "2026-12-29T11:35:00.000Z",
-      "summary": "Vorbesteller-Preis Solakon ONE Pro Solarspeicher Verkauf ab 8. Januar 2027, 10 Uhr Erfahren Sie mehr (function () { document.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) { const debug = document.location.host.search(/lndo.site|g",
-      "url": "https://www.pcwelt.de/article/3317867/solakon-one-pro-neuer-balkonkraftwerk-speicher.html",
-      "image": "https://www.pcwelt.de/wp-content/uploads/2026/12/3317867-0-08148500-1798186220-Deal-Solakon-One-Pro-12.2026-1.png"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/iphoneduo-apple-iphone-display-scharnier/news/108959.html",
-      "topic": "Digital",
-      "title": "iPhone Duo: Apple warnt vor diesen Fehlern bei der Nutzung",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-29T11:30:00.000Z",
-      "summary": "Apple hat ein neues Support-Dokument zum iPhone Duo veröffentlicht. Wir berichten darüber, wovor der Hersteller warnt.",
-      "url": "https://www.teltarif.de/nr0/iphoneduo-apple-iphone-display-scharnier/news/108959.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/iphoneduo-apple-iphone-display-scharnier-1s.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "40C3: Schwachstellen bei d-you – Interview mit Martin Tschirsich",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-29T11:27:00.000Z",
-      "summary": "Auf dem 40C3 sprachen wir mit Sicherheitsforscher Martin Tschirsich darüber, wie es möglich ist, fremde digitale Identitäten in der „d-you“-Wallet zu kapern.",
-      "url": "https://www.heise.de/news/40C3-Schwachstellen-bei-d-you-Interview-mit-Martin-Tschirsich-11572796.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/6/8/5/40C3_Thumbvorlage_Martin_und_Christopher-d0a158ef226f1088.png"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Pokemon-Pokopia-und-Rhythm-Heaven-Groove-fuehren-Japans-eShop-Charts-an.1490932.0.html",
-      "topic": "Digital",
-      "title": "Pokémon Pokopia und Rhythm Heaven Groove führen Japans eShop-Charts an",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-29T11:23:03.000Z",
-      "summary": "Nintendos japanische eShop-Jahrescharts für 2026 sind da. Die Ranglisten für Switch und Switch 2 unterscheiden sich deutlich von denen des Vorjahres. Erfahren Sie, welche Spiele Plätze gutgemacht haben und welche zurückgefallen sind.",
-      "url": "https://www.notebookcheck.com/Pokemon-Pokopia-und-Rhythm-Heaven-Groove-fuehren-Japans-eShop-Charts-an.1490932.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Pokmon-Pokopia_0-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/kompromittierte-anmeldedaten-citrix-meldet-cyberangriff-auf-citrix-endpoint-management-2612-216801.html",
-      "topic": "Digital",
-      "title": "Kompromittierte Anmeldedaten: Citrix meldet Cyberangriff auf Citrix Endpoint Management",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-29T11:18:01.000Z",
-      "summary": "Den unbekannten Angreifern fallen Anmeldedaten und Zertifikate, auch von Citrix-Kunden, in die Hände. Einfallstor ist eine bekannte Sicherheitslücke. ( Security , Server )",
-      "url": "https://www.golem.de/news/kompromittierte-anmeldedaten-citrix-meldet-cyberangriff-auf-citrix-endpoint-management-2612-216801.html",
-      "image": "https://www.golem.de/2612/216801-616233-616231_rc.jpg"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/microsoft-powertoys-hotfix-raeumt-abstuerze-bei-mouse-without-borders-ab/",
-      "topic": "Digital",
-      "title": "Microsoft PowerToys: Hotfix räumt Abstürze bei Mouse Without Borders ab",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-29T11:15:21.000Z",
-      "summary": "Microsoft schiebt bei den PowerToys noch kurz vor Jahresende die Version 0.103.3622 nach. Große neue Funktionen stecken nicht drin, das ist mal wieder ein reiner Hotfix.... Zum Beitrag: Microsoft PowerToys: Hotfix räumt Abstürze bei Mouse Without Borders ab Di",
-      "url": "https://stadt-bremerhaven.de/microsoft-powertoys-hotfix-raeumt-abstuerze-bei-mouse-without-borders-ab/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/10/powertoys-720x247.webp"
-    },
-    {
-      "id": "Digital:https://www.netzwelt.de/serien/harry-potter-tv-serie/262626-knapp-47-millionen-zuschauer-premiere-so-stark-startet-harry-potter-serie-vergleich-anderen-hbo-hits.html",
-      "topic": "Digital",
-      "title": "Knapp 47 Millionen Zuschauer zur Premiere: So stark startet die \"Harry Potter\"-Serie im Vergleich zu anderen HBO-Hits",
-      "source": "Netzwelt",
-      "feed": "Netzwelt",
-      "date": "2026-12-29T11:15:00.000Z",
-      "summary": "Zum Auftakt an Weihnachten bricht die neue \"Harry Potter\"-Serie auf HBO einen Streaming-Rekord! So schalten zu den ersten beiden Folgen knapp 47 Millionen Zuschauer weltweit ein. Dieser Artikel wurde einsortiert unter TV-Serie / Webserie , Entertainment , HBO ",
-      "url": "https://www.netzwelt.de/serien/harry-potter-tv-serie/262626-knapp-47-millionen-zuschauer-premiere-so-stark-startet-harry-potter-serie-vergleich-anderen-hbo-hits.html",
-      "image": "https://img.netzwelt.de/dw400_dh400_sw1081_sh1081_sx419_sy0_sr1x1_nu0/picture/original/2026/12/hbo-serie-harry-potter-482763.jpeg"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/ayvens-bank-login-nach-verdaechtigen-cyberaktivitaeten-abgeschaltet/",
-      "topic": "Digital",
-      "title": "Ayvens Bank: Login nach verdächtigen Cyberaktivitäten abgeschaltet",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-29T11:05:59.000Z",
-      "summary": "Wer sein Erspartes bei der Ayvens Bank (ehemals Leaseplan Bank) liegen hat, kommt da momentan womöglich nicht ran. Die niederländische Bank hat die Anmeldung für Kunden... Zum Beitrag: Ayvens Bank: Login nach verdächtigen Cyberaktivitäten abgeschaltet Dir gefä",
-      "url": "https://stadt-bremerhaven.de/ayvens-bank-login-nach-verdaechtigen-cyberaktivitaeten-abgeschaltet/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/05/internet-2-720x540.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Seit-Dark-Souls-nicht-mehr-so-schwergetan-Weltkriegs-Taktik-jetzt-fuer-74-Cent-im-Steam-Sale.1490904.0.html",
-      "topic": "Digital",
-      "title": "„Seit Dark Souls nicht mehr so schwergetan“: Weltkriegs-Taktik jetzt für 74 Cent im Steam-Sale",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-29T11:05:00.000Z",
-      "summary": "Wer ein Strategiespiel sucht, an dem man sich richtig die Zähne ausbeißen kann, dürfte bei Soldiers: Heroes of World War II fündig werden. Der Titel hat aber auch abseits von knackigem Schwierigkeitsgrad einiges zu bieten – und kostet auf Steam gerade weniger ",
-      "url": "https://www.notebookcheck.com/Seit-Dark-Souls-nicht-mehr-so-schwergetan-Weltkriegs-Taktik-jetzt-fuer-74-Cent-im-Steam-Sale.1490904.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Soldiers-Heroes-of-World-War-II-Steam-Deal-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.netzwelt.de/video-streaming/netflix-letzte-chance.html",
-      "topic": "Digital",
-      "title": "Netflix - Letzte Chance: Diese Serien und Filme löscht Netflix im Dezember 2026 und Januar 2027",
-      "source": "Netzwelt",
-      "feed": "Netzwelt",
-      "date": "2026-12-29T11:03:46.000Z",
-      "summary": "Netflix nimmt jeden Monat Filme und Serien aus dem Programm, weil Lizenzen auslaufen. Unsere Liste zeigt nach Datum geordnet, was im Dezember 2026 und Januar 2027 geht, darunter \"Blade Runner 2049\" und \"Sissi\", und wo ihr das Enddatum selbst nachseht. Dieser A",
-      "url": "https://www.netzwelt.de/video-streaming/netflix-letzte-chance.html",
-      "image": "https://img.netzwelt.de/dw400_dh400_sw0_sh0_sx0_sy0_sr1x1_nu0/picture/original/2023/08/fast--furious-10-2023-381761.jpeg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/vw-id-up-volkswagen-bestaetigt-namen-des-einstiegsstromers-2612-216797.html",
-      "topic": "Digital",
-      "title": "VW ID.Up: Volkswagen bestätigt Namen des Einstiegsstromers",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-29T11:00:02.000Z",
-      "summary": "Der ID.Up soll 2027 auf den Markt kommen. Bislang nennt VW nur den Namen, weitere Details folgen in Kürze. ( Volkswagen ID. , Elektroauto )",
-      "url": "https://www.golem.de/news/vw-id-up-volkswagen-bestaetigt-namen-des-einstiegsstromers-2612-216797.html",
-      "image": "https://www.golem.de/2612/216797-616216-616214_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "heise-Angebot: c’t-Workshop: Cybersicherheit im Mittelstand richtig priorisieren",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-29T11:00:00.000Z",
-      "summary": "KNIS-2, Ransomware, Zero Trust: Der c't-Workshop zeigt KMU, welche Sicherheitsmaßnahmen zuerst zählen und wie daraus eine tragfähige Roadmap entsteht.",
-      "url": "https://www.heise.de/news/c-t-Workshop-Cybersicherheit-im-Mittelstand-richtig-priorisieren-11559708.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/1/9/1/1/2/IT-Sicherheit-KMU_ticker_1920x1080-35be8dfcbc56a6d3.jpeg"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/stoerung-mailbox-dauerstoerung-o2-sparkurs/news/108958.html",
-      "topic": "Digital",
-      "title": "o2-Mailbox-Störung: Erneuter Totalausfall nach kurzer Entspannung",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-29T11:00:00.000Z",
-      "summary": "Wie viele Leute heute noch eine Mailbox verwenden, wissen wir nicht. o2-Kunden, die eine verwenden möchten oder müssen, brauchen derzeit unendlich viel Geduld.",
-      "url": "https://www.teltarif.de/nr0/stoerung-mailbox-dauerstoerung-o2-sparkurs/news/108958.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/stoerung-mailbox-dauerstoerung-o2-sparkurs-1s.jpg"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMigAFBVV95cUxPY25pbmtxRjFwNjAweUotVy1MR1ZLZ1k5bVoxOUs4RFZEUVZ6VHdPTk1NUGk5WnBzNWNuaF9naks1SzR2Ql9SYnc2TWZCa25ucVUwNVI3V1hMOUhMTG",
@@ -2650,17 +2650,6 @@
       "date": "2026-12-26T14:42:38.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NX0gwTTZFTHRINHFnb2g1RklNSl9aUDVaYzM5cEtFV2xmcDRsX2g5T255ZzY4RXNILUktQjU2WjRkT0xPeGs3TUxiZkRYdm1CSVNXYWV1X0loY2gxaVpQWmNmdmlmVmppQ2Zid0c4T3VIU2s?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMidEFVX3lxTFBycUhlemdQdHRCdWZKRllWMUNkMDVPUzVLVmNlRHBsbkpCOWNZTFJrRWZyNTVtYUtYQWZ5TVRZaEVlOWYtY2V0RS0xOFQ2WURnbkhpcjVueTM0Y0NkRX",
-      "topic": "Honor Huawei",
-      "title": "Huawei Watch Ultimate 2",
-      "source": "Netzwelt",
-      "feed": "Huawei",
-      "date": "2026-12-26T10:42:07.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBycUhlemdQdHRCdWZKRllWMUNkMDVPUzVLVmNlRHBsbkpCOWNZTFJrRWZyNTVtYUtYQWZ5TVRZaEVlOWYtY2V0RS0xOFQ2WURnbkhpcjVueTM0Y0NkRXZjUGNFZlJQd3lEN2pDb0pUOUJLYm9S?oc=5",
       "image": ""
     },
     {
@@ -2892,6 +2881,17 @@
       "date": "2026-12-14T14:07:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdXp6MzFic1Zpa0FET18xTEJrSEZabHdIQXQ3LXo4R3F5b1JacEl4U2xlNFpWQk1JZzVWVGNxbUhPVWltNXM0ZFAwNnR3cHA1VUpPa3R6X05pN1lzU0t2NHFMc2ZFU3hBcWhlZW1XdVItaWU0dmlUcmlTRGo2T0dLMjY0M3JwMkppWDJDS3JCb3hRQXpWNXdNWjBB?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3lfclFDM1FXSzhYT1RyV2xfSGFuRnR3bmdzSFpJYmJjM09FYlA1N3Jpb2ZYSjhHTUNoc2pCekhKd1JmSUE4N2dteG16OUtwc0RkSTlnLWhjc2habm",
+      "topic": "Honor Huawei",
+      "title": "Honor Magic 9 Pro Max im Test: Wie viel Kino steckt im Arri-Phone?",
+      "source": "connect.de",
+      "feed": "Honor",
+      "date": "2026-12-14T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3lfclFDM1FXSzhYT1RyV2xfSGFuRnR3bmdzSFpJYmJjM09FYlA1N3Jpb2ZYSjhHTUNoc2pCekhKd1JmSUE4N2dteG16OUtwc0RkSTlnLWhjc2habmhLLXpZZXp0WVU3Qkx6YTAzUjFKc2c5UV9STEVycnFUaWZ4bS1MUFY2Rk9UYjJQcTZn?oc=5",
       "image": ""
     },
     {
@@ -4008,25 +4008,14 @@
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2tjNUlCWlpTYTFqN0h2LWpFS0RXdzk3cHNrUTJGN1pfRS14U1JvclowdEtOMzlLZFhSeFZfaTVQelRUSzU3cUIyWkdqa3laS053ZGNlb3JpeUxkZF9",
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMickFVX3lxTFBISE1kNEpZNVR1Qk1xWEFlck56MzRnMDVlZkdGazU0bzNtMVlsVWlIOXloQjZHb0hKaEVoX0x5Y2wtNTF4eTV2cWcwNGs2V2ZUTkxSSVY1THpjcVY4V05",
       "topic": "Gastro/Kita",
-      "title": "Koch / Köchin GV – (w/m/d) - Kantine - Betriebsrestaurant",
+      "title": "Student*in - Servicekraft – Stadion-Gastronomie - Heimspiele",
       "source": "Hogapage",
       "feed": "Gastro Fachmedien",
-      "date": "2026-12-28T23:17:44.000Z",
+      "date": "2026-12-28T23:31:21.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2tjNUlCWlpTYTFqN0h2LWpFS0RXdzk3cHNrUTJGN1pfRS14U1JvclowdEtOMzlLZFhSeFZfaTVQelRUSzU3cUIyWkdqa3laS053ZGNlb3JpeUxkZF9FT3A5Z3pmdlBoZmtDeXZKMUozQ2YtbHk2ei1rNzBQSG14X1ZLYXdiOU8t?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMid0FVX3lxTE4xQlJ2NERBWl9WRU1fbFNDOV9LNExjazIza0E2dkl2YWVsYTBfU1hhbjZuMlk1elAwdFFIMV9OVnJaN2NIWlRiM1AzMnhXYmNidzVIWEpWVlo5TEVSUkU",
-      "topic": "Gastro/Kita",
-      "title": "Küchenhilfe GV – (w/m/d) – Care-Bereich",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-28T23:17:36.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xQlJ2NERBWl9WRU1fbFNDOV9LNExjazIza0E2dkl2YWVsYTBfU1hhbjZuMlk1elAwdFFIMV9OVnJaN2NIWlRiM1AzMnhXYmNidzVIWEpWVlo5TEVSUkUxbVpHTzNSZWdaV1RTLTd3OGxhaWJENWU4?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBISE1kNEpZNVR1Qk1xWEFlck56MzRnMDVlZkdGazU0bzNtMVlsVWlIOXloQjZHb0hKaEVoX0x5Y2wtNTF4eTV2cWcwNGs2V2ZUTkxSSVY1THpjcVY4V056UXZHNE55by1zYzF0d1RlQmFndw?oc=5",
       "image": ""
     },
     {
@@ -4061,6 +4050,17 @@
       "summary": "Der Koch Hans-Paul Steiner ist am 15. Dezember 2026 in Sulzburg gestorben. Er führte das Hotel-Restaurant Hirschen, das lange mit Michelin-Sternen ausgezeichnet wurde. Die Trauerfeier findet am 18. Januar 2027 statt Der Beitrag Hans-Paul Steiner verstorben: Tr",
       "url": "https://www.gourmet-report.de/artikel/422780/hans-paul-steiner-verstorben-trauer-um-den-sternekoch-aus-dem-hirschen-in-sulzburg/",
       "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hans-Paul-Steiner-Traueranzeige.avif"
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMib0FVX3lxTE50eGFBT2s5ZUYyb2dxNU9RblVVLUlRRWNQZUpfZVAxVkU5NW1DV19qYWxUUThtckduTm43RVQ0RXdiYW1pV2tJaUJVRElhZmpLc0dPTVVyeWpmdVgtejl",
+      "topic": "Gastro/Kita",
+      "title": "Studentenjob – (w/m/d) - Gastronomie",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-27T23:34:39.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50eGFBT2s5ZUYyb2dxNU9RblVVLUlRRWNQZUpfZVAxVkU5NW1DV19qYWxUUThtckduTm43RVQ0RXdiYW1pV2tJaUJVRElhZmpLc0dPTVVyeWpmdVgtejlWUWJWSUxveW1SVUdidGNFaw?oc=5",
+      "image": ""
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0ZMYmk0MDR4V29BbUpra3lOMjVlNG5EODM5SDBvUUVubWJ5QjdRYWJEZnJ6dm5TNmVaT1FrMy1veTJIMGpnR1BtUVZFbWZnRnBXQ2I0MWMybjZNbVp",
@@ -4324,18 +4324,8 @@
       "date": "2026-12-29T05:30:04.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQi11czd1cDRYYTg2M3BQZGpPSDgxRXRQc1pqOXpTNHcxRExIZy1leXBwb2NmR3F1ZlFBTkR5bTR5eHM2bS1PWnBORFNLR3JFcHBJMl9xMVRLekdQQjFhbnExeHVKa1k0bnI5R05KemMtM1FydWJrZ2hRTFlyQnl4TFR4b253VXBtTDZDRFhoY0lnSGthcVdybVEtTlV6djY0SmgwSWtUeFdnTlpUWHc?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Smart Home:https://www.mobiflip.de/home-assistant-neue-fehlerliste-zeigt-matter-probleme-bei-ikea-bosch-eve-und-aqara/",
-      "topic": "Smart Home",
-      "title": "Home Assistant: Neue Fehlerliste zeigt Matter-Probleme bei IKEA, Bosch, Eve und Aqara",
-      "source": "mobiFlip",
-      "feed": "mobiFlip",
-      "date": "2026-12-28T19:15:49.000Z",
-      "summary": "Eine neue öffentliche Matter-Fehlerliste nennt gleich fünf Smart-Home-Produkte von IKEA. Auch Geräte von Eve, Bosch und SwitchBot sind vertreten. Die günstigen Matter-Geräte von IKEA sind nicht nur wegen ihrer Preise …",
-      "url": "https://www.mobiflip.de/home-assistant-neue-fehlerliste-zeigt-matter-probleme-bei-ikea-bosch-eve-und-aqara/",
-      "image": "https://i0.wp.com/www.mobiflip.de/wp-content/uploads/2026/08/ikea-liljebagge.jpeg?fit=690%2C460&ssl=1"
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMimAFBVV95cUxOOF8tQUNULVdpcDlDLWljUDI5a0pBal9ndzE2anRPMXUxYnEyQnhDdDB4cGxPUUwtVFVGc2FlbGxsUGVBWlB6TG5vUkJPOE9nX2VpRXFrcFNfLXlWS205",
@@ -4346,7 +4336,8 @@
       "date": "2026-12-28T19:00:10.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOF8tQUNULVdpcDlDLWljUDI5a0pBal9ndzE2anRPMXUxYnEyQnhDdDB4cGxPUUwtVFVGc2FlbGxsUGVBWlB6TG5vUkJPOE9nX2VpRXFrcFNfLXlWS205UmRFS1BVMGY5Vm5yT2pkZTdpX1BaczZTV3Jrd2pUcUYxTWFPX3pyTXhSOTB4QU5JTXVBd1dlU203SQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmFMWms4TF9xdl9iNFZJTTVhTU55VjRTS2pERTVKT2wyRkxaUmgwZUdHZWk1WVdXTzhRODl0bTNGZS1FenVhZE5hTW43TEJWRFhRS2J1OXNyNkxSNDlS",
@@ -4357,7 +4348,8 @@
       "date": "2026-12-28T17:30:39.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmFMWms4TF9xdl9iNFZJTTVhTU55VjRTS2pERTVKT2wyRkxaUmgwZUdHZWk1WVdXTzhRODl0bTNGZS1FenVhZE5hTW43TEJWRFhRS2J1OXNyNkxSNDlSa1JicUxzM2YtWkFIM3dLaDdKTjdTQTdRTDluaGhCQU5ud3NPLUU3SDh4dE9DeEdhcGsydGZOTkhadEJqMl9wYzliZGZITXVtMlMtSFAzcEFKbEhkZE8tQXZNeHlvR1VkN0EtTWhhcVdr?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnY5bG9iYzRCREEzYkhLM2R6cUNvMkNNbng1ekxZRk9ZNUJTblJLZTBpU0RTRGt0Tk9aeVNnc0NKTndjUGtWY3pxT2U3X1VleUVLNXVYRWVsZFBSaTlW",
@@ -4368,7 +4360,8 @@
       "date": "2026-12-28T14:37:12.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUnY5bG9iYzRCREEzYkhLM2R6cUNvMkNNbng1ekxZRk9ZNUJTblJLZTBpU0RTRGt0Tk9aeVNnc0NKTndjUGtWY3pxT2U3X1VleUVLNXVYRWVsZFBSaTlWdDhMUkdqcU00d2tzRnczLUFqUDlTYU4wR3J1Qm5Ja0xwTGZmZ0MzamFa?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMidEFVX3lxTFBNU01PMTJYeThySkxLRTdtRGZPNkxBVURMby1TUkNQeEFDcU9oa09seFdUdXhTck1Xd3BtMlVPX2U5b0hxT0Y3c2VteVNSRnZKeHhDeDNSX3dTQjZZZEF6",
@@ -4379,7 +4372,8 @@
       "date": "2026-12-27T19:06:07.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNU01PMTJYeThySkxLRTdtRGZPNkxBVURMby1TUkNQeEFDcU9oa09seFdUdXhTck1Xd3BtMlVPX2U5b0hxT0Y3c2VteVNSRnZKeHhDeDNSX3dTQjZZZEF6UFRvMVYwS0hTTnpEWEhqUl9uUnZI?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVhpNkNXRVdCcndWNUg0QmFQQy1HUjF6dXZMa3QyS1AzbFNUbEFxNVBmTzZSU0NOZXg5TlhNdHpqeHM1T3czZVpXVjdOdm9TMXFIanpzdEUybmhKVEMt",
@@ -4390,7 +4384,8 @@
       "date": "2026-12-27T18:00:11.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVhpNkNXRVdCcndWNUg0QmFQQy1HUjF6dXZMa3QyS1AzbFNUbEFxNVBmTzZSU0NOZXg5TlhNdHpqeHM1T3czZVpXVjdOdm9TMXFIanpzdEUybmhKVEMtQVgwNV9JeWl0NzBEaEdIUDZ6SE9aUHl5U2FmNGpSek1WNVNZN0d1Q1RQM3hzS3A5THRQM3pkNWhYMDNxRDNlbTFCbWJBOGtqczg0TWFESzFDaGtOaXBqU29mbUZv?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXlFNnppWmo0YTAyV3k1ekV6cm1wbkttZGtJZTJqWC00TkdaNlJfZi1sNzhTVWRIOHI2RWhqOHNNbTFNc1B5X29oc1l2UUhTbXQxdUtxN1phYXlVM05u",
@@ -4401,7 +4396,8 @@
       "date": "2026-12-27T12:00:30.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXlFNnppWmo0YTAyV3k1ekV6cm1wbkttZGtJZTJqWC00TkdaNlJfZi1sNzhTVWRIOHI2RWhqOHNNbTFNc1B5X29oc1l2UUhTbXQxdUtxN1phYXlVM05ubG5obFFqYTJwZ2l3ZmN0OHFUcmpoMVVLUWdpbWtlbVJiRVg1eS16MnhSMmx5ZEszQTUtaEpKV1B3RWRkVzdtckVhT2hJaUdDRXl0MzFTNXlyQVRMU3R3cmk3eVZZ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2FPMUVRVkZ5enhmeVFaNW5lb2kxZUVzV1pWamtmdE1ONmx4clNYdnA5cW9HVVNkdXo0ejFEaDFRQXR6ZkRURzVUWGRLRHVBSUhNZUxvV2RTaHhhY0lf",
@@ -4412,7 +4408,8 @@
       "date": "2026-12-27T08:00:28.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2FPMUVRVkZ5enhmeVFaNW5lb2kxZUVzV1pWamtmdE1ONmx4clNYdnA5cW9HVVNkdXo0ejFEaDFRQXR6ZkRURzVUWGRLRHVBSUhNZUxvV2RTaHhhY0lfc2xoNnZpODZXdkp1MGZhbmhXcmpxOE1oTS1DU1IwdTlrbUVZRGR0X3R4QzBIVWltQnIwc2Nua1dtNWZab0t5TXVnZ2huaFRHUGxSU0FYTXc?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkwwNlAtNGRmQ2gwZXdiQkJteXVqb3ByY01vekpXSlpldENvXzlVMW9uRVdFTWZ3VmlXQmstalpuUThjeDFpRkpTdE1LdklGWXU1MHZoNlA2U3h0Rk0t",
@@ -4423,7 +4420,8 @@
       "date": "2026-12-27T05:00:57.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkwwNlAtNGRmQ2gwZXdiQkJteXVqb3ByY01vekpXSlpldENvXzlVMW9uRVdFTWZ3VmlXQmstalpuUThjeDFpRkpTdE1LdklGWXU1MHZoNlA2U3h0Rk0tWW8xSExjcWJ0UnpoTW5EcVlJc2U1MTJMWl9Ma3VFY1lsZWdxTlFpTzJ0emlGek9XQTJQX2R6bzFycTRwSGV6SlItdGxOVzRsSlVBUVlMVmh6UU9jbWF4VmdXekE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUZrcDl4Sm1DRG52bHlEa2h2Yi00bGNYN0lDMjBqNmxqMXNaQXVrcXpzVDNseVoyYjZwWG8yVTZlZlp4dHlhOEo5WUMzUE52SGdVRGJnQUZFV1A3SC1n",
@@ -4434,7 +4432,8 @@
       "date": "2026-12-25T11:12:21.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYUZrcDl4Sm1DRG52bHlEa2h2Yi00bGNYN0lDMjBqNmxqMXNaQXVrcXpzVDNseVoyYjZwWG8yVTZlZlp4dHlhOEo5WUMzUE52SGdVRGJnQUZFV1A3SC1nR2pkU2dRNVhSZzRKcUZic1ZJcUwwQkphQXpya1JOVlV4Qk43eWRNLV9uTmlEVW930gGTAUFVX3lxTE5ZZTBqUTY3aU54a1Qybm9tSGpSbkZMSlhJb0pEUzFiWFJJZGRMOUVhXzFqYXdkVFJodnA1UE5MdTVId3JYQnhwekt3dGdWWGJUa2VKeXhsQmRBNVJIWVc2YzBNOTgzQVh0Y0w0Q0ZFbmh1bklXNm5hT2FmUGZINDJyYzFDSUhzNVNMeUhTYnJCc2ZnMA?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkJFckw3S3JrQ05pMXJYNUxST0NXSXlycU9EMklXVlVDQzJGOU0yUUtHUDRDZXhkMWhHaVdYZ1dPanFGRWpfRU1zNVZneUxlZmdodlRjY3RUV1dfX21q",
@@ -4445,7 +4444,8 @@
       "date": "2026-12-25T10:00:27.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUkJFckw3S3JrQ05pMXJYNUxST0NXSXlycU9EMklXVlVDQzJGOU0yUUtHUDRDZXhkMWhHaVdYZ1dPanFGRWpfRU1zNVZneUxlZmdodlRjY3RUV1dfX21qeUFYNjM3V3Rkakl5MWJRQmRpYlRUT0xDZS05ZFM2VkhzaE1MdFBsZmNqbi04MkJyclR0ZXJTcmliQjdyNjlaREU?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.heise.de/bestenlisten/testsieger/top-10-speicher-fuer-balkonkraftwerk-im-test-ohne-cloud-lokal-steuerbar/9g7b03h?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -4467,7 +4467,8 @@
       "date": "2026-12-24T12:56:10.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3ZExBVTNNVFBHU0dfdDlLUHR4YWJoQVU5SHFNS1lPQjd0cWpJd1BkaHkyOVdMQ0dHb0dVYkV1d3diRXZwdWQ2UDdnZHl4UHdLX2hrRl9SM1BRVTBHWWdHQUdUZGFUeHNJQnY2cHEyQlhKTlZk?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiugFBVV95cUxNWmN5VVZ4MWowTi1BcC0ycmNTaVoxcjJ3Z056cVZzbjRtS21Ia2JKUlhwdVNHbFRYUnNxaEFoYnM3anZzdThHbEdsUklGZnN5cVdaRXhYamhNUm13SGpy",
@@ -4478,7 +4479,8 @@
       "date": "2026-12-24T12:42:23.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWmN5VVZ4MWowTi1BcC0ycmNTaVoxcjJ3Z056cVZzbjRtS21Ia2JKUlhwdVNHbFRYUnNxaEFoYnM3anZzdThHbEdsUklGZnN5cVdaRXhYamhNUm13SGpyRi1TemJxbnV3X2tHSW56bEhiUXFSd2VyN09GdHRFTlVTcjltTXUxcXQ4WWxHZjFyQm1Yd0p6c19oUUpTSWVoUENEckRQUGxqdmh0OVVHem5uU1piekMzM0N3NVE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiowFBVV95cUxNSl9kelRDak9jeWRlLTJqUHp4VHUyYzRPNGY2Qmk0QUxTajJ0VkR2RjJMYXM0MndHSDhnUTN1NWh5VVRMU19YMkZXbHpOWHZfWEFWbGVlamEybmV5d0Jn",
@@ -4489,7 +4491,8 @@
       "date": "2026-12-24T12:00:51.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSl9kelRDak9jeWRlLTJqUHp4VHUyYzRPNGY2Qmk0QUxTajJ0VkR2RjJMYXM0MndHSDhnUTN1NWh5VVRMU19YMkZXbHpOWHZfWEFWbGVlamEybmV5d0JnN0t4RnR6X2IyZExCeDFkYXhTeGxNUUNsQldZQ0E2Q2dheHNlalBmWFdtRHRQbzZha2pCNjJXVkwzeHYwXzVSNWVfV25r?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVFYZFhEMXdRWGhKMGl6VnNWY0g2enVUcVpyZnpRWFJDR1NMV0UwT0paSUN1ZUhlNUpFbUFvOEtKc2FqTzB1MkgzNnoxb2JjWXQ4Z0JuSnRrTExIREJR",
@@ -4500,7 +4503,8 @@
       "date": "2026-12-24T11:02:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVFYZFhEMXdRWGhKMGl6VnNWY0g2enVUcVpyZnpRWFJDR1NMV0UwT0paSUN1ZUhlNUpFbUFvOEtKc2FqTzB1MkgzNnoxb2JjWXQ4Z0JuSnRrTExIREJRTWh1akhwaFVwSFhZeFJtZ09XTnJPMjFPTnNWUjZlOWJMNkVJZEoyekI5TTBGSExiaVBSNjlY?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMidkFVX3lxTE14OXNERUNyN1NxOUM1TUYzc3hpd3NnTGRkTVhFOWhSbWx0UXdIV2hIX2lhcEZNa2laNzVHZWxSc3FHSzFBVVIxUVY2ZkFLQ0dVNXk0UUpEck1MR2pSZnBm",
@@ -4511,7 +4515,8 @@
       "date": "2026-12-24T10:12:20.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE14OXNERUNyN1NxOUM1TUYzc3hpd3NnTGRkTVhFOWhSbWx0UXdIV2hIX2lhcEZNa2laNzVHZWxSc3FHSzFBVVIxUVY2ZkFLQ0dVNXk0UUpEck1MR2pSZnBmdkJKRlpwQUtGdnJwMzlla2hFQ3BIYmc?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFVRWnR3TDFhR0x1UjgxMzhDTk9CdlBlXzJsdGJ1eVRUT1VHZFpQcHZoTFJzaTFpVE90c1hqdkhEbHFkN0RvTUphenhaTHBPXzlwbldENUw0U2doT3E0",
@@ -4522,7 +4527,8 @@
       "date": "2026-12-24T09:00:48.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFVRWnR3TDFhR0x1UjgxMzhDTk9CdlBlXzJsdGJ1eVRUT1VHZFpQcHZoTFJzaTFpVE90c1hqdkhEbHFkN0RvTUphenhaTHBPXzlwbldENUw0U2doT3E0SUYyeEI3UEVyMGU1THM4ZlJVX04tZVdFNnRkR2JxUkRUUUR4Z01ueUZpVEF4cmIxTWNURm52MkE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3hVUDNyb0otRXBqN1puZTdHUkstQ0VUTkhwUV91NFJDX0RJZ2E1dFBVTjlvbko4NXI1Ql91Y25aNlpBUzRCc3BnZTlqOG5vSFlGTDM3TFZZSHM0TF9W",
@@ -4533,7 +4539,8 @@
       "date": "2026-12-24T06:00:19.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOd3hVUDNyb0otRXBqN1puZTdHUkstQ0VUTkhwUV91NFJDX0RJZ2E1dFBVTjlvbko4NXI1Ql91Y25aNlpBUzRCc3BnZTlqOG5vSFlGTDM3TFZZSHM0TF9WTHRTNldJdkdURWZqaVBQcFd5OFdJNHZqZzRoMHRkeEdrNlNyMzlPUWRWRnNINDlyY2dfOFpkQktvTHdJN3NDNmdGTU80RzBB?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmlQTUw2U0s0MGRhYTlBc0M3SEplV0FlMUdsTVpwbUVOa1ZfUmF0d05XZDdBSG0zSE81dFZmLXVyb3pTRmUxeFZnTGZTVjV6bURCVzhGaXU4VTFVaThK",
@@ -4544,7 +4551,8 @@
       "date": "2026-12-23T21:30:17.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmlQTUw2U0s0MGRhYTlBc0M3SEplV0FlMUdsTVpwbUVOa1ZfUmF0d05XZDdBSG0zSE81dFZmLXVyb3pTRmUxeFZnTGZTVjV6bURCVzhGaXU4VTFVaThKZEU3QnA4dHJvTzdEN1pIcnBfN29teG9qTVU0Y3dMOWhRZW0tbGZEX0VVUWRMZnNTdlRXY2ZKcGlmS0dxaE5qaWJ2?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMifEFVX3lxTE54UFpldkZ5YmZRdFRkc2s0cWRaYzFhVHhjd0hQUUdlemZlczFuXy1GcG9aWHJMMFJvLXVQLUxiMjJENEV5YlppbllfMVVkc2wyX3pSM1FSdElFdll3bFZJ",
@@ -4555,7 +4563,8 @@
       "date": "2026-12-23T14:31:23.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE54UFpldkZ5YmZRdFRkc2s0cWRaYzFhVHhjd0hQUUdlemZlczFuXy1GcG9aWHJMMFJvLXVQLUxiMjJENEV5YlppbllfMVVkc2wyX3pSM1FSdElFdll3bFZJV3VRNUQzMHRJRDlQYV9ObW43S0lNWWFZcXZCWlM?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.heise.de/news/openHAB-5-3-Sprachsteuerung-im-Browser-Ollama-Anbindung-und-neuer-Unterbau-11570197.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -4577,7 +4586,8 @@
       "date": "2026-12-22T10:34:35.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSVFxcTFiR1hxLVVPaEx2WHp1VEZYc1lKVmhaMDJRLUlESnpYM19IaTdqRUl3eEthSjU2dEV1NHRqaHZMMi1ONzdoVDA4MzJGdmxPX2FKaWE0cjE5eE5seTNyazZIVHZqa1lJSkl3TDk0VlFPNU9WOHBTQU1NdHRaSFpxNThHZl80MDlBRElEYy1naEM3V0JTLXlfLUYzdjcza2liRklEZ2FoVkJCa0RV?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMixgFBVV95cUxOYllfTllZNlFBdFpBY3lMdmlMbjVEZFpPdDN1MGhoSEhjbHgxUFBia1FaS203d1FCb0t5Si1GbGt2Qjhud3oxb09scm90a1lpbUFmODJQSTNpVXd5T3Ri",
@@ -4588,7 +4598,8 @@
       "date": "2026-12-21T22:22:18.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYllfTllZNlFBdFpBY3lMdmlMbjVEZFpPdDN1MGhoSEhjbHgxUFBia1FaS203d1FCb0t5Si1GbGt2Qjhud3oxb09scm90a1lpbUFmODJQSTNpVXd5T3RiZnVTNGlIWnpGc3RHdjA4SDNNZGNZRU9QejhWWVN6MVBFZmI5ckF5NU5mZGQxSlk5NUN2a3FtTHlocVNHVXFxRE5mSjktdi1GclE2UFUtT2hZUmF5TzNqNW40d3didXM2b0VRRS1RZGc?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwSUJRMS0wSDhsRWd2djg1eWpxVFpKUjlmR1l2c01ZcHREd0QwR2F0SHJWNS0tZWg2MXpjZ1N0azhQekxEei1TMnlRbzJGYlQ1bUVfbHBxTkwyeGZZNEVG",
@@ -4599,7 +4610,8 @@
       "date": "2026-12-21T18:49:19.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwSUJRMS0wSDhsRWd2djg1eWpxVFpKUjlmR1l2c01ZcHREd0QwR2F0SHJWNS0tZWg2MXpjZ1N0azhQekxEei1TMnlRbzJGYlQ1bUVfbHBxTkwyeGZZNEVGWjdjNGk?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1p4TTl3NU5YTFB6UTZycTlKWjJoNUlkbWxRLWNmbE10clU0SHh4Q3QtUDNoTEJPalp4Snd5N2p0N0tTRElDb1hzd01BNnJyUDJRWk9iN0dPQXdLSWht",
@@ -4610,7 +4622,8 @@
       "date": "2026-12-21T17:30:13.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1p4TTl3NU5YTFB6UTZycTlKWjJoNUlkbWxRLWNmbE10clU0SHh4Q3QtUDNoTEJPalp4Snd5N2p0N0tTRElDb1hzd01BNnJyUDJRWk9iN0dPQXdLSWhtR2c5LWR2azlfMV9ZQUtEdmhKUE5kdFVFbG1XX09wYkM5SUJKQURwbzhlbUZocWxTVDZHSEp6dU5aWUx3b0VrLXo0bHk3RVlHNmFpbnQtemJZdkhuMTg?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmZSSVBHeGQxOTFaQWFWWlpYLVBaa0ZwS0hfLWMtZ3FsbDZXYks3ZGF2SGg5SmdJdFZQaFRfNi1UbC13M0pQelEydERfMW9obUliTWlEdHhLakRyZVZq",
@@ -4621,7 +4634,8 @@
       "date": "2026-12-21T16:23:50.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPYmZSSVBHeGQxOTFaQWFWWlpYLVBaa0ZwS0hfLWMtZ3FsbDZXYks3ZGF2SGg5SmdJdFZQaFRfNi1UbC13M0pQelEydERfMW9obUliTWlEdHhLakRyZVZqOU5SQ1R2X3V6Ulo5amV5TnA4LWdFU3p6SlFTWUxkUElvYXVhLWpsamlIMlZMSldRbHrSAZYBQVVfeXFMTlVoMXh5azBqZFBnTF9ZVVR5bnBHc2hOY3o4YlQ3cmt0aWV6Z2hEMFRvN1kwdlZWbVpvdkl1VVZFaGlxdkNqaGctZEhnY2xZR1lpTXhOY1BGVnZiNXUxMGQ4bU9GNHAyZTJ3djRMZXFibVczOFNSVkowTjlHQVBsMEcxZ2FJWDE5aDhnVHFpUWk3dURLYTdB?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMikgFBVV95cUxNM1VDTDhGazZWUjVXb0VPRHFLWHJiMmp3S3g5WXhMakVOSWd1b29QQnY1X2ZTdTU1aThsYm40QnpOOXVoU0RCdXBzaHp2RlllejRRVE1sdlZNc1RmN0ty",
@@ -4632,7 +4646,8 @@
       "date": "2026-12-21T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM1VDTDhGazZWUjVXb0VPRHFLWHJiMmp3S3g5WXhMakVOSWd1b29QQnY1X2ZTdTU1aThsYm40QnpOOXVoU0RCdXBzaHp2RlllejRRVE1sdlZNc1RmN0tyQng0LUVONFhTRlByVEQ2RkdTZHVxaDFIZEVRMnp5OFJkdGpaU1N5Smo0Rm1KaWpmU1NaZw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMigAFBVV95cUxOU1RSaXhmeUNZWGtjY3NhZUNtTGFQUEZNbGttMGc1VFdVX2hDZGJSZ2c1ZDI4MVptU1Bhbkd1WkhUSWJWUVlfLUJTTEJyeW83ZHJSY3p4VVlFSlFibGts",
@@ -4643,7 +4658,8 @@
       "date": "2026-12-21T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU1RSaXhmeUNZWGtjY3NhZUNtTGFQUEZNbGttMGc1VFdVX2hDZGJSZ2c1ZDI4MVptU1Bhbkd1WkhUSWJWUVlfLUJTTEJyeW83ZHJSY3p4VVlFSlFibGtsT3U3cjZtbUhOOXI1ZHA4eDZxUmptUk5HYzU2VjFUcWlySdIBhgFBVV95cUxNYzg1TnI4aHJHQjFIT3VVTHNWOEJEQlJaN253S1d5MWY2b09hd0tCcG5MN1VCWnlwLWZGX2c2UXI0ZWctZ3FXVWpTUm9LRzFaTG1UUHRjU29Rak5WdWY2bVB3R2o3aXp5SVBOQnlCUVl2Tml0NThRNkM0RlRxamJLRjRQdlhZUQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTM3S2NfdFZ2bzVydzFLSmVSTGJIM3JfNjdSWktGb2FLM1VlOFdyZkxjcVZUeU1acF95eUN0ZnZDZFdvcnBNTlpSRXF3S0x5TDZDVS1DcmpZUnJlan",
@@ -5005,6 +5021,17 @@
       "cached": true
     },
     {
+      "id": "ChatGPT:https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "ChatGPT",
+      "title": "OpenAI: Mitarbeiter ermutigte eigenwillige KI-Agenten",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-29T13:00:00.000Z",
+      "summary": "Die Geschichte autonomer OpenAI-Agenten, die heirateten, entpuppt sich als PR-Story: Ein Mitarbeiter steuerte das Verhalten mit.",
+      "url": "https://www.heise.de/news/OpenAI-Mitarbeiter-ermutigte-eigenwillige-KI-Agenten-11572947.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/7/6/0/shutterstock_2719897265-9a00c5b6df474a73.jpeg"
+    },
+    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkszMmhJdkp4MEJhUGJMZHFKbl9KaVFVRXJEUllIXzdlbGNzM291VlpRM3NNSzlLQklfaG5pNndic19mdmRUSTQyWU5hcnFpcmF4YzBISF9kOHBoaHd1R3p",
       "topic": "ChatGPT",
       "title": "KI-Ranking 2026: Gemini und Claude nehmen ChatGPT 13 Prozentpunkte Marktanteil ab",
@@ -5349,18 +5376,6 @@
       "summary": "Künftig können Besitzer von x86-Apple-Rechnern die Desktop-App von OpenAI nicht mehr nutzen. Doch bei dieser Abkündigung bleibt es nicht.",
       "url": "https://www.heise.de/news/macOS-ChatGPT-App-verliert-Intel-Unterstuetzung-11572275.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
       "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/5/4/2/4/shutterstock_2427127537_effekt_glitch-675c92ba8f77fb50.jpeg"
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTVUaTZld0VRZU5SdzA0XzVlWGxnQnpVOEFrcUUtbEJzdnV6c1R3SG1hNmdfS2JmWWFNSDNSLVJMZ2RJTk1YUzMxU0VIUHNZUWd5X1ppMVFlaUNhRUhOb2U",
-      "topic": "ChatGPT",
-      "title": "CoreWeave Aktie fällt 5% im Premarket mit Nebius und Oracle, da OpenAI Q4-Ziele verfehlt: FT",
-      "source": "FinanceFeeds",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-28T11:35:13.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTVUaTZld0VRZU5SdzA0XzVlWGxnQnpVOEFrcUUtbEJzdnV6c1R3SG1hNmdfS2JmWWFNSDNSLVJMZ2RJTk1YUzMxU0VIUHNZUWd5X1ppMVFlaUNhRUhOb2U2aXNUdG5TcF8tUFNtNkRlNWpnWG00OEJWSGZtMDVZaDhB?oc=5",
-      "image": "",
-      "cached": true
     }
   ]
 }
