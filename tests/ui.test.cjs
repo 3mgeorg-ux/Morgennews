@@ -156,3 +156,80 @@ test('Google-Wartefrist wird getrennt von tatsächlichen Quellenfehlern angezeig
   assert.equal(app.doc.querySelectorAll('article.card').length,30);
  }finally{app.dom.window.close();}
 });
+
+test('Merkliste eindeutig gekennzeichnet: Rückkehr zur vorherigen Rubrik, kein zusätzlicher Platz im Nachrichtenmodus',async()=>{
+ const app=setup();
+ try{
+  await settle();
+  const doc=app.doc;
+  assert.equal(doc.querySelector('#bookmarkHeading').hidden,true);
+  buttons(doc,'E-Bike').click();
+  const item=doc.querySelector('article.card');
+  const id=item.dataset.id;
+  item.querySelector('.toggle-save').click();
+  doc.querySelector('[data-id="'+id+'"] h3 a').click();
+  buttons(doc,'Merkliste').click();
+  assert.equal(doc.querySelector('#bookmarkHeading').hidden,false);
+  assert.match(doc.querySelector('#bookmarkTitle').textContent,/Merkliste/);
+  assert.equal(doc.querySelector('#leaveBookmarksBtn').textContent,'← Zurück zu E-Bike');
+  assert.equal(doc.querySelectorAll('article.card').length,1);
+  assert.ok(doc.querySelector('.card.read'));
+  assert.equal(app.storage().morgenblick_last_normal_topic_v1,'E-Bike');
+  const savedBefore=app.storage().morgenblick_bookmarks_v1;
+  const readBefore=app.storage().morgenblick_read_ids_v1;
+  const reopened=setup({storage:app.storage()});
+  try {
+   await settle();
+   assert.equal(reopened.doc.querySelector('#bookmarkHeading').hidden,false);
+   assert.equal(reopened.doc.querySelector('#leaveBookmarksBtn').textContent,'← Zurück zu E-Bike');
+   reopened.doc.querySelector('#leaveBookmarksBtn').click();
+   assert.equal(reopened.doc.querySelector('#bookmarkHeading').hidden,true);
+   assert.equal(reopened.doc.querySelector('section h2').textContent,'E-Bike');
+   assert.equal(reopened.doc.querySelectorAll('article.card').length,data.articles.filter(a=>a.topic==='E-Bike').length);
+   assert.equal(reopened.doc.activeElement.dataset.topic,'E-Bike');
+   assert.equal(reopened.storage().morgenblick_bookmarks_v1,savedBefore);
+   assert.equal(reopened.storage().morgenblick_read_ids_v1,readBefore);
+   assert.deepEqual(reopened.errors,[]);
+  } finally {reopened.dom.window.close();}
+ }finally{app.dom.window.close();}
+});
+
+test('Alte Merkliste ohne Rückkehr-Rubrik, leere Liste und Nur-Ungelesene bleiben verständlich',async()=>{
+ const old={id:'old',topic:'E-Bike',title:'Früher gemerkt',source:'Alte Quelle',url:'https://example.test/old'};
+ const app=setup({storage:{morgenblick_active_topic_v1:'Merkliste',morgenblick_bookmarks_v1:JSON.stringify([old]),morgenblick_read_ids_v1:JSON.stringify(['old'])}});
+ try {
+  await settle();
+  const doc=app.doc;
+  assert.equal(doc.querySelector('#leaveBookmarksBtn').textContent,'← Zurück zu Schlagzeilen');
+  assert.equal(doc.querySelectorAll('article.card').length,1);
+  buttons(doc,'Nur Ungelesene').click();
+  assert.equal(doc.querySelector('#bookmarkFilterHint').hidden,false);
+  assert.equal(doc.querySelector('#countText').textContent,'0 von 1 gemerkt');
+  assert.match(doc.querySelector('.empty').textContent,/Schalte „Nur Ungelesene“ aus/);
+  buttons(doc,'Nur Ungelesene').click();
+  const star=doc.querySelector('.toggle-save');
+  star.focus();star.click();
+  assert.equal(doc.activeElement.id,'leaveBookmarksBtn');
+  assert.equal(doc.querySelector('#bookmarkHeading').hidden,false);
+  assert.match(doc.querySelector('.empty').textContent,/Noch keine Artikel gemerkt/);
+  assert.deepEqual(JSON.parse(app.storage().morgenblick_bookmarks_v1),[]);
+  assert.deepEqual(JSON.parse(app.storage().morgenblick_read_ids_v1),['old']);
+  doc.querySelector('#leaveBookmarksBtn').click();
+  assert.equal(doc.querySelector('#bookmarkHeading').hidden,true);
+  assert.equal(doc.querySelector('section h2').textContent,'Schlagzeilen');
+ } finally {app.dom.window.close();}
+});
+
+test('Merkliste offline bleibt erreichbar, nicht vorhandene Rückkehr-Rubrik fällt sicher zurück',async()=>{
+ const old={id:'old',topic:'E-Bike',title:'Früher gemerkt',source:'Alte Quelle',url:'https://example.test/old'};
+ const storage={morgenblick_active_topic_v1:'Merkliste',morgenblick_last_normal_topic_v1:'Nicht mehr vorhandene Rubrik',morgenblick_bookmarks_v1:JSON.stringify([old])};
+ const app=setup({storage,failed:true});
+ try {
+  await settle();
+  assert.equal(app.doc.querySelector('#bookmarkHeading').hidden,false);
+  assert.equal(app.doc.querySelector('article h3').textContent,old.title);
+  assert.equal(app.doc.querySelector('#leaveBookmarksBtn').textContent,'← Zurück zu Schlagzeilen');
+  assert.equal(app.storage().morgenblick_bookmarks_v1,storage.morgenblick_bookmarks_v1);
+  assert.deepEqual(app.errors,[]);
+ }finally{app.dom.window.close();}
+});

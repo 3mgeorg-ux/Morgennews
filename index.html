@@ -261,6 +261,37 @@
       .source-errors { font-size: .75rem; margin-bottom: .4rem; }
     }
 
+    .bookmark-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .35rem .7rem;
+      border: 1px solid var(--accent);
+      border-radius: var(--radius);
+      background: var(--accent-soft);
+      padding: .5rem .7rem;
+      margin-bottom: .65rem;
+    }
+    .bookmark-heading[hidden] { display: none; }
+    .bookmark-heading h2 {
+      margin: 0;
+      font-family: Georgia, serif;
+      font-size: 1.25rem;
+    }
+    .bookmark-heading button {
+      min-height: 44px;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+      font-size: .85rem;
+    }
+    .bookmark-heading p {
+      flex-basis: 100%;
+      margin: 0;
+      font-size: .8rem;
+      color: var(--muted);
+    }
+
     .empty {
       background: var(--paper);
       border: 1px dashed var(--line);
@@ -292,6 +323,11 @@
 
   <main>
     <details id="sourceErrors" class="source-errors" hidden><summary id="sourceErrorsSummary"></summary><ul id="sourceErrorsList"></ul></details>
+    <div id="bookmarkHeading" class="bookmark-heading" hidden>
+      <h2 tabindex="-1" id="bookmarkTitle"><span aria-hidden="true">★ </span>Merkliste</h2>
+      <button id="leaveBookmarksBtn" type="button" class="primary">Zurück zu den Meldungen</button>
+      <p id="bookmarkFilterHint" hidden>Nur ungelesene gemerkte Artikel werden angezeigt.</p>
+    </div>
     <div id="content"></div>
   </main>
 
@@ -299,6 +335,7 @@
     const STORAGE_KEY_READ = "morgenblick_read_ids_v1";
     const STORAGE_KEY_TOPIC = "morgenblick_active_topic_v1";
 
+    const STORAGE_KEY_LAST_TOPIC = "morgenblick_last_normal_topic_v1";
     const STORAGE_KEY_SAVED = "morgenblick_bookmarks_v1";
     const STORAGE_KEY_NEWS = "morgenblick_last_news_v1";
     const DEFAULT_TOPICS = ["Schlagzeilen","Lokales","Politik","Wirtschaft","Rente & Soziales","Digital","Honor Huawei","E-Bike","Kochen","Brot backen","Ninja Küche","Gastro/Kita","Smart Home","Android Auto","ChatGPT"];
@@ -310,12 +347,14 @@
     let loading = false;
     let lastAttempt = 0;
     let activeTopic = "Schlagzeilen";
+    let lastNormalTopic = "Schlagzeilen";
     let onlyUnread = false;
     let readIds = new Set();
 
     try {
       activeTopic = localStorage.getItem(STORAGE_KEY_TOPIC) || "Schlagzeilen";
       if (activeTopic === "Alle") activeTopic = "Schlagzeilen";
+      lastNormalTopic = activeTopic !== "Merkliste" ? activeTopic : localStorage.getItem(STORAGE_KEY_LAST_TOPIC) || "Schlagzeilen";
       readIds = new Set(JSON.parse(localStorage.getItem(STORAGE_KEY_READ) || "[]"));
     } catch {
       readIds = new Set();
@@ -335,6 +374,10 @@
     const statusTextEl = document.getElementById("statusText");
     const countTextEl = document.getElementById("countText");
     const topicsNavEl = document.getElementById("topicsNav");
+    const bookmarkHeadingEl = document.getElementById("bookmarkHeading");
+    const bookmarkTitleEl = document.getElementById("bookmarkTitle");
+    const bookmarkFilterHintEl = document.getElementById("bookmarkFilterHint");
+    const leaveBookmarksBtn = document.getElementById("leaveBookmarksBtn");
     const contentEl = document.getElementById("content");
     const toggleUnreadBtn = document.getElementById("toggleUnreadBtn");
     const refreshBtn = document.getElementById("refreshBtn");
@@ -436,9 +479,33 @@
       return activeTopic === "Schlagzeilen" ? mixHeadlineDisplay(filtered) : filtered;
     }
 
+    function normalTopic() {
+      return topics.includes(lastNormalTopic) ? lastNormalTopic : topics.find(t => t !== "Merkliste") || "Schlagzeilen";
+    }
+
+    function chooseTopic(topic, focus = false) {
+      if (topic !== "Merkliste" && !topics.includes(topic)) topic = normalTopic();
+      activeTopic = topic;
+      if (topic !== "Merkliste") lastNormalTopic = topic;
+      try {
+        localStorage.setItem(STORAGE_KEY_TOPIC, activeTopic);
+        localStorage.setItem(STORAGE_KEY_LAST_TOPIC, lastNormalTopic);
+      } catch {}
+      renderTopics();
+      renderArticles();
+      renderSourceStatus();
+      window.scrollTo({top:0});
+      if (focus) {
+        const target = activeTopic === "Merkliste" ? bookmarkTitleEl : topicsNavEl.querySelector(".active");
+        target?.focus({preventScroll:true});
+        if (activeTopic !== "Merkliste") target?.scrollIntoView?.({block:"nearest",inline:"nearest"});
+      }
+    }
+
     function renderTopics() {
       const navigation = [...topics, "Merkliste"];
-      if (!navigation.includes(activeTopic)) activeTopic = topics[0] || "Schlagzeilen";
+      if (!navigation.includes(activeTopic)) activeTopic = normalTopic();
+      if (activeTopic !== "Merkliste") lastNormalTopic = activeTopic;
       const previousScroll = topicsNavEl.scrollLeft;
       topicsNavEl.innerHTML = navigation
         .map((t) => {
@@ -450,22 +517,22 @@
       topicsNavEl.scrollLeft = previousScroll;
       topicsNavEl.querySelectorAll("button").forEach((btn) => {
         btn.addEventListener("click", () => {
-          activeTopic = btn.dataset.topic;
-          try { localStorage.setItem(STORAGE_KEY_TOPIC, activeTopic); } catch {}
-          renderTopics();
-          renderArticles();
-          renderSourceStatus();
-          window.scrollTo({top:0});
+          chooseTopic(btn.dataset.topic, true);
         });
       });
     }
 
     function renderArticles() {
       const filtered = getFilteredArticles();
-      countTextEl.textContent = activeTopic === "Merkliste" ? `${filtered.length} gemerkt` : `${filtered.length} Artikel · ${allArticles.length} insgesamt`;
+      const inBookmarks = activeTopic === "Merkliste";
+      bookmarkHeadingEl.hidden = !inBookmarks;
+      bookmarkFilterHintEl.hidden = !inBookmarks || !onlyUnread;
+      leaveBookmarksBtn.textContent = "← Zurück zu " + normalTopic();
+      countTextEl.textContent = inBookmarks ? (onlyUnread && filtered.length !== saved.size ? `${filtered.length} von ${saved.size} gemerkt` : `${filtered.length} gemerkt`) : `${filtered.length} Artikel · ${allArticles.length} insgesamt`;
 
       if (!filtered.length) {
-        contentEl.innerHTML = `<div class="empty">Keine Artikel gefunden.</div>`;
+        const message = inBookmarks ? (saved.size && onlyUnread ? "Keine ungelesenen gemerkten Artikel. Schalte „Nur Ungelesene“ aus, um alle zu sehen." : "Noch keine Artikel gemerkt. Mit ☆ speicherst du Artikel hier.") : "Keine Artikel gefunden.";
+        contentEl.innerHTML = `<div class="empty">${escapeHtml(message)}</div>`;
         return;
       }
 
@@ -522,7 +589,7 @@
           renderArticles();
           if (restoreFocus) {
             const same = [...contentEl.querySelectorAll("article.card")].find(card => card.dataset.id === id);
-            (same?.querySelector(".toggle-save") || contentEl.querySelector(".toggle-save") || topicsNavEl.querySelector(".active"))?.focus();
+            (same?.querySelector(".toggle-save") || contentEl.querySelector(".toggle-save") || (inBookmarks ? leaveBookmarksBtn : topicsNavEl.querySelector(".active")))?.focus();
           }
         });
       });
@@ -627,6 +694,8 @@
         refreshBtn.disabled = false;
       }
     }
+
+    leaveBookmarksBtn.addEventListener("click", () => chooseTopic(normalTopic(), true));
 
     toggleUnreadBtn.addEventListener("click", () => {
       onlyUnread = !onlyUnread;
