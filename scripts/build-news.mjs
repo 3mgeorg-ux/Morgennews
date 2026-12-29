@@ -67,9 +67,9 @@ export const FEEDS = {
     google("Kita Verpflegung","(Kita Verpflegung OR Kita Essen OR Gemeinschaftsverpflegung OR Schulverpflegung) when:30d"),
     google("Kita Fachquellen","(site:fitkid-aktion.de OR site:nqz.de OR site:unser-kitaessen.de OR site:ichkannkochen.de) when:90d")
   ],
-  "Smart Home": [HEISE,GOLEM,MOBIFLIP,google("Google News Smart Home",'("Smart Home" OR Matter Smarthome OR Home Assistant) when:14d')],
+  "Smart Home": [HEISE,GOLEM,MOBIFLIP,feed("SmarthomeAssistent","https://www.smarthomeassistent.de/feed/"),google("Google News Smart Home",'("Smart Home" OR Matter Smarthome OR Home Assistant) when:14d')],
   "Android Auto": [feed("GoogleWatchBlog","https://www.googlewatchblog.de/feed/"),google("Google News Android Auto",'"Android Auto" when:14d')],
-  "ChatGPT": [HEISE,GOLEM,MOBIFLIP,google("Google News ChatGPT","(ChatGPT OR OpenAI) when:7d")]
+  "ChatGPT": [HEISE,GOLEM,MOBIFLIP,feed("The Decoder","https://the-decoder.de/feed/"),google("Google News ChatGPT","(ChatGPT OR OpenAI) when:7d")]
 };
 
 // Geprüfte, dauerhaft nützliche Links; absichtlich ohne erfundenes Publikationsdatum.
@@ -112,9 +112,17 @@ function extractLink(block,base){
 // Bildadressen möglichst aus redaktionellen Medienfeldern, nie aus einem allgemeinen Seitenlogo.
 function imageUrl(raw,base){
   if(!raw)return "";
-  const u=httpUrl(raw,base);
+  let u=httpUrl(raw,base);
   if(!u)return "";
   const parsed=new URL(u);
+  // Dieser Originalfeed liefert fehlerhaft "www.smarthomeassistent.de/wp-content/..."
+  // als relativen Bildpfad. Korrigiere ausschließlich diesen exakten, eigenen Upload-Pfad.
+  const duplicatedHost=parsed.hostname==="www.smarthomeassistent.de"&&
+    parsed.pathname.match(/^\/(?:feed\/)?www\.smarthomeassistent\.de(\/wp-content\/uploads\/.+)$/);
+  if(duplicatedHost){
+    parsed.pathname=duplicatedHost[1];
+    u=parsed.href;
+  }
   if(/^(?:logo|site[-_]?logo|favicon)(?:[-_]?\d+x\d+)?\.[a-z0-9]+$/i.test(parsed.pathname.split("/").pop()||""))return "";
   if(/(?:^|[/.?=_-])(?:tracking|tracker|spacer|pixel|1x1|favicon|placeholder|default[-_]?image|adserver|advertisement|banner|avatar|facebook[-_]?profil|social[-_]?(?:default|share)|site[-_]?logo|website[-_]?logo)(?:[/.?=&_-]|$)/i.test(parsed.pathname+parsed.search)||/\.(?:svg|mp[34]|m4a|webm|pdf)(?:$|\?)/i.test(u))return "";
   return u;
