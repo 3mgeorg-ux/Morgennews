@@ -4,6 +4,9 @@ import { pathToFileURL } from "node:url";
 
 export const MAX_PER_TOPIC = 30;
 const DAY = 86400000;
+// These sections already prioritize original feeds in pickArticles. A full
+// selection of fresh originals cannot be improved by a generic Google fallback.
+const DIRECT_FIRST_TOPICS = new Set(["Rente & Soziales","E-Bike","Kochen"]);
 const google = (name, query) => ({ name, url: "https://news.google.com/rss/search?" + new URLSearchParams({q:query,hl:"de",gl:"DE",ceid:"DE:de"}), google:true });
 const feed = (name,url) => ({name,url});
 const HEISE = feed("heise online","https://www.heise.de/rss/heise-atom.xml");
@@ -340,7 +343,7 @@ export function pickArticles(items,topic,now=Date.now()){
 
 async function download(src,fetchImpl=fetch){
   const res=await fetchImpl(src.url,{signal:AbortSignal.timeout(18000),headers:{"User-Agent":"Morgenblick RSS Reader/1.0","Accept":"application/rss+xml, application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.1"}});
-  if(!res.ok){const e=Error("HTTP "+res.status);e.status=res.status;throw e;}
+  if(!res.ok){const e=Error("HTTP "+res.status);e.status=res.status;e.retryAfter=res.headers.get("retry-after");throw e;}
   const bytes=new Uint8Array(await res.arrayBuffer());
   if(bytes.length>8000000)throw Error("Feed zu groß");
   return decodeXml(bytes,res.headers.get("content-type")||"");
@@ -348,12 +351,32 @@ async function download(src,fetchImpl=fetch){
 export async function build({previous={},now=Date.now(),fetchImpl=fetch,feeds=FEEDS}={}){
   const old=Array.isArray(previous.articles)?previous.articles:[];
   let all=[],status=[],successful=0;
-  const cache=new Map(), paused=new Set();
+  const cache=new Map(), tails=new Map(), paused=new Map();
+  // Honor the provider's requested backoff across separate scheduled builds.
+  const allowedHosts=new Set(Object.values(feeds).flat().map(s=>new URL(s.url).host));
+  for(const [host,until] of Object.entries(previous.sourceBackoffUntil||{})){
+    if(allowedHosts.has(host)&&Number.isFinite(until)&&until>now)paused.set(host,until);
+  }
   const get=src=>{
     if(cache.has(src.url))return cache.get(src.url);
     const host=new URL(src.url).host;
-    if(paused.has(host))throw Error("Pausiert nach HTTP 429; nächster planmäßiger Abruf");
-    const promise=download(src,fetchImpl).catch(e=>{if(e.status===429)paused.add(host);throw e;});
+    // At most one request per host at a time. Shares the existing feed cache.
+    const promise=(tails.get(host)||Promise.resolve()).then(async()=>{
+      if(paused.has(host)){
+        const e=Error("Pausiert nach HTTP 429; nächster planmäßiger Abruf");
+        e.paused=true;throw e;
+      }
+      try{return await download(src,fetchImpl);}
+      catch(e){
+        if(e.status===429){
+          const value=String(e.retryAfter||"").trim();
+          const until=/^\d+$/.test(value)?now+Number(value)*1000:Date.parse(value);
+          paused.set(host,Number.isFinite(until)&&until>now?until:now+15*60000);
+        }
+        throw e;
+      }
+    });
+    tails.set(host,promise.catch(()=>{}));
     cache.set(src.url,promise);
     return promise;
   };
@@ -362,10 +385,18 @@ export async function build({previous={},now=Date.now(),fetchImpl=fetch,feeds=FE
   for(const topic of priority){
     const sources=feeds[topic];
     const results=[];
+    // Finish direct feeds before deciding about optional searches. Other
+    // sections retain their existing priority, in particular regional/device searches.
+    const groups=DIRECT_FIRST_TOPICS.has(topic)?
+      [sources.filter(s=>!s.google),sources.filter(s=>s.google)]:[sources];
     // Begrenzte Parallelität: insbesondere Google News nicht mit Anfragen überfluten.
-    for(let i=0;i<sources.length;i+=2){
-      results.push(...await Promise.all(sources.slice(i,i+2).map(async src=>{
+    for(const group of groups)for(let i=0;i<group.length;i+=2){
+      results.push(...await Promise.all(group.slice(i,i+2).map(async src=>{
         try{
+          if(src.google&&DIRECT_FIRST_TOPICS.has(topic)&&/^Google News /i.test(src.name)&&
+            pickArticles(results.filter(r=>r.ok&&!r.skipped).flatMap(r=>r.articles)
+              .filter(a=>!a.cached&&hostRoot(a.url)!=="google.com"),topic,now).length>=MAX_PER_TOPIC)
+            return {name:src.name,ok:true,entries:0,articles:[],skipped:true,skipReason:"30 passende Originalartikel"};
           // Anbieterbezogene Google-Suche nur bei fehlenden frischen Direktartikeln.
           const directName=src.google&&src.name.endsWith(" (Google News)")?src.name.slice(0,-14):null;
           if(directName&&results.some(r=>r.name===directName&&r.ok&&r.articles.some(a=>fresh(a,now))))
@@ -374,7 +405,7 @@ export async function build({previous={},now=Date.now(),fetchImpl=fetch,feeds=FE
           if(!validEntries)throw Error("Keine Einträge mit gültigem Link und Datum");
           successful++;
           return {name:src.name,ok:true,entries,articles};
-        }catch(e){return {name:src.name,ok:false,error:String(e.message||e),articles:[]};}
+        }catch(e){return {name:src.name,ok:false,error:String(e.message||e),paused:Boolean(e.paused),articles:[]};}
       })));
     }
     const failures=results.filter(r=>!r.ok), names=new Set(failures.map(r=>r.name));
@@ -396,13 +427,13 @@ export async function build({previous={},now=Date.now(),fetchImpl=fetch,feeds=FE
       if(topic==="Ninja Küche"&&feeds===FEEDS)picked=pickArticles([...picked,...NINJA_GUIDES],topic,now);
     }
     all.push(...picked);
-    status.push({topic,count:picked.length,failed:failures.length,feeds:results.map(({name,ok,entries,error,articles,skipped})=>({name,ok,...(ok?{entries,accepted:articles.length,...(skipped?{skipped:true}:{})}:{error})}))});
+    status.push({topic,count:picked.length,failed:failures.length,feeds:results.map(({name,ok,entries,error,articles,skipped,skipReason,paused})=>({name,ok,...(ok?{entries,accepted:articles.length,...(skipped?{skipped:true,...(skipReason?{skipReason}:{})}:{})}:{error,...(paused?{paused:true}:{})})}))});
   }
   if(successful===0&&!old.length)throw Error("Alle Quellen ausgefallen; keine bisherige Ausgabe vorhanden");
   // Ein Totalausfall darf weder den Inhalt noch den letzten erfolgreichen Stand ersetzen.
   if(successful===0){all=old.map(a=>({...a,cached:true}));}
   if(successful>0){all.sort((a,b)=>order.indexOf(a.topic)-order.indexOf(b.topic)||recentFirst(a,b));status.sort((a,b)=>order.indexOf(a.topic)-order.indexOf(b.topic));}
-  return {generatedAt:successful>0?new Date(now).toISOString():previous.generatedAt||null,checkedAt:new Date(now).toISOString(),maxPerTopic:MAX_PER_TOPIC,totalArticles:all.length,topics:Object.keys(feeds),sourceStatus:status,articles:all};
+  return {generatedAt:successful>0?new Date(now).toISOString():previous.generatedAt||null,checkedAt:new Date(now).toISOString(),maxPerTopic:MAX_PER_TOPIC,totalArticles:all.length,topics:Object.keys(feeds),sourceStatus:status,sourceBackoffUntil:Object.fromEntries(paused),articles:all};
 }
 
 async function main(){

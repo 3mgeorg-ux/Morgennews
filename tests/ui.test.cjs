@@ -137,3 +137,22 @@ test('Leseliste: Stern speichert ohne Lesestatus, Überschrift öffnet/markiert,
   assert.deepEqual(app.errors,[]);
  }finally{app.dom.window.close();}
 });
+
+test('Google-Wartefrist wird getrennt von tatsächlichen Quellenfehlern angezeigt, auch mit alter Serverdatei',async()=>{
+ const payload={...data,sourceStatus:[{topic:'Lokales',failed:13,feeds:[
+  {name:'Wiesbaden',ok:false,error:'HTTP 429'},
+  ...Array.from({length:12},(_,i)=>({name:'Suche '+i,ok:false,error:'Pausiert nach HTTP 429; nächster planmäßiger Abruf',...(i%2?{paused:true}:{})}))
+ ]}]};
+ const app=setup({payload});
+ try{
+  await settle();
+  assert.match(app.doc.querySelector('#statusText').textContent,/1 Quellenfehler · 12 pausiert/);
+  buttons(app.doc,'Lokales').click();
+  assert.match(app.doc.querySelector('#sourceErrorsSummary').textContent,/1 Quellenfehler · 12 pausiert/);
+  assert.match(app.doc.querySelector('#sourceErrorsList').textContent,/HTTP 429/);
+  assert.equal(app.doc.querySelectorAll('#sourceErrorsList li').length,13);
+  buttons(app.doc,'Aktualisieren').click();await settle();
+  assert.match(app.doc.querySelector('#statusText').textContent,/1 Quellenfehler · 12 pausiert/);
+  assert.equal(app.doc.querySelectorAll('article.card').length,30);
+ }finally{app.dom.window.close();}
+});

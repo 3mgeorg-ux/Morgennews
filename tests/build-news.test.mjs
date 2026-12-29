@@ -176,3 +176,80 @@ test('E-Bike und Kochen: gleiche Originalmeldung gewinnt vor Google, Zeitfolge u
   assert.ok(chosen.every((a,i)=>i===0||Date.parse(chosen[i-1].date)>=Date.parse(a.date)));
  }
 });
+
+test('Google-Fallback erst nach vollständiger Auswahl passender Originalmeldungen, je Fachrubrik',async()=>{
+ for(const topic of ['Kochen','E-Bike','Rente & Soziales']){
+   const direct=Array.from({length:3},(_,n)=>({name:'Quelle '+n,url:'https://source'+n+'.test/feed'}));
+   const fallback={name:'Google News '+topic,url:'https://news.google.com/rss/search?q='+encodeURIComponent(topic),google:true};
+   const title={'Kochen':'Kochrezept Kartoffelsalat','E-Bike':'E-Bike Test','Rente & Soziales':'Rente Anspruch'}[topic];
+   const calls=[];
+   const r=await build({now,feeds:{[topic]:[fallback,...direct]},fetchImpl:async url=>{
+     calls.push(url);
+     assert.notEqual(url,fallback.url);
+     return response(rss(...Array.from({length:10},(_,i)=>item(title+' '+url+' '+i,url+'/artikel/'+i))));
+   }});
+   assert.equal(calls.length,3); assert.equal(r.articles.length,30);
+   assert.equal(r.sourceStatus[0].failed,0);
+   assert.equal(r.sourceStatus[0].feeds.find(f=>f.name===fallback.name).skipReason,'30 passende Originalartikel');
+ }
+});
+test('Google-Fallback bleibt bei zu wenigen eindeutigen Originalartikeln notwendig',async()=>{
+ const direct={name:'Quelle',url:'https://example.test/feed'};
+ const fallback={name:'Google News E-Bike',url:'https://news.google.com/rss/search?q=ebike',google:true};
+ const calls=[];
+ const r=await build({now,feeds:{'E-Bike':[direct,fallback]},fetchImpl:async url=>{
+   calls.push(url);
+   if(url===direct.url)return response(rss(...Array.from({length:35},(_,i)=>item('E-Bike Test '+i,'https://example.test/'+i))));
+   return response(rss(item('E-Bike Motor - Partner','https://news.google.com/rss/articles/xyz',date,'<source>Partner</source>')));
+ }});
+ assert.ok(calls.includes(fallback.url));
+ assert.equal(r.articles.length,16); // max 15 per original source; raw count alone is insufficient
+});
+test('Google-Fallback bleibt bei Dubletten oder alten Originalen notwendig',async()=>{
+ const direct=Array.from({length:3},(_,n)=>({name:'Quelle '+n,url:'https://source'+n+'.test/feed'}));
+ const fallback={name:'Google News Kochen',url:'https://news.google.com/rss/search?q=kochen',google:true};
+ const calls=[];
+ await build({now,feeds:{Kochen:[...direct,fallback]},fetchImpl:async url=>{
+   calls.push(url);
+   if(url===fallback.url)return response(rss(item('Rezept Kuchen','https://news.google.com/rss/articles/xyz')));
+   return response(rss(...Array.from({length:15},(_,i)=>item('Kochrezept '+i,url+'/'+i,i>4?'Tue, 01 Dec 2026 10:00:00 GMT':date))));
+ }});
+ assert.ok(calls.includes(fallback.url));
+});
+test('Lokale, Marken- und Geräte-Suchen werden nicht aufgrund einer vollen Rubrik ausgelassen',async()=>{
+ const direct=Array.from({length:3},(_,n)=>({name:'Quelle '+n,url:'https://source'+n+'.test/feed'}));
+ const fallback={name:'Google News Lokales',url:'https://news.google.com/rss/search?q=local',google:true};
+ const calls=[];
+ await build({now,feeds:{Lokales:[...direct,fallback]},fetchImpl:async url=>{
+   calls.push(url);return response(rss(...Array.from({length:12},(_,i)=>item('Wiesbaden Meldung '+url+' '+i,url+'/artikel/'+i))));
+ }});
+ assert.ok(calls.includes(fallback.url));
+});
+
+test('gleichzeitige Anfragen an denselben Host werden nach 429 nicht mehr versendet',async()=>{
+ const feeds={Schlagzeilen:[{name:'A',url:'https://example.test/a'},{name:'B',url:'https://example.test/b'},{name:'C',url:'https://other.test/c'}]};
+ const calls=[];
+ const r=await build({now,feeds,fetchImpl:async url=>{
+   calls.push(url);return url.includes('example.test')?new Response('',{status:429,headers:{'retry-after':'3600'}}):response(rss(item('Andere Quelle',url+'/article')));
+ }});
+ assert.deepEqual(calls,['https://example.test/a','https://other.test/c']);
+ assert.equal(r.sourceStatus[0].feeds[0].paused,undefined);
+ assert.equal(r.sourceStatus[0].feeds[1].paused,true);
+ assert.equal(r.sourceBackoffUntil['example.test'],now+3600000);
+ const nextCalls=[];
+ const next=await build({now:now+30*60000,previous:r,feeds,fetchImpl:async url=>{nextCalls.push(url);return response(rss(item('Neue Meldung',url+'/article')));}});
+ assert.deepEqual(nextCalls,['https://other.test/c']);
+ assert.equal(next.sourceStatus[0].feeds[0].paused,true);
+ assert.equal(next.sourceBackoffUntil['example.test'],now+3600000);
+ const afterCalls=[];
+ const after=await build({now:now+3600000,previous:next,feeds,fetchImpl:async url=>{afterCalls.push(url);return response(rss(item('Meldung '+url,url+'/article')));}});
+ assert.equal(afterCalls.length,3);
+ assert.deepEqual(after.sourceBackoffUntil,{});
+});
+test('HTTP-Datum und 15-Minuten-Ersatzfrist für Retry-After',async()=>{
+ const feeds={Schlagzeilen:[src,{name:'B',url:'https://other.test/feed'}],Digital:[{name:'C',url:'https://third.test/feed'}]};
+ const r=await build({now,feeds,fetchImpl:async url=>url===src.url?new Response('',{status:429,headers:{'retry-after':new Date(now+7200000).toUTCString()}}):url.includes('other.test')?new Response('',{status:429}):response(rss(item('Unabhängige Nachricht',url+'/story')))});
+ assert.equal(r.sourceBackoffUntil['example.test'],now+7200000);
+ assert.equal(r.sourceBackoffUntil['other.test'],now+15*60000);
+ assert.equal(r.articles.length,1);
+});

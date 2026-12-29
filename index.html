@@ -542,14 +542,31 @@
       });
     }
 
+    function pausedSource(f) {
+      return f.paused === true || /^Pausiert nach HTTP 429/i.test(f.error || "");
+    }
+    function sourceIssueSummary(data) {
+      let failed = 0, paused = 0;
+      for (const s of data?.sourceStatus || []) {
+        const issues=(s.feeds || []).filter(f=>!f.ok);
+        const waiting=issues.filter(pausedSource).length;
+        paused+=waiting;
+        failed+=Math.max(issues.length,Number(s.failed)||0)-waiting;
+      }
+      return [failed ? failed+" Quellenfehler" : "",paused ? paused+" pausiert" : ""].filter(Boolean).join(" · ");
+    }
+    function sourceListSummary(rows) {
+      const paused=rows.filter(pausedSource).length;
+      return [rows.length-paused ? (rows.length-paused)+" Quellenfehler" : "",paused ? paused+" pausiert" : ""].filter(Boolean).join(" · ");
+    }
     function renderSourceStatus() {
       const box = document.getElementById("sourceErrors");
       const failures = (currentData?.sourceStatus || []).flatMap(s => (s.feeds || []).filter(f => !f.ok).map(f => ({...f, topic:s.topic})));
       const relevant = failures.filter(f => f.topic === activeTopic);
       box.hidden = !failures.length || activeTopic === "Merkliste";
       document.getElementById("sourceErrorsSummary").textContent = relevant.length
-        ? `${relevant.length} Quellenfehler in dieser Rubrik · ${failures.length} insgesamt`
-        : `${failures.length} Quellenfehler in anderen Rubriken`;
+        ? `${sourceListSummary(relevant)} in dieser Rubrik · ${sourceListSummary(failures)} insgesamt`
+        : `${sourceListSummary(failures)} in anderen Rubriken`;
       document.getElementById("sourceErrorsList").innerHTML = (relevant.length ? relevant : failures).map(f =>
         `<li>${escapeHtml(f.topic)} – ${escapeHtml(f.name)}: ${escapeHtml(f.error || "nicht erreichbar")}</li>`
       ).join("");
@@ -561,9 +578,9 @@
       allArticles = data.articles;
       topics = Array.isArray(data.topics) && data.topics.length ? data.topics : DEFAULT_TOPICS;
       const updated = formatTime(data.generatedAt) || "unbekannt";
-      const failures = (data.sourceStatus || []).reduce((n,s) => n + (s.failed || 0), 0);
-      statusBarEl.classList.toggle("offline", cached || failures > 0);
-      statusTextEl.textContent = `${cached ? "Gespeicherte Ausgabe · " : ""}Stand: ${updated}${failures ? " · " + failures + " Quellenfehler" : ""}`;
+      const issues = sourceIssueSummary(data);
+      statusBarEl.classList.toggle("offline", cached || Boolean(issues));
+      statusTextEl.textContent = `${cached ? "Gespeicherte Ausgabe · " : ""}Stand: ${updated}${issues ? " · " + issues : ""}`;
       refreshBtn.disabled = false;
       renderTopics();
       renderArticles();
@@ -585,8 +602,9 @@
           applyData(data);
           try { localStorage.setItem(STORAGE_KEY_NEWS, JSON.stringify(data)); } catch {}
         } else {
-          statusBarEl.classList.toggle("offline", Boolean((data.sourceStatus || []).some(s => s.failed)));
-          statusTextEl.textContent = `Stand: ${formatTime(data.generatedAt) || "unbekannt"}${(data.sourceStatus || []).some(s => s.failed) ? " · Quellenfehler" : ""}`;
+          const issues=sourceIssueSummary(data);
+          statusBarEl.classList.toggle("offline", Boolean(issues));
+          statusTextEl.textContent = `Stand: ${formatTime(data.generatedAt) || "unbekannt"}${issues ? " · "+issues : ""}`;
         }
       } catch (err) {
         if (!currentData) {
