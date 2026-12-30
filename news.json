@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T20:24:26.317Z",
-  "checkedAt": "2026-12-30T20:24:26.317Z",
+  "generatedAt": "2026-12-30T21:24:22.022Z",
+  "checkedAt": "2026-12-30T21:24:22.022Z",
   "maxPerTopic": 30,
   "totalArticles": 423,
   "topics": [
@@ -29,8 +29,8 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 60,
-          "accepted": 60
+          "entries": 59,
+          "accepted": 59
         },
         {
           "name": "Deutschlandfunk",
@@ -53,14 +53,14 @@
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 163,
-          "accepted": 162
+          "entries": 164,
+          "accepted": 163
         },
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 33,
-          "accepted": 33
+          "entries": 35,
+          "accepted": 35
         },
         {
           "name": "WELT",
@@ -114,8 +114,8 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 76,
-          "accepted": 37
+          "entries": 79,
+          "accepted": 38
         },
         {
           "name": "Wiesbaden",
@@ -152,7 +152,7 @@
           "name": "NIUS",
           "ok": true,
           "entries": 50,
-          "accepted": 22
+          "accepted": 23
         },
         {
           "name": "COMPACT",
@@ -265,7 +265,7 @@
           "name": "Netzwelt",
           "ok": true,
           "entries": 22,
-          "accepted": 20
+          "accepted": 19
         },
         {
           "name": "PC-WELT",
@@ -301,7 +301,7 @@
         {
           "name": "Honor",
           "ok": true,
-          "entries": 35,
+          "entries": 36,
           "accepted": 16
         },
         {
@@ -315,7 +315,7 @@
     {
       "topic": "E-Bike",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "wattmoves",
@@ -331,8 +331,9 @@
         },
         {
           "name": "eMTB-News",
-          "ok": false,
-          "error": "HTTP 403"
+          "ok": true,
+          "entries": 20,
+          "accepted": 11
         },
         {
           "name": "Nimms Rad",
@@ -404,8 +405,8 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 84,
-          "accepted": 62
+          "entries": 85,
+          "accepted": 64
         }
       ]
     },
@@ -448,13 +449,13 @@
         {
           "name": "Ninja CREAMi",
           "ok": true,
-          "entries": 29,
+          "entries": 28,
           "accepted": 0
         },
         {
           "name": "Ninja SLUSHi",
           "ok": true,
-          "entries": 31,
+          "entries": 32,
           "accepted": 2
         },
         {
@@ -497,7 +498,7 @@
         {
           "name": "Kita Fachquellen",
           "ok": true,
-          "entries": 2,
+          "entries": 1,
           "accepted": 0
         }
       ]
@@ -535,7 +536,7 @@
           "name": "Google News Smart Home",
           "ok": true,
           "entries": 54,
-          "accepted": 32
+          "accepted": 33
         }
       ]
     },
@@ -591,13 +592,134 @@
           "name": "Google News ChatGPT",
           "ok": true,
           "entries": 100,
-          "accepted": 91
+          "accepted": 92
         }
       ]
     }
   ],
   "sourceBackoffUntil": {},
   "articles": [
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+      "topic": "Schlagzeilen",
+      "title": "Angriffe und Gefangenenaustausch vor neuer Waffenruhe in Ukraine",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-30T21:17:57.000Z",
+      "summary": "Zum Jahreswechsel sollen erneut für 48 Stunden die Waffen schweigen. Gleichzeitig tauschen die Ukraine und Russland weitere Kriegsgefangene aus. Kurz vor Inkrafttreten der Feuerpause gab es aber nochmals heftige Angriffe.",
+      "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html",
+      "image": "https://images.tagesschau.de/image/1e4eea8b-ab66-4392-9284-d710dabb12dc/AAABosiS6HU/AAABnSSvrFg/16x9-big/ukraine-waffenruhe-154.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-30T21:17:00.000Z",
+      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Uno: Mehr als 4400 Tote und Vermisste bei Bootsfluchten",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-30T21:16:00.000Z",
+      "summary": "Mindestens 4400 Menschen sind in diesem Jahr auf den wichtigsten Fluchtrouten weltweit gestorben oder werden vermisst. Ein aktuelles Schiffsunglück vor der Küste Tunesiens zeigt die dramatische Lage im Mittelmeer.",
+      "url": "https://www.spiegel.de/panorama/uno-mehr-als-4400-tote-und-vermisste-bei-bootsfluchten-a-6cea8e4b-8214-4523-be47-b5a8b282689a#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/49d52604-9c7d-4571-8f56-738a29d315d1_w520_r2.08_fpx71.89_fpy46.99.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#",
+      "topic": "Schlagzeilen",
+      "title": "Ukraine-Russland-Krieg: Große Teile von Kyjiw ohne Strom – Wolodymyr Selenskyj fordert US-Reaktion",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-30T20:58:00.000Z",
+      "summary": "Kurz vor einer zweitägigen Waffenruhe beklagt die Ukraine einen großflächigen Angriff Russlands. Viele Bürger der Hauptstadt sitzen im Dunkeln. Präsident Selenskyj richtet deutliche Worte an Donald Trump.",
+      "url": "https://www.spiegel.de/ausland/ukraine-russland-krieg-grosse-teile-von-kyjiw-ohne-strom-wolodymyr-selenskyj-fordert-us-reaktion-a-64d64c55-ceb8-48f6-976c-aa79f0e9c84e#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/640ab6f9-05cf-4024-aa42-7595188b92b4_w520_r2.08_fpx48.65_fpy45.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/ard-zdf-sender-programme-abschaltung-reform-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Was sich bei ARD und ZDF ab 2027 ändert",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-30T20:51:00.000Z",
+      "summary": "ARD und ZDF stellen ihr Angebot ab 2027 neu auf. Drei Kanäle werden abgeschaltet, andere bekommen neue Namen. Die Änderungen im Überblick.",
+      "url": "https://www.zdfheute.de/panorama/ard-zdf-sender-programme-abschaltung-reform-100.html",
+      "image": "https://www.zdfheute.de/assets/ard-zdf-app-100~384x216?cb=1798651133315"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-30T20:49:46.000Z",
+      "summary": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart und in Dortmund.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+      "image": "https://images.tagesschau.de/image/948b45ef-2703-4a38-a30f-87df6aa54fc2/AAABoseWIRk/AAABnSSvrFg/16x9-big/pyrotechnik-174.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html",
+      "topic": "Schlagzeilen",
+      "title": "Russischer Dirigent polarisiert: Baltische Sender boykottieren Wiener Neujahrskonzert",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T20:48:44.000Z",
+      "summary": "Das Wiener Neujahrskonzert erfreut sich in Estland, Lettland und Litauen großer Beliebtheit. In diesem Jahr übertragen die baltischen Rundfunkanstalten das Konzert jedoch nicht. Stein des Anstoßes ist der russische Dirigent.",
+      "url": "https://www.n-tv.de/politik/Baltische-Sender-boykottieren-Wiener-Neujahrskonzert-id31690849.html",
+      "image": "https://www.n-tv.de/img/31690850/1798660363/Img_4_3/250/641646961.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Ermittler-werfen-18-jaehrigem-Autofahrer-Mord-vor-id31690964.html",
+      "topic": "Schlagzeilen",
+      "title": "Tödlicher Unfall an Weihnachten: Ermittler werfen 18-jährigem Autofahrer Mord vor",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T20:48:34.000Z",
+      "summary": "Am zweiten Weihnachtstag endet eine Fahrt auf der Autobahn in einer verheerenden Kollision. Ein Mann stirbt, fünf weitere Menschen werden verletzt. Der Verursacher - ein Fahranfänger - sitzt nun in Untersuchungshaft. Die Vorwürfe gegen ihn wiegen schwer.",
+      "url": "https://www.n-tv.de/panorama/Ermittler-werfen-18-jaehrigem-Autofahrer-Mord-vor-id31690964.html",
+      "image": "https://www.n-tv.de/img/31690967/1798665600/Img_4_3/250/641283937.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-wer-ist-der-enkel-castros-mit-dem-rubio-gesprochen-haben-soll-faz-19444916.html",
+      "topic": "Schlagzeilen",
+      "title": "USA unter Trump: Wer ist der Enkel Castros, mit dem Rubio gesprochen haben soll?",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-30T20:45:00.000Z",
+      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-wer-ist-der-enkel-castros-mit-dem-rubio-gesprochen-haben-soll-faz-19444916.html",
+      "image": "https://media0.faz.net/image/594cf3fc2225/w3227h1815x0y286/202608/43601.0.2430763478/rodr-guez-castro-bekannt-als.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Schlagzeilen",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-30T20:36:00.000Z",
+      "summary": "Schlagzeilen zu aktuellen Ereignissen - kurze Nachrichten im Ticker",
+      "url": "https://www.zdfheute.de/newsticker/schlagzeilen-100.html",
+      "image": "https://www.zdfheute.de/assets/zdfheute-keyvisual-100~384x216?cb=1695027601231"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-30T20:36:00.000Z",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
+    },
     {
       "id": "Schlagzeilen:https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-100.html",
       "topic": "Schlagzeilen",
@@ -709,28 +831,6 @@
       "image": "https://cdn.prod.www.spiegel.de/images/cdda39d2-46de-4d0c-a592-71e5f81321b2_w520_r2.08_fpx50_fpy30.37.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/pentagon-sieht-china-fuer-taiwan-invasion-zunehmend-geruestet-a-1e01a92f-ab0b-4fc7-bb49-b8db2b609f0a#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Pentagon sieht China für Taiwan-Invasion zunehmend gerüstet",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-30T19:58:00.000Z",
-      "summary": "Fast die gesamte Militärführung hat Xi Jinping zuletzt ausgewechselt. Das Budget der chinesischen Armee ist derweil explodiert. Das Ziel: Taiwan – und der Aufbau der KI-Kapazitäten.",
-      "url": "https://www.spiegel.de/ausland/pentagon-sieht-china-fuer-taiwan-invasion-zunehmend-geruestet-a-1e01a92f-ab0b-4fc7-bb49-b8db2b609f0a#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/aede9c65-1f58-42ff-bcd1-5324432cd4cf_w520_r2.08_fpx61.36_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/sport/tennis/alexander-zverev-verliert-spiel-um-platz-drei-beim-six-kings-slam-a-6d91a875-dcb5-416b-8944-3a1e241cea34#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Alexander Zverev verliert Spiel um Platz drei beim »Six Kings Slam«",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-30T19:54:00.000Z",
-      "summary": "Das sonst so erfolgreiche Sportjahr endet für Alexander Zverev mit einer Enttäuschung: Beim »Six Kings Slam« in Saudi-Arabien verlor der Weltranglistenerste das kleine Finale deutlich – die zweite Pleite binnen 48 Stunden.",
-      "url": "https://www.spiegel.de/sport/tennis/alexander-zverev-verliert-spiel-um-platz-drei-beim-six-kings-slam-a-6d91a875-dcb5-416b-8944-3a1e241cea34#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/430b5b83-b233-40cb-8f4d-111843d74bc1_w520_r2.08_fpx29.99_fpy52.99.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_20_uhr/video-1708922.html",
       "topic": "Schlagzeilen",
       "title": "tagesschau 20:00 Uhr",
@@ -764,17 +864,6 @@
       "image": "https://media0.faz.net/image/48d7698ebeb4/w6144h3456x0y263/202612/8c86c964-1a8d-4183-9af1-4e3405ae6b87/demonstranten-protestieren-in.webp"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/uwe-ufer-wie-bauvorschriften-pflegeheime-in-deutschland-verteuern-201802578.html",
-      "topic": "Schlagzeilen",
-      "title": "Wust von Vorschriften: „Wer baut überhaupt noch ein neues Pflegeheim bei den hohen Baukosten?“",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-30T19:42:17.000Z",
-      "summary": "Dass Pflege heute so teuer ist, liege auch an den Bauvorschriften, sagt der Kölner Diakonie-Chef Uwe Ufer. Nordrhein-Westfalens Bauministerin Scharrenbach stimmt zu. Aber haben sie ein Gegenmittel?",
-      "url": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/uwe-ufer-wie-bauvorschriften-pflegeheime-in-deutschland-verteuern-201802578.html",
-      "image": "https://media0.faz.net/image/66af39b63b29/w3000h1687x0y310/202107/43600.0.327212653/uebertrieben-viel-platz-fuer.webp"
-    },
-    {
       "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_20_uhr/video-1708918.html",
       "topic": "Schlagzeilen",
       "title": "tagesschau live löst tagesschau24 ab Januar 2027 ab",
@@ -797,39 +886,6 @@
       "image": "https://www.n-tv.de/img/31689986/1798640715/Img_4_3/250/641570974.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12472.html",
-      "topic": "Schlagzeilen",
-      "title": "tagesschau mit Gebärdensprache",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-30T19:35:41.000Z",
-      "summary": "tagesschau mit Gebärdensprache",
-      "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12472.html",
-      "image": "https://images.tagesschau.de/image/67e02855-4daf-4ea7-9521-be1bbef953d1/AAABoshy_KU/AAABnSSvrFg/16x9-big/sendungsbild-1850226.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html",
-      "topic": "Schlagzeilen",
-      "title": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-30T19:33:52.000Z",
-      "summary": "Lange Schlangen an den Tankstellen vor Ende des Tankrabatts zum Jahreswechsel",
-      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html",
-      "image": "https://images.tagesschau.de/image/ff1d4eda-1ee3-4242-ac9f-8ff885b72f94/AAABoshwfTc/AAABnSSvrFg/16x9-big/sendungsbild-1850224.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-30T19:21:00.000Z",
-      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
-      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
-    },
-    {
       "id": "Schlagzeilen:https://www.welt.de/sport/darts/article6b354983a11b8fcd3184f7fc/darts-wm-wegen-dieser-szene-schiesst-luke-littler-gegen-martin-schindler.html",
       "topic": "Schlagzeilen",
       "title": "Wegen dieser Szene schießt Luke Littler gegen Martin Schindler",
@@ -839,17 +895,6 @@
       "summary": "Luke Littler stört sich an einer emotionalen Reaktion von Martin Schindler bei der Darts-WM. Er selbst wäre dafür abgestraft worden. Die Ursache für seinen Post dürfte in der Reaktion des britischen TV-Kommentators gelegen haben.",
       "url": "https://www.welt.de/sport/darts/article6b354983a11b8fcd3184f7fc/darts-wm-wegen-dieser-szene-schiesst-luke-littler-gegen-martin-schindler.html",
       "image": "https://images.welt.de/6b354983a11b8fcd3184f7fc/5330decdea3a2bda15b8a1ae35e0e61f/ci23x11-w1200/bildschirmfoto-2026-12-30-um-19-14-01-png"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-krieg-russland-jahresrueckblick-2026-verluste-100.html",
-      "topic": "Schlagzeilen",
-      "title": "So massiv steckt die russische Invasion fest",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-30T19:15:00.000Z",
-      "summary": "Die Kreml-Bilanz im Ukraine-Krieg ist 2026 desaströs: Kiew hält nicht nur den Festungsgürtel im Donbass, sondern trifft Moskau auch an strategisch wichtigen Orten. Ein Rückblick.",
-      "url": "https://www.zdfheute.de/politik/ausland/ukraine-krieg-russland-jahresrueckblick-2026-verluste-100.html",
-      "image": "https://www.zdfheute.de/assets/kramatorsk-110~384x216?cb=1798631252897"
     },
     {
       "id": "Schlagzeilen:https://www.welt.de/politik/article6b35233c05caf6f0d91261fd/ukraine-krieg-kreml-kuendigt-neue-verhandlungen-an-habe-starken-eindruck-dass-putin-frieden-moechte-sagt-tr",
@@ -874,50 +919,6 @@
       "image": "https://images.t-online.de/2026/12/Aj5U5w0iaGba/162x385:1698x955/fit-in/1200x0/das-wahlkreisbuero-der-linke-fraktionsvorsitzenden-elif-eralp-in-berlin-kreuzberg-ist-nach-wie-vor-besetzt-archivfoto.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.n-tv.de/panorama/BKA-zaehlt-300-Gewalttaten-gegen-Polizisten-pro-Tag-id31690508.html",
-      "topic": "Schlagzeilen",
-      "title": "Bremen an der Spitze: BKA zählt 300 Gewalttaten gegen Polizisten pro Tag",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-30T18:58:26.000Z",
-      "summary": "Knapp 110.000 Polizistinnen und Polizisten erleben 2025 Übergriffe im Dienst, zwei Beamte sterben. Das BKA sieht das Sicherheitsgefühl der Bevölkerung gefährdet. Innenminister Dobrindt droht Tätern mit deutlichen Konsequenzen.",
-      "url": "https://www.n-tv.de/panorama/BKA-zaehlt-300-Gewalttaten-gegen-Polizisten-pro-Tag-id31690508.html",
-      "image": "https://www.n-tv.de/img/31690559/1798651606/Img_4_3/250/639509956.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Tesla-beantragt-Bau-grosser-neuer-Werkshalle-fuer-Cybercabs-id31690707.html",
-      "topic": "Schlagzeilen",
-      "title": "Riesen-Investition in Grünheide: Tesla beantragt Bau großer neuer Werkshalle für Cybercabs",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-30T18:57:49.000Z",
-      "summary": "Bei Tesla in Grünheide arbeiten rund 13.000 Menschen. Bald könnten mehrere Tausend weitere hinzukommen: Der Autobauer möchte vor den Toren Berlins zeitnah autonome Zweisitzer bauen. Ein vorbereitender Schritt ist erfolgt.",
-      "url": "https://www.n-tv.de/wirtschaft/Tesla-beantragt-Bau-grosser-neuer-Werkshalle-fuer-Cybercabs-id31690707.html",
-      "image": "https://www.n-tv.de/img/31690705/1798655903/Img_4_3/250/636837748.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/politik/Trump-sieht-Friedenswillen-bei-Putin-dessen-Taten-sprechen-dagegen-id31690810.html",
-      "topic": "Schlagzeilen",
-      "title": "Kremlchef ruft US-Präsidenten an: Trump sieht Friedenswillen bei Putin - dessen Taten sprechen dagegen",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-30T18:57:44.000Z",
-      "summary": "Wladimir Putin greift zum Hörer, und Donald Trump hat danach das Gefühl, dass der Kremlchef Frieden will. Zur selben Zeit fliegen russische Raketen und Drohnen auf ukrainische Städte. Diplomatisch könnte das Gespräch dennoch ein kleiner Schritt nach vorn sein.",
-      "url": "https://www.n-tv.de/politik/Trump-sieht-Friedenswillen-bei-Putin-dessen-Taten-sprechen-dagegen-id31690810.html",
-      "image": "https://www.n-tv.de/img/31690815/1798658577/Img_4_3/250/633869101.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Asylverfahren im Flughafen: Karlsruhe gibt Beschwerden statt",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-30T18:38:00.000Z",
-      "summary": "Das Verwaltungsgericht Frankfurt lehnte die Eilanträge zweier Frauen ab, denen die Einreise verweigert worden war. Zu Unrecht - befand das Bundesverfassungsgericht.",
-      "url": "https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html",
-      "image": "https://www.zdfheute.de/assets/typical-einreise-flughafen-100~384x216?cb=1798616484741"
-    },
-    {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/gesellschaft/id_101597210/silvester-2026-2027-das-erwartet-die-polizei-durch-boeller-in-diesem-jahr.html",
       "topic": "Schlagzeilen",
       "title": "Silvester 2026/2027: Das erwartet die Polizei durch Böller in diesem Jahr",
@@ -934,7 +935,7 @@
       "title": "Für den Rheingau-Taunus-Kreis, den Kreis Bad Kreuznach und weitere Gebiete: Warnung vor Windböen",
       "source": "tixio - Nachrichten",
       "feed": "Rheingau und Walluf",
-      "date": "2026-12-30T19:30:00.000Z",
+      "date": "2026-12-30T19:28:48.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQV3VkMTMxclhDUDdLZmQ2NTJZR3pnOW1idENua3VBWndBR2JhS0JtdVl3YXVuVWNzM3VBdEkxZzA5UEtxNE8zbnBUb1U1UGpwSlFocUE2d2R6V2ppZEtmc0R3cTkxbi1YY0k0LUowX18xLURvZkFKMGNjT0s5UXlYTjdYTkRjTkVjeml3MnNveWxua0c3UHBwbFZndHRRRFV0bXhsckx4cG5HOTdBSVFuMVpXQXFMS3dWOS1ONl83ZzBjUGh0MFdBSU9R?oc=5",
       "image": ""
@@ -1259,6 +1260,17 @@
       "image": ""
     },
     {
+      "id": "Politik:https://nius.de/politik/landrat-bauer-verlaesst-spd",
+      "topic": "Politik",
+      "title": "Landrat Markus Bauer verlässt SPD in Sachsen-Anhalt wegen „Brandmauer“",
+      "source": "NIUS",
+      "feed": "NIUS",
+      "date": "2026-12-30T21:01:51.000Z",
+      "summary": "Harte Abrechnung nach zwölf Jahren im Amt: Ein Landrat kehrt seiner Partei den Rücken. Die SPD keilt zurück.",
+      "url": "https://nius.de/politik/landrat-bauer-verlaesst-spd",
+      "image": "https://api.nius.de/api/assets/office-hr/b15453f9-b934-4627-9e41-df4c06f8d022?width=1400&height=1000&mode=CropUpsize"
+    },
+    {
       "id": "Politik:https://www.n-tv.de/politik/Bundesregierung-haelt-US-Angriff-auf-Kuba-fuer-voelkerrechtswidrig-id31689959.html",
       "topic": "Politik",
       "title": "Nach bisherigen Erkenntnissen: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
@@ -1576,17 +1588,6 @@
       "summary": "Die AfD bricht Wahlversprechen, doch die Anhänger halten zu ihr. Die Partei verstehe die Gefühlsnot ihrer Wähler, sagt der Politik-Journalist Justus Bender. Identität und Repräsentation sei \"das ganze Geheimnis der AfD\". Grieß, Thielko",
       "url": "https://www.deutschlandfunk.de/int-mit-justus-bender-faz-zu-afd-im-jahr-2026-100.html",
       "image": "https://bilder.deutschlandfunk.de/55/a0/90/9f/55a0909f-886f-4da3-b335-a739913a3d0b/afd-und-deutschlandflaggen-100-1920x1920.jpg"
-    },
-    {
-      "id": "Politik:https://nius.de/politik/afd-umfrage-weidel-chrupalla-2027",
-      "topic": "Politik",
-      "title": "Deutsche erwarten weiteren Höhenflug der AfD",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-30T05:34:05.000Z",
-      "summary": "Die AfD bleibt auch für das Jahr 2027 im Umfragehoch.",
-      "url": "https://nius.de/politik/afd-umfrage-weidel-chrupalla-2027",
-      "image": "https://api.nius.de/api/assets/office-hr/fa44d924-873c-44a7-84f8-4d0f8f294519?width=1400&height=1000&mode=CropUpsize"
     },
     {
       "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101597966/gucci-chef-laestert-ueber-premium-kunden-boerse-reagiert-eindeutig.html",
@@ -1919,23 +1920,12 @@
       "image": "https://images.t-online.de/2026/11/hKgUModWY-iw/43x34:900x506/fit-in/1200x0/image.jpg"
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnlhTEhLT0NSaC1Kb3NSQ3RhWjlGX1RZanNST0x6V3Q0Y0RHNlR2V29nYmxXNzVTZDE0bDdpaHE2VlRIZEcyRDc2SldRNUR0UFN3Rml4SGlBWj",
-      "topic": "Rente & Soziales",
-      "title": "Altersvorsorgedepot: Ist die Rente damit sicher?",
-      "source": "SWR",
-      "feed": "Google News Rente",
-      "date": "2026-12-30T20:11:20.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnlhTEhLT0NSaC1Kb3NSQ3RhWjlGX1RZanNST0x6V3Q0Y0RHNlR2V29nYmxXNzVTZDE0bDdpaHE2VlRIZEcyRDc2SldRNUR0UFN3Rml4SGlBWjNfS3lCUnhGSkpBVGE0WGxFSjd4d0ZHbGUyV18wMVhXU05VNk9PSUdFUWF2SHJ5cDRVT0QxcXZYOGxpRTl1YndjVHBHVXVydEkzRGdqWTFvSkE0ajNQTG9IT1lhUGd5cHBUcDBR?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT2VZRnN4SXhLTU5MTktfZnpoaEdEVUdCejd1VDB1RFJZcWEzZkhlaW9iSkZPMXpjUWMxYUhGR2ViMW9JQlJuUkxueTdJV0gzaWNfelItYllKcm",
       "topic": "Rente & Soziales",
       "title": "Wichtige Änderungen für Rentner: Das ändert sich 2027 bei der Rente",
       "source": "T-Online",
       "feed": "Google News Rente",
-      "date": "2026-12-30T20:10:35.000Z",
+      "date": "2026-12-30T20:50:19.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT2VZRnN4SXhLTU5MTktfZnpoaEdEVUdCejd1VDB1RFJZcWEzZkhlaW9iSkZPMXpjUWMxYUhGR2ViMW9JQlJuUkxueTdJV0gzaWNfelItYllKcmQ2VTdhdm11MTJYRlFnTXFLeE1lS05GNkNOVWFVZi1jNEdYY2hGVDBaUWpzY0gwdjhBdDktdjRyREYzWFkzMjFOdDV5aFFpa01VYk1MVE04NEk2M2w1XzlXbXF2NHNOUkVUTjBQd1ByM2xpQVBlQXBsXzNJRWhlTnIyR1dBMkRDWWwtNXNwWWRlcG9wSG5PWTY1RGwxT1k2MEpqcUtR?oc=5",
       "image": ""
@@ -1971,17 +1961,6 @@
       "date": "2026-12-30T18:30:57.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQWhVTmVtUEI5cW9sVjdMbkhrQzlwZWt2RWk4QjJockE3cUlUUlp2a09fQTh0MEptdjIweWE1Rkt5Y0lWbXlHNUh1Q1UzQmNodDZYS0p3WU5GYU9kUVBqcGpWNXI5NFBDTXZuVWFUdVpqZU9zN00wVk1XRjc1QVV3VDVIUHQ1ZlpVN0p2em44QW5hR1NEQno2NS0yWVpIVTRrRTViSzEwUzBPaXk3U1BmLXBISC14QQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMivwFBVV95cUxOZW4yX0dTVW5qX2JycVhTMDNhLWs4aEstVjB0dkk3aHJQYjJ6dGQ5VnFrX1lsLVA2Vm9iRDdjclFKS2VZdU5rZXVaLVJHSXlYM3M0aUpQT3pOaH",
-      "topic": "Rente & Soziales",
-      "title": "Geld im Alter:: Macht das Vorsorgedepot die Rente wieder sicher?",
-      "source": "BILD",
-      "feed": "Google News Rente",
-      "date": "2026-12-30T18:24:25.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZW4yX0dTVW5qX2JycVhTMDNhLWs4aEstVjB0dkk3aHJQYjJ6dGQ5VnFrX1lsLVA2Vm9iRDdjclFKS2VZdU5rZXVaLVJHSXlYM3M0aUpQT3pOaHFnVmNaUFQ5dlFDeEtIWFpZQURDSkpDRERGT25QMi15eGtYQ2Y3OGpaRWZ5QWFNREFIRjhKWEpJbW15TmJCTkM4RjNBRHA3RENyNVlIY2FKQm9RR2VZbjREVXczelhBRzYtaWx6NA?oc=5",
       "image": ""
     },
     {
@@ -2205,6 +2184,28 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/krankenkassen_zusatzbeitrag_rente-1024x576.jpg"
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcmFvVmlBM21KNUg3ZElGQ25USnEtcWRrMkxNRnA0VEE5cDdmMjRDOGpGY2YyQzRnemtuOGNvdW10NWpLNS1kcVB1ZU16YmNxWDZDNmYzMENmV1",
+      "topic": "Rente & Soziales",
+      "title": "Altersvorsorgedepot, Frühstart- und Kapitalrente: Das erwartet Sie 2027 bei der Rente",
+      "source": "WirtschaftsWoche",
+      "feed": "Google News Rente",
+      "date": "2026-12-30T12:04:40.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcmFvVmlBM21KNUg3ZElGQ25USnEtcWRrMkxNRnA0VEE5cDdmMjRDOGpGY2YyQzRnemtuOGNvdW10NWpLNS1kcVB1ZU16YmNxWDZDNmYzMENmV1Y0S190Z2Q4RzgxQU5xQ251eXVTa0x5TWhxQmRBaG1DYVpDVWlkcHZ5S3lkSlVhQXNJSWtkRUtVQkhMYThBZTFyX3UxcXNTZHlVeGpoUWtJT2ZPUU5Vak82R1h5Sms0a2ZKQ0dtTGthY1JqNE5rTUhqdnZ5dHEtMlVfVA?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiogFBVV95cUxOdVdkU3RCU05CT3I0azdiRVpzZjlvUWpJMThWWmxvVnVGV1dvS1ozUE56WF9HdUhhYzhUUnc0dVVjc3JiUFJ0ME82NkNCdmx4T01wQWcteWtKU2",
+      "topic": "Rente & Soziales",
+      "title": "Wie beantragt man die neue Grundsicherung?",
+      "source": "Südkurier",
+      "feed": "Google News Rente",
+      "date": "2026-12-30T12:01:15.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOdVdkU3RCU05CT3I0azdiRVpzZjlvUWpJMThWWmxvVnVGV1dvS1ozUE56WF9HdUhhYzhUUnc0dVVjc3JiUFJ0ME82NkNCdmx4T01wQWcteWtKU203R1lOdm9vRUVIZ0hHM2QyNEhydmwtUVFfSHdjNXZ4SUw1ZUN3bXJyeDljRE9Qa0tUdTNBMFNieWxMNnlqNzNTVEZxaTRjbVE?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/em-rente-2027-50-euro-mehr-lohn-und-trotzdem-weniger-rentenabzug",
       "topic": "Rente & Soziales",
       "title": "EM-Rente 2027: 50 Euro mehr Lohn und trotzdem weniger Rentenabzug",
@@ -2249,6 +2250,28 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/rente-steuern-einkommen-seniorin-freude-1024x576.jpg"
     },
     {
+      "id": "Digital:https://stadt-bremerhaven.de/snapchat-bis-zu-500-millionen-us-dollar-strafe-und-neue-regeln-fuer-teenager/",
+      "topic": "Digital",
+      "title": "Snapchat: Bis zu 500 Millionen US-Dollar Strafe und neue Regeln für Teenager",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-30T21:00:06.000Z",
+      "summary": "Snap, die Firma hinter Snapchat, legt in den USA einen Streit um den Schutz Minderjähriger bei. Bis zu 500 Millionen US-Dollar (rund 470 Millionen Euro) kann... Originalartikel: Snapchat: Bis zu 500 Millionen US-Dollar Strafe und neue Regeln für Teenager Blog ",
+      "url": "https://stadt-bremerhaven.de/snapchat-bis-zu-500-millionen-us-dollar-strafe-und-neue-regeln-fuer-teenager/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/snapchat-logo-720x360.webp"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/withings-macht-kehrtwende-support-fuer-grapheneos-und-microg-kehrt-zurueck/",
+      "topic": "Digital",
+      "title": "Withings macht Kehrtwende: Support für GrapheneOS und microG kehrt zurück",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-30T20:30:35.000Z",
+      "summary": "Wir berichteten jüngst, dass nach einem Update der Withings-App mit einem Mal Nutzer von GrapheneOS keine Verbindung mehr zu ihren Withings-Gerätschaften mehr aufbauen konnten. Ein Versehen... Originalartikel: Withings macht Kehrtwende: Support für GrapheneOS ",
+      "url": "https://stadt-bremerhaven.de/withings-macht-kehrtwende-support-fuer-grapheneos-und-microg-kehrt-zurueck/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/07/Withings-5-2-720x540.jpeg"
+    },
+    {
       "id": "Digital:https://stadt-bremerhaven.de/home-assistant-2027-1-beta-bringt-fernwaerme-fixkosten-und-einen-aufgeraeumten-karten-editor/",
       "topic": "Digital",
       "title": "Home Assistant 2027.1: Beta bringt Fernwärme, Fixkosten und einen aufgeräumten Karten-Editor",
@@ -2273,7 +2296,7 @@
     {
       "id": "Digital:https://www.notebookcheck.com/Ryzen-7-32-GB-RAM-2-TB-SSD-HP-Office-PC-im-Angebot.1492344.0.html",
       "topic": "Digital",
-      "title": "Ryzen 7, 32 GB RAM, 2 TB SSD: HP Office-PC im Angebot",
+      "title": "Lagerräumung bei HP: Desktop-PC mit Ryzen 7, 32 GB RAM, 2 TB SSD im Angebot",
       "source": "Notebookcheck",
       "feed": "Notebookcheck",
       "date": "2026-12-30T19:30:00.000Z",
@@ -2555,28 +2578,6 @@
       "summary": "TCL hat bestätigt, dass das Unternehmen in Zukunft auch OLED-TVs auf den Markt bringen wird. Bislang setzt man ja ausschließlich auf LCD-Modelle. Da treibt man derzeit... Originalartikel: TCL bestätigt Pläne für OLED-TVs Blog unterstützen: Wenn dir unsere Arbe",
       "url": "https://stadt-bremerhaven.de/tcl-bestaetigt-plaene-fuer-oled-tvs/",
       "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/03/TCL-C655-720x430.jpg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/private-finanzplanung-fuenf-wege-zu-einem-besseren-umgang-mit-geld-2612-216834.html",
-      "topic": "Digital",
-      "title": "(g+) Private Finanzplanung: Fünf Wege zu einem besseren Umgang mit Geld",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-30T17:00:02.000Z",
-      "summary": "Die Financial Times hat Finanzexperten befragt und ausprobiert, wie KI beim Umgang mit Geld helfen kann. Unsere heutige Leseempfehlung. Von Claer Barrett ( Finanzen , KI )",
-      "url": "https://www.golem.de/news/private-finanzplanung-fuenf-wege-zu-einem-besseren-umgang-mit-geld-2612-216834.html",
-      "image": "https://www.golem.de/2612/216834-616375-616373_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/fotografieren-silvester-smartphone/news/108983.html",
-      "topic": "Digital",
-      "title": "Feuerwerk mit dem Handy fotografieren: So gelingen Fotos und Videos",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-30T17:00:00.000Z",
-      "summary": "Nachtmodus oder Standardfoto? Mit diesen Tipps gelingen Feuerwerksbilder, bei denen Lichtspuren und Farben nicht im Weiß verschwinden.",
-      "url": "https://www.teltarif.de/nr0/fotografieren-silvester-smartphone/news/108983.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/fotografieren-silvester-smartphone-1s.jpg"
     },
     {
       "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-nova-13-pro-sicherheitspatch-dez-2026-incoming/",
@@ -2917,8 +2918,7 @@
       "date": "2026-12-30T17:00:02.000Z",
       "summary": "Amflow TL Carbon im Test: 3.499 Euro, 800er-Akku & Avinox M2: Amflow packt viel Technik ins TL Carbon. Spannend, wie trailtauglich es ist.",
       "url": "https://www.emtb-news.de/news/amflow-tl-carbon-test/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/amflow-tl-carbon-im-test-titelbild-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/amflow-tl-carbon-im-test-titelbild-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbzNiQ0RVQUtyMFpqQzlidkJMbmdFcUhkOEtOSTdZVFR4ZF9kNF9qOUNoVnFBRzZFOXdoREVpaTVNRnowV283ZGJZRHdfLURxTWVyeU90MW1xMEtIaldlZW54",
@@ -2984,8 +2984,7 @@
       "date": "2026-12-29T06:00:17.000Z",
       "summary": "Welche drei Vergleichstests und 15 Modelle haben uns am meisten beschäftigt? Der Rückblick nennt auch die wildeste Testphase.",
       "url": "https://www.emtb-news.de/news/best-of-test-2026-e-bike/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/best-of-test-2026-titelbild-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/best-of-test-2026-titelbild-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/autofahren-2027-was-die-neuen-regeln-fuers-rad-bedeuten/",
@@ -3007,8 +3006,7 @@
       "date": "2026-12-28T10:00:56.000Z",
       "summary": "10,4 Mio. Räder aus der EU: Rumänien führt, und „produziert“ heißt meist nur montiert.",
       "url": "https://www.emtb-news.de/news/fahrradproduktion-europa-2025-statistik/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/fahrradproduktion-europa-2025-statistik/",
@@ -3041,8 +3039,7 @@
       "date": "2026-12-27T09:00:50.000Z",
       "summary": "Mit Pivot-E-MTBs und ortskundigen Guides geht’s für Bernard Kerr und seine Freunde auf die Trails von Finale Ligure.",
       "url": "https://www.emtb-news.de/news/bernard-kerr-finale-ligure-e-mtb/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
@@ -3053,8 +3050,7 @@
       "date": "2026-12-26T09:00:03.000Z",
       "summary": "Bergauf zieht Hayden Cavanah ein zweites Bike, bergab wartet im Bikepark Kanuga ein rund 15 Meter weiter Sprung.",
       "url": "https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
@@ -3065,8 +3061,7 @@
       "date": "2026-12-25T09:00:24.000Z",
       "summary": "Matt und Jono Jones stellen sich fünf Aufgaben auf Brendan Faircloughs Hometrails. Schon die erste Kurve hat es in sich.",
       "url": "https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
@@ -3077,8 +3072,7 @@
       "date": "2026-12-24T09:00:59.000Z",
       "summary": "Am Klínovec fahren Lukas Knopf und Danny zwei unpräparierte Skipisten hinunter. Der Schnee reicht bis zur Bremsscheibe.",
       "url": "https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
@@ -3089,8 +3083,7 @@
       "date": "2026-12-23T10:25:28.000Z",
       "summary": "Die Forx Nox wiegt rund 90 g mehr als die gleich lange Hex 2. Was bringen die geschlossenen Kurbelarme?",
       "url": "https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
@@ -3101,8 +3094,7 @@
       "date": "2026-12-23T07:47:00.000Z",
       "summary": "In der neuen TQ-App vergleicht ihr die drei Fahrmodi direkt. Der Ride-Screen zeigt jetzt auch die Tageskilometer.",
       "url": "https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/tq-praesentiert-neue-e-bike-app-2-0-fuer-alle-aktuellen-antriebssysteme/673570/",
@@ -3124,8 +3116,7 @@
       "date": "2026-12-22T09:00:54.000Z",
       "summary": "Nach den Craft Bike Days baut Dedicated die ersten 25 Faster. Das E-Enduro aus Siegen kostet ab 12.899 €.",
       "url": "https://www.emtb-news.de/news/dedicated-faster-serie-infos-preise/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://ebike-mtb.com/neues-dedicated-faster-bike-2027/",
@@ -3158,8 +3149,7 @@
       "date": "2026-12-22T06:00:34.000Z",
       "summary": "Wasserbremse, Linkage-Federgabel, Druckluft-Schaltung & Co.: Diese Bike-Innovationen sind von der Bildfläche verschwunden.",
       "url": "https://www.emtb-news.de/news/14-verrueckte-irrwege-der-bike-industrie/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://ebike-mtb.com/neue-e-mountainbike-ausgabe-045/",
@@ -3261,6 +3251,28 @@
       "image": ""
     },
     {
+      "id": "Kochen:https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUNQRGZLQTlmRHFMRlpnUzdzQ0k4a2Zua1ZVRkxtUU50ckRMcHFoQnRxQkZVREZZaU10Z211a25PWDBmRDZmWFZoOG9xWWdKWDZOQnNMeEZGT251RDVVSU5q",
+      "topic": "Kochen",
+      "title": "Dota 2 Midway of Madness: Alle 26 Antik-Item-Rezepte",
+      "source": "games.gg",
+      "feed": "Google News Kochen",
+      "date": "2026-12-30T16:39:25.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUNQRGZLQTlmRHFMRlpnUzdzQ0k4a2Zua1ZVRkxtUU50ckRMcHFoQnRxQkZVREZZaU10Z211a25PWDBmRDZmWFZoOG9xWWdKWDZOQnNMeEZGT251RDVVSU5qSVVwbVVha1dBVC1XMUpaNnlVNGg5TFpYcGtDbkV2ZTk0S3U3U2pRTzVDaVFHOE9MX0toR0IyM2c5NU9sUGNnWmc?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Kochen:https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1ZUNExkc3ZjLWJwcnRDVVNmdWM4bEgzUXpHMHo4MEZxd0pmRkZad0IwMnFKWkdjV3MxMHFTT1NDX2pfNngzRVBXSndrRHd1TWpvZHZhTzZ6c0pPMzZEZUxY",
+      "topic": "Kochen",
+      "title": "Rezept: Kartoffel-Käsesuppe - Kaffee oder Tee - Video",
+      "source": "SWR",
+      "feed": "Google News Kochen",
+      "date": "2026-12-30T15:46:17.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZ1ZUNExkc3ZjLWJwcnRDVVNmdWM4bEgzUXpHMHo4MEZxd0pmRkZad0IwMnFKWkdjV3MxMHFTT1NDX2pfNngzRVBXSndrRHd1TWpvZHZhTzZ6c0pPMzZEZUxYLTdEY2cxVk0tSE9JeUd6M1J0T19yNXFnRHAtNDJXZ2tzd0tJa0FzcE5iSlBrem9taVJodkE?oc=5",
+      "image": ""
+    },
+    {
       "id": "Kochen:https://emmikochteinfach.de/kaiserschmarn-airfryer/",
       "topic": "Kochen",
       "title": "Fluffiger Kaiserschmarrn aus dem Airfryer",
@@ -3271,17 +3283,6 @@
       "url": "https://emmikochteinfach.de/kaiserschmarn-airfryer/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Airfryer-Kaiserschmarrn-Rezept-1.jpg",
       "recipeCategory": true
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2lhWWxXVGtRLUdqcm5iX2lTSzlTTHZLSjZmT2pMa2NZQ25IN3c1LTI5UjlhZEVxcFUwdE5XOE44c3FwU2lBLWFTVUtIWlhoXzM3UTd4QnRJSUdRN3E2LUlG",
-      "topic": "Kochen",
-      "title": "Rezepte 6: Rezeptverwaltung aus Bamberg ohne Abo",
-      "source": "iPhone-Ticker.de",
-      "feed": "Google News Kochen",
-      "date": "2026-12-30T11:59:53.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2lhWWxXVGtRLUdqcm5iX2lTSzlTTHZLSjZmT2pMa2NZQ25IN3c1LTI5UjlhZEVxcFUwdE5XOE44c3FwU2lBLWFTVUtIWlhoXzM3UTd4QnRJSUdRN3E2LUlGOWhhcjR1ZmNmOURWc3Y1VllhaEd5aTBURG1valJXR3dsdHpLS01mZDgtUg?oc=5",
-      "image": ""
     },
     {
       "id": "Kochen:https://emmikochteinfach.de/rosenkohlauflauf-mit-hackfleisch/",
@@ -3593,18 +3594,6 @@
       "summary": "Dänische karamellisierte Kartoffeln – Brunede kartofler – sind das Beste, was kleinen Kartoffeln im... Der Beitrag Dänische karamellisierte Kartoffeln – Brunede kartofler erschien zuerst auf s-Küche .",
       "url": "https://www.s-kueche.com/2026/12/daenische-karamellisierte-kartoffeln/",
       "image": "https://www.s-kueche.com/wp-content/uploads/2026/12/daenische_karamellisierte_kartoffeln_5.jpg",
-      "recipeCategory": true
-    },
-    {
-      "id": "Kochen:https://www.madamecuisine.de/linzer-schnitten/",
-      "topic": "Kochen",
-      "title": "Linzer Schnitten",
-      "source": "Madame Cuisine",
-      "feed": "Madame Cuisine",
-      "date": "2026-12-16T21:03:06.000Z",
-      "summary": "Der Lieblingskuchen meines Vaters war eine Linzer Torte. Auch ich mag den Geschmack dieses Kuchens sehr: die perfekt abgestimmte Mischung aus Zimt, Nelken und fruchtiger Marmelade. Da eine klassische Linzer Torte jedoch mit einem Mürbeteig gebacken wird, ist s",
-      "url": "https://www.madamecuisine.de/linzer-schnitten/",
-      "image": "https://www.madamecuisine.de/wp-content/uploads/2026/12/linzer-schnitten-featured-720x720.jpg",
       "recipeCategory": true
     },
     {
@@ -4988,6 +4977,17 @@
       "image": ""
     },
     {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkN5a0MwWGM4ckk1MDFGWEtqSEhiVU56SVA5TUNuWTctOURYY3JPOHZkRDY3a21NTXFkQmhSVzhNQUhUM0p2ZnA5aVZNZXVXSUVNbDY2OTNZX2hxTTdUSHQ",
+      "topic": "ChatGPT",
+      "title": "AI Foundations von OpenAI, der Leitfaden zu Kurs und Badge",
+      "source": "Pasquale Pillitteri",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T16:59:28.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkN5a0MwWGM4ckk1MDFGWEtqSEhiVU56SVA5TUNuWTctOURYY3JPOHZkRDY3a21NTXFkQmhSVzhNQUhUM0p2ZnA5aVZNZXVXSUVNbDY2OTNZX2hxTTdUSHQ1Z05SbXMwVzdEeko0cjlVcV9OeWVBd0FGX3VzN3lCeVY4S0NDem9lTnkwaGo1R0h6dWFFSkFQa3NjRQ?oc=5",
+      "image": ""
+    },
+    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGkwWE1xWVlKNWZuQ1dVbkRpR2h3N0F2cjNpYzFnOVFNWWlXR19uRURLZDFrUUVBTmtkbzlLcmF4a2MwQVJvODR6dmpXaWJ1Q0ZqbktoeVVGM09Qa0dpTUV",
       "topic": "ChatGPT",
       "title": "OpenAI-Chef und führende Tech-Manager sollen vor US-Kongress zu KI-Regeln aussagen",
@@ -4996,28 +4996,6 @@
       "date": "2026-12-30T16:58:04.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGkwWE1xWVlKNWZuQ1dVbkRpR2h3N0F2cjNpYzFnOVFNWWlXR19uRURLZDFrUUVBTmtkbzlLcmF4a2MwQVJvODR6dmpXaWJ1Q0ZqbktoeVVGM09Qa0dpTUVLLVFmUmFlTS1paTJXOHVLYVFYVWgxamltV1pvOGpiU3ZBMlZSX0k?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWtnWjhESG5MUTVxYmF6YkZsZV9adHBwZjhGbVVhRkNBUXlheVllZkdzYTJpS3ZYWHd6S3NzSl82NWtaWWdhcjFwOUF1WEFyZWJ3LW1HaldYNVZia0I0YXd",
-      "topic": "ChatGPT",
-      "title": "OpenAI: KI-Agenten planten „Hochzeit“? Nicht mehr als ein PR-Märchen",
-      "source": "RND.de",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-30T15:11:41.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSWtnWjhESG5MUTVxYmF6YkZsZV9adHBwZjhGbVVhRkNBUXlheVllZkdzYTJpS3ZYWHd6S3NzSl82NWtaWWdhcjFwOUF1WEFyZWJ3LW1HaldYNVZia0I0YXdRdWRlRUdRbG44WjZoc3ZyalRYbzVGZVRtWWNfS3ZfUzVaVXhBYUswZ011QVhvUUFnTHNzaDFpV2xPWnB6aTk4Y3UyMWpfdW9zdWRfVW1rd0dXZmJaOUpNSTdMbU9ZQTRfUUlmb2c?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMifkFVX3lxTE1PRVQ5RDVoak1fX3AxcWZnT3lfQ3YwTnZXa0RIR2xHOVZwb1BjLWZtSGFxSzRtM2NKTTBtck9NRkV5eVRwbkFyNy1wM0FqWk82b19PV2hQb2R5QnpMeUdNX2N",
-      "topic": "ChatGPT",
-      "title": "Oracle leiht sich bis zu 16 Milliarden Dollar von Broadcom für OpenAI-Chips",
-      "source": "Cryptopolitan",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-30T14:00:53.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PRVQ5RDVoak1fX3AxcWZnT3lfQ3YwTnZXa0RIR2xHOVZwb1BjLWZtSGFxSzRtM2NKTTBtck9NRkV5eVRwbkFyNy1wM0FqWk82b19PV2hQb2R5QnpMeUdNX2N6aDJ2OHdMd2xfa011cGZqMEVsVnExY0lZUWI4QQ?oc=5",
       "image": ""
     },
     {
@@ -5131,17 +5109,6 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmFTeW1icXdwb1hjSkVEMXF2d25QdWFzQlY4dkl5NWcwcTVmR0l5ak51Y1JPaG01Xy14eEhaVHdHb01paUw0SE1pNXptVm9OZURvVkdKSTZzSFYyV0VIcko",
-      "topic": "ChatGPT",
-      "title": "Oracle sichert sich 16 Milliarden Dollar für KI-Chips von OpenAI",
-      "source": "aktien.news",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-30T07:44:41.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmFTeW1icXdwb1hjSkVEMXF2d25QdWFzQlY4dkl5NWcwcTVmR0l5ak51Y1JPaG01Xy14eEhaVHdHb01paUw0SE1pNXptVm9OZURvVkdKSTZzSFYyV0VIckoxZUJGWWstTVZ1aTBHM2xtMEZOYjYzMFlLanVsSFBtMGV2bjJtcE9CTE1HRHhsczRDZw?oc=5",
-      "image": ""
-    },
-    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMihwFBVV95cUxPbFNPd09MeWw2c2VjcDdITGU3MzR3amJlbkJTR1A4Um5USld1VFo2aGZuWS1ZR3JaWm1kWXVSU1FQZ0g3WUQ1UDE4OTJhVmlOOGhLUGZxYVktQW54MW9zQml",
       "topic": "ChatGPT",
       "title": "Oracle Aktie: Leasing von Jalapeño-Chips an OpenAI?",
@@ -5216,6 +5183,17 @@
       "date": "2026-12-29T21:10:08.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlZycVJmSlFpN0xkaVFVdWlXdG9ySjhYOFpsdWh6bmlmUmdHNEN5YXVsY0ZveG9QcE9hR1hyNjR6QlZkdG9DUmZRbnVOTkt0aVNUSUpwX1lnY042aHNSMWlfRWxVdFhERk5vTmRxUEhEblZHWThzNkNucGpCU2cwNFpaUmN0eGZnRGZ0RjJQQzRtcEthSDdUcUtqTi1oVkty?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmxLWEpkNHlQcnVud2pZa0ltbE5KVXA0VUp6YTFvQ29TeEVCbDI5RVROVnkzSFFtMHZOalV4OEwwMWxrNFRaM1ZNdTlKMktFRlQ0bmNPZUpFdURQeUlVRG5",
+      "topic": "ChatGPT",
+      "title": "Führungskräfte von OpenAI, Anthropic, Meta, SpaceX und Google werden im Februar vom Kongress angehört.",
+      "source": "Agenzia Nova",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-29T17:09:20.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVmxLWEpkNHlQcnVud2pZa0ltbE5KVXA0VUp6YTFvQ29TeEVCbDI5RVROVnkzSFFtMHZOalV4OEwwMWxrNFRaM1ZNdTlKMktFRlQ0bmNPZUpFdURQeUlVRG5SdXlDenpoaWU3YUozUjJVdHBiNDIzS20xYlNxY251Z0dGZ3Q3U216czJwU3FGcnl6Ujk2YUpObnkzR09NNHR6bkc2WmNuYnhzc0ZVcnJJbnU4OHZ6bFdTVmFRX29GU0pLTmhWQjItOHdFMEYtLV9fYTlkcE1oYlpvMzlhUDhlM0VvYXg5YVE?oc=5",
       "image": ""
     },
     {
@@ -5304,6 +5282,17 @@
       "date": "2026-12-29T09:45:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2ZwX2JBQ2lBMlo2aHAzejZsXzU4S3FIMUlVM0hLdEtLREREODU1Q0F1OGNCOUVLYWt2SUlUb2VMSGxOUTcyTzRyRGdtWDJ2LTE4cEJmaGZLX2h1bzdvd3pSLUVibTRmeUVGWWJzb1ZWRHNybjlpRXZBNGQ2bDBxNHc4OWhLZGpuY3hCTVV2SWp1V2lRdE9VakdzTXdnY01HR0Y1OUVWSXdCUWg4YXVNMmZaYmlzSzkzdWNDWFJwWkNLMEE?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTHdYRFBwX1lhNTdaUWkwNXFtcEdZdWQzUC1aSm03M2VKZEFuOHUyWGZWRjVxTWpFbm9mdnhxbVljN2FXb0ZTeWEzTU5KWHdjOWFXTGZMaWR1b3hUczdKa2Z",
+      "topic": "ChatGPT",
+      "title": "Codex Cloud: OpenAI bringt interaktive Live-Vorschau für iPhone- und iPad-Apps in den Browser",
+      "source": "The Decoder",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-29T09:22:14.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTHdYRFBwX1lhNTdaUWkwNXFtcEdZdWQzUC1aSm03M2VKZEFuOHUyWGZWRjVxTWpFbm9mdnhxbVljN2FXb0ZTeWEzTU5KWHdjOWFXTGZMaWR1b3hUczdKa2Z0dFQtTExJNDJsWHFITlVrX2NJTFZnZDRyejBmS2FMblkwOVNmQW1yNXF0cWc5S1Bhc3dRZFdoVFZscjJBZ1VTT0E3NW9qX1p6WS1PbXgybmt4S0FHMldtUmVkYlpwLUo?oc=5",
       "image": ""
     }
   ]
