@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {parseFeedXml,pickArticles,build,decodeXml} from '../scripts/build-news.mjs';
+import {FEEDS,parseFeedXml,pickArticles,build,decodeXml} from '../scripts/build-news.mjs';
 
 const now=Date.parse('2026-12-26T12:00:00Z');
 const date='Sat, 26 Dec 2026 10:00:00 GMT';
@@ -273,4 +273,11 @@ test('Neue Originalquellen: Fachthemen bleiben gefiltert, Google-Suche bleibt er
   const result=parseFeedXml(rss(item(title,'https://example.test/article'),item('Fußball heute','https://example.test/football')),topic,original,now);
   assert.equal(result.articles.length,1);
  }
+});
+
+test('E-Bike: weitere Originalquelle, Stellenanzeigen bleiben außen vor',()=>{
+ const s=FEEDS['E-Bike'].find(x=>x.name==='E-MOUNTAINBIKE Magazin');
+ assert.equal(s.url,'https://ebike-mtb.com/feed/');
+ const r=parseFeedXml(rss(item('E-MTB Redakteur (m/w/d) gesucht','https://ebike-mtb.com/job',date),item('E-Bike Jobangebot','https://ebike-mtb.com/stellen',date),item('E-MTB im Test','https://ebike-mtb.com/test',date)),'E-Bike',s,now);
+ assert.deepEqual(r.articles.map(a=>a.title),['E-MTB im Test']);
 });
