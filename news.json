@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T01:24:38.515Z",
-  "checkedAt": "2026-12-30T01:24:38.515Z",
+  "generatedAt": "2026-12-30T02:24:14.095Z",
+  "checkedAt": "2026-12-30T02:24:14.095Z",
   "maxPerTopic": 30,
-  "totalArticles": 425,
+  "totalArticles": 424,
   "topics": [
     "Schlagzeilen",
     "Lokales",
@@ -35,8 +35,8 @@
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 14,
-          "accepted": 14
+          "entries": 16,
+          "accepted": 16
         },
         {
           "name": "ZDFheute",
@@ -115,7 +115,7 @@
           "name": "Rheingau und Walluf",
           "ok": true,
           "entries": 78,
-          "accepted": 39
+          "accepted": 38
         },
         {
           "name": "Wiesbaden",
@@ -152,7 +152,7 @@
           "name": "NIUS",
           "ok": true,
           "entries": 50,
-          "accepted": 20
+          "accepted": 19
         },
         {
           "name": "COMPACT",
@@ -301,8 +301,8 @@
         {
           "name": "Honor",
           "ok": true,
-          "entries": 35,
-          "accepted": 16
+          "entries": 34,
+          "accepted": 15
         },
         {
           "name": "Huawei",
@@ -345,7 +345,7 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 50
+          "accepted": 48
         }
       ]
     },
@@ -399,14 +399,14 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 83,
+          "entries": 84,
           "accepted": 62
         }
       ]
     },
     {
       "topic": "Brot backen",
-      "count": 26,
+      "count": 25,
       "failed": 0,
       "feeds": [
         {
@@ -425,7 +425,7 @@
           "name": "Google News Brot backen",
           "ok": true,
           "entries": 37,
-          "accepted": 12
+          "accepted": 11
         }
       ]
     },
@@ -529,8 +529,8 @@
         {
           "name": "Google News Smart Home",
           "ok": true,
-          "entries": 50,
-          "accepted": 31
+          "entries": 49,
+          "accepted": 30
         }
       ]
     },
@@ -548,8 +548,8 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 50,
-          "accepted": 37
+          "entries": 51,
+          "accepted": 38
         }
       ]
     },
@@ -594,6 +594,94 @@
   "sourceBackoffUntil": {},
   "articles": [
     {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html",
+      "topic": "Schlagzeilen",
+      "title": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T02:20:25.000Z",
+      "summary": "Welche Ziele verfolgt die US-Regierung in Kuba? Präsident Trump hatte in den letzten Monaten des Öfteren mit der Übernahme des Inselstaats gedroht. Laut Außenminister Rubio ist das aber nicht der Plan.",
+      "url": "https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html",
+      "image": "https://www.n-tv.de/img/31688113/1798600419/Img_4_3/250/image.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba-faz-19444916.html",
+      "topic": "Schlagzeilen",
+      "title": "USA unter Trump: Trump: Rubio führt „äußerst gute Gespräche“ mit Kuba",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-30T01:45:49.000Z",
+      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
+      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-trump-rubio-fuehrt-aeusserst-gute-gespraeche-mit-kuba-faz-19444916.html",
+      "image": "https://media0.faz.net/image/546c4739746d/w5500h3094x0y287/202612/f632aeae-f301-4bac-b852-259e553a2ea6/der-kubanischstaemmige-us.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Warum-Retter-vor-Silvester-Alarm-schlagen-id31687903.html",
+      "topic": "Schlagzeilen",
+      "title": "Angriffe mit Böllern: Warum Retter vor Silvester Alarm schlagen",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T01:40:34.000Z",
+      "summary": "Es ist ein trauriger Umstand, der sich von Jahr zu Jahr zu verschärfen scheint: Angriffe auf Rettungskräfte in der Silvesternacht. ASB, Johanniter und DRK fordern jetzt den Verzicht auf Alkohol oder aber Feuerwerk.",
+      "url": "https://www.n-tv.de/panorama/Warum-Retter-vor-Silvester-Alarm-schlagen-id31687903.html",
+      "image": "https://www.n-tv.de/img/31687924/1798580456/Img_4_3/250/641294080.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Kraftstoffe - Tankstellenverband erwartet Preissprung für Diesel und Benzin ab Januar",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-30T01:32:59.000Z",
+      "summary": "Der Interessenverband der Tankstellen stellt einen deutlichen Anstieg der Kraftstoffpreise nach dem Jahreswechsel in Aussicht.",
+      "url": "https://www.deutschlandfunk.de/tankstellenverband-erwartet-preissprung-fuer-diesel-und-benzin-ab-januar-102.html",
+      "image": "https://bilder.deutschlandfunk.de/bf/7f/fd/d7/bf7ffdd7-7abf-4cd4-9475-268ba0c7a24f/tanken-116-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
+      "topic": "Schlagzeilen",
+      "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-30T01:32:59.000Z",
+      "summary": "Der UNO-Sicherheitsrat hat in einer Dringlichkeitssitzung in New York über den US-Angriff auf Ziele auf Kuba beraten. Der US-Vertreter bei den Vereinten Nationen, Waltz, verteidigte den Angriff. Präsident Trump habe seine Pflicht getan und das Gebiet der Verei",
+      "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
+      "image": "https://bilder.deutschlandfunk.de/35/f8/65/55/35f86555-6fcd-4ab2-a6e1-cabe469a7b37/uno-sicherheitsrat-116-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/explosionen-in-kiew-nach-warnung-vor-russischem-raketenangriff-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Ukraine-Krieg - Explosionen in Kiew nach Warnung vor russischem Raketenangriff",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-30T01:32:59.000Z",
+      "summary": "Vor dem geplanten Inkrafttreten einer weiteren Waffenruhe im russischen Angriffskrieg gegen die Ukraine hat es in Kiew Explosionen gegeben.",
+      "url": "https://www.deutschlandfunk.de/explosionen-in-kiew-nach-warnung-vor-russischem-raketenangriff-102.html",
+      "image": "https://bilder.deutschlandfunk.de/ae/5d/ce/de/ae5dcede-a44c-4eb0-95a5-65f0e828387e/russischer-angriff-ukraine-rakete-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-30T01:32:59.000Z",
+      "summary": "Nach der Ukraine hat auch Russland einen weiteren Gefangenenaustausch noch in diesem Jahr bestätigt. Der russische Unterhändler Medinski teilte auf Telegram mit, Mittwoch und Donnerstag sollten je Seite 700 Kriegsgefangene freikommen.",
+      "url": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html",
+      "image": "https://bilder.deutschlandfunk.de/95/8b/f6/29/958bf629-73fd-4dc0-a18c-a91ff7e260bb/gefangenenaustausch-ukraine-russland-108-768x768.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Helfer-bergen-weitere-Leiche-nach-Hauseinsturz-in-Leverkusen-id31688001.html",
+      "topic": "Schlagzeilen",
+      "title": "Fünftes Todesopfer: Helfer bergen weitere Leiche nach Hauseinsturz in Leverkusen",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T01:24:55.000Z",
+      "summary": "Seit fast 48 Stunden suchen Rettungskräfte in den Trümmern des eingestürzten Mehrfamilienhauses nach Vermissten. Jetzt finden sie eine weitere Leiche. Drei Menschen werden noch unter den Schuttbergen vermutet.",
+      "url": "https://www.n-tv.de/panorama/Helfer-bergen-weitere-Leiche-nach-Hauseinsturz-in-Leverkusen-id31688001.html",
+      "image": "https://www.n-tv.de/img/31688088/1798597297/Img_4_3/250/image.jpg"
+    },
+    {
       "id": "Schlagzeilen:https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
       "topic": "Schlagzeilen",
       "title": "Liveblog zu US-Angriff: ++ Kuba nimmt offenbar mehrere Regime-Gegner fest ++",
@@ -603,6 +691,17 @@
       "summary": "In Kuba sind offenbar nach dem US-Angriff mehrere Dissidenten verhaftet worden. Russlands Präsident Putin erklärte sich in einem Telefonat mit Kubas Präsident Diaz-Canel solidarisch mit dem Land.",
       "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html",
       "image": "https://images.tagesschau.de/image/6a28bc44-c668-4f98-88dd-da6c760f598c/AAABosN4vmI/AAABnSSvrFg/16x9-big/kuba-flagge-102.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b3459ce5a25007e0a370ad9/nach-us-militaerschlag-wir-werden-ein-freies-kuba-haben-sagt-trump-rubio-fuehregespraeche-mit-kuban",
+      "topic": "Schlagzeilen",
+      "title": "„Wir werden ein freies Kuba haben“, sagt Trump – Rubio führe Gespräche mit kubanischer Regierung",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-30T01:21:39.000Z",
+      "summary": "US-Außenminister Rubio ist im Austausch mit der kubanischen Führung, bestätigt Präsident Trump. Es handele sich um „äußerst gute Gespräche“. Doch Trump warnt: Die Geduld mit der „kubanischen Diktatur“ sei begrenzt.",
+      "url": "https://www.welt.de/politik/ausland/article6b3459ce5a25007e0a370ad9/nach-us-militaerschlag-wir-werden-ein-freies-kuba-haben-sagt-trump-rubio-fuehregespraeche-mit-kubanischer-regierung.html",
+      "image": "https://images.welt.de/6b3459ce5a25007e0a370ad9/9484b7607824c9af870c5eb427f5ed78/ci23x11-w1200/apdpa-d3661c6b01d34df99fc1dbe78979a67b-jpg"
     },
     {
       "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708500.html",
@@ -644,7 +743,7 @@
       "source": "DER SPIEGEL",
       "feed": "DER SPIEGEL",
       "date": "2026-12-30T00:39:00.000Z",
-      "summary": "Nordkoreas Staatschef Kim Jong Un hat die US-Luftschläge auf Kuba als »tyrannisch« bezeichnet. Die USA seien ein Feind, vor dem man sich mit Atomwaffen schützen werde. Zugleich betonte er seine Bereitschaft für gute Beziehungen zu Washington.",
+      "summary": "Nordkoreas Staatschef Kim Jong Un hat die US-Luftschläge auf Kuba als »tyrannisch« bezeichnet. Die USA seien ein Feind, vor dem man sich mit Atomwaffen schützen werde. Zugleich betonte er seine Bereitschaft zu guten Beziehungen mit Washington.",
       "url": "https://www.spiegel.de/ausland/kim-jong-un-verurteilt-us-angriff-auf-kuba-und-spricht-ueber-gute-gefuehle-fuer-donald-trump-a-f0e0813e-2251-4ffd-a609-f2caae7c944f#ref=rss",
       "image": "https://cdn.prod.www.spiegel.de/images/d70e6c3b-8e05-4ce3-bc2d-955af9a104ef_w520_r2.08_fpx35.98_fpy49.99.jpg"
     },
@@ -682,6 +781,17 @@
       "image": "https://media0.faz.net/image/7cde6cbdfb96/w4756h2675x0y386/202612/dbca0035-19ff-4645-ac97-78d5e909b548/ein-mann-erlag-in-berlin.webp"
     },
     {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ukraine/id_101596830/russland-droht-zwei-nato-laendern-mit-angriffen-auf-radaranlagen.html",
+      "topic": "Schlagzeilen",
+      "title": "Russland droht zwei Nato-Ländern mit Angriffen auf Radaranlagen",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-30T00:25:17.000Z",
+      "summary": "Der russische Auslandsgeheimdienst SWR warnt zwei Nato-Staaten vor militärischen Konsequenzen. Im Zentrum steht ein deutsch-israelisches Radarsystem zur Raketenortung.",
+      "url": "https://www.t-online.de/nachrichten/ukraine/id_101596830/russland-droht-zwei-nato-laendern-mit-angriffen-auf-radaranlagen.html",
+      "image": "https://images.t-online.de/2026/12/QmPtAUGCau6F/0x169:3251x1829/fit-in/1200x0/russia-moscow-june-15-2026-chairman-of-the-russian-historical-society-and-director-of-the-russian-foreign-intelligence-service-sergei-naryshkin-attends-a-press-conference-concluding-the-2026-edition-of-the-victory-dictation-international-educational-and-patriotic-event-moscow-russia-publicationxinxgerxsuixautxonly-zumat113-20260615-zaa-t113-114-copyright-xsofyaxsandurskayax.jpg"
+    },
+    {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-drittes-todesopfer-geborgen-accg-201811803.html",
       "topic": "Schlagzeilen",
       "title": "Leverkusen: Nach Hauseinsturz richtet sich Verdacht gegen Bewohner",
@@ -691,50 +801,6 @@
       "summary": "Die Retter bergen ein fünftes Todesopfer. Polizei und Staatsanwaltschaft leiten unterdessen Ermittlungen gegen einen Hausbewohner ein. Handelt es sich um eine Beziehungstat?",
       "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-drittes-todesopfer-geborgen-accg-201811803.html",
       "image": "https://media0.faz.net/image/20362503cd22/w6144h3456x0y153/202612/b5d24e2f-76aa-4bfa-ada3-eea1aa67eca6/ein-spuerhund-sucht-in-den.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
-      "topic": "Schlagzeilen",
-      "title": "UNO-Sicherheitsrat - USA verteidigten Angriff auf Kuba - Russland erhebt schwere Vorwürfe",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-30T00:15:32.000Z",
-      "summary": "Der UNO-Sicherheitsrat hat in einer Dringlichkeitssitzung in New York über den US-Angriff auf Ziele auf Kuba beraten. Der US-Vertreter bei den Vereinten Nationen, Waltz, verteidigte den Angriff. Präsident Trump habe seine Pflicht getan und das Gebiet der Verei",
-      "url": "https://www.deutschlandfunk.de/usa-verteidigten-angriff-auf-kuba-russland-erhebt-schwere-vorwuerfe-102.html",
-      "image": "https://bilder.deutschlandfunk.de/35/f8/65/55/35f86555-6fcd-4ab2-a6e1-cabe469a7b37/uno-sicherheitsrat-116-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/explosionen-in-kiew-nach-warnung-vor-russischem-raketenangriff-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Ukraine-Krieg - Explosionen in Kiew nach Warnung vor russischem Raketenangriff",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-30T00:15:32.000Z",
-      "summary": "Vor dem geplanten Inkrafttreten einer weiteren Waffenruhe im russischen Angriffskrieg gegen die Ukraine hat es in Kiew Explosionen gegeben.",
-      "url": "https://www.deutschlandfunk.de/explosionen-in-kiew-nach-warnung-vor-russischem-raketenangriff-102.html",
-      "image": "https://bilder.deutschlandfunk.de/ae/5d/ce/de/ae5dcede-a44c-4eb0-95a5-65f0e828387e/russischer-angriff-ukraine-rakete-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Unter Vermittlung der USA - Russland bestätigt Gefangenenaustausch mit der Ukraine noch für dieses Jahr",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-30T00:15:32.000Z",
-      "summary": "Nach der Ukraine hat auch Russland einen weiteren Gefangenenaustausch noch in diesem Jahr bestätigt. Der russische Unterhändler Medinski teilte auf Telegram mit, Mittwoch und Donnerstag sollten je Seite 700 Kriegsgefangene freikommen.",
-      "url": "https://www.deutschlandfunk.de/russland-bestaetigt-gefangenenaustausch-mit-der-ukraine-noch-fuer-dieses-jahr-102.html",
-      "image": "https://bilder.deutschlandfunk.de/95/8b/f6/29/958bf629-73fd-4dc0-a18c-a91ff7e260bb/gefangenenaustausch-ukraine-russland-108-768x768.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Umwelt - Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-30T00:15:32.000Z",
-      "summary": "Stellvertretend für die Energiepolitik der Bundesregierung übergibt der Naturschutzbund Deutschland heute den Negativpreis \"Dinosaurier des Jahres\" an Wirtschaftsministerin Reiche.",
-      "url": "https://www.deutschlandfunk.de/negativpreis-dinosaurier-des-jahres-an-wirtschaftsministerin-reiche-100.html",
-      "image": "https://bilder.deutschlandfunk.de/c1/69/ce/dc/c169cedc-bf07-4e1a-bd88-405f6a14fbe2/katharina-reiche-106-1920x1920.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/article6b344a865a25007e0a370aa1/silvester-feuerwerk-gefaehrden-einsatzkraefte-kinder-unbeteiligte-vizekanzler-klingbeil-warnt-v",
@@ -792,17 +858,6 @@
       "image": "https://images.welt.de/6b344165a11b8fcd3184e45c/7636c36bfadfe5c6c352208dffccf94c/ci23x11-w1200/dpa-com-261227-935-1830801-jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.welt.de/wissenschaft/article6b33ee132e7f6136c9ba8459/negativpreis-naturschutzbund-verleiht-dinosaurier-des-jahres-an-bundesregierung.html",
-      "topic": "Schlagzeilen",
-      "title": "Naturschutzbund verleiht „Dinosaurier des Jahres“ an Bundesregierung",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-29T23:14:54.000Z",
-      "summary": "Der Nabu kürt die Energiepolitik der Bundesregierung zum „Dinosaurier des Jahres“. Wirtschaftsministerin Katherina Reiche erhält den Negativpreis stellvertretend.",
-      "url": "https://www.welt.de/wissenschaft/article6b33ee132e7f6136c9ba8459/negativpreis-naturschutzbund-verleiht-dinosaurier-des-jahres-an-bundesregierung.html",
-      "image": "https://images.welt.de/6b33ee132e7f6136c9ba8459/8d2efd487d2d6e3d8cff6742c4c8469b-master/ci23x11-w1200/gyi-2308676939-jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.zdfheute.de/panorama/kultur-jahresrueckblick-gta-wetten-dass-musik-kunst-100.html",
       "topic": "Schlagzeilen",
       "title": "Von Urin bis Selbstliebe: Das war das kulturelle Jahr 2026",
@@ -812,28 +867,6 @@
       "summary": "Kunst hat etwas mit Urin zu tun, ein viraler Song ermutigt zur Selbstliebe, eine Frau verzaubert die ganze Welt und ein Zwillingspaar Deutschland. Unsere Kultur-Highlights 2026.",
       "url": "https://www.zdfheute.de/panorama/kultur-jahresrueckblick-gta-wetten-dass-musik-kunst-100.html",
       "image": "https://www.zdfheute.de/assets/rayan-djima-blumengarten-100~384x216?cb=1797871818354"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-flugaufsichtsbehoerde-gibt-luftraum-ueber-kuba-wieder-weitgehend-frei-faz-19444916.ht",
-      "topic": "Schlagzeilen",
-      "title": "USA unter Trump: US-Flugaufsichtsbehörde gibt Luftraum über Kuba wieder weitgehend frei",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-29T22:34:10.000Z",
-      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-flugaufsichtsbehoerde-gibt-luftraum-ueber-kuba-wieder-weitgehend-frei-faz-19444916.html",
-      "image": "https://media0.faz.net/image/06c93b99c394/w5387h3030x0y281/202612/50973d2c-c86e-46b6-8b52-e0528fd48112/arbeiter-raeumen-truemmer-aus.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Alphabet-zieht-US-Boersen-runter-id31687970.html",
-      "topic": "Schlagzeilen",
-      "title": "Anleihenenditen legen zu: Alphabet zieht US-Börsen runter",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-29T22:30:00.000Z",
-      "summary": "An der Wall Street geht es an den letzten Handelstagen des Jahres ruhiger zu als sonst. Impulse setzt unter anderem Alphabet. Die Google-Mutter ist Opfer eines Hacker-Angriffs geworden. Künftige Exportbeschränkungen setzen außerdem den Chipsektor unter Druck.",
-      "url": "https://www.n-tv.de/wirtschaft/Alphabet-zieht-US-Boersen-runter-id31687970.html",
-      "image": "https://www.n-tv.de/img/31687984/1798589017/Img_4_3/250/image.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/us-angriff-kuba-voelkerrecht-100.html",
@@ -869,28 +902,6 @@
       "image": "https://cdn.prod.www.spiegel.de/images/cacabe88-7f93-4420-b3fc-6a8b9b93baa1_w520_r2.08_fpx52_fpy50.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.n-tv.de/sport/Schock-Aus-von-Michael-van-Gerwen-macht-die-Darts-WM-noch-verrueckter-id31687881.html",
-      "topic": "Schlagzeilen",
-      "title": "Ryan Joyce besiegt Ex-Champion: Schock-Aus von Michael van Gerwen macht die Darts-WM noch verrückter",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-29T20:45:02.000Z",
-      "summary": "Nächste Riesen-Sensation bei der Darts-WM: Der dreifache Champion Michael van Gerwen scheitert bereits in Runde drei. Der englische Außenseiter Ryan Joyce besiegt \"MvG\" mit 4:2.",
-      "url": "https://www.n-tv.de/sport/Schock-Aus-von-Michael-van-Gerwen-macht-die-Darts-WM-noch-verrueckter-id31687881.html",
-      "image": "https://www.n-tv.de/img/31687885/1798578119/Img_4_3/250/imago1087597932h.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/politik/Israelisches-Militaer-toetet-offenbar-10-Jaehrige-im-Gazastreifen-id31687898.html",
-      "topic": "Schlagzeilen",
-      "title": "Von Schüssen getroffen: Israelisches Militär tötet offenbar 10-Jährige im Gazastreifen",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-29T20:36:02.000Z",
-      "summary": "Auch nach dem Regierungswechsel in Israel werden im Gazastreifen fast täglich Menschen getötet. Im Norden des Palästinensergebiets wird nun ein Mädchen erschossen. Das israelische Militär erklärt, es habe keine Kenntnis von dem Vorfall.",
-      "url": "https://www.n-tv.de/politik/Israelisches-Militaer-toetet-offenbar-10-Jaehrige-im-Gazastreifen-id31687898.html",
-      "image": "https://www.n-tv.de/img/31687897/1798579024/Img_4_3/250/641520901.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/parteien/id_101595506/geheime-kanzlerwahl-differenzen-zwischen-union-und-spd.html",
       "topic": "Schlagzeilen",
       "title": "Geheime Kanzlerwahl? Differenzen zwischen Union und SPD",
@@ -913,15 +924,15 @@
       "image": "https://images.t-online.de/2026/12/hGootJ8MhCWH/0x107:2048x1152/fit-in/1200x0/der-ukrainische-praesident-wolodymyr-selenskyj-spricht-waehrend-einer-gemeinsamen-pressekonferenz-mit-dem-litauischen-praesidenten-nauseda-und-dem-polnischen-praesidenten-nawrocki-im-praesidentenpalast-in-vilnius-zu-dpa-selenskyj-neue-ballistische-rakete-trifft-ziel-in-russland.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101596644/guantanamo-bay-droht-kuba-mit-einem-vergeltungsschlag-gegen-die-usa-.html",
-      "topic": "Schlagzeilen",
-      "title": "Guantanamo Bay: Droht Kuba mit einem Vergeltungsschlag gegen die USA?",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-29T16:41:48.000Z",
-      "summary": "Die USA haben Kuba angegriffen. Doch auf der Insel sind Tausende amerikanische Soldaten stationiert. Ihr Militärstützpunkt könnte nun selbst zum Ziel werden.",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101596644/guantanamo-bay-droht-kuba-mit-einem-vergeltungsschlag-gegen-die-usa-.html",
-      "image": "https://images.t-online.de/2026/12/m1phLi6k-vGd/0x281:3898x2193/fit-in/1200x0/december-25-2026-west-palm-beach-fl-usa-west-palm-beach-fl-december-25-2026-a-u-s-marine-corps-mv-22b-osprey-assigned-to-marine-helicopter-squadron-one-hmx-1-tail-number-03-sits-parked-with-its-rotor-blades-folded-on-the-tarmac-at-president-donald-j-trump-international-airport-djt-in-west-palm-beach-florida-on-christmas-day-december-25-2026-the-presidential-support-aircraft-remains-staged-as-part-of-heightened-holiday-security-surrounding-president-donald-trump-s-south-florida-visit-a.jpg"
+      "id": "Lokales:https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEpYVGlmOEJaalRrZjNSSHhmZ3lJeUl2emdxUUlhV1NtX1I1WmF0czZRZkpnSEZ1YkItY2hYZXlKZ3ltbG1ZOW9Mc0FROVQ3ZG10cHo0SElGU3duSWh2aWx",
+      "topic": "Lokales",
+      "title": "Verkehr: Wiesbaden: Unfall mit E-Scooter endet im Krankenhaus",
+      "source": "DIE ZEIT",
+      "feed": "Wiesbaden",
+      "date": "2026-12-30T01:29:43.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcEpYVGlmOEJaalRrZjNSSHhmZ3lJeUl2emdxUUlhV1NtX1I1WmF0czZRZkpnSEZ1YkItY2hYZXlKZ3ltbG1ZOW9Mc0FROVQ3ZG10cHo0SElGU3duSWh2aWx3M0ZVX0RXQUZlekp3ZUlxU0FGU0N4SE85eFgtQm9zeFlVSGd6QldJZUxQNmRZVHc?oc=5",
+      "image": ""
     },
     {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/30/e-scooter-fahrer-prallt-gegen-auto-in-schierstein-und-zieht-sich-schwere-verletzungen-zu/",
@@ -933,17 +944,6 @@
       "summary": "An der Kreuzung Saarstraße Ecke Stielstraße ist es am Mittwochabend, 29. Dezember, um etwa 19:30 Uhr zu einem schweren Verkehrsunfall zwischen einem E-Scooter und einem Pkw gekommen. Ein 29 Jahre alten Mann aus Wiesbaden wurde dabei schwer verletzt. Nach bishe",
       "url": "https://wiesbadenaktuell.de/2026/12/30/e-scooter-fahrer-prallt-gegen-auto-in-schierstein-und-zieht-sich-schwere-verletzungen-zu/",
       "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Verkehrsunfall_Pkw_gegen_-E-Scooter_Saarstrasse_Ecke_Stielstrasse_Wiesbaden-Schierstein_29_12_2026_07.jpg"
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMiekFVX3lxTE0xemVsM285ZEdoX2lYNUV6ZTV4LXl1c1pUUTFPWUNVZGVyYXNHd3ZqWHZCRndKRmdvWlRhT3k2TGx6ekR5bUhGenI5ajR2eHJWMHNmaGE5ZjZ6ajRZazE4Y2c",
-      "topic": "Lokales",
-      "title": "Buslinie 24 in Wiesbaden: Zwei Ersatzhalte in Kloppenheim",
-      "source": "Netz Trends",
-      "feed": "Wiesbaden",
-      "date": "2026-12-29T22:14:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xemVsM285ZEdoX2lYNUV6ZTV4LXl1c1pUUTFPWUNVZGVyYXNHd3ZqWHZCRndKRmdvWlRhT3k2TGx6ekR5bUhGenI5ajR2eHJWMHNmaGE5ZjZ6ajRZazE4Y2ctQVgzMnNvV0NwRXctWUVVeHZxWlZ2OE1R?oc=5",
-      "image": ""
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlVGZ3NpeUdEUm9PVnIwSW1YY0tNMmZpMWw1VGd0Z1N0a2dPUHB0MENEelFRZk14MWJlejBRQ3U4YUt1TDhyV2J4anRxX1ZmUVJad3g3YnBJTkoybW5ya1Z",
@@ -1252,6 +1252,17 @@
       "summary": "Im Zuge der anhaltenden Kanalbaumaßnahme wird die Tiefenthaler Straße zwischen dem Konrad-Adenauer-Ring und der Mosbacher Straße von Montag, 11. Januar, bis voraussichtlich Sonntag, 21. Februar, voll gesperrt.",
       "url": "https://www.wiesbaden.de/pressemitteilungen/pressereferat/2026/dezember/sperrung-der-tiefenthaler-strasse-in-suedost",
       "image": ""
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html",
+      "topic": "Politik",
+      "title": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-30T02:20:25.000Z",
+      "summary": "Welche Ziele verfolgt die US-Regierung in Kuba? Präsident Trump hatte in den letzten Monaten des Öfteren mit der Übernahme des Inselstaats gedroht. Laut Außenminister Rubio ist das aber nicht der Plan.",
+      "url": "https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html",
+      "image": "https://www.n-tv.de/img/31688113/1798600419/Img_4_3/250/image.jpg"
     },
     {
       "id": "Politik:https://www.n-tv.de/politik/Israelisches-Militaer-toetet-offenbar-10-Jaehrige-im-Gazastreifen-id31687898.html",
@@ -1573,17 +1584,6 @@
       "image": "https://www.compact-online.de/wp-content/uploads/2024/04/Untergang_Wirtschaft_Schiff.jpg"
     },
     {
-      "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-      "topic": "Politik",
-      "title": "Wahl des Bundespräsidenten: BSW schickt Ex-General Kujat ins Rennen",
-      "source": "Tagesschau Politik",
-      "feed": "Tagesschau Politik",
-      "date": "2026-12-29T07:58:31.000Z",
-      "summary": "Das BSW stellt einen eigenen Kandidaten für die Wahl des Bundespräsidenten oder der Bundespräsidentin im Februar auf: Harald Kujat. Der Ex-Generalinspekteur der Bundeswehr dürfte aber nur geringe Chancen haben.",
-      "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-kujat-bundespraesident-100.html",
-      "image": "https://images.tagesschau.de/image/db4d0359-9c50-4d59-be6d-dd5d613b2e9f/AAABlgdRim0/AAABnSSvrFg/16x9-big/kujat-101.jpg?width=1920"
-    },
-    {
       "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101596822/erpo-insolvenz-trifft-moebelwerk-nach-74-jahren-made-in-germany-.html",
       "topic": "Wirtschaft",
       "title": "Erpo: Insolvenz trifft Möbelwerk nach 74 Jahren \"Made in Germany\"",
@@ -1694,15 +1694,15 @@
       "image": "https://images.t-online.de/2026/10/KjMLeG43jdvH/0x323:6192x3483/fit-in/1200x0/image.jpg"
     },
     {
-      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/steuern-recht/steuererklaerung/id_101582218/2027-beachten-bei-steuererklaerung-fuer-2026-aenderungen-und-neue-freibetraege.html",
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/geldanlage/geldtipps/id_80357802/geld-anlegen-mit-diesen-tipps-gelingt-anfaengern-der-einstieg.html",
       "topic": "Wirtschaft",
-      "title": "2027 beachten bei Steuererklärung für 2026: Änderungen und neue Freibeträge",
+      "title": "Geld anlegen: Mit diesen Tipps gelingt Anfängern der Einstieg",
       "source": "t-online Wirtschaft",
       "feed": "t-online Wirtschaft",
-      "date": "2026-12-29T15:26:33.000Z",
-      "summary": "2027 müssen viele Bürger die Steuererklärung für 2026 einreichen. Die gestaltet sich jedoch etwas anders als im Jahr zuvor. Was Sie wissen sollten.",
-      "url": "https://www.t-online.de/finanzen/ratgeber/steuern-recht/steuererklaerung/id_101582218/2027-beachten-bei-steuererklaerung-fuer-2026-aenderungen-und-neue-freibetraege.html",
-      "image": "https://images.t-online.de/2026/12/UjAbl8wnL3Lo/0x167:2120x1192/fit-in/1200x0/eine-frau-notiert-etwas-symbolbild-fuer-die-steuererklaerung-2026-gelten-einige-neue-regeln.jpg"
+      "date": "2026-12-29T15:24:41.000Z",
+      "summary": "In Aktien investieren um Vermögen aufzubauen: Was sollten Einsteiger darüber wissen? Wir geben hilfreiche und wichtige Tipps für Aktienanlagen.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/geldanlage/geldtipps/id_80357802/geld-anlegen-mit-diesen-tipps-gelingt-anfaengern-der-einstieg.html",
+      "image": "https://images.t-online.de/2021/05/88220816v2/0x100:1920x1080/fit-in/1200x0/kassensturz-mit-dem-taschenrechner-bevor-sie-geld-in-aktien-anlegen-sollten-sie-eine-bestandsaufnahme-ihrer-finanzen-machen.jpg"
     },
     {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/galeria-insolvenz-106.html",
@@ -1914,25 +1914,25 @@
       "image": "https://www.n-tv.de/img/31684049/1798469124/Img_4_3/250/583752392.jpg"
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLXlDdWI4UzFJZGFzNDhqMjhtbS04S2ZyYjJSTS1BS1BRRlB5ZW15Yi1vVE0wcGhNODJzdUVucFdHV1NLUktiSm1uZFU1NzQzd1p0QmNTRU9lbl",
-      "topic": "Rente & Soziales",
-      "title": "„Es droht ein historisches Versagen“, warnt der Chef der Rentenkommission",
-      "source": "WELT",
-      "feed": "Google News Rente",
-      "date": "2026-12-30T01:21:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLXlDdWI4UzFJZGFzNDhqMjhtbS04S2ZyYjJSTS1BS1BRRlB5ZW15Yi1vVE0wcGhNODJzdUVucFdHV1NLUktiSm1uZFU1NzQzd1p0QmNTRU9lbldfTENrYTBnc1c0MTN4aWxlOWJLTGtqWGZBMTVqNE9TTzhReUF0eUdpZG5NaHhXNDNGbVFnOEFFWlpucnc5MFBUbUVIOFpXbnN2TmQ4U01jSXlYWVNKLVR2SHpkX3A2bVVsdVRVaWNQU0tTTHdZNFdCQWlXZWtxUUtMckdUR3NqcFY2VTFMTnFfLW5vZS10?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUnRfdVlrQndzSzI2RzlBdDZneVZjNk9yaVh2RmtDRmNVQ3NmcGxGTWFNUGdvaldxcmE4QXNZTTdyYlJvOThRRklPc3RaVm5YZVNXM2RoVFJmNl",
       "topic": "Rente & Soziales",
       "title": "Bürgergeld-Reform: Nahles sieht Erfolge beim Jobturbo – Zahl der Flüchtlinge in Grundsicherung sinkt",
       "source": "WELT",
       "feed": "Google News Rente",
-      "date": "2026-12-30T00:25:55.000Z",
+      "date": "2026-12-30T02:01:24.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOUnRfdVlrQndzSzI2RzlBdDZneVZjNk9yaVh2RmtDRmNVQ3NmcGxGTWFNUGdvaldxcmE4QXNZTTdyYlJvOThRRklPc3RaVm5YZVNXM2RoVFJmNlBnT0ZWUmxTQXFOZFFIYnBLTzFneThfVU9HSHhxZHc5VFJseE1jWERIWS15N0hHdEFoTVVHcFp4X01zYVBiRnRtTHIzZU9oUjFvZDlGX1lxampwSUZ5dmxMVVNwb2JscHVDNkxad05RejVTOVJTR0twUFMzeXpneFpyU0c0SnNadk9mVW1ZUDhVeWZkR3RadEE0eVY0Y1hna2p6Z1F4N2Fhbw?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLXlDdWI4UzFJZGFzNDhqMjhtbS04S2ZyYjJSTS1BS1BRRlB5ZW15Yi1vVE0wcGhNODJzdUVucFdHV1NLUktiSm1uZFU1NzQzd1p0QmNTRU9lbl",
+      "topic": "Rente & Soziales",
+      "title": "„Es droht ein historisches Versagen“, warnt der Chef der Rentenkommission",
+      "source": "WELT",
+      "feed": "Google News Rente",
+      "date": "2026-12-30T01:31:39.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLXlDdWI4UzFJZGFzNDhqMjhtbS04S2ZyYjJSTS1BS1BRRlB5ZW15Yi1vVE0wcGhNODJzdUVucFdHV1NLUktiSm1uZFU1NzQzd1p0QmNTRU9lbldfTENrYTBnc1c0MTN4aWxlOWJLTGtqWGZBMTVqNE9TTzhReUF0eUdpZG5NaHhXNDNGbVFnOEFFWlpucnc5MFBUbUVIOFpXbnN2TmQ4U01jSXlYWVNKLVR2SHpkX3A2bVVsdVRVaWNQU0tTTHdZNFdCQWlXZWtxUUtMckdUR3NqcFY2VTFMTnFfLW5vZS10?oc=5",
       "image": ""
     },
     {
@@ -2579,7 +2579,7 @@
       "title": "Huawei Watch Fit 5 Pro im Angebot: Günstige Alternative zur Apple Watch Ultra",
       "source": "n-tv.de",
       "feed": "Huawei",
-      "date": "2026-12-30T01:18:34.000Z",
+      "date": "2026-12-30T02:18:41.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSFl0ZDBnM2JwaUl1czBhUjNJMF9xelhZTUVHQ3BwMVdjMlAwRThyWkpQTE96TFQ5OGxsX2hXWnNwWmF5UTFsb25QMkJ0MlM3Q0JMcUU3UjF6MUNtNnVlVi1VU01qdWh4UlE4UmVJNG1TcGlvS2xBLXlINjVyU0FaUU9oUFpoeDZOV1U2ZEdFeEtqZlNLeDM3dm9aR3JDUDVfbEc3d3hYQjVtNm5RbldFdTB1YXR0T1RUbVBZSGNEUEpiZ2xzSUtMaFJ2WlA3TWs?oc=5",
       "image": ""
@@ -2684,17 +2684,6 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMic0FVX3lxTE9NX0gwTTZFTHRINHFnb2g1RklNSl9aUDVaYzM5cEtFV2xmcDRsX2g5T255ZzY4RXNILUktQjU2WjRkT0xPeGs3TUxiZkRYdm1CSVNXYWV1X0loY2gxaV",
-      "topic": "Honor Huawei",
-      "title": "Samsung Galaxy M56 vs Honor Magic7 Lite",
-      "source": "NeoTeo",
-      "feed": "Honor",
-      "date": "2026-12-26T14:42:38.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NX0gwTTZFTHRINHFnb2g1RklNSl9aUDVaYzM5cEtFV2xmcDRsX2g5T255ZzY4RXNILUktQjU2WjRkT0xPeGs3TUxiZkRYdm1CSVNXYWV1X0loY2gxaVpQWmNmdmlmVmppQ2Zid0c4T3VIU2s?oc=5",
-      "image": ""
-    },
-    {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXIwN3JNSnJyUFhoWlRqaTVKdTRZcWhyQUh4RXJkWjl4aEpUWU5PTVpfTUdNLUJ0S0hsaXBLWWs3RjZQRzFCUFBNMVBXSGROSkZQaXZKYXpxdkNfbm",
       "topic": "Honor Huawei",
       "title": "Smartwatch-Akku: Xiaomi und Huawei halten im Test 20,8 Tage durch",
@@ -2725,6 +2714,17 @@
       "date": "2026-12-23T13:14:09.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM3pwejRFWnUzYkVOSUhqQkd0ajRtM2FWeHB0bFA4ZWFwaExLTUhGbExPQlU3TjNHQ2gtczNNN1FUY3I0S3VOQ1R2ZWQ1aXZLQUVIeTBPYi14T3FnMXU4RGdrUzRYMDRyWElNSDJteUxFbFp0SkpGbkhzU1k4dEd6VndqanozeHU0VE1iRjRGOW1DQm9CR1JBNzB3?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmZSc1Y4SUlnb2VaYXRYRThXYTliMmwtYndqc2hKcUxQUEJ6aTVwUDJaNGItLW5PTC1oanByYVlCa0RmZVF5VkNFLUFHZlg3T1dnbGJDMk9vNTlOQk",
+      "topic": "Honor Huawei",
+      "title": "Honor Magic9 Pro Max erscheint mit 8.000-mAh-Akku und zwei 200-MP-Kameras",
+      "source": "news.lavx.hu",
+      "feed": "Honor",
+      "date": "2026-12-22T18:16:38.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmZSc1Y4SUlnb2VaYXRYRThXYTliMmwtYndqc2hKcUxQUEJ6aTVwUDJaNGItLW5PTC1oanByYVlCa0RmZVF5VkNFLUFHZlg3T1dnbGJDMk9vNTlOQk5PV1p4Mkc1WE1QQ2dRUmtkZzZVUzlNZE5yUlMzWDZvd2JOTWNGTjNDamd2blJEMWM4ZWhIYWRuSmF0Ykttb2hSdTdIMHZSMU5uM0M?oc=5",
       "image": ""
     },
     {
@@ -3703,17 +3703,6 @@
       "image": "https://xahmz0tc.cloudimg.io/_dev_/we2p/components/webmodules-core/resources/public/img/illustrations/maske-rezepte-blau.png?p=w300"
     },
     {
-      "id": "Brot backen:https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnFWZkZ5d3pJS1VGUms1VUZJcXVLLXNndDMwTEIwM042MXdXa2JEUnNwdS0zZV9Bc1BGTDhKUmJHM3RIQm5pQ2N3UW01bm9MTDQ5czJYVGNyUTd4c3R",
-      "topic": "Brot backen",
-      "title": "Sauerteigbrot Wien: Die besten Bäckereien, Preise und Brot",
-      "source": "wientoday.at",
-      "feed": "Google News Brot backen",
-      "date": "2026-12-10T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWnFWZkZ5d3pJS1VGUms1VUZJcXVLLXNndDMwTEIwM042MXdXa2JEUnNwdS0zZV9Bc1BGTDhKUmJHM3RIQm5pQ2N3UW01bm9MTDQ5czJYVGNyUTd4c3RNSlF4bm5TcWc1VENsem9VdzhpYjc4UnRSREkzR1Z2aHhOcG5wU0ZOdw?oc=5",
-      "image": ""
-    },
-    {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/teufenbacher-roggenbrot/id=67d181093a515908a211b65b",
       "topic": "Brot backen",
       "title": "Teufenbacher Roggenbrot",
@@ -3991,6 +3980,17 @@
       "evergreen": true,
       "summary": "",
       "url": "https://support.sharkninja.de/de/article/OO101EU-Serien-Ninja-Woodfire-Outdoor-Ofen-Bedienungsanleitung-de",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMie0FVX3lxTE1mSDRhejlDSkN1Z1A3cDV6d2ZpSGFJN0xVU3pvRkRiZGp6YXRjdDdrOHZaUnNoWTBmQlgwa1VHdjlrT0NyVWVTZXZjT3NqX19qZmJ1MHRsV0lla3NXbko",
+      "topic": "Gastro/Kita",
+      "title": "Dual Studierende (w/m/d) im Bereich Hotel- / Tourismusmanagement",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-29T23:32:01.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1mSDRhejlDSkN1Z1A3cDV6d2ZpSGFJN0xVU3pvRkRiZGp6YXRjdDdrOHZaUnNoWTBmQlgwa1VHdjlrT0NyVWVTZXZjT3NqX19qZmJ1MHRsV0lla3NXbko3NV9TS05qSnNlZU9iOFJQSGdWcXhaZzdvZC16NA?oc=5",
       "image": ""
     },
     {
@@ -4280,17 +4280,6 @@
       "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hoga-Messe-NuernbergI.avif"
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWZiMjZrUk9wTGlZdnRoQnJ4cUZYUFVJcGhmcmxyNVQ0LWE0OFhRY3ZWcUFpUGdxd2Fab1lrMDhTS1IwTHltaDNraW8yRHFkOEVuVDdrblJTdEhSRE9",
-      "topic": "Gastro/Kita",
-      "title": "Le Clay holt Sternekoch aufs Dach",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-21T07:01:24.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUWZiMjZrUk9wTGlZdnRoQnJ4cUZYUFVJcGhmcmxyNVQ0LWE0OFhRY3ZWcUFpUGdxd2Fab1lrMDhTS1IwTHltaDNraW8yRHFkOEVuVDdrblJTdEhSRE9rSzFScHl4VlpuR3Q4aERiN2ZKNWlqVm9lX29HMHVrQ05jZldJY1lrMkpJdVRONC0zOWlyLWtNNlE?oc=5",
-      "image": ""
-    },
-    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt",
       "topic": "Gastro/Kita",
       "title": "Mittenaar prüft Kita-Essen in Bicken und Ballersbach",
@@ -4533,17 +4522,6 @@
       "image": ""
     },
     {
-      "id": "Smart Home:https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMU1aMFljajJ3OUVrOHBRWC1BaG9xYWVrWXBUVEVkbW9DYmgxc2xkLXI5QzNOS2czdl8wZUdBN2Q2RUNXNUppLS1VODhmRmtITTNna3VVajNWcUg0bXpu",
-      "topic": "Smart Home",
-      "title": "Test des Ultrahuman Ring AIR: sechs Monate an meinem Finger – und sogar meine Gesundheitsdaten in Home Assistant!",
-      "source": "Maison et Domotique",
-      "feed": "Google News Smart Home",
-      "date": "2026-12-28T08:45:04.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMU1aMFljajJ3OUVrOHBRWC1BaG9xYWVrWXBUVEVkbW9DYmgxc2xkLXI5QzNOS2czdl8wZUdBN2Q2RUNXNUppLS1VODhmRmtITTNna3VVajNWcUg0bXpuNFU2ekpBMFFYVDJkZlZWNHZlNDF0LXdMSlgzdG80MGZ2b1Uwc0dsTmJVb1lOQVAxcWI4emd4d19vQVJfVi1vSFdHMzQzYW9GQzIwbDVOakJscW4tV05UbExscUstMzFVVlNHbUN2MnlxQ3pramp4cEhxOUpoWVRGdXQ5S0h0YWdGSDFuSlhLRlpFLXhMVA?oc=5",
-      "image": ""
-    },
-    {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMidEFVX3lxTFBNU01PMTJYeThySkxLRTdtRGZPNkxBVURMby1TUkNQeEFDcU9oa09seFdUdXhTck1Xd3BtMlVPX2U5b0hxT0Y3c2VteVNSRnZKeHhDeDNSX3dTQjZZZEF6",
       "topic": "Smart Home",
       "title": "Smart Home mit MCP steuern: Homey & Home Assistant",
@@ -4651,6 +4629,17 @@
       "date": "2026-12-24T12:00:51.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSl9kelRDak9jeWRlLTJqUHp4VHUyYzRPNGY2Qmk0QUxTajJ0VkR2RjJMYXM0MndHSDhnUTN1NWh5VVRMU19YMkZXbHpOWHZfWEFWbGVlamEybmV5d0JnN0t4RnR6X2IyZExCeDFkYXhTeGxNUUNsQldZQ0E2Q2dheHNlalBmWFdtRHRQbzZha2pCNjJXVkwzeHYwXzVSNWVfV25r?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Smart Home:https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVFYZFhEMXdRWGhKMGl6VnNWY0g2enVUcVpyZnpRWFJDR1NMV0UwT0paSUN1ZUhlNUpFbUFvOEtKc2FqTzB1MkgzNnoxb2JjWXQ4Z0JuSnRrTExIREJR",
+      "topic": "Smart Home",
+      "title": "Blick ins Heft c’t 1/2027: Smart Home ohne Cloud",
+      "source": "heise online",
+      "feed": "Google News Smart Home",
+      "date": "2026-12-24T11:02:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVFYZFhEMXdRWGhKMGl6VnNWY0g2enVUcVpyZnpRWFJDR1NMV0UwT0paSUN1ZUhlNUpFbUFvOEtKc2FqTzB1MkgzNnoxb2JjWXQ4Z0JuSnRrTExIREJRTWh1akhwaFVwSFhZeFJtZ09XTnJPMjFPTnNWUjZlOWJMNkVJZEoyekI5TTBGSExiaVBSNjlY?oc=5",
       "image": ""
     },
     {
@@ -4896,17 +4885,6 @@
       "image": ""
     },
     {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnp5bTBTS2tOQ0tITTdfWFRncEF1elUwazF2WGZzN0FVendaRTNxS0hUNnptUFp3d29NaHk3ODlzV3dwbXNZRFV1dVl2WFhMQzlqUjlRdllIcjFhN3",
-      "topic": "Android Auto",
-      "title": "Das neue Android Auto ist da – und so testet man es schon jetzt",
-      "source": "PC Games Hardware",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-21T12:15:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnp5bTBTS2tOQ0tITTdfWFRncEF1elUwazF2WGZzN0FVendaRTNxS0hUNnptUFp3d29NaHk3ODlzV3dwbXNZRFV1dVl2WFhMQzlqUjlRdllIcjFhN3BSbzNZYzEwbUFRY0hXVmRrbVV4T1hKMEJhb3BIb0xFUEh4NUJBem1xaURqSHVuRV9WQTVGOWpQSHlNdGp2NzRXV1NfYm4yTnVlRmFxWVBJVWZYYnRCcUJGckRaNFpjYjFR?oc=5",
-      "image": ""
-    },
-    {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZmlzTklGNGlBN2lxSzEzYWF1ZGpjR05wQllJSHZOSC1PVzRkTXpTbjg3Q093endnc05rdTRMM2NzbkZxc3VXVWx1WHVCS1VkVWNfZ0JvZndLejRWUk",
       "topic": "Android Auto",
       "title": "Lamtto RC38 im Test: Babykamera mit Wireless-Adapter für Carplay & Android Auto",
@@ -4981,6 +4959,28 @@
       "date": "2026-12-20T06:00:03.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNTdsM1ZMX0tHak5sdUtMZ0pkX0ludzYzbUk4X0NyQl9aVDVYV1Y4OHBCWFYzMjdNemhkeEY0bXVNZmE1MWdSRHRLN29xWW1jZ0FlQ1Zxbm9vWlA3X0lkblpGdGllNVdkSHdhX0tGalg3STlrdHd5bUh5UmVzWEJJMU1faDBsN0pHQlpMaF93cUVySmxpejBaZFZaMjdUSzhtcmxOYU9MRGRDdF9lLWFja3MtQ281OEVYU1JBRU5XX2JuNktpS3FoZ2o2XzBBb2I3cFdOR0gweVQ2b0N10gHiAUFVX3lxTFB0T3dDMHhVVExvR2kwdkdvUU9NY1U2RlBJRzNjeE5yWmFxamFyR0U2NDBvaVZWMi1jbTktSGlKZ2htNUF6N1NYRVRac1NyNXlCOGo0eXB0OWpIaWxra241U3gzWEtxWHVkWUp4SzFBNVFEekxEdTJLdWdPT0RyTmQ0dUxMalBaazJjSkNIQTlKRnNjUWszOXhkNGgwX01iWkZEWWs5YTJwcWR4RkExa05qOS1vay1hUV85cHJiVEZhLXkyTWgtM1kzYkJGVDdVejRZbGxGTGpPVTM3TUg4MHJxQ2c?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Android Auto:https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdnA3VmZqSnIydlozem1ROUhFM0dRUjVveXNheU1Ca1pxVGdpODVQcUZsNksxWm5MTGxkRnVuTDhlSkZaWnRRZGxDQ01HYzdERG1wYWtlOUVzSFlfUE",
+      "topic": "Android Auto",
+      "title": "Android Auto: Google startet großes Update mit neuem Launcher, Design und Funktionen (Galerie + Videos)",
+      "source": "GoogleWatchBlog",
+      "feed": "Google News Android Auto",
+      "date": "2026-12-19T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdnA3VmZqSnIydlozem1ROUhFM0dRUjVveXNheU1Ca1pxVGdpODVQcUZsNksxWm5MTGxkRnVuTDhlSkZaWnRRZGxDQ01HYzdERG1wYWtlOUVzSFlfUEpQNlJZS2RoWXJoZktKTXIyNEd0YUg4LTRxNTNOeVJRUEZnYWFwazdYTi1wR1dKRWFhaGZUMnhTZzJBdEctendYa3RzakJSOFIzWXBDc1M3S0dBMXV6b3lUSzk3X3MxUXZGZVpvZWhZY3h1c2VfUkhHdzZicjZ0SNIB2gFBVV95cUxNQzc3V1l1TF9HMXV6VHVfRENLazFhWjIyXzZxTWY4Y3dZZTg0VFR5ejhwUGJlNjM5cW8wV2l5ajdrekowQXQ5NWhyUS14VDVRMmRINmFOWG1ObjZINUlYd3VvZ2tJcmRwbXMySjNmNV9pbkRZRnYxUHFyVl92bElZVHZFOFJnM193UTVhZFFWZUdHRnhoand0X3I0aTVwaEEtcG4yZVBMUUQ5Y2lqaGt4NFlBR21CRTU0WWxwMVM0cDZpM0QwdlJEaUZMRzU1MUg0V0g5THh3akhkdw?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjJSd0w0Rkh0WTg1RmNkRWJrYVZ0WjBTYi1rOHd2azVpWkhwYmhPY2dPLWV1UFdlMDRiVTJmeEljSldNcTBlMjMwQnpFdmlWTV9nbWp5bG05TTFLQmUtSzN",
+      "topic": "ChatGPT",
+      "title": "Arthur Hayes nennt Anthropic und OpenAI „schlechte Unternehmen“, setzt aber nicht gegen sie",
+      "source": "Yahoo! Finanzen Deutschland",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T01:54:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjJSd0w0Rkh0WTg1RmNkRWJrYVZ0WjBTYi1rOHd2azVpWkhwYmhPY2dPLWV1UFdlMDRiVTJmeEljSldNcTBlMjMwQnpFdmlWTV9nbWp5bG05TTFLQmUtSzN1cEhKRGU4YVBIVXU5MEpxU2dmWUc4aFE4cG5tQmVlZnZiRjdFNzVMamtDc1ZDdUpJYTk4eEE?oc=5",
       "image": ""
     },
     {
@@ -5105,14 +5105,14 @@
       "image": "https://the-decoder.de/wp-content/uploads/2026/07/openai_logo_large_right.png"
     },
     {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMisgJBVV95cUxPc0NDS3ZtaU9QblVDYXJXRFkwaF8xVlplZXBHMlBEWnZDd2otN2NKSGJaSzU2MzlFU0Eya1RSVXBjTk5hZDFZdHk5TGlRTXhLX3JaMUh1QnN3b2dtSlExQ0t",
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2ZwX2JBQ2lBMlo2aHAzejZsXzU4S3FIMUlVM0hLdEtLREREODU1Q0F1OGNCOUVLYWt2SUlUb2VMSGxOUTcyTzRyRGdtWDJ2LTE4cEJmaGZLX2h1bzdvd3p",
       "topic": "ChatGPT",
       "title": "Macht ChatGPT uns dumm? Was die Forschung tatsächlich zeigt",
       "source": "PC Games Hardware",
       "feed": "Google News ChatGPT",
       "date": "2026-12-29T09:45:00.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPc0NDS3ZtaU9QblVDYXJXRFkwaF8xVlplZXBHMlBEWnZDd2otN2NKSGJaSzU2MzlFU0Eya1RSVXBjTk5hZDFZdHk5TGlRTXhLX3JaMUh1QnN3b2dtSlExQ0tNVDVqcWdaS080U0xoWmJnYUZuTWppMUM5WG9QTE5Tb29WQ0ltVjB6aUNvMmZ3ZG1UOFdMY0k0bXN3QlJpTDgyWS1KaWJJTF9wY21Uak12OTFDODFHbklYdkYxLWpCZnR0WVFKNHprenFUV0RpY3AwVUJSUXgzN2JWMjlsem1hQXZRMXQ1Unl3U25SMDRRakZENllnMXVOSWc5Q2dycUpkY2YtSlRmQ3JERDlvcWhjVG1SdHphMk9VUzJuSzUyMWRwUi1QYnNJZ2ZjekZ3LUlwWnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2ZwX2JBQ2lBMlo2aHAzejZsXzU4S3FIMUlVM0hLdEtLREREODU1Q0F1OGNCOUVLYWt2SUlUb2VMSGxOUTcyTzRyRGdtWDJ2LTE4cEJmaGZLX2h1bzdvd3pSLUVibTRmeUVGWWJzb1ZWRHNybjlpRXZBNGQ2bDBxNHc4OWhLZGpuY3hCTVV2SWp1V2lRdE9VakdzTXdnY01HR0Y1OUVWSXdCUWg4YXVNMmZaYmlzSzkzdWNDWFJwWkNLMEE?oc=5",
       "image": ""
     },
     {
@@ -5136,17 +5136,6 @@
       "summary": "OpenAI lässt iPhone- und iPad-Apps jetzt mit Codex Cloud direkt im Browser entwickeln und ausprobieren. Die interaktive Live-Vorschau läuft in ChatGPT Plus, Pro und Business ohne Xcode-Einrichtung am Desktop und auf dem iPhone. Android und Apple Watch fehlen, ",
       "url": "https://the-decoder.de/codex-cloud-openai-bringt-interaktive-live-vorschau-fuer-iphone-und-ipad-apps-in-den-browser67495-2/",
       "image": "https://the-decoder.de/wp-content/uploads/2026/12/openai_ios_dev.png"
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMihgFBVV95cUxOVWVlQ243OE9tYzhzVWRxYzUwU2ZoLXk4eEhzVnU3R184ckdEZXk0QXNKWGNzVzBlcDJWOVJFalFsUE9pTUlXVS1JR3NtQVRBZjRCc2xXLUk2bTZlZTdkWFJ",
-      "topic": "ChatGPT",
-      "title": "OpenAI bringt iPhone-Vorschauen für Codex in die Cloud",
-      "source": "remio",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-29T07:34:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVWVlQ243OE9tYzhzVWRxYzUwU2ZoLXk4eEhzVnU3R184ckdEZXk0QXNKWGNzVzBlcDJWOVJFalFsUE9pTUlXVS1JR3NtQVRBZjRCc2xXLUk2bTZlZTdkWFJrdFRJMGFqYk9Pdk1mc0x5RERicE5TUWdSYllIRzljZGJDWnJLdw?oc=5",
-      "image": ""
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMixwFBVV95cUxORVdmQlBEa1lST2dZejFvbm9uUG9FSHQ3cW5tNFVhRlZfVnJCZmpRU2NpZDhEWUZqRThQWmU4ODcxUWJzU2ptaEFDbWxtTENCRUFJa0I1dzBiSF9QUXhSMVF",
@@ -5179,17 +5168,6 @@
       "date": "2026-12-29T05:02:02.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObkFsRVJ1aWZIMW5Gem55Rm83al83NEJLaTVsQUlyeUs0bXdpRjFnTWZCQy1VWDBtSFFDeWw3a3hqblBWeURxUzhUY01LTm9ySk1ZemdpWG5KWGsyUzVHcUdlbEdTdTFLdFdWWnpaemt5TkVFX3RoZkFHVU5HV0lMQjJ6T0ZqQXVmQ29pdURsTC1hM1BvMGxBX0NWNV9STnNzQ2lpWXZVUHdyeVNLVzc2WHlOdk1PN2xhV09VWndPdGs5Q0VUdGdPLVNLZEdkblNLTnp3ekV0S09lOXlJQ3lF?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTNjTWZ3amJ1ZVVqaEh6MHRpdFN5UDljcF8zdnhmdU5OR2c0NnlFTS1USjFySWhUdXFoRVhCdnBoYl9ZUHNVbjZ6NHVfZEhaQWI3cUVJYkdhSUFoSlFNTlh",
-      "topic": "ChatGPT",
-      "title": "Bildung: ChatGPT bei Hausaufgaben: sinnvoll oder problematisch?",
-      "source": "Nau.ch",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-29T04:00:41.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcTNjTWZ3amJ1ZVVqaEh6MHRpdFN5UDljcF8zdnhmdU5OR2c0NnlFTS1USjFySWhUdXFoRVhCdnBoYl9ZUHNVbjZ6NHVfZEhaQWI3cUVJYkdhSUFoSlFNTlhadF9PT2NuUG9VU0ZaakQyczlaR1B1X1hPZm1VX0h6VDdhMU1fWmRrbnRtTlRaSjlmNE83UlAzaUtUOXpIX1kzUmFYd1RpRTBId3BrT0lVbw?oc=5",
       "image": ""
     },
     {
@@ -5311,6 +5289,17 @@
       "date": "2026-12-28T15:55:09.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQOE84ZFFxOXhURUhPa1dvYzZ3U1ZqM0lZcVVQMktaNWRKZU5uSTZKTHRaWjNEQWw4S0g2M2dPUWYtV2haLVlTQ01aRU9Gc1RIVVRydzNKOVVsMUlXdTU3R283MU50RF9YVjdGSUdOWlJxMjRCSmx0b3R5c3BqcWRnSGZGbHlYZw?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nMExSOUlxdG56WUgwNXBYRGRlNDF6VU9LeUZJMUtmU3VzaE5URVhuVms1SXJIZzAxTl9qMlFNZlNrTzJ2ZGl3dzRxcEd6SWlNZDE4?oc=5",
+      "topic": "ChatGPT",
+      "title": "Aktivieren Sie diese ChatGPT-Funktion jetzt: Erleben Sie AGI im Voraus – Dringende Empfehlung für KI-Nutzer",
+      "source": "36Kr",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-28T15:28:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nMExSOUlxdG56WUgwNXBYRGRlNDF6VU9LeUZJMUtmU3VzaE5URVhuVms1SXJIZzAxTl9qMlFNZlNrTzJ2ZGl3dzRxcEd6SWlNZDE4?oc=5",
       "image": ""
     }
   ]
