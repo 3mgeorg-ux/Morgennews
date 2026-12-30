@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-30T03:24:34.083Z",
-  "checkedAt": "2026-12-30T03:24:34.083Z",
+  "generatedAt": "2026-12-30T03:42:40.037Z",
+  "checkedAt": "2026-12-30T03:42:40.037Z",
   "maxPerTopic": 30,
   "totalArticles": 424,
   "topics": [
@@ -29,8 +29,8 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 57,
-          "accepted": 57
+          "entries": 58,
+          "accepted": 58
         },
         {
           "name": "Deutschlandfunk",
@@ -184,8 +184,8 @@
         {
           "name": "Tagesschau Wirtschaft",
           "ok": true,
-          "entries": 22,
-          "accepted": 22
+          "entries": 23,
+          "accepted": 23
         },
         {
           "name": "Deutschlandfunk Wirtschaft",
@@ -301,14 +301,14 @@
         {
           "name": "Honor",
           "ok": true,
-          "entries": 34,
-          "accepted": 15
+          "entries": 35,
+          "accepted": 16
         },
         {
           "name": "Huawei",
           "ok": true,
           "entries": 100,
-          "accepted": 58
+          "accepted": 59
         }
       ]
     },
@@ -399,8 +399,8 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 84,
-          "accepted": 62
+          "entries": 83,
+          "accepted": 61
         }
       ]
     },
@@ -529,8 +529,8 @@
         {
           "name": "Google News Smart Home",
           "ok": true,
-          "entries": 49,
-          "accepted": 30
+          "entries": 50,
+          "accepted": 31
         }
       ]
     },
@@ -548,8 +548,8 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 51,
-          "accepted": 38
+          "entries": 50,
+          "accepted": 37
         }
       ]
     },
@@ -586,7 +586,7 @@
           "name": "Google News ChatGPT",
           "ok": true,
           "entries": 100,
-          "accepted": 92
+          "accepted": 91
         }
       ]
     }
@@ -594,13 +594,46 @@
   "sourceBackoffUntil": {},
   "articles": [
     {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Netanjahu-raeumt-Staatsresidenz-vorerst-nicht-id31688126.html",
+      "topic": "Schlagzeilen",
+      "title": "Eisenkot hat andere Unterkunft: Netanjahu räumt Staatsresidenz vorerst nicht",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T03:31:17.000Z",
+      "summary": "Israels neuer Ministerpräsident Eisenkot kann nicht in seine vorübergehende Dienstwohnung einziehen. Die wird noch von seinem Vorgänger Netanjahu blockiert - allerdings nicht ganz freiwillig.",
+      "url": "https://www.n-tv.de/politik/Netanjahu-raeumt-Staatsresidenz-vorerst-nicht-id31688126.html",
+      "image": "https://www.n-tv.de/img/31688202/1798604838/Img_4_3/250/image.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-30T03:28:15.000Z",
+      "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+      "image": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b347514a11b8fcd3184e4d4/mark-rutte-immer-einen-schritt-voraus-bleiben-nato-ruestet-sich-gegen-russische-atomwaffen-im-weltr",
+      "topic": "Schlagzeilen",
+      "title": "„Immer einen Schritt voraus bleiben“ – Nato rüstet sich gegen russische Atomwaffen im Weltraum",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-30T03:23:09.000Z",
+      "summary": "Man werde auch im Weltraum tun, was nötig ist, sagt Nato-Generalsekretär Rutte zu möglichen russischen Plänen, Atomwaffen im Weltraum zu stationieren. Russland weist die Vorwürfe zurück.",
+      "url": "https://www.welt.de/politik/ausland/article6b347514a11b8fcd3184e4d4/mark-rutte-immer-einen-schritt-voraus-bleiben-nato-ruestet-sich-gegen-russische-atomwaffen-im-weltraum.html",
+      "image": "https://images.welt.de/6b347514a11b8fcd3184e4d4/a8d7323166d13b0ece788529b0a6fce0/ci23x11-w1200/2026-12-02t161758z-856702976-rc2szoakrvet-rtrmadp-3-nato-diplomacy-jpg"
+    },
+    {
       "id": "Schlagzeilen:https://www.welt.de/wirtschaft/article6b3474ff5a25007e0a370b19/achim-truger-wirtschaftsweiser-haelt-erhoehung-von-einkommen-oder-mehrwertsteuer-kaum-fuer-vermeidbar.ht",
       "topic": "Schlagzeilen",
       "title": "Wirtschaftsweiser hält Erhöhung von Einkommen- oder Mehrwertsteuer kaum für vermeidbar",
       "source": "WELT",
       "feed": "WELT",
       "date": "2026-12-30T03:14:35.000Z",
-      "summary": "Ab 2028 sind Haushaltslöcher zu erwarten. Nur Steuererhöhungen bringen schnell und ausreichend „Volumina“, um diesen Finanzbedarf zu decken, befürchtet der Wirtschaftsweise Achim Truger.",
+      "summary": "Ab 2028 sind Haushaltslöcher zu erwarten. Nur Steuererhöhungen bringen schnell und ausreichend „Volumina“, um diesen Finanzbedarf zu decken, befürchtet Truger. Nicht jede Lösung sei allerdings gerecht.",
       "url": "https://www.welt.de/wirtschaft/article6b3474ff5a25007e0a370b19/achim-truger-wirtschaftsweiser-haelt-erhoehung-von-einkommen-oder-mehrwertsteuer-kaum-fuer-vermeidbar.html",
       "image": "https://images.welt.de/6b3474ff5a25007e0a370b19/34fa49f6ff848157b11cc320a653ced2/ci23x11-w1200/2025-11-12t134735z-972738085-rc21vhaz6100-rtrmadp-3-germany-economy-jpg"
     },
@@ -759,17 +792,6 @@
       "image": "https://images.welt.de/6b3459ce5a25007e0a370ad9/9484b7607824c9af870c5eb427f5ed78/ci23x11-w1200/apdpa-d3661c6b01d34df99fc1dbe78979a67b-jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708500.html",
-      "topic": "Schlagzeilen",
-      "title": "tagesschau in 100 Sekunden",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-30T01:20:59.000Z",
-      "summary": "tagesschau in 100 Sekunden",
-      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708500.html",
-      "image": "https://images.tagesschau.de/image/4c79b71a-b9fc-47c0-9a28-bf6d6e16d6a4/AAABosSHvMA/AAABnSSvrFg/16x9-big/sendungsbild-1849776.jpg?width=1920"
-    },
-    {
       "id": "Schlagzeilen:https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
       "topic": "Schlagzeilen",
       "title": "Leverkusen: Ermittlungen gegen Bewohner, weitere Todesopfer",
@@ -803,17 +825,6 @@
       "image": "https://media0.faz.net/image/0137e0bb2272/w5953h3349x0y568/202612/4bff1a6f-ac9f-4e0f-bd6f-bdc736bf8d47/michael-van-gerwen-beim-spiel.webp"
     },
     {
-      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Ermittler-zerschlagen-internationalen-Prostitutionsring-id31687991.html",
-      "topic": "Schlagzeilen",
-      "title": "Mehr als 50 Opfer: Ermittler zerschlagen internationalen Prostitutionsring",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-30T00:30:29.000Z",
-      "summary": "Nach zweijährigen Ermittlungen gelingt Fahndern ein Schlag gegen den internationalen Menschenhandel. 14 Verdächtige kommen in Haft. Sie sollen über 50 Frauen in Frankreich die Prostitution gezwungen haben. Die Drahtzieher kommen aus Südamerika.",
-      "url": "https://www.n-tv.de/panorama/Ermittler-zerschlagen-internationalen-Prostitutionsring-id31687991.html",
-      "image": "https://www.n-tv.de/img/31687992/1798592964/Img_4_3/250/483893797.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/kriminalitaet/mann-stirbt-nach-polizeischuessen-in-berlin-accg-201814094.html",
       "topic": "Schlagzeilen",
       "title": "Drohte mit Stichwaffe: Mann stirbt nach Polizeischüssen in Berlin",
@@ -845,17 +856,6 @@
       "summary": "Verbotenes Feuerwerk berge große Gefahren, sagt Finanzminister Klingbeil. Das betreffe nicht nur diejenigen, die es verwenden, sondern auch Kinder und Rettungskräfte. Der Zoll ziehe hochgefährliches Feuerwerk aus dem Verkehr.",
       "url": "https://www.welt.de/politik/deutschland/article6b344a865a25007e0a370aa1/silvester-feuerwerk-gefaehrden-einsatzkraefte-kinder-unbeteiligte-vizekanzler-klingbeil-warnt-vor-illegalen-boellern.html",
       "image": "https://images.welt.de/6b344a865a25007e0a370aa1/cad87a63e44730f8cb27ee48cbf3e83e/ci23x11-w1200/dpa-com-261218-935-1817296-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/wirtschaft/article6b3444695a25007e0a370a92/elektroautos-tuerschloss-fehlfunktion-us-behoerde-will-3-7-millionen-tesla-fahrzeuge-pruefen.html",
-      "topic": "Schlagzeilen",
-      "title": "Türschloss-Fehlfunktion – US-Behörde will 3,7 Millionen Tesla-Fahrzeuge prüfen",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-29T23:52:37.000Z",
-      "summary": "Fällt der Strom aus, ist die Tür nicht mehr zu öffnen. Die US-Straßenverkehrs-Aufsicht untersucht einen Fehler in mehreren Tesla-Fahrzeugen. Besonders bei Unfällen kann die Störung zum gefährlichen Problem werden.",
-      "url": "https://www.welt.de/wirtschaft/article6b3444695a25007e0a370a92/elektroautos-tuerschloss-fehlfunktion-us-behoerde-will-3-7-millionen-tesla-fahrzeuge-pruefen.html",
-      "image": "https://images.welt.de/6b3444695a25007e0a370a92/374a7d04b8ba1098b5c5a24770e6e952/ci23x11-w1200/2026-01-28t203111z-2026556375-rc2faja4hvxt-rtrmadp-3-tesla-results-jpg"
     },
     {
       "id": "Schlagzeilen:https://www.spiegel.de/wirtschaft/preissprung-bei-benzin-und-diesel-um-20-bis-25-cent-pro-liter-moeglich-a-8ce1a792-3596-468d-a833-ee53b170d3b1#ref=rss",
@@ -1254,6 +1254,17 @@
       "image": ""
     },
     {
+      "id": "Politik:https://www.n-tv.de/politik/Netanjahu-raeumt-Staatsresidenz-vorerst-nicht-id31688126.html",
+      "topic": "Politik",
+      "title": "Eisenkot hat andere Unterkunft: Netanjahu räumt Staatsresidenz vorerst nicht",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-30T03:31:17.000Z",
+      "summary": "Israels neuer Ministerpräsident Eisenkot kann nicht in seine vorübergehende Dienstwohnung einziehen. Die wird noch von seinem Vorgänger Netanjahu blockiert - allerdings nicht ganz freiwillig.",
+      "url": "https://www.n-tv.de/politik/Netanjahu-raeumt-Staatsresidenz-vorerst-nicht-id31688126.html",
+      "image": "https://www.n-tv.de/img/31688202/1798604838/Img_4_3/250/image.jpg"
+    },
+    {
       "id": "Politik:https://www.n-tv.de/politik/Rubio-USA-wollen-keine-Herrschaft-ueber-Kuba-id31688112.html",
       "topic": "Politik",
       "title": "Richtungswechsel in Washington: Rubio: USA wollen keine Herrschaft über Kuba",
@@ -1551,17 +1562,6 @@
       "image": "https://images.tagesschau.de/image/98180dbe-c7a2-4099-b24a-d4463ea0c659/AAABolUcgy0/AAABnSSvrFg/16x9-big/merz-schweitzer-102.jpg?width=1920"
     },
     {
-      "id": "Politik:https://www.n-tv.de/politik/Was-sich-bei-der-Rente-ab-2027-aendert-id31685475.html",
-      "topic": "Politik",
-      "title": "Erhöhungen und Eintrittsalter: Was sich bei der Rente ab 2027 ändert",
-      "source": "n-tv Politik",
-      "feed": "n-tv Politik",
-      "date": "2026-12-29T08:36:10.000Z",
-      "summary": "Im Juli steigen die Altersbezüge für 21,5 Millionen Menschen um gut vier Prozent. Zugleich arbeitet die schwarz-rote Koalition an einer tiefgreifenden Rentenreform. Der anhaltende Streit um die Rente mit 63 bremst allerdings das Vorhaben.",
-      "url": "https://www.n-tv.de/politik/Was-sich-bei-der-Rente-ab-2027-aendert-id31685475.html",
-      "image": "https://www.n-tv.de/img/31685461/1798529657/Img_4_3/250/imago0891354397h.jpg"
-    },
-    {
       "id": "Politik:https://www.deutschlandfunk.de/zur-lage-in-kuba-interview-mit-legren-velez-menschendecuba-e-v-100.html",
       "topic": "Politik",
       "title": "Exil-Kubaner: Die Menschen in Kuba hoffen auf einen Wandel",
@@ -1582,6 +1582,17 @@
       "summary": "Zitat des Tages: «Erstmals seit drei Jahren überwiegt bei den Deutschen wieder der Pessimismus. Eine exklusive Studie zeigt, wie groß die Sorgen um Wohlstand und Arbeitsplätze inzwischen sind.» (Welt) «Die deutsche Politik kann es nicht: Nicht einmal das von d",
       "url": "https://www.compact-online.de/mit-pessimismus-ins-neue-jahr/",
       "image": "https://www.compact-online.de/wp-content/uploads/2024/04/Untergang_Wirtschaft_Schiff.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+      "topic": "Wirtschaft",
+      "title": "Tankstellen rechnen mit Preissprung nach Silvester",
+      "source": "Tagesschau Wirtschaft",
+      "feed": "Tagesschau Wirtschaft",
+      "date": "2026-12-30T03:28:15.000Z",
+      "summary": "Zum Jahreswechsel dürften Diesel und Benzin deutlich teurer werden. Wer sparen will, sollte schnell noch volltanken, rät der Tankstellenverband.",
+      "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html",
+      "image": "https://images.tagesschau.de/image/dde70305-3dfa-4104-87b7-1c5210298a38/AAABosT9xlY/AAABnSSvrFg/16x9-big/spritpreise-360.jpg?width=1920"
     },
     {
       "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101437238/rente-2027-was-sich-ab-januar-aendert-und-wo-rentnern-einschnitte-drohen.html",
@@ -1903,15 +1914,15 @@
       "image": "https://www.n-tv.de/img/31684311/1798473939/Img_4_3/250/imago0885328197h.jpg"
     },
     {
-      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Lufthansa-Kabinenpersonal-laesst-Tarifpaket-scheitern-id31684030.html",
-      "topic": "Wirtschaft",
-      "title": "Zu magere Gehaltszuwächse?: Lufthansa-Kabinenpersonal lässt Tarifpaket scheitern",
-      "source": "n-tv Wirtschaft",
-      "feed": "n-tv Wirtschaft",
-      "date": "2026-12-28T15:27:40.000Z",
-      "summary": "20.000 Angestellte der größten deutschen Fluggesellschaft sollen mehr Geld bekommen und entlastet werden. Das empfindet zwei Drittel von ihnen als zu wenig. Sie lehnen die Einigung ab. Jetzt geht der Tarifkonflikt von vorn los.",
-      "url": "https://www.n-tv.de/wirtschaft/Lufthansa-Kabinenpersonal-laesst-Tarifpaket-scheitern-id31684030.html",
-      "image": "https://www.n-tv.de/img/31684049/1798469124/Img_4_3/250/583752392.jpg"
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHE0b0t0TEZJdG1VVGJZU0FsVVFEQjFZNHZTSVRKdVJPYjB4Y1pXdkZMX1hQRk9ySVdobm95REhjNDVvQU1VVV91aVRaS180MU1aWktadEJwTz",
+      "topic": "Rente & Soziales",
+      "title": "Leute: IG-Metall-Chef Ott: In der Rente engagiert als Hundeführer",
+      "source": "DIE ZEIT",
+      "feed": "Google News Rente",
+      "date": "2026-12-30T03:15:04.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNHE0b0t0TEZJdG1VVGJZU0FsVVFEQjFZNHZTSVRKdVJPYjB4Y1pXdkZMX1hQRk9ySVdobm95REhjNDVvQU1VVV91aVRaS180MU1aWktadEJwTzU2SXNPQWNvMEZLOEpJSjNrNk1qdmVxNTJJMEdMODd1WEp2YTFKR2NEUV9oSzFFWS1LU3dmXzhhZmVFcmxEQm9n?oc=5",
+      "image": ""
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi6AFBVV95cUxQLXlDdWI4UzFJZGFzNDhqMjhtbS04S2ZyYjJSTS1BS1BRRlB5ZW15Yi1vVE0wcGhNODJzdUVucFdHV1NLUktiSm1uZFU1NzQzd1p0QmNTRU9lbl",
@@ -2088,17 +2099,6 @@
       "summary": "Eine monatliche Bruttorente von rund 1.442 Euro kann 2027 bei einem alleinstehenden Neurentner vollständig ohne Einkommensteuer … „Rente 2027: Bis zu dieser Rentenhöhe zahlen Rentner keine Steuern“ weiterlesen Der Beitrag Rente 2027: Bis zu dieser Rentenhöhe z",
       "url": "https://www.gegen-hartz.de/news/rente-2027-bis-zu-dieser-rentenhoehe-zahlen-rentner-keine-steuern",
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentenbesteuerung-2027.jpeg"
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREtzQjBkOWttT3NPMWJqTHRwU0tiTDRSdDQ3WlpHZnZQMjBORWtydzlWRkw2VjJIWnRTT3pQdl9abndsVndpZmlyeThsVUVvNTJHb1ZqUVVlel",
-      "topic": "Rente & Soziales",
-      "title": "Rentenreform: Minister Schweitzer bekennt sich zur Kapitalrente ab 2028",
-      "source": "WirtschaftsWoche",
-      "feed": "Google News Rente",
-      "date": "2026-12-29T15:45:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPREtzQjBkOWttT3NPMWJqTHRwU0tiTDRSdDQ3WlpHZnZQMjBORWtydzlWRkw2VjJIWnRTT3pQdl9abndsVndpZmlyeThsVUVvNTJHb1ZqUVVlelJpTXNTS2RSS21tMldWako5MjltM0xPbWpQd056c01qbDZlUjFmQ0JJdk85VklsV3lCVENGN2hpU1NoQ0hjM0ZpbWFoRVZaQ2h0ckZPWWhxc3NDWmN1Umlhd1Z1NVNBUFR1RUtiNkZGTjQ?oc=5",
-      "image": ""
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/rentenantrag-kurz-vor-fristende-abgabe-bei-der-krankenkasse-kann-tausende-euro-rente-retten/",
@@ -2684,6 +2684,17 @@
       "image": ""
     },
     {
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMic0FVX3lxTE9NX0gwTTZFTHRINHFnb2g1RklNSl9aUDVaYzM5cEtFV2xmcDRsX2g5T255ZzY4RXNILUktQjU2WjRkT0xPeGs3TUxiZkRYdm1CSVNXYWV1X0loY2gxaV",
+      "topic": "Honor Huawei",
+      "title": "Samsung Galaxy M56 vs Honor Magic7 Lite",
+      "source": "NeoTeo",
+      "feed": "Honor",
+      "date": "2026-12-26T14:42:38.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NX0gwTTZFTHRINHFnb2g1RklNSl9aUDVaYzM5cEtFV2xmcDRsX2g5T255ZzY4RXNILUktQjU2WjRkT0xPeGs3TUxiZkRYdm1CSVNXYWV1X0loY2gxaVpQWmNmdmlmVmppQ2Zid0c4T3VIU2s?oc=5",
+      "image": ""
+    },
+    {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMilAFBVV95cUxOcXIwN3JNSnJyUFhoWlRqaTVKdTRZcWhyQUh4RXJkWjl4aEpUWU5PTVpfTUdNLUJ0S0hsaXBLWWs3RjZQRzFCUFBNMVBXSGROSkZQaXZKYXpxdkNfbm",
       "topic": "Honor Huawei",
       "title": "Smartwatch-Akku: Xiaomi und Huawei halten im Test 20,8 Tage durch",
@@ -2714,17 +2725,6 @@
       "date": "2026-12-23T13:14:09.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM3pwejRFWnUzYkVOSUhqQkd0ajRtM2FWeHB0bFA4ZWFwaExLTUhGbExPQlU3TjNHQ2gtczNNN1FUY3I0S3VOQ1R2ZWQ1aXZLQUVIeTBPYi14T3FnMXU4RGdrUzRYMDRyWElNSDJteUxFbFp0SkpGbkhzU1k4dEd6VndqanozeHU0VE1iRjRGOW1DQm9CR1JBNzB3?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmZSc1Y4SUlnb2VaYXRYRThXYTliMmwtYndqc2hKcUxQUEJ6aTVwUDJaNGItLW5PTC1oanByYVlCa0RmZVF5VkNFLUFHZlg3T1dnbGJDMk9vNTlOQk",
-      "topic": "Honor Huawei",
-      "title": "Honor Magic9 Pro Max erscheint mit 8.000-mAh-Akku und zwei 200-MP-Kameras",
-      "source": "news.lavx.hu",
-      "feed": "Honor",
-      "date": "2026-12-22T18:16:38.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmZSc1Y4SUlnb2VaYXRYRThXYTliMmwtYndqc2hKcUxQUEJ6aTVwUDJaNGItLW5PTC1oanByYVlCa0RmZVF5VkNFLUFHZlg3T1dnbGJDMk9vNTlOQk5PV1p4Mkc1WE1QQ2dRUmtkZzZVUzlNZE5yUlMzWDZvd2JOTWNGTjNDamd2blJEMWM4ZWhIYWRuSmF0Ykttb2hSdTdIMHZSMU5uM0M?oc=5",
       "image": ""
     },
     {
@@ -2816,6 +2816,17 @@
       "image": ""
     },
     {
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1JHa0NtMWtJOTNVMklJVVA5RXhRRG96TDU1azlhOVJNWGZmZ1Q1NHpxNE5tSVJWMVpCdHRQWE0ySkg2ZllGZk9odEhrZ2U0SzVsN20wTjJZVEZlOF",
+      "topic": "Honor Huawei",
+      "title": "Mit der Huawei Watch Air zeigt der Konzern seine laut eigenen Angaben bisher dünnste Smartwatch.",
+      "source": "Heute",
+      "feed": "Huawei",
+      "date": "2026-12-19T17:06:41.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1JHa0NtMWtJOTNVMklJVVA5RXhRRG96TDU1azlhOVJNWGZmZ1Q1NHpxNE5tSVJWMVpCdHRQWE0ySkg2ZllGZk9odEhrZ2U0SzVsN20wTjJZVEZlOFhGUWpQNVgtQVQ1aUFlbk1CQ056Q2QtUGttYVVlX05PTE1IZnNpV3prV1B6bXNrWGZRbEwybTBQZGtiOGFiTjhJZUU?oc=5",
+      "image": ""
+    },
+    {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMisAFBVV95cUxQUGhiWUdXdkFsc0ZKQmtvc3dzdElrTmYwQ2Q2NUZEOTdyekU1MFNoaUlIS1phVFFDc3QtYmlYMmkwS2hScVdQS2RMQkV6RjAyUFVPeUdOakwxcU0tSV",
       "topic": "Honor Huawei",
       "title": "Ultradünne Huawei Watch Air kommt nach Deutschland",
@@ -2887,21 +2898,10 @@
       "title": "Huawei Watch 6: Testsieger bei EKG-Smartwatches mit X-Tap-Messung",
       "source": "BornCity",
       "feed": "Huawei",
-      "date": "2026-12-16T05:14:05.000Z",
+      "date": "2026-12-16T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMFFNd0tMb0dPNml0VmpIZTg5aU1HZ0lRelZPdm5xdHFWVjF2QVpJRWVuT1lpd1k1Mk1FZVJNVndMdUEwdTdwa1hfU2x3eTc4UkRwZHRESzNWMlRjOEFOV0xOaGJJQy1VckNmNjljZC03Q1plVENLdnM5Ymktclk5dkViWmxkOHlLQ1ZTeURCMkhjRmhpeFE?oc=5",
       "image": ""
-    },
-    {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/zwei-wochen-akku-bei-huawei-uhren-aber-zu-welchem-preis/",
-      "topic": "Honor Huawei",
-      "title": "Zwei Wochen Akku bei HUAWEI Uhren – aber zu welchem Preis?",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
-      "date": "2026-12-15T12:10:24.000Z",
-      "summary": "Bis zu 21 Tage Akkulaufzeit – damit wirbt HUAWEI ganz oben auf der Produktseite der Watch GT 7 Pro. In unserem fünfwöchigen Test kam sie im Alltag tatsächlich auf 14 Tage. Klingt nach Knockout für Apple. Aber eine GT mit einer Apple Watch zu vergleichen, heißt",
-      "url": "https://www.huaweiblog.de/news/zwei-wochen-akku-bei-huawei-uhren-aber-zu-welchem-preis/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2025/10/Titelbild_HUAWEI_WatchGT6_Test-1024x591.jpg"
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/die-zehn-meistgelesenen-artikel-des-jahres-2026-das-hat-unsere-leser-bewegt/673585/",
@@ -3234,14 +3234,14 @@
       "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/L1390182.jpg"
     },
     {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMid0FVX3lxTE04SDJjZFhES2JwTmdySnNvR3owTGlERHh6US04UlJlWDhwdjFDc25Sd01ST3lzc2lWZEtFblNUS3lRSzJod19nak9WeWVWYi1kYmpZTDFpMlpNNkg1VTItdmZT",
+      "id": "Kochen:https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTd4NGxBb1VUeE50Ti1rOV9xU2xqWGt2Q1NCckFIRTEtMFBFNXpvXzdMR1d0MjBXRHAxeHNXblFzZ3VoUU9wSXcxNXRKejNBeHpZUnBBMFpGb28yMDZFTE5Z",
       "topic": "Kochen",
-      "title": "Resteessen: Leckere Rezeptideen die der Kühlschrank so hergibt",
-      "source": "SWR",
+      "title": "So kriegen Sie Fasnachtsküchle gebacken: Drei Rezepte für den leckeren Klassiker",
+      "source": "Südkurier",
       "feed": "Google News Kochen",
-      "date": "2026-12-29T23:00:00.000Z",
+      "date": "2026-12-30T03:30:54.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE04SDJjZFhES2JwTmdySnNvR3owTGlERHh6US04UlJlWDhwdjFDc25Sd01ST3lzc2lWZEtFblNUS3lRSzJod19nak9WeWVWYi1kYmpZTDFpMlpNNkg1VTItdmZTcElZUHh3VnByLTFwYWdjUUw2dEtF?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTd4NGxBb1VUeE50Ti1rOV9xU2xqWGt2Q1NCckFIRTEtMFBFNXpvXzdMR1d0MjBXRHAxeHNXblFzZ3VoUU9wSXcxNXRKejNBeHpZUnBBMFpGb28yMDZFTE5ZajY1T3NDcUMycHJuTTdXU3hEVFA0aUUxVlBSN0F4OXc3MllnYy05a1ZlNll2WjZWWm1QWUtNSFlR?oc=5",
       "image": ""
     },
     {
@@ -4522,6 +4522,17 @@
       "image": ""
     },
     {
+      "id": "Smart Home:https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMU1aMFljajJ3OUVrOHBRWC1BaG9xYWVrWXBUVEVkbW9DYmgxc2xkLXI5QzNOS2czdl8wZUdBN2Q2RUNXNUppLS1VODhmRmtITTNna3VVajNWcUg0bXpu",
+      "topic": "Smart Home",
+      "title": "Test des Ultrahuman Ring AIR: sechs Monate an meinem Finger – und sogar meine Gesundheitsdaten in Home Assistant!",
+      "source": "Maison et Domotique",
+      "feed": "Google News Smart Home",
+      "date": "2026-12-28T08:45:04.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMU1aMFljajJ3OUVrOHBRWC1BaG9xYWVrWXBUVEVkbW9DYmgxc2xkLXI5QzNOS2czdl8wZUdBN2Q2RUNXNUppLS1VODhmRmtITTNna3VVajNWcUg0bXpuNFU2ekpBMFFYVDJkZlZWNHZlNDF0LXdMSlgzdG80MGZ2b1Uwc0dsTmJVb1lOQVAxcWI4emd4d19vQVJfVi1vSFdHMzQzYW9GQzIwbDVOakJscW4tV05UbExscUstMzFVVlNHbUN2MnlxQ3pramp4cEhxOUpoWVRGdXQ5S0h0YWdGSDFuSlhLRlpFLXhMVA?oc=5",
+      "image": ""
+    },
+    {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMidEFVX3lxTFBNU01PMTJYeThySkxLRTdtRGZPNkxBVURMby1TUkNQeEFDcU9oa09seFdUdXhTck1Xd3BtMlVPX2U5b0hxT0Y3c2VteVNSRnZKeHhDeDNSX3dTQjZZZEF6",
       "topic": "Smart Home",
       "title": "Smart Home mit MCP steuern: Homey & Home Assistant",
@@ -4629,17 +4640,6 @@
       "date": "2026-12-24T12:00:51.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSl9kelRDak9jeWRlLTJqUHp4VHUyYzRPNGY2Qmk0QUxTajJ0VkR2RjJMYXM0MndHSDhnUTN1NWh5VVRMU19YMkZXbHpOWHZfWEFWbGVlamEybmV5d0JnN0t4RnR6X2IyZExCeDFkYXhTeGxNUUNsQldZQ0E2Q2dheHNlalBmWFdtRHRQbzZha2pCNjJXVkwzeHYwXzVSNWVfV25r?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Smart Home:https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVFYZFhEMXdRWGhKMGl6VnNWY0g2enVUcVpyZnpRWFJDR1NMV0UwT0paSUN1ZUhlNUpFbUFvOEtKc2FqTzB1MkgzNnoxb2JjWXQ4Z0JuSnRrTExIREJR",
-      "topic": "Smart Home",
-      "title": "Blick ins Heft c’t 1/2027: Smart Home ohne Cloud",
-      "source": "heise online",
-      "feed": "Google News Smart Home",
-      "date": "2026-12-24T11:02:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUVFYZFhEMXdRWGhKMGl6VnNWY0g2enVUcVpyZnpRWFJDR1NMV0UwT0paSUN1ZUhlNUpFbUFvOEtKc2FqTzB1MkgzNnoxb2JjWXQ4Z0JuSnRrTExIREJRTWh1akhwaFVwSFhZeFJtZ09XTnJPMjFPTnNWUjZlOWJMNkVJZEoyekI5TTBGSExiaVBSNjlY?oc=5",
       "image": ""
     },
     {
@@ -5215,17 +5215,6 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMirAFBVV95cUxNZUlUdVZ1RXdRX29wZGlqMndkdl9GTGU0OXBBck16M2ZmLWV5R25qRzZCVE1UTVlFVnJfTGx2RkFlaE04SWFVTmh6VWJFU3pDdGR2SGlndE1oNTJ0eFNmTXR",
-      "topic": "ChatGPT",
-      "title": "Cerebras Aktienanalyse: 26 Milliarden Auftragsbestand, 211 Millionen Umsatz – wie viel OpenAI steckt im Kurs von 121 Dollar?",
-      "source": "AktienCheck.de",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-28T20:30:39.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZUlUdVZ1RXdRX29wZGlqMndkdl9GTGU0OXBBck16M2ZmLWV5R25qRzZCVE1UTVlFVnJfTGx2RkFlaE04SWFVTmh6VWJFU3pDdGR2SGlndE1oNTJ0eFNmTXRBSVNEMUl4a0NWVnkwTUdCbzlJb1h3Wlpva3daWUhPa2ljbmFxLWxaamdUMlZpR3RjSVBCZFdnNndoUFhsTEZMNGt6UUhQdF9DSkRD?oc=5",
-      "image": ""
-    },
-    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMingFBVV95cUxOUnV5ejd4OVNpOE9yR2phTVprZlpIMnhUdjBySDhJNEVNc3BFaDVOQ01NQ2IyUy1Fd0U0TWlDV2k4M2EwaFgzdDg3MkxvajlZdl9yYnY4RjhhcnJubGFhdHk",
       "topic": "ChatGPT",
       "title": "ChatGPT Dots: Transkripte bleiben unbegrenzt, Audio wird meist gelöscht",
@@ -5300,6 +5289,17 @@
       "date": "2026-12-28T15:28:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nMExSOUlxdG56WUgwNXBYRGRlNDF6VU9LeUZJMUtmU3VzaE5URVhuVms1SXJIZzAxTl9qMlFNZlNrTzJ2ZGl3dzRxcEd6SWlNZDE4?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiU0FVX3lxTE51dHlPM2diUGYzQ0xuNlotWGtJQTZFV1FhWW5QT29sMFZldFctZGxxakJFYm1OMXdDcnVCM19KTHVlLWdlYlBCZ184dm9zRHVSWHdn?oc=5",
+      "topic": "ChatGPT",
+      "title": "OpenAI launcht neue iPhone-App: Ist Apples geschlossenes Ökosystem endgültig gebrochen?",
+      "source": "36Kr",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-28T15:28:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51dHlPM2diUGYzQ0xuNlotWGtJQTZFV1FhWW5QT29sMFZldFctZGxxakJFYm1OMXdDcnVCM19KTHVlLWdlYlBCZ184dm9zRHVSWHdn?oc=5",
       "image": ""
     }
   ]
