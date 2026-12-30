@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-30T15:24:21.516Z",
-  "checkedAt": "2026-12-30T15:24:21.516Z",
+  "generatedAt": "2026-12-30T16:24:30.914Z",
+  "checkedAt": "2026-12-30T16:24:30.914Z",
   "maxPerTopic": 30,
-  "totalArticles": 424,
+  "totalArticles": 423,
   "topics": [
     "Schlagzeilen",
     "Lokales",
@@ -29,26 +29,26 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 59,
-          "accepted": 59
+          "entries": 56,
+          "accepted": 56
         },
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 32,
-          "accepted": 32
+          "entries": 35,
+          "accepted": 35
         },
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 181,
-          "accepted": 179
+          "entries": 182,
+          "accepted": 180
         },
         {
           "name": "n-tv",
           "ok": true,
-          "entries": 49,
-          "accepted": 49
+          "entries": 48,
+          "accepted": 48
         },
         {
           "name": "FAZ",
@@ -59,8 +59,8 @@
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 37,
-          "accepted": 37
+          "entries": 43,
+          "accepted": 43
         },
         {
           "name": "WELT",
@@ -102,8 +102,8 @@
         {
           "name": "hessenschau",
           "ok": true,
-          "entries": 45,
-          "accepted": 1
+          "entries": 44,
+          "accepted": 0
         },
         {
           "name": "FFH Regional",
@@ -114,7 +114,7 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 77,
+          "entries": 75,
           "accepted": 37
         },
         {
@@ -134,19 +134,19 @@
           "name": "Tagesschau Politik",
           "ok": true,
           "entries": 49,
-          "accepted": 23
+          "accepted": 22
         },
         {
           "name": "Deutschlandfunk Politik",
           "ok": true,
           "entries": 21,
-          "accepted": 16
+          "accepted": 17
         },
         {
           "name": "n-tv Politik",
           "ok": true,
           "entries": 30,
-          "accepted": 19
+          "accepted": 20
         },
         {
           "name": "NIUS",
@@ -228,7 +228,7 @@
           "name": "Google News Rente",
           "ok": true,
           "entries": 100,
-          "accepted": 96
+          "accepted": 97
         }
       ]
     },
@@ -405,14 +405,14 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 84,
-          "accepted": 62
+          "entries": 83,
+          "accepted": 60
         }
       ]
     },
     {
       "topic": "Brot backen",
-      "count": 25,
+      "count": 24,
       "failed": 0,
       "feeds": [
         {
@@ -430,8 +430,8 @@
         {
           "name": "Google News Brot backen",
           "ok": true,
-          "entries": 38,
-          "accepted": 11
+          "entries": 37,
+          "accepted": 10
         }
       ]
     },
@@ -455,7 +455,7 @@
         {
           "name": "Ninja SLUSHi",
           "ok": true,
-          "entries": 22,
+          "entries": 30,
           "accepted": 2
         },
         {
@@ -498,7 +498,7 @@
         {
           "name": "Kita Fachquellen",
           "ok": true,
-          "entries": 2,
+          "entries": 1,
           "accepted": 0
         }
       ]
@@ -530,13 +530,13 @@
           "name": "SmarthomeAssistent",
           "ok": true,
           "entries": 20,
-          "accepted": 10
+          "accepted": 9
         },
         {
           "name": "Google News Smart Home",
           "ok": true,
-          "entries": 53,
-          "accepted": 31
+          "entries": 54,
+          "accepted": 32
         }
       ]
     },
@@ -554,7 +554,7 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 50,
+          "entries": 49,
           "accepted": 35
         }
       ]
@@ -586,19 +586,305 @@
           "name": "The Decoder",
           "ok": true,
           "entries": 10,
-          "accepted": 2
+          "accepted": 1
         },
         {
           "name": "Google News ChatGPT",
           "ok": true,
           "entries": 100,
-          "accepted": 92
+          "accepted": 91
         }
       ]
     }
   ],
   "sourceBackoffUntil": {},
   "articles": [
+    {
+      "id": "Schlagzeilen:https://www.welt.de/wirtschaft/plus6b2521c427544939c2f0e1d3/pyrotechnik-drei-tage-200-millionen-euro-das-erstaunliche-geschaeftsmodell-hinter-silvester.html",
+      "topic": "Schlagzeilen",
+      "title": "Drei Tage, 200 Millionen Euro – Wer am deutschen Feuerwerksgeschäft verdient",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-30T16:22:03.000Z",
+      "summary": "An drei Tagen machen die Feuerwerksanbieter fast ihren gesamten Jahresumsatz. Vor allem drei Unternehmen teilen sich den Markt unter sich auf. Der Großteil der Ware kommt dabei nicht aus Deutschland.",
+      "url": "https://www.welt.de/wirtschaft/plus6b2521c427544939c2f0e1d3/pyrotechnik-drei-tage-200-millionen-euro-das-erstaunliche-geschaeftsmodell-hinter-silvester.html",
+      "image": "https://images.welt.de/6b2521c427544939c2f0e1d3/f70488482681fa8a8ce77ab82d87e005/ci23x11-w1200/gettyimages-136121788-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Bernie-Sanders-feiert-spaeten-Triumph-gegen-das-Establishment-id31668306.html",
+      "topic": "Schlagzeilen",
+      "title": "Rache des Populisten: Bernie Sanders feiert späten Triumph gegen das Establishment",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T16:21:08.000Z",
+      "summary": "Vor über zehn Jahren scheitert Bernie Sanders in den demokratischen Vorwahlen an Hillary Clinton und dem Establishment der Demokraten. Doch in diesem Jahr schlägt der Sozialist zurück. Die Midterms werden ein Triumphzug für seine Ansichten.",
+      "url": "https://www.n-tv.de/politik/Bernie-Sanders-feiert-spaeten-Triumph-gegen-das-Establishment-id31668306.html",
+      "image": "https://www.n-tv.de/img/31668300/1797860398/Img_4_3/250/626831908.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-alfred-schreuder-trainer-bei-club-bruegge-faz-18134600.html",
+      "topic": "Schlagzeilen",
+      "title": "Transferticker: Früherer Nagelsmann-Assistent trainiert nun Tresoldi",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-30T16:20:02.000Z",
+      "summary": "Wie wichtigsten Transfer-News im Fußball ▷ Transfermarkt, Vereinswechsel und Vertragsverlängerungen in der Bundesliga und international im Überblick bei der F.A.Z.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/fussball-transferticker-alfred-schreuder-trainer-bei-club-bruegge-faz-18134600.html",
+      "image": "https://media0.faz.net/image/140792a80268/w2868h1613x536y142/202612/bdc3cada-8270-4c7c-ac0c-451b1c45a4b3/alfred-schreuder-unterstuetzt.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau/ts-82970.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-30T16:19:36.000Z",
+      "summary": "tagesschau",
+      "url": "https://www.tagesschau.de/tagesschau/ts-82970.html",
+      "image": "https://images.tagesschau.de/image/3de594a5-fad1-4624-9f2d-6c7e04c13ecc/AAABose-GjQ/AAABnSSvrFg/16x9-big/sendungsbild-1850134.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/bekommt-das-deutschlandradio-im-februar-eine-neue-intendantin-201814766.html",
+      "topic": "Schlagzeilen",
+      "title": "Hörfunkrat setzt Wahl an: Neue Intendantin fürs Deutschlandradio im Februar?",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-30T16:18:11.000Z",
+      "summary": "Der Hörfunkrat des Deutschlandradios setzt die Wahl eines Senderchefs neu an. Doch bevor es soweit ist, stellt das Wahlgremium dem Verwaltungsrat, der nur eine Kandidatin benannte, mit einem Gutachten noch eine Aufgabe.",
+      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/bekommt-das-deutschlandradio-im-februar-eine-neue-intendantin-201814766.html",
+      "image": "https://media0.faz.net/image/283cc327994c/w5760h3240x221y81/202612/7d572bde-70dc-40a4-89af-c7a7dc8ddb15/sie-steht-beim.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/video/trotz-marktturbulenzen-boersenjahr-2026-endet-mit-gewinnen-201816589.html",
+      "topic": "Schlagzeilen",
+      "title": "FRANKFURT: Trotz Marktturbulenzen: Börsenjahr 2026 endet mit Gewinnen",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-30T16:16:26.000Z",
+      "summary": "Für 2027 sieht Brzeski trotz vieler Risiken Grund zu Optimismus, falls der Ölpreis nachgibt. Für die deutsche Wirtschaft nennt er bereits erste positive Signale.",
+      "url": "https://www.faz.net/video/trotz-marktturbulenzen-boersenjahr-2026-endet-mit-gewinnen-201816589.html",
+      "image": "https://media0.faz.net/image/9768f7a20afa/w6144h3456x0y505/202612/33c0bd08-513e-4a53-a878-39de39146fbd/dpa.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb7857",
+      "topic": "Schlagzeilen",
+      "title": "Berlin: Aktivisten besetzen seit über einer Woche Büro von Elif Eralp – und wollen bleiben",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-30T16:16:00.000Z",
+      "summary": "Ausgerechnet die Linksjugend hilft dabei, das Büro von Elif Eralp zu kapern: im Protest gegen die Räumung an der Rigaer – und gegen eine Koalition mit SPD und Grünen. Die Partei lässt sie gewähren.",
+      "url": "https://www.spiegel.de/politik/deutschland/berlin-aktivisten-besetzen-seit-ueber-einer-woche-buero-von-elif-eralp-und-wollen-bleiben-a-25136c64-4485-44c0-8986-46eb78573625#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/3b951aa8-1037-4e9e-bb78-c11ff31fd0b4_w520_r2.08_fpx61.3_fpy49.98.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/plus6b34ddc4c30273e51803e288/erhoehung-der-mehrwertsteuer-als-naechste-problemabwaelzung-zulasten-kleiner-geldbeutel-nicht-zumu",
+      "topic": "Schlagzeilen",
+      "title": "„Als nächste Problemabwälzung zulasten kleiner Geldbeutel nicht zumutbar“, sagt die Linke",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-30T16:14:22.000Z",
+      "summary": "„Wirtschaftsweiser“ Truger erklärt eine Erhöhung der Mehrwertsteuer für kaum vermeidbar. Damit löst er Entrüstung in der Opposition im Bundestag aus. Die SPD erklärt, wofür sie jetzt bei der Union werben will.",
+      "url": "https://www.welt.de/politik/deutschland/plus6b34ddc4c30273e51803e288/erhoehung-der-mehrwertsteuer-als-naechste-problemabwaelzung-zulasten-kleiner-geldbeutel-nicht-zumutbar-sagt-die-linke.html",
+      "image": "https://images.welt.de/6b34ddc4c30273e51803e288/e98beaa1d24abea1ea527882af304465-master/ci23x11-w1200/592776302-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/article6b351a5ec30273e51803ea28/baden-wuerttemberg-hoert-doch-mit-dem-geheule-auf-manuel-hagel-tadelt-parteikollegen-fuer-umgan",
+      "topic": "Schlagzeilen",
+      "title": "„Hört doch mit dem Geheule auf!“ – Manuel Hagel tadelt Parteikollegen für Umgang mit der AfD",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-30T16:13:18.000Z",
+      "summary": "Baden-Württembergs Innenminister Manuel Hagel setzt im Umgang mit der AfD auf Gelassenheit und konkrete Ergebnisse statt Empörung. Für ihn zeige deren Erfolg das Versagen der demokratischen Parteien.",
+      "url": "https://www.welt.de/politik/deutschland/article6b351a5ec30273e51803ea28/baden-wuerttemberg-hoert-doch-mit-dem-geheule-auf-manuel-hagel-tadelt-parteikollegen-fuer-umgang-mit-der-afd.html",
+      "image": "https://images.welt.de/6b351a5ec30273e51803ea28/4e9252f381b76df0c3d4aa6eca4f8377-master/ci23x11-w1200/dpa-com-261212-935-1804437-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/multimedia/bilder/blickpunkte-10658.html",
+      "topic": "Schlagzeilen",
+      "title": "Hausboot am Flughafen in Boston, Lichtkunstfestivals \"Lux Helsinki\", Strand von Ipanema",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-30T16:13:08.000Z",
+      "summary": "Hausboot am Flughafen in Boston, Lichtkunstfestivals \"Lux Helsinki\", Strand von Ipanema",
+      "url": "https://www.tagesschau.de/multimedia/bilder/blickpunkte-10658.html",
+      "image": "https://images.tagesschau.de/image/18d6a685-8baf-44a9-a280-857c56e90a00/AAABosWx4-o/AAABnSSvrFg/16x9-big/hausboot-136.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Mehrere Tonnen illegaler Pyrotechnik in Dortmund und Berlin beschlagnahmt",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-30T16:12:21.000Z",
+      "summary": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde gelangen den Ermittlern in Dortmund und Berlin-Lichtenberg.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html",
+      "image": "https://images.tagesschau.de/image/948b45ef-2703-4a38-a30f-87df6aa54fc2/AAABoseWIRk/AAABnSSvrFg/16x9-big/pyrotechnik-174.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-gen-z-regelt-gruppen-wollen-in-mehreren-staedten-protestieren-offizieller-kanal-distanziert-s",
+      "topic": "Schlagzeilen",
+      "title": "„Gen Z regelt“-Gruppen wollen in mehreren Städten protestieren – Offizieller Kanal distanziert sich",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-30T16:12:00.000Z",
+      "summary": "Mehrere Gruppierungen, die sich der Protestbewegung „Gen Z regelt“ zuordnen, wollen in der Silvesternacht auf die Straße gehen. Doch auf offiziellen Kanälen distanziert man sich von den Ankündigungen. Mehr im Liveticker.",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-gen-z-regelt-gruppen-wollen-in-mehreren-staedten-protestieren-offizieller-kanal-distanziert-sich.html",
+      "image": "https://images.welt.de/6b351b735a25007e0a371a4c/531245cb30e1568f164bd05c61337669-master/ci23x11-w1200/dpa-com-261212-935-1803281-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-hausbewohner-erlassen-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen Hausbewohner erlassen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-30T16:07:25.000Z",
+      "summary": "Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf achtfachen Mord sowie besonders schwere Brandstiftung, teilten Polizei und Staatsanwaltschaft in Köln m",
+      "url": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-hausbewohner-erlassen-100.html",
+      "image": "https://bilder.deutschlandfunk.de/22/01/05/5a/2201055a-d7e6-47bd-833e-76e1f8e138b0/leverkusen-hauseinsturz-tote-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Berlin - Bundesregierung bekräftigt Zweifel an Völkerrechts-Konformität von US-Angriff auf Kuba",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-30T16:07:25.000Z",
+      "summary": "Die Bundesregierung hat ihre Zweifel an der Völkerrechts-Konformität des US-Angriffs auf Kuba bekräftigt. Ein Regierungssprecher sagte in Berlin, auf Grundlage des bisher Präsentierten komme die Bundesregierung nicht zum Schluss, dass der Militärschlag im Eink",
+      "url": "https://www.deutschlandfunk.de/bundesregierung-bekraeftigt-zweifel-an-voelkerrechts-konformitaet-von-us-angriff-auf-kuba-100.html",
+      "image": "https://bilder.deutschlandfunk.de/1a/bf/be/79/1abfbe79-0781-4b6c-8a85-2d39d9f685ae/cuba-nach-dem-angriff-havanna-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-wegen-aufrufen-zu-chaos-in-silvesternacht-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Innere Sicherheit - Polizeigewerkschaft besorgt wegen Aufrufen zu \"Chaos\" in Silvesternacht",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-30T16:07:25.000Z",
+      "summary": "Die Gewerkschaft der Polizei warnt vor möglichen Ausschreitungen in der Silvesternacht.",
+      "url": "https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-wegen-aufrufen-zu-chaos-in-silvesternacht-100.html",
+      "image": "https://bilder.deutschlandfunk.de/bc/3a/7f/8a/bc3a7f8a-2b91-4558-ba7b-933eb84373eb/silvester-berlin-polizei-gdp-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-30T16:07:25.000Z",
+      "summary": "Beim bisher größten Gefangenenaustausch zwischen der Ukraine und Russland läuft die letzte Phase mit der geplanten Übergabe von insgesamt 1.400 Soldaten.",
+      "url": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
+      "image": "https://bilder.deutschlandfunk.de/0e/0d/d7/b6/0e0dd7b6-5370-47e5-b32f-c9a65b696133/grosser-gefangengenaustausch-silvester-ukraine-russland-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67",
+      "topic": "Schlagzeilen",
+      "title": "News des Tages: Hacker-Angriff auf Google, Boris Pistorius, Preise für Sprit und Bahntickets",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-30T16:05:00.000Z",
+      "summary": "Hacker erbeuten womöglich Googles KI-Kronjuwelen. Pistorius bringt geheimen Militärplan vor Regierungsübernahme der AfD in Sicherheit. Und für Autofahrer und Bahnfahrer wird es teurer. Das ist die Lage am Mittwochabend.",
+      "url": "https://www.spiegel.de/politik/deutschland/news-des-tages-hacker-angriff-auf-google-boris-pistorius-preise-fuer-sprit-und-bahntickets-a-cbe034e7-68b8-47bf-b46a-4e09e67f0acc#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/4d4f491d-0425-4b58-8a92-79d54bba9d43_w520_r2.08_fpx34.45_fpy50.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/podcasts/wirtschaftspodcast/wenn-vielfalt-zurueckkehrt-wer-bezahlt-fuer-die-biene-201813310.html",
+      "topic": "Schlagzeilen",
+      "title": "Wirtschaftswunder-Podcast: Wer bezahlt für die Biene?",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-30T16:05:00.000Z",
+      "summary": "Obstbauern am Bodensee schaffen Platz für Wildbienen und verdienen nichts daran. Doch ohne Bestäuber würde es für alle teuer.",
+      "url": "https://www.faz.net/podcasts/wirtschaftspodcast/wenn-vielfalt-zurueckkehrt-wer-bezahlt-fuer-die-biene-201813310.html",
+      "image": "https://media0.faz.net/image/11e52979fa9d/w7891h4439x0y412/6f04b870-8304-4b23-bf5e-d7c926ecbda3-037_20261119_Wildbienen_Bodensee_PvD.jpg/wildbienen-nisten-in-einem.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Darts-WM 2027: Martin Schindler verpasst den Einzug ins Viertelfinale",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-30T16:02:00.000Z",
+      "summary": "Hinten raus wurde es ein Nervenspiel – mit dem besseren Ende für Angstgegner Andrew Gilding: Martin Schindler ist als letzter von neun gestarteten Deutschen bei der Darts-WM ausgeschieden.",
+      "url": "https://www.spiegel.de/sport/darts-wm-2027-martin-schindler-verpasst-den-einzug-ins-viertelfinale-a-579a7a33-75f6-4ea5-b508-bdd801bfd080#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/7a38ea87-0f6a-498e-9d1e-5d4ee0a96922_w520_r2.08_fpx65.17_fpy49.99.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708746.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau in 100 Sekunden",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-30T16:01:10.000Z",
+      "summary": "tagesschau in 100 Sekunden",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708746.html",
+      "image": "https://images.tagesschau.de/image/08789bd9-9fb3-41a0-b52b-8f9330b7f0d8/AAABoseu9C0/AAABnSSvrFg/16x9-big/sendungsbild-1850132.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/sport/Martin-Schindler-scheidet-nach-unfassbarem-Darts-Drama-im-Achtelfinale-aus-id31690276.html",
+      "topic": "Schlagzeilen",
+      "title": "Deutsches WM-Wunder bleibt aus: Martin Schindler scheidet nach unfassbarem Darts-Drama im Achtelfinale aus",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T15:59:19.000Z",
+      "summary": "Nach seinem denkwürdigen Neun-Darter ist für Martin Schindler eine Runde später Schluss: Im Achtelfinale der Darts-WM scheidet Deutschlands Topspieler im Entscheidungssatz gegen den Engländer Andrew Gilding aus.",
+      "url": "https://www.n-tv.de/sport/Martin-Schindler-scheidet-nach-unfassbarem-Darts-Drama-im-Achtelfinale-aus-id31690276.html",
+      "image": "https://www.n-tv.de/img/31690488/1798649577/Img_4_3/250/imago1087619507h.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Polizei-entdeckt-81-000-Feuerwerkskoerper-in-Dortmunder-Einfamilienhaus-id31690366.html",
+      "topic": "Schlagzeilen",
+      "title": "Böllerverkauf im Kinderzimmer: Polizei entdeckt 81.000 Feuerwerkskörper in Dortmunder Einfamilienhaus",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T15:56:46.000Z",
+      "summary": "Er war immerhin umtriebig: Kurz vor Silvester beobachtet die Polizei in Dortmund einen illegalen Verkauf von Feuerwerkskörpern. Als die Beamten anschließend das Haus des 18-Jährigen durchsuchen, stauen sie nicht schlecht. Im Keller sind zwei Tonnen Pyrotechnik",
+      "url": "https://www.n-tv.de/panorama/Polizei-entdeckt-81-000-Feuerwerkskoerper-in-Dortmunder-Einfamilienhaus-id31690366.html",
+      "image": "https://www.n-tv.de/img/31690388/1798647523/Img_4_3/250/641650711.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen-a-88b72d5f-fa9d-41f6-91b6-fceae48f5006#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "München: Gericht will Prozess zum »Parkhausmord« nicht neu aufrollen",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-30T15:55:00.000Z",
+      "summary": "Für den Mord an seiner schwerreichen Tante musste Benedikt T. jahrelang in Haft. Auch nach seiner verbüßten Strafe sieht er sich als Justizopfer und will den Fall neu verhandeln lassen. Dazu kommt es vorerst nicht.",
+      "url": "https://www.spiegel.de/panorama/justiz/muenchen-gericht-will-prozess-zum-parkhausmord-nicht-neu-aufrollen-a-88b72d5f-fa9d-41f6-91b6-fceae48f5006#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/9f1250b2-8ec7-4496-a8ce-26940ea0fd4e_w520_r2.08_fpx30.4_fpy45.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/sport/video/berti-vogts-80-geburtstag-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Berti Vogts - der \"Terrier\" und \"Bundes-Berti\" wird 80",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-30T15:49:00.000Z",
+      "summary": "Berti Vogts wurde als Spieler Welt- und Europameister. Als Bundestrainer holte er den EM-Titel, hatte es aber auch schwer. Am 30. Dezember feiert er seinen 80. Geburtstag.",
+      "url": "https://www.zdfheute.de/sport/video/berti-vogts-80-geburtstag-100.html",
+      "image": "https://www.zdfheute.de/assets/berti-vogts-106~384x216?cb=1798642472573"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Polizei-findet-eine-Tonne-Pyrotechnik-in-Berliner-Lagerhalle-id31690296.html",
+      "topic": "Schlagzeilen",
+      "title": "\"Mehrere Lkw-Ladungen\": Polizei findet eine Tonne Pyrotechnik in Berliner Lagerhalle",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-30T15:30:34.000Z",
+      "summary": "Seit Wochen geht die Polizei gegen illegales Feuerwerk vor. Mehr als 150 Ermittlungsverfahren laufen bereits. In Berlin-Lichtenberg beschlagnahmen Beamte gleich mehrere Lkw-Ladungen an Böllern und Raketen.",
+      "url": "https://www.n-tv.de/panorama/Polizei-findet-eine-Tonne-Pyrotechnik-in-Berliner-Lagerhalle-id31690296.html",
+      "image": "https://www.n-tv.de/img/31690315/1798645969/Img_4_3/250/2732ec39-431a-44b4-a7bb-0264920ffc81.original.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/video/mulino-trump-kanal-gehoert-panama-video-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Panamas Präsident korrigiert Trump",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-30T15:25:17.000Z",
+      "summary": "Trump sorgt beim \"Shield of the Americas\"-Gipfel mit einer Aussage zum Panamakanal für eine klare Ansage. Panamas Präsident Mulino stellt deutlich klar, wem der Kanal gehört.",
+      "url": "https://www.zdfheute.de/video/mulino-trump-kanal-gehoert-panama-video-100.html",
+      "image": "https://www.zdfheute.de/assets/panama-trump-100~384x216?cb=1798644020831"
+    },
     {
       "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
       "topic": "Schlagzeilen",
@@ -609,292 +895,6 @@
       "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
       "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
       "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-ueber-aufrufe-zu-chaos-in-silvesternacht-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Innere Sicherheit - Polizeigewerkschaft besorgt über Aufrufe zu \"Chaos\" in Silvesternacht",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-30T15:16:15.000Z",
-      "summary": "Die Gewerkschaft der Polizei warnt vor möglichen Ausschreitungen in der Silvesternacht.",
-      "url": "https://www.deutschlandfunk.de/polizeigewerkschaft-besorgt-ueber-aufrufe-zu-chaos-in-silvesternacht-100.html",
-      "image": "https://bilder.deutschlandfunk.de/bc/3a/7f/8a/bc3a7f8a-2b91-4558-ba7b-933eb84373eb/silvester-berlin-polizei-gdp-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Angriffskrieg - Großer Gefangenenaustausch zwischen Russland und der Ukraine - Eingeschlossene Bergleute befreit",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-30T15:16:15.000Z",
-      "summary": "Beim bisher größten Gefangenenaustausch zwischen der Ukraine und Russland läuft die letzte Phase mit der geplanten Übergabe von insgesamt 1.400 Soldaten.",
-      "url": "https://www.deutschlandfunk.de/grosser-gefangenenaustausch-zwischen-russland-und-der-ukraine-eingeschlossene-bergleute-befreit-100.html",
-      "image": "https://bilder.deutschlandfunk.de/0e/0d/d7/b6/0e0dd7b6-5370-47e5-b32f-c9a65b696133/grosser-gefangengenaustausch-silvester-ukraine-russland-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/sudan-und-aethiopien-werfen-sich-gegenseitig-unterstuetzung-von-milizen-vor-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Ostafrika - Sudan und Äthiopien werfen sich gegenseitig Unterstützung von Milizen vor",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-30T15:16:15.000Z",
-      "summary": "Der Sudan und Äthiopien haben sich gegenseitig die Unterstützzung von Milizen vorgeworfen.",
-      "url": "https://www.deutschlandfunk.de/sudan-und-aethiopien-werfen-sich-gegenseitig-unterstuetzung-von-milizen-vor-100.html",
-      "image": "https://bilder.deutschlandfunk.de/1c/35/84/7b/1c35847b-e58d-47f5-b30e-15aedb674c10/sudan-suedsudan-angriff-drohnen-gefechte-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/umstrittenes-silvester-feuerwerk-was-erlaubt-ist-und-wieso-die-politik-kein-verbot-verhaengt-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Böller und Raketen - Umstrittenes Silvester-Feuerwerk: Was erlaubt ist und wieso die Politik kein Verbot verhängt",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-30T15:16:15.000Z",
-      "summary": "Seit Dienstag werden in Deutschland wieder Raketen und Böller verkauft - trotz Verletzungsgefahr, Feinstaubbelastung und Panik bei Haus- und Wildtieren. Anders als in anderen EU-Staaten bleibt privates Feuerwerk hierzulande - in Grenzen - erlaubt. Ein Überblic",
-      "url": "https://www.deutschlandfunk.de/umstrittenes-silvester-feuerwerk-was-erlaubt-ist-und-wieso-die-politik-kein-verbot-verhaengt-100.html",
-      "image": "https://bilder.deutschlandfunk.de/a7/ee/b8/7f/a7eeb87f-1321-4b4a-b273-d7f5fcba6200/silvester-feuerwerk-raketen-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukraine-und-russland-tauschen-hunderte-gefangene-aus-faz-110683325.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog Ukrainekrieg: Ukraine und Russland tauschen Hunderte Gefangene aus",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-30T15:13:03.000Z",
-      "summary": "Vereinbarung aus Gesprächen in Abu Dhabi +++ Bergleute in Krywyj Rih befreit +++ Ukraine fürchtet neuen Großangriff Russlands +++ alle Neuigkeiten im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ukraine/ukraine-liveticker-ukraine-und-russland-tauschen-hunderte-gefangene-aus-faz-110683325.html",
-      "image": "https://media0.faz.net/image/7cbcd830c57c/w2560h1440x0y25/202612/14ef4ea5-3417-4734-b233-91fbe886cb33/russische-soldaten-nach-der.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Rekorde bei Hitze und Tornados: So war das Wetterjahr 2026",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-30T15:11:00.000Z",
-      "summary": "Viel Schnee zum Jahresauftakt und folgenschwere Hitzerekorde im Sommer. Zum Jahresende blicken auch die Meteorologen zurück auf 2026. Die Bilanz der Wetter-Experten im Überblick.",
-      "url": "https://www.zdfheute.de/wissen/wetter-bilanz-2026-hitze-regen-tornado-wetterdienst-deutschland-100.html",
-      "image": "https://www.zdfheute.de/assets/sommer-hitze-106~384x216?cb=1798635981998"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/wissen/wetter-temperatur-regen-vergleich-gemeinde-klimawandel-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Wie warm war 2026 bei Ihnen? Die Bilanz für Ihre Region",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-30T15:10:00.000Z",
-      "summary": "Das Wetter war 2026 deutschlandweit insgesamt warm und trocken. Doch regional gibt es Unterschiede. Wie fällt die Bilanz bei Ihnen aus? Machen Sie den Vergleich im Wettermonitor.",
-      "url": "https://www.zdfheute.de/wissen/wetter-temperatur-regen-vergleich-gemeinde-klimawandel-100.html",
-      "image": "https://www.zdfheute.de/assets/wetter-bilanz-daten-100~384x216?cb=1797940091416"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/faz-podcast-warum-der-tradwife-hype-nicht-aufhoert-201803659.html",
-      "topic": "Schlagzeilen",
-      "title": "F.A.Z. PODCAST FÜR DEUTSCHLAND: Best of 2026: Warum der Tradwife-Hype nicht aufhört",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-30T15:08:00.000Z",
-      "summary": "In der siebten Best of-Folge 2026 senden wir eine Wiederholung einer Sendung über Frauen, die Butter schlagen, sich unterordnen – und damit Millionen begeistern. Was steckt hinter der anhaltenden Faszination für Tradwives?",
-      "url": "https://www.faz.net/podcasts/f-a-z-podcast-fuer-deutschland/faz-podcast-warum-der-tradwife-hype-nicht-aufhoert-201803659.html",
-      "image": "https://media0.faz.net/image/df89bacc1018/w5716h3215x0y627/202405/43601.0.345089080/436010345089080.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-wohnungstuer-des-beschuldigten-mit-brandspuren-gefunden-accg-201811803.html",
-      "topic": "Schlagzeilen",
-      "title": "Leverkusen: Tür des Beschuldigten in den Trümmern gefunden",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-30T15:05:55.000Z",
-      "summary": "Der Zustand der Tür stützt den Verdacht der Ermittler zum Ursprung der Explosion. Ermittelt wird gegen einen Hausbewohner. Die Einsatzkräfte haben inzwischen die Leichen aller Vermissten geborgen.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/hauseinsturz-in-leverkusen-wohnungstuer-des-beschuldigten-mit-brandspuren-gefunden-accg-201811803.html",
-      "image": "https://media0.faz.net/image/1006c8588f19/w5497h3092x0y374/202612/f7448c1d-0320-4185-9c12-476e89a02d7e/helfer-stehen-bei-der-bergung.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Hauseinsturz in Leverkusen: Staatsanwaltschaft prüft Verfahren wegen achtfachen Mordes",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-30T15:03:06.000Z",
-      "summary": "Nach dem Hauseinsturz in Leverkusen sind die Rettungsarbeiten am Mittag beendet worden. Acht Tote wurden geborgen. Die Staatsanwaltschaft prüft, ob sie ein Verfahren wegen achtfachen Mordes gegen einen 56-Jährigen einleitet.",
-      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-hauseinsturz-in-leverkusen-rettungseinsatz-beendet-so-gehts-weiter-100.html",
-      "image": "https://images.tagesschau.de/image/f70d0722-1039-4b7c-99d6-5f81876b27a8/AAABosdwFIQ/AAABnSSvrFg/16x9-big/wdr-ein-stuhl-steht-in-den-truemmern-des-eingestuerztes-hauses-in-leverkusen-100.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/us-angriff-in-kuba-aus-lateinamerika-kommt-lob-fuer-den-versuch-das-regime-zu-beenden-accg-201815514.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach Angriff in Kuba: Sie loben Trumps Versuch, das Regime zu beenden",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-30T14:57:04.000Z",
-      "summary": "Anführer lateinamerikanischer Länder sind zu Gast bei Trump – und finden freundliche Worte für seinen Blitzangriff in Kuba. Dort suchen die Amerikaner Kontakt zu einer schillernden Figur: dem Enkel Raúl Castros.",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/us-angriff-in-kuba-aus-lateinamerika-kommt-lob-fuer-den-versuch-das-regime-zu-beenden-accg-201815514.html",
-      "image": "https://media0.faz.net/image/a52bb5308201/w8256h4644x0y585/202612/7b9ef33f-245f-494b-962c-086ad558f879/shield-of-the-americas-treffen.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "BGH: Tesla-Fahrer bekommt nach Unfall kein Extrageld für teureres Modell",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-30T14:52:00.000Z",
-      "summary": "Nach einem unverschuldeten Unfall wollte ein Tesla-Fahrer von der Versicherung ein neues Auto bezahlt bekommen. Sein bisheriges Modell war nicht lieferbar, er orderte ein teureres. Der BGH bremste den Mann nun.",
-      "url": "https://www.spiegel.de/wirtschaft/service/bgh-tesla-fahrer-bekommt-nach-unfall-kein-extra-geld-fuer-teureres-modell-a-2b947498-0abc-4123-91e3-90a10500d76b#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/bc51346f-889c-41d2-8101-a70be88da880_w520_r2.08_fpx33.34_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Frankreich: Große Welle von Cyberangriffen trifft Frankreich",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-30T14:51:00.000Z",
-      "summary": "Nächtliche Hackerangriffe haben die Internetseite der französischen Nationalversammlung lahmgelegt, über Stunden war sie nicht erreichbar. Premierminister Sébastien Lecornu warnt vor einer neuen Dimension der Bedrohung.",
-      "url": "https://www.spiegel.de/ausland/frankreich-grosse-welle-von-cyberangriffen-trifft-frankreich-a-d702ae1d-bb3a-45f1-8188-42080acbb0ee#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/718d56b6-e722-4a70-b9f6-79dafa83a03f_w520_r2.08_fpx40.66_fpy54.99.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/leute/Diese-Filme-floppten-2026-in-den-Kinos-id31675103.html",
-      "topic": "Schlagzeilen",
-      "title": "Da half kein großer Name: Diese Filme floppten 2026 in den Kinos",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-30T14:49:57.000Z",
-      "summary": "Wenn nicht einmal Tom Cruise und Baby Yoda für garantierten Erfolg an den Kinokassen sorgen können, steht fest: Das Jahr 2026 hatte einige überraschende Filmflops im Angebot.",
-      "url": "https://www.n-tv.de/leute/Diese-Filme-floppten-2026-in-den-Kinos-id31675103.html",
-      "image": "https://www.n-tv.de/img/31675230/1798026741/Img_4_3/250/imago0869242035h.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/panorama/2026-war-das-Jahr-der-Wetterrekorde-id31690074.html",
-      "topic": "Schlagzeilen",
-      "title": "20 Tornados an einem Tag: 2026 war das Jahr der Wetterrekorde",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-30T14:47:56.000Z",
-      "summary": "Höchsttemperaturen, Tornados, Trockenheit: 2026 war ein Jahr der Extreme. Laut dem Deutschen Wetterdienst zählt es zu den zehn wärmsten seit Beginn der Wetteraufzeichnungen. Selbst der kühle November ändert daran wenig.",
-      "url": "https://www.n-tv.de/panorama/2026-war-das-Jahr-der-Wetterrekorde-id31690074.html",
-      "image": "https://www.n-tv.de/img/31690135/1798642982/Img_4_3/250/603860186.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Oekonom-Sinn-Der-Euro-war-kein-Erfolgsmodell-id31690039.html",
-      "topic": "Schlagzeilen",
-      "title": "D-Mark vor 25 Jahren abgeschafft: Ökonom Sinn: \"Der Euro war kein Erfolgsmodell\"",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-30T14:47:27.000Z",
-      "summary": "Als vor 25 Jahren das Euro-Bargeld eingeführt wurde, sah der damalige Ifo-Präsident Hans-Werner Sinn darin einen Schritt zur Einigung Europas. Inzwischen fällt sein Urteil deutlich kritischer aus. Der Ökonom warnt vor den Folgen für Deutschland und blickt beso",
-      "url": "https://www.n-tv.de/wirtschaft/Oekonom-Sinn-Der-Euro-war-kein-Erfolgsmodell-id31690039.html",
-      "image": "https://www.n-tv.de/img/31690045/1798641608/Img_4_3/250/456905551.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden-a-257cd4af-2156-4465-ad21-8202535",
-      "topic": "Schlagzeilen",
-      "title": "Russland-Ukraine-Krieg: Größter Gefangenenaustausch zwischen Russland und Ukraine auf der Zielgeraden",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-30T14:32:00.000Z",
-      "summary": "An zwei Tagen sollen insgesamt 1400 Kriegsgefangene aus Russland und der Ukraine in Freiheit kommen. Die letzte Etappe des bisher größten Austauschs ist gestartet.",
-      "url": "https://www.spiegel.de/ausland/russland-ukraine-krieg-groesster-gefangenenaustausch-zwischen-russland-und-ukraine-auf-der-zielgeraden-a-257cd4af-2156-4465-ad21-820253552a4c#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/a38983fa-8d52-498e-928d-3fc9195e7042_w520_r2.08_fpx69.95_fpy50.97.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-      "topic": "Schlagzeilen",
-      "title": "Weiterer Gefangenenaustausch zwischen Ukraine und Russland gestartet",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-30T14:29:43.000Z",
-      "summary": "Bis morgen wollen die Ukraine und Russland 1.400 Kriegsgefangene freilassen - pünktlich zu Neujahr. Schon Anfang des Monats hatte es einen Austausch gegeben.",
-      "url": "https://www.tagesschau.de/ausland/gefangenenaustausch-ukraine-russland-114.html",
-      "image": "https://images.tagesschau.de/image/b290cb91-ec5b-4422-a3de-d5d172cd06a2/AAABoseD6HU/AAABnSSvrFg/16x9-big/gefangenenaustausch-134.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/video6b3512b35a25007e0a371965/silvesternacht-das-einzige-was-diese-chaoten-verstehen-polizeigewerkschafter-fordert-haertere-str",
-      "topic": "Schlagzeilen",
-      "title": "„Das Einzige, was diese Chaoten verstehen“ – Polizeigewerkschafter fordert härtere Strafen",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-30T14:28:09.000Z",
-      "summary": "Tausende Polizisten bereiten sich in Berlin auf eine möglicherweise gewalttätige Silvesternacht vor. Der Vorsitzende der Polizeigewerkschaft, Heiko Teggatz, kritisiert, dass die Politik aus den vergangenen Ausschreitungen nicht genug Konsequenzen gezogen habe.",
-      "url": "https://www.welt.de/politik/deutschland/video6b3512b35a25007e0a371965/silvesternacht-das-einzige-was-diese-chaoten-verstehen-polizeigewerkschafter-fordert-haertere-strafen.html",
-      "image": "https://images.welt.de/6b3512b35a25007e0a371965/395a9393b7813c2675d0c9b099435c80-master/ci16x9-w1200/dpa-com-261218-936-178851-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/article6b3509d205caf6f0d9125fab/vor-afd-regierungsuebernahme-pistorius-entzog-sachsen-anhalt-geheime-militaerplaene.html",
-      "topic": "Schlagzeilen",
-      "title": "Noch vor AfD-Regierungsübernahme – Pistorius entzog Sachsen-Anhalt geheime Militärpläne",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-30T14:27:47.000Z",
-      "summary": "Verteidigungsminister Boris Pistorius ließ den geheimen „Operationsplan Deutschland“ schon im November aus Magdeburg abholen. Das Dokument enthält heikle Pläne für den Truppen-Transit an die Nato-Ostflanke.",
-      "url": "https://www.welt.de/politik/deutschland/article6b3509d205caf6f0d9125fab/vor-afd-regierungsuebernahme-pistorius-entzog-sachsen-anhalt-geheime-militaerplaene.html",
-      "image": "https://images.welt.de/6b3509d205caf6f0d9125fab/6b72e4a9777af2e6dacaf4d388525195-master/ci23x11-w1200/dpa-com-261217-935-1816031-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b3505e2a11b8fcd3184f25a/fc-bayern-verteidiger-des-rekordmeisters-pilgert-nach-mekka.html",
-      "topic": "Schlagzeilen",
-      "title": "Bayern Münchens Verteidiger pilgert nach Mekka",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-30T14:22:41.000Z",
-      "summary": "Sacha Boey nutzt die trainingsfreie Zeit für eine Reise nach Saudi-Arabien – vor rund vier Jahren konvertierte er zum Islam. Vor ihm hatte in diesem Winter schon ein BVB-Star das Heiligtum in Mekka besucht.",
-      "url": "https://www.welt.de/sport/fussball/bundesliga/fc-bayern-muenchen/article6b3505e2a11b8fcd3184f25a/fc-bayern-verteidiger-des-rekordmeisters-pilgert-nach-mekka.html",
-      "image": "https://images.welt.de/6b3505e2a11b8fcd3184f25a/35c314d37721342db31fdd595dc9b274-master/ci23x11-w1200/bildschirmfoto-2026-12-30-um-14-39-45-png"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/auto/Die-billigen-kleinen-Autos-kommen-id31682874.html",
-      "topic": "Schlagzeilen",
-      "title": "Neue Pkw-Klasse M1E: Die billigen kleinen Autos kommen",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-30T14:20:04.000Z",
-      "summary": "Neuwagen werden für viele Menschen zunehmend unerschwinglich. Eine neue europäische Fahrzeugklasse soll nun die Renaissance des günstigen Kleinwagens einleiten.",
-      "url": "https://www.n-tv.de/auto/Die-billigen-kleinen-Autos-kommen-id31682874.html",
-      "image": "https://www.n-tv.de/img/31682905/1798451179/Img_4_3/250/M1E_CitroenEnte.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Alle Vermissten tot geborgen: \"Herber Rückschlag\" für Retter",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-30T14:20:00.000Z",
-      "summary": "Traurige Gewissheit nach dem Hauseinsturz in Leverkusen: Alle Vermissten sind tot. Nun rückt die Suche nach der Ursache in den Fokus: Gegen einen 56-Jährigen wird ermittelt.",
-      "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html",
-      "image": "https://www.zdfheute.de/assets/leverkusen-244~384x216?cb=1798614415599"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller-a-9b5d5a76-0c9a-4e32-9feb-5474d4410e58#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Dortmund: Polizisten entdecken 81.000 Feuerwerkskörper in Keller",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-30T14:19:00.000Z",
-      "summary": "Ob die Eltern wussten, was der Sohn trieb? Ein 18-Jähriger soll vom Kinderzimmer aus illegale Pyrotechnik verkauft haben. Sein Lager hatte er im Keller, wo Beamte massenweise Böller fanden, die für Privatleute verboten sind.",
-      "url": "https://www.spiegel.de/panorama/dortmund-polizisten-entdecken-81-000-feuerwerkskoerper-in-keller-a-9b5d5a76-0c9a-4e32-9feb-5474d4410e58#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/188c968c-1713-4930-99d2-02fb1da3de3e_w520_r2.08_fpx44.93_fpy57.66.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Marktbericht: DAX beendet Börsenjahr mit deutlichem Plus",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-30T14:15:59.000Z",
-      "summary": "Ein Börsenjahr mit vielen Überraschungen geht zu Ende. Der DAX hat sich zum Schluss noch einmal kräftig nach oben gearbeitet. Für 2027 erwarten Experten weitere Kursgewinne, allerdings in moderatem Umfang.",
-      "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-endspurt-100.html",
-      "image": "https://images.tagesschau.de/image/1cd7783b-220b-4d14-9b74-536f856c926b/AAABnjsd-94/AAABnSSvrFg/16x9-big/dax-220.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/sport/wintersport/ski-alpin/article6b34d7d505caf6f0d91258ef/ski-alpin-weisst-nicht-was-du-koerper-antust-weltmeisterin-verschob-mehrmals-ihre-perio",
-      "topic": "Schlagzeilen",
-      "title": "„Du weißt nicht, was du dem Körper antust“ – Ski-Weltmeisterin verschob mehrmals ihre Periode",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-30T14:15:58.000Z",
-      "summary": "Michaela Kirchgasser zählte zu den besten Skirennfahrerinnen Österreichs. Im Rückblick räumt die 41-Jährige ein, dass der sportliche Erfolg meist über allem stand. Auch dem eigenen körperlichen Wohl.",
-      "url": "https://www.welt.de/sport/wintersport/ski-alpin/article6b34d7d505caf6f0d91258ef/ski-alpin-weisst-nicht-was-du-koerper-antust-weltmeisterin-verschob-mehrmals-ihre-periode.html",
-      "image": "https://images.welt.de/6b34d7d505caf6f0d91258ef/493aa7ba0cbccc255b9b7cc500b33cf1/ci23x11-w1200/502052486-jpg"
     },
     {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-austausch-hunderter-kriegsgefangener-in-belarus-angelaufen.html",
@@ -1106,17 +1106,6 @@
       "image": ""
     },
     {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMivAFBVV95cUxOeFpjRHpMNDhFbm03aUtxYmFaVExrcGFJbnp1ODJqSVRrSXlBSDlLNzRnM1pERGJYUnh1ZmRiLXNJbDF4akZFUENoX1VpMGF1UVJ4YlU5RThHVk5RU3dlVk9",
-      "topic": "Lokales",
-      "title": "Polizei sucht 15-jährige Vermisste aus Wiesbaden",
-      "source": "Wiesbadener Kurier",
-      "feed": "Wiesbaden",
-      "date": "2026-12-30T10:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeFpjRHpMNDhFbm03aUtxYmFaVExrcGFJbnp1ODJqSVRrSXlBSDlLNzRnM1pERGJYUnh1ZmRiLXNJbDF4akZFUENoX1VpMGF1UVJ4YlU5RThHVk5RU3dlVk9ockFraUw2dndjdVYyVVpwSGczV2ZCTlUyT3dBUExKajdIekRRRHZibllTX1N1LVNYWW1KVEJtaGs2cU0wdVktLVdtX1FZNjQ4aTA1QW1FaXZSaGZ6M0ZFS1lfOA?oc=5",
-      "image": ""
-    },
-    {
       "id": "Lokales:https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OdkhfLXBzN2hybXQzMTdBMzFKNGl4MGV1dk1LelNLNFlKSFpkMXZoUHo4WDJnTGJOdVNMSFZHSk05blVyTFdWVXJzUHlhdUEwN0NrdFNLSmVZcHVyYlRLRHp",
       "topic": "Lokales",
       "title": "POL-WI: 15-Jährige aus Wiesbaden vermisst",
@@ -1133,7 +1122,7 @@
       "title": "Warnung vor Windböen für den Rheingau-Taunus-Kreis, den Kreis Bad Kreuznach und weitere Gebiete",
       "source": "tixio - Nachrichten",
       "feed": "Rheingau und Walluf",
-      "date": "2026-12-30T09:39:42.000Z",
+      "date": "2026-12-30T09:39:47.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOR0xfNVR1azl6cHBpcUVlTS1RblpoajNJYVUwdmNzbWo0Y1BEWmtIZ3o3RHJKUmozQ3pQYVMyTldDS1V6NzJWazI0T1cyeWh4RS02dnhSTkFGVFJfNzIwdU5JbWpnUUlZblpxWGdieUJjVVJMNjFOLTBFMWVOcTBKRXNkNWUwZzBiS1BKdE1BclhaTXl3dy14dXFNWXplVjBCS1RpdG15SlJXSkNtRFpxWFU0RWRqOXRWRmhkRENtMGpiNkE4aFRBV3RR?oc=5",
       "image": ""
@@ -1258,6 +1247,50 @@
       "summary": "Wenige Tage vor dem Start ins neue Jahr 2027 hat Wiesbadens Stadtverordnetenvorsteher Dr. Gerhard Obermayr (CDU) in einem Neujahrsgruß an die Bürgerinnen und Bürger Wiesbadens Bilanz gezogen und den Blick nach vorn gerichtet. Das zu Ende gehende Jahr 2026 war ",
       "url": "https://wiesbadenaktuell.de/2026/12/29/mit-mut-und-ohne-anpassungskrise-ins-jahr-2027-das-wuenscht-sich-wiesbadens-stadtverordnetenvorsteher-obermayr/",
       "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Dr-Gerhard-Obermayr_Stadtverordnetenvorsteher_Wiesbaden_Rathaus_01.jpg"
+    },
+    {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGNEU0ZweGg4WER6Wkx2aVVjOF9vczJ6OGhIS3RVWjBEMWRPU3c1dnVyZ0dSTi14ZGpLdi13UXdQSnRnSFhuNmJFVjh6T08tTjdQcDlic1JtVF9hRWVaeG9",
+      "topic": "Lokales",
+      "title": "3. Liga: Wiesbaden räumt auf – Sport-Chef weg",
+      "source": "Sport Bild",
+      "feed": "Wiesbaden",
+      "date": "2026-12-29T18:58:22.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMGNEU0ZweGg4WER6Wkx2aVVjOF9vczJ6OGhIS3RVWjBEMWRPU3c1dnVyZ0dSTi14ZGpLdi13UXdQSnRnSFhuNmJFVjh6T08tTjdQcDlic1JtVF9hRWVaeG9TOHVjeUxyVWVweEFCRll4RndVT3pXVlZ3WU5LdWRKcllQX2hjZlpTWHNMZTdSZzItcGYxWjRhUmlFSXV6c1Nkc0hWR05QS1hqTTkxM2c?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Politik:https://www.n-tv.de/politik/Bernie-Sanders-feiert-spaeten-Triumph-gegen-das-Establishment-id31668306.html",
+      "topic": "Politik",
+      "title": "Rache des Populisten: Bernie Sanders feiert späten Triumph gegen das Establishment",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-30T16:21:08.000Z",
+      "summary": "Vor über zehn Jahren scheitert Bernie Sanders in den demokratischen Vorwahlen an Hillary Clinton und dem Establishment der Demokraten. Doch in diesem Jahr schlägt der Sozialist zurück. Die Midterms werden ein Triumphzug für seine Ansichten.",
+      "url": "https://www.n-tv.de/politik/Bernie-Sanders-feiert-spaeten-Triumph-gegen-das-Establishment-id31668306.html",
+      "image": "https://www.n-tv.de/img/31668300/1797860398/Img_4_3/250/626831908.jpg"
+    },
+    {
+      "id": "Politik:https://www.deutschlandfunk.de/silvesterboellerei-same-procedure-as-every-year-100.html",
+      "topic": "Politik",
+      "title": "Silvesterböllerei - Same procedure as every year",
+      "source": "Deutschlandfunk Politik",
+      "feed": "Deutschlandfunk Politik",
+      "date": "2026-12-30T16:00:00.000Z",
+      "summary": "Schwere Verletzungen, aggressive Patienten und überlastete Notaufnahmen: Silvester kommen Krankenhäuser an ihr Limit. Würde ein Böllerverbot helfen, und wo versagt die Politik aus Sicht der Ärztinnen? Und: Hacker warnen vor elektronischer Brieftasche. Schmidt-",
+      "url": "https://www.deutschlandfunk.de/silvesterboellerei-same-procedure-as-every-year-100.html",
+      "image": "https://bilder.deutschlandfunk.de/a9/cc/1c/99/a9cc1c99-f5cb-4273-a8bf-d0fd2603bfab/silvester-feuerwerk-100-1920x1920.jpg"
+    },
+    {
+      "id": "Politik:https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+      "topic": "Politik",
+      "title": "Bundesregierung distanziert sich deutlich vom US-Angriff auf Kuba",
+      "source": "Tagesschau Politik",
+      "feed": "Tagesschau Politik",
+      "date": "2026-12-30T15:38:25.000Z",
+      "summary": "Unmittelbar nach dem US-Militärschlag gegen Kuba hatte die Bundesregierung ihre völkerrechtlichen Zweifel noch vorsichtig formuliert. Nun schärft sie ihre Position nach und geht deutlich auf Distanz zu Washington.",
+      "url": "https://www.tagesschau.de/inland/bundesregierung-kuba-102.html",
+      "image": "https://images.tagesschau.de/image/65111e08-ca94-48a9-8a50-0af0417ee97e/AAABmsmOtdU/AAABnSSvrFg/16x9-big/kanzleramt-286.jpg?width=1920"
     },
     {
       "id": "Politik:https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html",
@@ -1557,37 +1590,15 @@
       "image": "https://api.nius.de/api/assets/office-hr/40bfd531-45f2-4f9a-b18f-40a526d7b33a?width=1400&height=1000&mode=CropUpsize"
     },
     {
-      "id": "Politik:https://www.n-tv.de/politik/Vorsprung-der-CDU-auf-die-AfD-schrumpft-in-NRW-id31687519.html",
-      "topic": "Politik",
-      "title": "Landtagswahl im April: Vorsprung der CDU auf die AfD schrumpft in NRW",
-      "source": "n-tv Politik",
-      "feed": "n-tv Politik",
-      "date": "2026-12-29T16:51:24.000Z",
-      "summary": "Im neuen Jahr geht der Wahlkampf in Nordrhein-Westfalen in die heiße Phase. Nach aktuellen Umfragen hätte die Koalition aus CDU und Grünen noch eine Mehrheit im Landtag. Doch CDU und AfD liegen nicht mehr weit auseinander.",
-      "url": "https://www.n-tv.de/politik/Vorsprung-der-CDU-auf-die-AfD-schrumpft-in-NRW-id31687519.html",
-      "image": "https://www.n-tv.de/img/31687550/1798564884/Img_4_3/250/639792442.jpg"
-    },
-    {
-      "id": "Politik:https://www.n-tv.de/politik/Israelischer-Minister-nennt-Gewalt-durch-Netanjahu-Lager-Terror-id31687501.html",
-      "topic": "Politik",
-      "title": "Angriffe auf arabische Bürger: Israelischer Minister nennt Gewalt durch Netanjahu-Lager \"Terror\"",
-      "source": "n-tv Politik",
-      "feed": "n-tv Politik",
-      "date": "2026-12-29T16:45:38.000Z",
-      "summary": "Bei Anti-Regierungs-Protesten in Tel Aviv kommt es erneut zu gewaltsamen Übergriffen gegen arabische Israelis. Der neue Sicherheitsminister Golan berichtet nun, dass sich Anwohner in Schutzräumen ihrer Häuser eingeschlossen hätten.",
-      "url": "https://www.n-tv.de/politik/Israelischer-Minister-nennt-Gewalt-durch-Netanjahu-Lager-Terror-id31687501.html",
-      "image": "https://www.n-tv.de/img/31687560/1798565087/Img_4_3/250/641302708.jpg"
-    },
-    {
-      "id": "Politik:https://nius.de/nachrichten/spanien-konservative-regierungsbildung",
-      "topic": "Politik",
-      "title": "Machtwechsel in Spanien: König beauftragt Konservative mit Regierungsbildung",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-29T16:39:38.000Z",
-      "summary": "Spaniens Rechte steht vor dem Machtwechsel. König Felipe VI. beauftragt Alberto Núñez Feijóo mit der Regierungsbildung.",
-      "url": "https://nius.de/nachrichten/spanien-konservative-regierungsbildung",
-      "image": "https://api.nius.de/api/assets/office-hr/017fcf82-3529-44c3-881e-989bc6566e6e?width=1400&height=1000&mode=CropUpsize"
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101597832/august-meschede-schinkenhersteller-im-sauerland-gibt-auf-nach-179-jahren.html",
+      "topic": "Wirtschaft",
+      "title": "August Meschede: Schinkenhersteller im Sauerland gibt auf – nach 179 Jahren",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-30T15:56:25.000Z",
+      "summary": "Seit 1848 lebte Familie Meschede in der gleichnamigen Stadt im Sauerland von ihren Schinkenspezialitäten. Jetzt steht der Betrieb vor dem Aus.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101597832/august-meschede-schinkenhersteller-im-sauerland-gibt-auf-nach-179-jahren.html",
+      "image": "https://images.t-online.de/2026/12/A4UuSifEsZLI/0x200:960x540/fit-in/1200x0/image.jpg"
     },
     {
       "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Oekonom-Sinn-Der-Euro-war-kein-Erfolgsmodell-id31690039.html",
@@ -1876,17 +1887,6 @@
       "image": "https://www.n-tv.de/img/31687058/1798555327/Img_4_3/250/641425465.jpg"
     },
     {
-      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101595474/schokoladen-kette-art-of-chocolate-schliesst-ausverkauf-laeuft-bereits.html",
-      "topic": "Wirtschaft",
-      "title": "Schokoladen-Kette Art of Chocolate schließt – Ausverkauf läuft bereits",
-      "source": "t-online Wirtschaft",
-      "feed": "t-online Wirtschaft",
-      "date": "2026-12-29T14:00:01.000Z",
-      "summary": "Die Läden sind laut Geschäftsführer gut gelaufen, trotzdem ist zum Jahresende Schluss. Denn der neue Eigentümer setzt auf Fabriken statt auf Filialen.",
-      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101595474/schokoladen-kette-art-of-chocolate-schliesst-ausverkauf-laeuft-bereits.html",
-      "image": "https://images.t-online.de/2026/12/iOTbxvrYDJcE/0x342:3648x2052/fit-in/1200x0/art-of-chocolate-filiale-in-schwarzach-am-main.jpg"
-    },
-    {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html",
       "topic": "Wirtschaft",
       "title": "Ab 2027 fördert der Staat das Aktiensparen - so funktioniert es",
@@ -1918,6 +1918,39 @@
       "summary": "Das deutsche Handelsdefizit mit China wächst einer Prognose zufolge im abgelaufenen Jahr um mehr als 30 Milliarden Euro. Ursächlich dafür sind die Importflut aus dem Reich der Mitte und die Exportschwäche.",
       "url": "https://www.n-tv.de/wirtschaft/Deutschland-hat-gewaltiges-Handelsdefizit-mit-China-id31686411.html",
       "image": "https://www.n-tv.de/img/31686414/1798545046/Img_4_3/250/641190112.jpg"
+    },
+    {
+      "id": "Rente & Soziales:https://rentenbescheid24.de/keine-unfallrente-trotz-schwerer-kniefraktur-20-prozent-grenze-nicht-erreicht/",
+      "topic": "Rente & Soziales",
+      "title": "Keine Unfallrente trotz schwerer Kniefraktur: 20-Prozent-Grenze nicht erreicht",
+      "source": "Rentenbescheid24",
+      "feed": "Rentenbescheid24",
+      "date": "2026-12-30T16:16:00.000Z",
+      "summary": "Ein schwerer Fahrradunfall, ein komplizierter Knochenbruch und mehrere Operationen – dennoch erhält ein Versicherter keine Verletztenrente. Das Landessozialgericht Baden-Württemberg bestätigte die ablehnende Entscheidung der Berufsgenossenschaft. […] Der Beitr",
+      "url": "https://rentenbescheid24.de/keine-unfallrente-trotz-schwerer-kniefraktur-20-prozent-grenze-nicht-erreicht/",
+      "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/urteil_rente_unfall_absicherung-1024x576.jpg"
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVU3T0xsMGUxU2ZHa2VEX19xTVU2RTVONTQ0Yng2aGR0aGdLdW1rbkRaRlZVeHIycUhiV1VOZFpDOWdUNTBOZC1VNHdueDBOSGxfVWZ0UFB5Zk",
+      "topic": "Rente & Soziales",
+      "title": "BILD-Rentencheck: So steht es um Ihre Rente",
+      "source": "BILD",
+      "feed": "Google News Rente",
+      "date": "2026-12-30T16:04:25.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOVU3T0xsMGUxU2ZHa2VEX19xTVU2RTVONTQ0Yng2aGR0aGdLdW1rbkRaRlZVeHIycUhiV1VOZFpDOWdUNTBOZC1VNHdueDBOSGxfVWZ0UFB5ZkswNVFIN2ZLakU0aWtQV2o2UHVVUEhWUVlHOE1wbnY5SGo2MFdyMWx3NkNyRUpfakF1Z1VSWnRyN2JyaEU5YUQtMnVtNV9xU2I3OQ?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/buergergeld-jobcenter-ueberweist-miete-aufs-falsche-konto-mieterin-verliert-dennoch-vor-gericht",
+      "topic": "Rente & Soziales",
+      "title": "Bürgergeld: Jobcenter überweist Miete aufs falsche Konto – Mieterin verliert dennoch vor Gericht",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-30T15:36:29.000Z",
+      "summary": "Die Frau war längst ausgezogen, als das Landgericht Lübeck sie dazu verurteilte, die Zweieinhalbzimmerwohnung samt Keller … „Bürgergeld: Jobcenter überweist Miete aufs falsche Konto – Mieterin verliert dennoch vor Gericht“ weiterlesen Der Beitrag Bürgergeld: J",
+      "url": "https://www.gegen-hartz.de/urteile/buergergeld-jobcenter-ueberweist-miete-aufs-falsche-konto-mieterin-verliert-dennoch-vor-gericht",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/10/erwerbsminderung-ablehnung-urteil.jpeg"
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/pflegegeld-fuer-rentnerin-gestoppt-gericht-spricht-ihr-rund-23-700-euro-zu/",
@@ -2063,6 +2096,17 @@
       "image": ""
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlg3aFlqWHlJUF9uU1lHeTVKRERTcEVld3VfdFF5c0lIemoyMDUtV0lBT0NNWWY4bnRkcTFvSDVNZUU2aWxBOTJmRHFPVGstNmotUjJ1ZGVJNU",
+      "topic": "Rente & Soziales",
+      "title": "Reform greift 2027: Abzüge bei Rente und Krankenkasse steigen – wer künftig mehr bezahlt",
+      "source": "Frankfurter Rundschau",
+      "feed": "Google News Rente",
+      "date": "2026-12-30T11:47:31.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYlg3aFlqWHlJUF9uU1lHeTVKRERTcEVld3VfdFF5c0lIemoyMDUtV0lBT0NNWWY4bnRkcTFvSDVNZUU2aWxBOTJmRHFPVGstNmotUjJ1ZGVJNUtYWTE3d3FyNlVYLUZVYnBCWTdhdXk0N0dXRU1GeHN2aDBRdXNIeENaM2FYMUZSRDlwenhzT1Q2VVI2VTdVRnNNSUl5T2VOb24zTlh4ZnA?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/em-rente-2027-50-euro-mehr-lohn-und-trotzdem-weniger-rentenabzug",
       "topic": "Rente & Soziales",
       "title": "EM-Rente 2027: 50 Euro mehr Lohn und trotzdem weniger Rentenabzug",
@@ -2129,17 +2173,6 @@
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/grundsicherung-vermietung-zimmer.jpeg"
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiswFBVV95cUxOOG5YaGt4ZmllNXZzZjE3eWdKcU1RXzAzRGk5Y0xxczRlV1hWS2xYR3p5cFowb21zZjZ3bndtNXp0NVZJMm1QSHQ1S0pfdE8yeUlmREdjaVBBND",
-      "topic": "Rente & Soziales",
-      "title": "Was ändert sich 2027? Rente, Steuern und Geld im Überblick",
-      "source": "WirtschaftsWoche",
-      "feed": "Google News Rente",
-      "date": "2026-12-30T07:50:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOG5YaGt4ZmllNXZzZjE3eWdKcU1RXzAzRGk5Y0xxczRlV1hWS2xYR3p5cFowb21zZjZ3bndtNXp0NVZJMm1QSHQ1S0pfdE8yeUlmREdjaVBBNDUxR2lqejNxRkVHcnhRY0NhX3JDN2gwRlNRa24ydmpsYXgzVmR1Tl9oZjNsSUQ0b3BiMW9qMTJTTmQ3R18zUjZncHYtZGdaaDMwbjZSb19leU9fWU44X2VXWQ?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMitAFBVV95cUxNVHprbzNHd1oycm02TFd6Z2tJODVweFRuVktpM3BlVjM0eWNNMUxmZERLVEtGTmdmNEJYMzhnUV9SM1V2N2VFaVBKY3N5NHJRamZfSmZ3MElCMX",
       "topic": "Rente & Soziales",
       "title": "Altersvorsorgedepot kommt: So sichern Sie sich mehr Rente",
@@ -2184,6 +2217,17 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/rente-steuern-einkommen-seniorin-freude-1024x576.jpg"
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0p3VzdMS2liZk82TWtESVdiWEh3NjRzZXE5ZENJeDloaGNtRzRJWDRGQ3FMNEx2ZDJHZVIxSzdicFhmSFVMaG5xMDZqV2x2STlmM1Eyc2FxVF",
+      "topic": "Rente & Soziales",
+      "title": "Früher in Rente in Spanien? Diese zwölf Möglichkeiten gibt es – manche schon ab 52 Jahren",
+      "source": "Mallorca Zeitung",
+      "feed": "Google News Rente",
+      "date": "2026-12-30T05:37:37.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR0p3VzdMS2liZk82TWtESVdiWEh3NjRzZXE5ZENJeDloaGNtRzRJWDRGQ3FMNEx2ZDJHZVIxSzdicFhmSFVMaG5xMDZqV2x2STlmM1Eyc2FxVFE0cDAydnFRVjRYVmlqLVgyR1JKQk4yTG5QZWdFQ2djT01OS2RzWElEUEYyNGthamtILV8xZmo5Z9IBlwFBVV95cUxOVVJsQ3ZqYTBPa0ZmMjlYeG1KVmFvMXNXT1VPZkhEMU9wQ2pBR2FWZVBKc2g5bjdtQUhGVXhsV251WUtWVlc3T0RqUVo4YlJockVGVV95bHR3Y3ZuZkgwRTN5QUpkWG1fVzcwazdtaDE5M0tvSWZTLWVXNlpzemZ1cjhCTUlpcHRCX3BMZGFyYzd3cGdkb0NN?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1ZjRVVIRkZsdTJDaE5UenZQZTluZExFaXU0OFByQ3BwcWg5RmVySlFwaTc3NEV4c1dwbWJPRDFsTnRFNl9OYXpvM2cwOWhRX3lNbVZDUE91QW",
       "topic": "Rente & Soziales",
       "title": "Rente im Ausland: In welchen Ländern die meisten deutschen Rentner leben",
@@ -2193,39 +2237,6 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1ZjRVVIRkZsdTJDaE5UenZQZTluZExFaXU0OFByQ3BwcWg5RmVySlFwaTc3NEV4c1dwbWJPRDFsTnRFNl9OYXpvM2cwOWhRX3lNbVZDUE91QWhJNGlHUnNtQmFxRVFFVE5aZnJzRWtCUkdhX1dYX3I5Rm1velNYZjdnZV9tWTdFSEptbDMwY3YyV1lpbW9BNnl1VkVqa2JNTlF0RXc4Tk5OeDFtYnRYcTJTX3JoY1Ja?oc=5",
       "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG5xUkNTMTE4MFBRcThuYVQ1aUpUQlA4dGNqbmlxdEJuTEhiU19YdHBZVDNlY05tY1JhVjd6SFBpVnNMeTdGbXNMZTdQVV9mLWNYdXNIVDNibT",
-      "topic": "Rente & Soziales",
-      "title": "Mehr Rente, Führerscheinumtausch, Blinker für E-Roller: Das alles ändert sich 2027",
-      "source": "Berliner Kurier",
-      "feed": "Google News Rente",
-      "date": "2026-12-30T05:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeG5xUkNTMTE4MFBRcThuYVQ1aUpUQlA4dGNqbmlxdEJuTEhiU19YdHBZVDNlY05tY1JhVjd6SFBpVnNMeTdGbXNMZTdQVV9mLWNYdXNIVDNibTVYVXNaX1dHb1J4VEJGbDNMMUFJd3I3NFVCMXlfRnFvY1pFTkNvQl9fbHRGU2pxZjFrd1lfSFd2TEpiY1B2UXJ1dlAwRnNkS1VrLTZFdHA3Sm9zTC1IMkdjWnBlYnFjWHc?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMitAFBVV95cUxOVW53V1JrVWVDV1o4UjJJYmVDYTViNGEtbW1NRTR1cE1CY0x5YkhjOVA0bHBGT21RQkd3OE1KWXc3Wl9ueGtydHZGaEY2YlBHcjVJMjZfWDZKTX",
-      "topic": "Rente & Soziales",
-      "title": "Rente: So viele Steuern müssen Sie 2027 auf Ihre Rente zahlen",
-      "source": "Main-Post",
-      "feed": "Google News Rente",
-      "date": "2026-12-30T04:19:57.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOVW53V1JrVWVDV1o4UjJJYmVDYTViNGEtbW1NRTR1cE1CY0x5YkhjOVA0bHBGT21RQkd3OE1KWXc3Wl9ueGtydHZGaEY2YlBHcjVJMjZfWDZKTXV4M09BSTZER3p6d1ZzbXBwN21NdE4zZVFkb1VHUkNwY2w3Y3U2VmxKR0pWclFsaXo0RjFRVHFWWHotcFVoSFY0T1E2OEZkeEpuMHpCbk9HTkRKdFZvZVdISWI?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/news/grundsicherung-im-alter-das-prueft-das-sozialamt-bei-rentnern-ab-112027",
-      "topic": "Rente & Soziales",
-      "title": "Grundsicherung im Alter: Das prüft das Sozialamt bei Rentnern ab 1.1.2027",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-29T19:54:32.000Z",
-      "summary": "Als die Bundesregierung 2015 den Freibetrag für Sparzinsen berechnete, durften Alleinstehende in der Grundsicherung 2.600 Euro … „Grundsicherung im Alter: Das prüft das Sozialamt bei Rentnern ab 1.1.2027“ weiterlesen Der Beitrag Grundsicherung im Alter: Das pr",
-      "url": "https://www.gegen-hartz.de/news/grundsicherung-im-alter-das-prueft-das-sozialamt-bei-rentnern-ab-112027",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/grundsicherung-im-alter-sozialamt.jpeg"
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/wohngeld-2027-neue-15-euro-grenze-kann-rentner-den-anspruch-kosten/",
@@ -2239,15 +2250,70 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/wohngeld-grenze-mindestanspruch-1024x576.jpg"
     },
     {
-      "id": "Rente & Soziales:https://rentenbescheid24.de/stichtag-schwerbehindertenrente-ein-tag-entscheidet-ueber-2-monate-spaeteren-rentenbeginn/",
-      "topic": "Rente & Soziales",
-      "title": "Stichtag Schwerbehindertenrente: Ein Tag entscheidet über 2 Monate späteren Rentenbeginn",
-      "source": "Rentenbescheid24",
-      "feed": "Rentenbescheid24",
-      "date": "2026-12-29T16:26:00.000Z",
-      "summary": "Wer am 31. Dezember 1962 geboren wurde, kann bei erfüllten Voraussetzungen ab September 2027 abschlagsfrei in die Schwerbehindertenrente gehen. Versicherte, die nur einen Tag jünger […] Der Beitrag Stichtag Schwerbehindertenrente: Ein Tag entscheidet über 2 Mo",
-      "url": "https://rentenbescheid24.de/stichtag-schwerbehindertenrente-ein-tag-entscheidet-ueber-2-monate-spaeteren-rentenbeginn/",
-      "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/stichtag_rente-em-schwerbehindertenrente-1024x576.jpg"
+      "id": "Digital:https://stadt-bremerhaven.de/sparkasse-s-id-check-app-wird-zum-31-januar-2027-eingestellt/",
+      "topic": "Digital",
+      "title": "Sparkasse: S-ID-Check-App wird zum 31. Januar 2027 eingestellt",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-30T16:00:24.000Z",
+      "summary": "Die Sparkassen ziehen bei der S-ID-Check-App den Stecker. Am 31. Januar 2027 ist Schluss, danach lässt sich die App nicht mehr nutzen. Wer darüber bislang seine... Zum Beitrag: Sparkasse: S-ID-Check-App wird zum 31. Januar 2027 eingestellt Dir gefällt, was wir",
+      "url": "https://stadt-bremerhaven.de/sparkasse-s-id-check-app-wird-zum-31-januar-2027-eingestellt/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/sparkasse-720x360.webp"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/jahreswechsel-gutscheine-vertraege-zaehlerstaende-fristen/news/108981.html",
+      "topic": "Digital",
+      "title": "Gutscheine, Verträge, Zählerstände: Was 2026 noch zu tun ist",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-30T16:00:00.000Z",
+      "summary": "Auch wenn die Zeit knapp ist: Für manche Dinge kann es sich lohnen, vor dem Jahreswechsel noch ein paar Minuten einzuräumen. Auf welchen 5 Punkten Ihr Augenmerk liegen sollte.",
+      "url": "https://www.teltarif.de/nr0/jahreswechsel-gutscheine-vertraege-zaehlerstaende-fristen/news/108981.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/gutschein-vertrag-zaehlerstand-2026-1s.jpg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/motorola-razr-27-flip-foldable-zeigt-sich-auf-durchgesickterten-bildern/",
+      "topic": "Digital",
+      "title": "Motorola Razr 27: Flip-Foldable zeigt sich auf durchgesickterten Bildern",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-30T15:30:24.000Z",
+      "summary": "Das Motorola Razr 27 soll ein neues Flip-Foldable werden. Die offizielle Vorstellung ist nach aktuellem Stand der Dinge für die CES 2027 angesetzt. Doch schon vor... Zum Beitrag: Motorola Razr 27: Flip-Foldable zeigt sich auf durchgesickterten Bildern Dir gefä",
+      "url": "https://stadt-bremerhaven.de/motorola-razr-27-flip-foldable-zeigt-sich-auf-durchgesickterten-bildern/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/Motorola-Razr-Leak-720x405.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-30T15:30:00.000Z",
+      "summary": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
+      "url": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/0/7/Picture1-bbefc3a5870ebda9.png"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/google-gemini-hackerangriff-ki/news/108980.html",
+      "topic": "Digital",
+      "title": "Hackerangriff auf Google: Code von Gemini-Modellen gestohlen",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-30T15:30:00.000Z",
+      "summary": "Über Weihnachten ist Google Opfer eines Hackerangriffs geworden. Ein Unbekannter konnte Softwarecode von zwei Gemini-Modellen entwenden. Google hat die Ermittlungsbehörden eingeschaltet.",
+      "url": "https://www.teltarif.de/nr0/google-gemini-hackerangriff-ki/news/108980.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/google-gemini-hackerangriff-ki-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Googles-erster-Googlebook-Mini-PC-koennte-separaten-Stromanschluss-bekommen.1492268.0.html",
+      "topic": "Digital",
+      "title": "Googles erster Googlebook-Mini-PC könnte separaten Stromanschluss bekommen",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-30T15:30:00.000Z",
+      "summary": "Der Mini-PC mit dem Codenamen Lime sollte ursprünglich ausschließlich über USB-C mit Strom versorgt werden. Neue Code-Einträge beschreiben nun einen separaten Stromanschluss mit bis zu 100 Watt, wobei es sich bei dieser Leistungsangabe lediglich um einen Platz",
+      "url": "https://www.notebookcheck.com/Googles-erster-Googlebook-Mini-PC-koennte-separaten-Stromanschluss-bekommen.1492268.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/googlebook-mini-pc-lime-symbolic-image-q82-w672-h.webp"
     },
     {
       "id": "Digital:https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html",
@@ -2259,6 +2325,28 @@
       "summary": "Der Museumsdirektor Enno Lenze und sein Team analysieren diverse Drohnen, die in der Ukraine teils einfach auf dem Boden liegen. Eine Drohne lief mit Ubuntu. ( 40C3 , CCC )",
       "url": "https://www.golem.de/news/shaheds-und-co-der-mann-der-tonnenweise-drohnen-aus-der-ukraine-mitnimmt-2612-216845.html",
       "image": "https://www.golem.de/2612/216845-616419-616417_rc.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Super-Mario-Odyssey-erreicht-59-8-FPS-auf-modifizierter-PS4-Pro.1492253.0.html",
+      "topic": "Digital",
+      "title": "Super Mario Odyssey erreicht 59,8 FPS auf modifizierter PS4 Pro",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-30T15:22:00.000Z",
+      "summary": "Dank einer von Fans entwickelten statischen Rekompilierung des Switch-Spiels läuft Super Mario Odyssey mittlerweile nativ auf einer PS4 Pro mit Jailbreak. Der Entwickler berichtet von durchschnittlich 59,8 FPS während einer 47-minütigen Spielsitzung auf seiner",
+      "url": "https://www.notebookcheck.com/Super-Mario-Odyssey-erreicht-59-8-FPS-auf-modifizierter-PS4-Pro.1492253.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/download-png-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Umstrittener Partner für KI-Sicherheit: Zitis dockt beim AISI Deutschland an",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-30T15:18:00.000Z",
+      "summary": "Die Hackerbehörde Zitis zieht in den Aufbaustab des Berliner KI-Sicherheitsinstituts ein. Das weckt Zweifel an Unabhängigkeit und Glaubwürdigkeit der Instanz.",
+      "url": "https://www.heise.de/news/Umstrittener-Partner-fuer-KI-Sicherheit-Zitis-dockt-beim-AISI-Deutschland-an-11573655.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/1/1/5/shutterstock_1483190885-d5d7deb5abc8332f.jpeg"
     },
     {
       "id": "Digital:https://www.heise.de/news/Website-der-franzoesischen-Nationalversammlung-gekapert-11573453.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -2382,6 +2470,17 @@
       "image": "https://www.teltarif.de/img/arch/2026/kw47/auto-verkehrsregeln-neue-regeln-kosten-2027-5s.jpg"
     },
     {
+      "id": "Digital:https://www.netzwelt.de/news/262674-traumschiff-neujahr-11-florian-silbereisen-ploetzlich-kochtopf-steht-legende-kehrt-ueck.html",
+      "topic": "Digital",
+      "title": "\"Traumschiff\" an Neujahr (1.1.): Warum Florian Silbereisen plötzlich am Kochtopf steht und DIESE Legende kehrt zurück!",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-30T14:30:00.000Z",
+      "summary": "Kaum ist das Weihnachts-\"Traumschiff\" angekommen, legt die MS Amadea schon wieder ab. An Neujahr geht es nach Vietnam. Und diesmal muss der Kapitän etwas tun, das er sonst nie tut. Dieser Artikel wurde einsortiert unter ZDF , TV-Serie / Webserie , Entertainmen",
+      "url": "https://www.netzwelt.de/news/262674-traumschiff-neujahr-11-florian-silbereisen-ploetzlich-kochtopf-steht-legende-kehrt-ueck.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw720_sh720_sx280_sy0_sr1x1_nu0/picture/original/2022/04/seht-brandneuen-folgen--traumschiff-337511.jpeg"
+    },
+    {
       "id": "Digital:https://www.t-online.de/digital/aktuelles/id_101597398/digitale-brieftasche-d-you-app-startet-funktionen-sicherheit-und-kritik.html",
       "topic": "Digital",
       "title": "Digitale Brieftasche: d-you-App startet – Funktionen, Sicherheit und Kritik",
@@ -2479,105 +2578,6 @@
       "summary": "Ein Angreifer hat über Weihnachten Code von Versionen der Modelle Gemini 4 Hydrogen und Carbon aus einer Testumgebung von Google kopiert. Hinweise auf einen Zugriff auf Nutzerdaten gibt es laut Konzern nicht. Wir erklären, was das für dein Konto bedeutet, waru",
       "url": "https://www.notebookcheck.com/Google-Gemini-4-Hacker-kopiert-Code-was-das-fuer-dein-Konto-heisst.1491865.0.html",
       "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/gemini-code-teaser-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/smr-kleine-kernreaktoren-werden-immer-groesser-2612-216839.html",
-      "topic": "Digital",
-      "title": "SMR: Kleine Kernreaktoren werden immer größer",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-30T13:46:02.000Z",
-      "summary": "Die führenden Startups für Mini-Atomkraftwerke planen immer größer. Einige haben die angestrebte Leistung um das 50-fache erhöht. ( Atomkraft , Wirtschaft )",
-      "url": "https://www.golem.de/news/smr-kleine-kernreaktoren-werden-immer-groesser-2612-216839.html",
-      "image": "https://www.golem.de/2612/216839-616391-616389_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/spotify-sicherheit-2fa-authentifizierung/news/108976.html",
-      "topic": "Digital",
-      "title": "Spotify: Neue Sicherheitsfunktionen schützen das Nutzerkonto",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-30T13:45:00.000Z",
-      "summary": "Spotify verbessert den Schutz von Nutzerkonten. Erste Kunden können für die Zwei-Faktor-Authentifizierung nun auch Authenticator-Apps und SMS nutzen. Zudem stehen Wiederherstellungscodes bereit.",
-      "url": "https://www.teltarif.de/nr0/spotify-sicherheit-2fa-authentifizierung/news/108976.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/spotify-sicherheit-2fa-authentifizierung-1s.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Fortnite-Sauron-kommt-am-31-Dezember-als-neuer-Boss-ins-Spiel.1492161.0.html",
-      "topic": "Digital",
-      "title": "Fortnite: Sauron kommt am 31. Dezember als neuer Boss ins Spiel",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-30T13:42:24.000Z",
-      "summary": "Der Fortnite-Boss Sauron steht kurz vor seinem Debüt, doch Epic Games lässt bei den Spielern noch einige wichtige Fragen offen. Wir fassen zusammen, was bereits offiziell bekannt ist und welche Details weiterhin ungeklärt sind.",
-      "url": "https://www.notebookcheck.com/Fortnite-Sauron-kommt-am-31-Dezember-als-neuer-Boss-ins-Spiel.1492161.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Fortnite-x-The-Lord-of-the-Rings-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Bafin-Chef: Cyberangriffe auf Banken werden gefährlicher",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-30T13:42:00.000Z",
-      "summary": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Der Chef der Bafin sieht die Lage zunehmend bedrohlich.",
-      "url": "https://www.heise.de/news/Chef-der-Finanzaufsicht-warnt-vor-wachsender-Cyberbedrohung-11573593.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/8/4/shutterstock_1317572711-40b2783dc766191c.jpeg"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/ubiquiti-unifi-os-hat-zehn-sicherheitsluecken-drei-davon-kritisch/",
-      "topic": "Digital",
-      "title": "Ubiquiti: UniFi OS hat zehn Sicherheitslücken, drei davon kritisch",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-30T13:37:08.000Z",
-      "summary": "Ubiquiti hat ein neues Security Advisory veröffentlicht, und wer UniFi-Hardware betreibt, sollte heute noch nach Updates sehen. Zehn Lücken stecken in UniFi OS, drei davon sind... Zum Beitrag: Ubiquiti: UniFi OS hat zehn Sicherheitslücken, drei davon kritisch ",
-      "url": "https://stadt-bremerhaven.de/ubiquiti-unifi-os-hat-zehn-sicherheitsluecken-drei-davon-kritisch/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/unifi-os-720x360.webp"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-30T13:34:00.000Z",
-      "summary": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
-      "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/5/8/USA-Kapitol-Technologie-2d28459de064ea7d.jpeg"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/elektromobilitaetsgesetz-sonderrechte-fuer-e-autos-gelten-jetzt-bis-2035/",
-      "topic": "Digital",
-      "title": "Elektromobilitätsgesetz: Sonderrechte für E-Autos gelten jetzt bis 2035",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-30T13:30:04.000Z",
-      "summary": "Reinholer: Das überarbeitete Elektromobilitätsgesetz gilt seit dem 29. Dezember. Am Tag davor landete es im Bundesgesetzblatt, gerade noch rechtzeitig, bevor die alte Regelung zum Jahresende ausgelaufen... Zum Beitrag: Elektromobilitätsgesetz: Sonderrechte für",
-      "url": "https://stadt-bremerhaven.de/elektromobilitaetsgesetz-sonderrechte-fuer-e-autos-gelten-jetzt-bis-2035/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2023/01/E-Laden-720x479.jpg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/bundesanwaltschaft-brandanschlag-auf-deutschen-drohnenzulieferer-geplant-2612-216838.html",
-      "topic": "Digital",
-      "title": "Bundesanwaltschaft: Brandanschlag auf deutschen Drohnenzulieferer geplant",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-30T13:21:02.000Z",
-      "summary": "Die Bundesanwaltschaft ermittelt wegen mutmaßlicher Sabotagepläne auf einen deutschen Drohnen-Hersteller. ( Militär , Politik )",
-      "url": "https://www.golem.de/news/bundesanwaltschaft-brandanschlag-auf-deutschen-drohnenzulieferer-geplant-2612-216838.html",
-      "image": "https://www.golem.de/2612/216838-616395-616393_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Mit-dieser-neuen-Gaming-Maus-koennen-Gamer-die-Sensorposition-per-Software-aendern.1492113.0.html",
-      "topic": "Digital",
-      "title": "Mit dieser neuen Gaming-Maus können Gamer die Sensorposition per Software ändern",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-30T13:04:00.000Z",
-      "summary": "Pulsars kommende P1 Supercaliber nutzt zwei optische Sensoren und KI, um Spielern die individuelle Anpassung der Position eines virtuellen Sensors zu ermöglichen. Die kabellose Gaming-Maus, die auf Grundlage von Forschungsergebnissen südkoreanischer Wissenscha",
-      "url": "https://www.notebookcheck.com/Mit-dieser-neuen-Gaming-Maus-koennen-Gamer-die-Sensorposition-per-Software-aendern.1492113.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Pulsar_P1_Supercaliber_CES_2027-q82-w672-h.webp"
     },
     {
       "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-nova-13-pro-sicherheitspatch-dez-2026-incoming/",
@@ -2954,14 +2954,14 @@
       "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/rueckblick_2026_ausblick_2027.jpg"
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkNMUDN5QUtDWTVleDlLS09vMmZXNUlWdE1icmhjTzdvNi0yaFd5b1pPYmJhYWtBY3JCQS1aaUJaVVRIZXB0N1NBOWI5dWFOcW92MFN0QXp3OUI0ckVrNmZR",
+      "id": "E-Bike:https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzlONFpFYy0tQl9sc3hBNDBYNUhveVVRYVVaNmRXWWNaUXczNWlOQmdfclYxQmZrU0RQRTh2LXRrRW9tUjVwNUp6ajFDc0Z2dFNLVTVqblF0cTZTMjhQUG5h",
       "topic": "E-Bike",
-      "title": "Kellereinbruch in Riesa: Diebe stehlen E-Bike, E-Scooter und Werkzeug",
-      "source": "Die Sachsen News",
+      "title": "Kalkhoff Image 5+: Starke E-Bike-Bilanz nach 1160 Kilometern",
+      "source": "BikeX",
       "feed": "Google News E-Bike",
-      "date": "2026-12-29T09:15:00.000Z",
+      "date": "2026-12-29T07:12:37.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdkNMUDN5QUtDWTVleDlLS09vMmZXNUlWdE1icmhjTzdvNi0yaFd5b1pPYmJhYWtBY3JCQS1aaUJaVVRIZXB0N1NBOWI5dWFOcW92MFN0QXp3OUI0ckVrNmZRcE5wVGdZY1RXLTduN0dQMEQ0Y2RscG5STEhHTUJVSmoyZkFJNDM2VWVaSnlmY3I1M1ZHUm8tZ0QyT29BWW1qNlpneg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzlONFpFYy0tQl9sc3hBNDBYNUhveVVRYVVaNmRXWWNaUXczNWlOQmdfclYxQmZrU0RQRTh2LXRrRW9tUjVwNUp6ajFDc0Z2dFNLVTVqblF0cTZTMjhQUG5hNWxCZ3B1OXVhRjlNT0RXZ2kyd3ZnaFN5NGd5a0x3WWJSSHozSjBydWthTFJmX0lvaEZfZ25IcA?oc=5",
       "image": ""
     },
     {
@@ -3663,17 +3663,6 @@
       "summary": "Dinkel ist mit 40 % beteiligt, Emmer und Einkorn mit je 30 %. Emmer und Einkorn habe ich als Vollkornmehl verarbeitet, Dinkel dagegen als helles Mehl, um mehr Lockerung und ein angenehmeres Mundgefühl zu erzeugen. Ein Mehlkochstück aus Einkorn bindet Wasser un",
       "url": "https://www.ploetzblog.de/rezepte/dreikornbrot/id=67d15a7205bedf17fded6fd4",
       "image": "https://xahmz0tc.cloudimg.io/_we2p_/2/ploetzblog/entity/gallery/67d15a7205bedf17fded6fd4/IMG_6005_bearbeitet_sw.jpg?p=w300"
-    },
-    {
-      "id": "Brot backen:https://news.google.com/rss/articles/CBMimAFBVV95cUxQU09mMF8xR094M01aakxjaC1FZFB2OGZPNHJtNFVBeHEwNUlnTmtSMnVNbHVCVC0tX0cybHoxNWt6Z09FODRhOGlldVhuVGNOU2hNOE5rM3JqQ1ZUbm9",
-      "topic": "Brot backen",
-      "title": "Mein täglich Brot … Backen wie die Besten",
-      "source": "Heute",
-      "feed": "Google News Brot backen",
-      "date": "2026-12-15T05:30:49.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU09mMF8xR094M01aakxjaC1FZFB2OGZPNHJtNFVBeHEwNUlnTmtSMnVNbHVCVC0tX0cybHoxNWt6Z09FODRhOGlldVhuVGNOU2hNOE5rM3JqQ1ZUbm9sWjdyMjFBeEFpdm4tN21HRDc5bVdtdnJTQlRoc0k1dkNybGlxVUxKSHRuYVBlQTRIUFM4N2h1VkN2VA?oc=5",
-      "image": ""
     },
     {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2xfam0xUDNVcFhmQmNrajJQUWNuSlhuZkh2aVQ0QkZrWDMwQzRidzdmSkdGcXdkSVJQc1B1QVFTdVN3c0hzMDdLSDdwWkZJNkZqWWMwZUFlMUFNTDB",
@@ -4484,17 +4473,6 @@
       "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/esphome-logo-mit-schriftzug-auf-hellblauem-hintergrund-mit-s-1-300x169.jpg.webp"
     },
     {
-      "id": "Smart Home:https://www.smarthomeassistent.de/dietpi-zigbee2mqtt-node-red/",
-      "topic": "Smart Home",
-      "title": "DietPi 10.10 | Raspberry Pi bekommt Zigbee2MQTT für Home Assistant per Menü",
-      "source": "SmarthomeAssistent",
-      "feed": "SmarthomeAssistent",
-      "date": "2026-12-29T07:44:37.000Z",
-      "summary": "Zigbee2MQTT gibt es jetzt direkt im Softwaremenü von DietPi. Ein Raspberry Pi mit dem schlanken Linux holt damit Zigbee-Geräte ohne Hersteller-Bridge in Home Assistant. MichaIng hat Version 10.10 von DietPi am 25. Dezember veröffentlicht und schließt darin auß",
-      "url": "https://www.smarthomeassistent.de/dietpi-zigbee2mqtt-node-red/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/dietpi-desktop-mit-logo-und-schriftzug-geoeffnetem-dateimana-300x169.jpg.webp"
-    },
-    {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMirgFBVV95cUxNQi11czd1cDRYYTg2M3BQZGpPSDgxRXRQc1pqOXpTNHcxRExIZy1leXBwb2NmR3F1ZlFBTkR5bTR5eHM2bS1PWnBORFNLR3JFcHBJMl9xMVRLekdQQjFh",
       "topic": "Smart Home",
       "title": "Home Assistant: Version 2026.12.4 bringt Korrekturen für Hue, Midea und FRITZ!Box",
@@ -4646,6 +4624,17 @@
       "date": "2026-12-24T12:56:10.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3ZExBVTNNVFBHU0dfdDlLUHR4YWJoQVU5SHFNS1lPQjd0cWpJd1BkaHkyOVdMQ0dHb0dVYkV1d3diRXZwdWQ2UDdnZHl4UHdLX2hrRl9SM1BRVTBHWWdHQUdUZGFUeHNJQnY2cHEyQlhKTlZk?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Smart Home:https://news.google.com/rss/articles/CBMiowFBVV95cUxNSl9kelRDak9jeWRlLTJqUHp4VHUyYzRPNGY2Qmk0QUxTajJ0VkR2RjJMYXM0MndHSDhnUTN1NWh5VVRMU19YMkZXbHpOWHZfWEFWbGVlamEybmV5d0Jn",
+      "topic": "Smart Home",
+      "title": "openHAB 5.3: Sprachsteuerung ohne Hände, eigenes LLM und 41 neue Add-ons",
+      "source": "Caschys Blog",
+      "feed": "Google News Smart Home",
+      "date": "2026-12-24T12:00:51.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSl9kelRDak9jeWRlLTJqUHp4VHUyYzRPNGY2Qmk0QUxTajJ0VkR2RjJMYXM0MndHSDhnUTN1NWh5VVRMU19YMkZXbHpOWHZfWEFWbGVlamEybmV5d0JnN0t4RnR6X2IyZExCeDFkYXhTeGxNUUNsQldZQ0E2Q2dheHNlalBmWFdtRHRQbzZha2pCNjJXVkwzeHYwXzVSNWVfV25r?oc=5",
       "image": ""
     },
     {
@@ -5298,15 +5287,15 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://the-decoder.de/selbstorganisierte-ki-agenten-programmieren-in-microsoft-tests-besser-und-guenstiger-als-feste-agenten-teams/",
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTHdYRFBwX1lhNTdaUWkwNXFtcEdZdWQzUC1aSm03M2VKZEFuOHUyWGZWRjVxTWpFbm9mdnhxbVljN2FXb0ZTeWEzTU5KWHdjOWFXTGZMaWR1b3hUczdKa2Z",
       "topic": "ChatGPT",
-      "title": "Selbstorganisierte KI-Agenten programmieren in Microsoft-Tests besser und günstiger als feste Agenten-Teams",
+      "title": "Codex Cloud: OpenAI bringt interaktive Live-Vorschau für iPhone- und iPad-Apps in den Browser",
       "source": "The Decoder",
-      "feed": "The Decoder",
-      "date": "2026-12-29T09:32:13.000Z",
-      "summary": "Microsoft-Forschende lassen KI-Agenten ohne Chef programmieren: Beim Verfahren SMAT holt jeder Agent selbst Helfer, sobald er eine Lücke entdeckt. Mit GPT-6.2 Sol bestanden die flexiblen Teams im Schnitt 73 Prozent der Tests statt 64 Prozent bei festen Gruppen",
-      "url": "https://the-decoder.de/selbstorganisierte-ki-agenten-programmieren-in-microsoft-tests-besser-und-guenstiger-als-feste-agenten-teams/",
-      "image": "https://the-decoder.de/wp-content/uploads/2026/12/smat-01-hero.jpg"
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-29T09:22:14.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTHdYRFBwX1lhNTdaUWkwNXFtcEdZdWQzUC1aSm03M2VKZEFuOHUyWGZWRjVxTWpFbm9mdnhxbVljN2FXb0ZTeWEzTU5KWHdjOWFXTGZMaWR1b3hUczdKa2Z0dFQtTExJNDJsWHFITlVrX2NJTFZnZDRyejBmS2FMblkwOVNmQW1yNXF0cWc5S1Bhc3dRZFdoVFZscjJBZ1VTT0E3NW9qX1p6WS1PbXgybmt4S0FHMldtUmVkYlpwLUo?oc=5",
+      "image": ""
     }
   ]
 }
