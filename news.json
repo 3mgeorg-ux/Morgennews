@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T12:24:33.701Z",
-  "checkedAt": "2026-12-31T12:24:33.701Z",
+  "generatedAt": "2026-12-31T13:24:24.133Z",
+  "checkedAt": "2026-12-31T13:24:24.133Z",
   "maxPerTopic": 30,
   "totalArticles": 424,
   "topics": [
@@ -29,38 +29,38 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 59,
-          "accepted": 59
+          "entries": 58,
+          "accepted": 58
         },
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 50,
-          "accepted": 50
+          "entries": 52,
+          "accepted": 52
         },
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 189,
-          "accepted": 187
+          "entries": 185,
+          "accepted": 183
         },
         {
           "name": "n-tv",
           "ok": true,
-          "entries": 49,
-          "accepted": 49
+          "entries": 48,
+          "accepted": 48
         },
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 160,
-          "accepted": 160
+          "entries": 163,
+          "accepted": 163
         },
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 33,
-          "accepted": 33
+          "entries": 34,
+          "accepted": 34
         },
         {
           "name": "WELT",
@@ -91,7 +91,7 @@
           "name": "Wiesbaden aktuell",
           "ok": true,
           "entries": 10,
-          "accepted": 10
+          "accepted": 9
         },
         {
           "name": "Merkurist Wiesbaden",
@@ -102,7 +102,7 @@
         {
           "name": "hessenschau",
           "ok": true,
-          "entries": 42,
+          "entries": 43,
           "accepted": 0
         },
         {
@@ -114,14 +114,14 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 65,
-          "accepted": 33
+          "entries": 66,
+          "accepted": 34
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 85
+          "accepted": 86
         }
       ]
     },
@@ -210,7 +210,7 @@
     {
       "topic": "Rente & Soziales",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "Rentenbescheid24",
@@ -220,8 +220,9 @@
         },
         {
           "name": "Gegen Hartz",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 24,
+          "accepted": 10
         },
         {
           "name": "Google News Rente",
@@ -258,7 +259,7 @@
           "name": "Notebookcheck",
           "ok": true,
           "entries": 500,
-          "accepted": 482
+          "accepted": 481
         },
         {
           "name": "Netzwelt",
@@ -300,7 +301,7 @@
         {
           "name": "Honor",
           "ok": true,
-          "entries": 36,
+          "entries": 37,
           "accepted": 15
         },
         {
@@ -314,7 +315,7 @@
     {
       "topic": "E-Bike",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "wattmoves",
@@ -330,8 +331,9 @@
         },
         {
           "name": "eMTB-News",
-          "ok": false,
-          "error": "HTTP 403"
+          "ok": true,
+          "entries": 20,
+          "accepted": 11
         },
         {
           "name": "Nimms Rad",
@@ -349,7 +351,7 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 48
+          "accepted": 49
         }
       ]
     },
@@ -403,7 +405,7 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 81,
+          "entries": 80,
           "accepted": 62
         }
       ]
@@ -411,7 +413,7 @@
     {
       "topic": "Brot backen",
       "count": 25,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Plötzblog",
@@ -427,9 +429,8 @@
         },
         {
           "name": "Google News Brot backen",
-          "ok": true,
-          "entries": 35,
-          "accepted": 11
+          "ok": false,
+          "error": "HTTP 429"
         }
       ]
     },
@@ -467,7 +468,7 @@
     {
       "topic": "Gastro/Kita",
       "count": 30,
-      "failed": 0,
+      "failed": 3,
       "feeds": [
         {
           "name": "Gourmet Report",
@@ -483,28 +484,28 @@
         },
         {
           "name": "Gastro Fachmedien",
-          "ok": true,
-          "entries": 100,
-          "accepted": 10
+          "ok": false,
+          "error": "Pausiert nach HTTP 429; nächster planmäßiger Abruf",
+          "paused": true
         },
         {
           "name": "Kita Verpflegung",
-          "ok": true,
-          "entries": 45,
-          "accepted": 33
+          "ok": false,
+          "error": "Pausiert nach HTTP 429; nächster planmäßiger Abruf",
+          "paused": true
         },
         {
           "name": "Kita Fachquellen",
-          "ok": true,
-          "entries": 2,
-          "accepted": 0
+          "ok": false,
+          "error": "Pausiert nach HTTP 429; nächster planmäßiger Abruf",
+          "paused": true
         }
       ]
     },
     {
       "topic": "Smart Home",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "heise online",
@@ -532,16 +533,16 @@
         },
         {
           "name": "Google News Smart Home",
-          "ok": true,
-          "entries": 56,
-          "accepted": 35
+          "ok": false,
+          "error": "Pausiert nach HTTP 429; nächster planmäßiger Abruf",
+          "paused": true
         }
       ]
     },
     {
       "topic": "Android Auto",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "GoogleWatchBlog",
@@ -551,16 +552,16 @@
         },
         {
           "name": "Google News Android Auto",
-          "ok": true,
-          "entries": 46,
-          "accepted": 33
+          "ok": false,
+          "error": "Pausiert nach HTTP 429; nächster planmäßiger Abruf",
+          "paused": true
         }
       ]
     },
     {
       "topic": "ChatGPT",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "heise online",
@@ -588,25 +589,258 @@
         },
         {
           "name": "Google News ChatGPT",
-          "ok": true,
-          "entries": 100,
-          "accepted": 90
+          "ok": false,
+          "error": "Pausiert nach HTTP 429; nächster planmäßiger Abruf",
+          "paused": true
         }
       ]
     }
   ],
-  "sourceBackoffUntil": {},
+  "sourceBackoffUntil": {
+    "news.google.com": 1798724364133
+  },
   "articles": [
     {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/plus6b360a0fa11b8fcd3184ff58/ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
+      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html",
       "topic": "Schlagzeilen",
-      "title": "„Es ist billig, zu sagen, Trump hat immer Unrecht“",
+      "title": "Turbulentes Wetter: Regen, Sturm und Schnee angesagt",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-31T13:16:00.000Z",
+      "summary": "Beim Feuerwerk sollten Feierfreudige diese Nacht besonders vorsichtig sein, warnen Meteorologen. Am Neujahrstag drohen Regen, Sturm und Schnee.",
+      "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html",
+      "image": "https://www.zdfheute.de/assets/thueringen-meiningen-schnee-100~384x216?cb=1798719636613"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/menschen/wie-fuehlt-es-sich-an-in-1000-metern-hoehe-ueber-eine-slackline-zu-laufen-accg-201683299.html",
+      "topic": "Schlagzeilen",
+      "title": "Das leben der Highliner: „Der erste Schritt in so einer Höhe ist definitiv eine Überwindung“",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-31T13:14:33.000Z",
+      "summary": "Lukas Irmler und Antonia Rüede-Passul begehen Slacklines in schwindelerregender Höhe. Wie sie ihre Angst überwinden. Und was sie tun, wenn etwas schiefläuft – und eine Helikopterrettung unmöglich ist.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/menschen/wie-fuehlt-es-sich-an-in-1000-metern-hoehe-ueber-eine-slackline-zu-laufen-accg-201683299.html",
+      "image": "https://media0.faz.net/image/296da925330b/w4160h2340x0y1968/202610/a68345ed-8cdb-474e-aadb-3caafaf4da97/ueber-den-abgrund-lukas-irmler.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rs",
+      "topic": "Schlagzeilen",
+      "title": "Aiways U5: Dieser China-SUV drohte Elektoschrott zu werden – nicht mit diesem Hacker",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-31T13:14:00.000Z",
+      "summary": "Plötzlich hatten die Käufer des Elektroautos Aiways U5 ein Problem: Der Hersteller war verschwunden, Ersatzteile und Hilfe bei Softwarefehlern gab es nicht mehr. Die Rettung: Hacker »Steini« vom Chaos Computer Club.",
+      "url": "https://www.spiegel.de/netzwelt/gadgets/aiways-u5-dieser-china-suv-drohte-elektoschrott-zu-werden-nicht-mit-diesem-hacker-a-0d6e3974-577d-4d85-8fe8-71ea3f054e9b#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/1808f4a8-48dc-4904-8a29-bf84dd0400fd_w520_r2.08_fpx32.13_fpy52.98.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Dynamo Dresden: Lars Bünning über Notoperation, Heilung und Comeback-Träume",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-31T13:12:00.000Z",
+      "summary": "Er war gerade frisch verheiratet und werdender Vater, dann kam die Not-OP: Das Leben von Lars Bünning änderte sich binnen weniger Sekunden. Nun erzählt er von seiner Genesung, seinem größten Sieg und dem Traum vom Comeback.",
+      "url": "https://www.spiegel.de/sport/fussball/dynamo-dresden-lars-buenning-ueber-notoperation-heilung-und-comeback-traeume-a-c36cd5d4-4370-4cbe-9daa-e4283b11e17a#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/218a66f1-70e1-4fc8-b4b1-5c869c349cba_w520_r2.08_fpx47.33_fpy44.98.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/sophia-rosenfeld-wie-das-shopping-unsere-idee-von-freiheit-praegt-201154057.html",
+      "topic": "Schlagzeilen",
+      "title": "Historie der Freiheit: Wie Shopping unsere Idee von Freiheit prägt",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-31T13:02:00.000Z",
+      "summary": "Speisekarten, Stimmzettel, Partnersuche: Ständig muss man zwischen Optionen wählen. Die Historikerin Sophia Rosenfeld argumentiert, daraus sei ein leerer Freiheitsbegriff entstanden. Und der gefährde die Demokratie.",
+      "url": "https://www.faz.net/aktuell/feuilleton/buecher/sachbuch/sophia-rosenfeld-wie-das-shopping-unsere-idee-von-freiheit-praegt-201154057.html",
+      "image": "https://media0.faz.net/image/cf694ec36ca0/w5635h3170x0y294/202210/43600.0.1248665980/shopping-war-schnell-weiblich.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-18-jaehriger-hortet-81-000-boeller-hessens-innenminister-fordert-haft-bei-angriffen-auf-poliz",
+      "topic": "Schlagzeilen",
+      "title": "18-Jähriger hortet 81.000 Böller – Hessens Innenminister fordert Haft bei Angriffen auf Polizei",
       "source": "WELT",
       "feed": "WELT",
-      "date": "2026-12-31T12:16:14.000Z",
-      "summary": "Der Lateinamerika-Experte Elliott Abrams sieht gute Gründe für den US-Angriff auf Kuba. Sogar für ein weiteres Land hielte er diese Politik für sinnvoll. Aber die Herausforderungen und Risiken für Trump sind enorm.",
-      "url": "https://www.welt.de/politik/ausland/plus6b360a0fa11b8fcd3184ff58/ex-praesidentenberater-es-ist-billig-zu-sagen-trump-hat-immer-unrecht.html",
-      "image": "https://images.welt.de/6b360a0fa11b8fcd3184ff58/c00cbd9ecd7186f7640f69bf92d0d1a1-master/ci23x11-w1200/456253033-jpg"
+      "date": "2026-12-31T13:00:00.000Z",
+      "summary": "Die Polizei hat in NRW einen 18-Jährigen vorläufig festgenommen, der in seinem Keller ein Feuerwerkslager eingerichtet hatte. Der hessische Innenminister Roman Poseck plädiert für harte Strafen bei Gewalt gegen Einsatzkräfte.",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-18-jaehriger-hortet-81-000-boeller-hessens-innenminister-fordert-haft-bei-angriffen-auf-polizei.html",
+      "image": "https://images.welt.de/6b351b735a25007e0a371a4c/79a999d2944124c46c82513fd8a33a14/ci23x11-w1200/dpa-com-261231-935-1839563-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/sport/mehr-sport/sport-und-ki-beherrscht-die-maschine-bald-den-menschen-kommentar-201815097.html",
+      "topic": "Schlagzeilen",
+      "title": "Sport im Jahr 2026: Der Mensch, die KI und der Spiegeleffekt",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-31T12:59:27.000Z",
+      "summary": "Maschine beherrscht Mensch? Bevor wir diese KI-Horrorvorstellung fürchten, könnten wir versuchen, das drohende Szenario als Spiegelbild zu betrachten für eine Rückschau auf das Sportjahr 2026.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/sport-und-ki-beherrscht-die-maschine-bald-den-menschen-kommentar-201815097.html",
+      "image": "https://media0.faz.net/image/86c2810c6bdd/w5802h3264x84y234/202608/43601.0.2472150120/menschenskind-ist-das-die.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/sport/mehr-sport/radsport-star-remco-evenepoel-im-interview-ueber-sich-und-tadej-pogaar-accg-201796803.html",
+      "topic": "Schlagzeilen",
+      "title": "Remco Evenepoel: „Ich bin ein geborener Gewinner und werde mich auch so verhalten“",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-31T12:59:02.000Z",
+      "summary": "Radstar Remco Evenepoel spricht im Interview über seine prägenden Anfänge im Fußball, sein schwieriges Verhältnis zu seinen Landsleuten und das Pech, sich mit Tadej Pogačar messen zu müssen.",
+      "url": "https://www.faz.net/aktuell/sport/mehr-sport/radsport-star-remco-evenepoel-im-interview-ueber-sich-und-tadej-pogaar-accg-201796803.html",
+      "image": "https://media0.faz.net/image/8ec07f1fab19/w5416h3047x0y564/hotfolder/picture-alliance/81fb9f1d-ed12-409e-9c6e-361db1ae34d4-609467357.jpg/fuehlt-sich-in-belgien-nicht.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=",
+      "topic": "Schlagzeilen",
+      "title": "Florian Wirtz beim FC Liverpool: Tor und Vorlagen beim Comeback-Sieg gegen Aston Villa",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-31T12:56:00.000Z",
+      "summary": "0:2 liegt der FC Liverpool gegen Aston Villa zurück. Dann kippt ein grobes Foulspiel die Partie – und Deutschlands Ausnahmespieler Florian Wirtz beweist seine Scorerqualitäten.",
+      "url": "https://www.spiegel.de/sport/fussball/florian-wirtz-beim-fc-liverpool-tor-und-vorlagen-beim-comeback-sieg-gegen-aston-villa-a-428406b5-c735-4e2a-b4b6-8924f026b1ca#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/b6dca6f1-9f46-4b67-ae13-aadc80287a57_w520_r2.08_fpx56.82_fpy50.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/video6b364a195a25007e0a372a40/donald-trump-unter-druck-cia-bericht-zu-kuba-widerspricht-seiner-begruendung-fuer-us-angriffe.html",
+      "topic": "Schlagzeilen",
+      "title": "„Davon ist in diesem CIA-Bericht überhaupt nicht die Rede“",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-31T12:53:07.000Z",
+      "summary": "US-Präsident Donald Trump begründete die Angriffe auf Kuba mit einer Bedrohung für die USA. Doch eine neue Einschätzung des Geheimdienstes stellt seine Darstellung infrage. „All das wird dem amerikanischen Präsidenten wenig gefallen.“, so WELT-Korrespondent Mi",
+      "url": "https://www.welt.de/politik/ausland/video6b364a195a25007e0a372a40/donald-trump-unter-druck-cia-bericht-zu-kuba-widerspricht-seiner-begruendung-fuer-us-angriffe.html",
+      "image": "https://images.welt.de/6b364a195a25007e0a372a40/ef6aa52e94f1715e6804012df268eb6b-master/ci16x9-w1200/dpa-com-261230-99-695662-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/russland-und-ukraine-tauschen-hunderte-gefangene-aus-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Zum Jahreswechsel - Russland und Ukraine tauschen hunderte Gefangene aus",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T12:44:44.000Z",
+      "summary": "Die Ukraine und Russland haben ihren bisher größten Gefangenenaustausch seit Kriegsbeginn abgeschlossen. An der Grenze zwischen Belarus und der Ukraine wurden erneut 350 Gefangene von jeder Seite übergeben. Damit wurden seit gestern 1.400 Menschen freigelassen",
+      "url": "https://www.deutschlandfunk.de/russland-und-ukraine-tauschen-hunderte-gefangene-aus-102.html",
+      "image": "https://bilder.deutschlandfunk.de/f6/bc/b7/e7/f6bcb7e7-11f6-4c19-a3cc-c631456b3558/gefangenenaustausch-belarus-100-768x768.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester - Das Jahr 2027 hat begonnen - zunächst etwa in Neuseeland",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T12:44:44.000Z",
+      "summary": "Nach und nach begrüßen Milliarden Menschen rund um die Welt heute das neue Jahr. Im Atoll Kiritimati hatte 2027 bereits um elf Uhr unserer Zeit begonnen. Es folgten um 12 Uhr Neuseeland und um 14 Uhr ein Teil Australiens. Den Abschluss machen morgen rund um de",
+      "url": "https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
+      "image": "https://bilder.deutschlandfunk.de/51/b8/2a/62/51b82a62-9f79-4683-be43-1a9e475939b4/neujahr-sydney-100-1280x1280.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Zum Jahreswechsel - Austritt der USA aus Unesco wird wirksam",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T12:44:44.000Z",
+      "summary": "Mit dem Jahreswechsel wird der Austritt der USA aus der Unesco wirksam.",
+      "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html",
+      "image": "https://bilder.deutschlandfunk.de/36/4f/ed/76/364fed76-a85e-403d-8781-05f2eb936a6c/unseco-forschung-zusammenarbeit-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html",
+      "topic": "Schlagzeilen",
+      "title": "USA - Trump unterschreibt Importverbot für chinesische Autos und verhängt Zölle auf Kupfer",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T12:44:44.000Z",
+      "summary": "US-Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autobauer weitgehend vom amerikanischen Markt ausschließt.",
+      "url": "https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html",
+      "image": "https://bilder.deutschlandfunk.de/NO/VA/_8/03/NOVA_8030bbc3d71c396a7abac5c1aad3898d/craft-13589668-asset-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-31T12:43:11.000Z",
+      "summary": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
+      "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html",
+      "image": "https://images.tagesschau.de/image/4ade4c75-0e40-4526-8035-89eaadd16e4d/AAABoss5Ak4/AAABnSSvrFg/16x9-big/bus-unglueck-tuerkei-102.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/sport/fussball-transfers-wechsel-saison-2026-27-winter-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Lea Schüller kehrt in die Bundesliga zurück",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-31T12:42:00.000Z",
+      "summary": "Die wichtigsten Meldungen in Bildern vom Transfermarkt im Winter-Wechselfenster der Saison 2026/27 in der Bundesliga und den europäischen Topligen.",
+      "url": "https://www.zdfheute.de/sport/fussball-transfers-wechsel-saison-2026-27-winter-100.html",
+      "image": "https://www.zdfheute.de/assets/lea-schueller-136~384x216?cb=1798720231872"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html",
+      "topic": "Schlagzeilen",
+      "title": "Live-Daten von der Zapfsäule: Das bringt der Jahreswechsel bei Benzin und Diesel",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-31T12:41:34.000Z",
+      "summary": "Drei Monate lang hat der Tankrabatt den Effekt von Krisen und Konflikten auf die Spritpreise in Deutschland zumindest teilweise abgefangen. Mit dem Jahreswechsel droht ein neuer Preissprung an den Tankstellen. Die aktuellen Entwicklungen bei Benzin und Diesel ",
+      "url": "https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html",
+      "image": "https://www.n-tv.de/img/31688760/1798620428/Img_4_3/250/image.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/video6b3647d1ef53c0d3c695f395/friedrich-merz-und-seine-neujahrsansprache-nikolaus-doll-ueber-die-fehlenden-antworten-des-kanzle",
+      "topic": "Schlagzeilen",
+      "title": "„Auf einen Hauptpunkt geht er nicht ein“",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-31T12:34:10.000Z",
+      "summary": "Bundeskanzler Friedrich Merz wirbt in seiner Neujahrsansprache um Geduld und verweist auf Erfolge seiner Regierung. Doch WELT-Journalist Nikolaus Doll vermisst eine Antwort auf eine der größten Sorgen vieler Bürger.",
+      "url": "https://www.welt.de/politik/deutschland/video6b3647d1ef53c0d3c695f395/friedrich-merz-und-seine-neujahrsansprache-nikolaus-doll-ueber-die-fehlenden-antworten-des-kanzlers.html",
+      "image": "https://images.welt.de/6b3647d1ef53c0d3c695f395/2257e5295058205b8b38d6c638128ea7-master/ci16x9-w1200/gyi-2311256935-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/prominente/england-koenig-charles-haus-windsor-grossbritannien-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Endlich Versöhnung im Hause Windsor?",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-31T12:31:00.000Z",
+      "summary": "Der britische König Charles III. wird 2027 wohl mit Geistern der Vergangenheit konfrontiert - dazu die Probleme mit Bruder Andrew, Streit zwischen den Söhnen und die Gesundheit.",
+      "url": "https://www.zdfheute.de/panorama/prominente/england-koenig-charles-haus-windsor-grossbritannien-100.html",
+      "image": "https://www.zdfheute.de/assets/king-charles-iii-weihnachten-versoehnung-100~384x216?cb=1798720335151"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/debatte/plus6b363152e383b776c4d3b90a/neujahrsansprache-glaubt-merz-eigentlich-noch-selbst-das-alles-was-er-da-sagt.html",
+      "topic": "Schlagzeilen",
+      "title": "Glaubt Merz eigentlich noch selbst das alles, was er da sagt?",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-31T12:29:13.000Z",
+      "summary": "Deutschland befindet sich in einem Abstiegsstrudel, den Angela Merkel und ihre Nachfolger zu verantworten haben. Und die Neujahrsansprache von Friedrich Merz macht wenig Hoffnung, dass sich dies ändert. Dabei wäre es so einfach.",
+      "url": "https://www.welt.de/debatte/plus6b363152e383b776c4d3b90a/neujahrsansprache-glaubt-merz-eigentlich-noch-selbst-das-alles-was-er-da-sagt.html",
+      "image": "https://images.welt.de/6b363152e383b776c4d3b90a/06552be9b1939bd9ad1451ed6bdef8a2/ci23x11-w1200/apdpa-cf044527b9164e19b2d20915ebb3b62e-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-31T12:28:00.000Z",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-trump-erhoeht-zoll-auf-kupfer-preis-schiesst-in-die-hoehe.html",
+      "topic": "Schlagzeilen",
+      "title": "USA-News: Trump erhöht Zoll auf Kupfer – Preis schießt in die Höhe",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-31T12:26:07.000Z",
+      "summary": "US-Geheimdienste sehen keinen Effekt des US-Drucks auf Kuba. Ein neuer Einfuhrzoll lässt den Preis für ein Metall in die Höhen schießen. Alle Entwicklungen im Newsblog.",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-trump-erhoeht-zoll-auf-kupfer-preis-schiesst-in-die-hoehe.html",
+      "image": "https://images.t-online.de/2026/12/UgjtNC5PZ-Mi/0x221:2048x1152/fit-in/1200x0/us-praesident-donald-trump-durch-die-von-ihm-verhaengten-zoelle-sind-die-preise-fuer-einen-wichtigen-rohstoff-deutlich-angestiegen.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
@@ -620,17 +854,6 @@
       "image": "https://images.tagesschau.de/image/f0b083ad-9756-4e25-a5c4-01d228327a7c/AAABosvRc34/AAABnSSvrFg/16x9-big/lawine-kaschmir-100.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b363f92e383b776c4d3b9ff/jaehrlich-0-9-prozent-mehr-weltbevoelkerung-steigt-auf-8-34-milliarden-starkes-wachstum-in-afrika-bis-2",
-      "topic": "Schlagzeilen",
-      "title": "Weltbevölkerung steigt auf 8,34 Milliarden – starkes Wachstum in Afrika bis 2050",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T12:09:10.000Z",
-      "summary": "Während die Bevölkerung in Europa weiter schrumpft, wächst sie vor allem südlich der Sahara. Zugleich ist fast ein Viertel der Weltbevölkerung jünger als 15 Jahre.",
-      "url": "https://www.welt.de/vermischtes/article6b363f92e383b776c4d3b9ff/jaehrlich-0-9-prozent-mehr-weltbevoelkerung-steigt-auf-8-34-milliarden-starkes-wachstum-in-afrika-bis-2050.html",
-      "image": "https://images.welt.de/6b363f92e383b776c4d3b9ff/b309f3ddb71521f535cde807c30de09a-master/ci23x11-w1200/dpa-com-260705-935-1458465-jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1709034.html",
       "topic": "Schlagzeilen",
       "title": "tagesschau in 100 Sekunden",
@@ -642,17 +865,6 @@
       "image": "https://images.tagesschau.de/image/fac2cd40-bf2f-45f2-a522-3b31158ee05f/AAABoswA_uI/AAABnSSvrFg/16x9-big/sendungsbild-1850378.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-faz-19444916.html",
-      "topic": "Schlagzeilen",
-      "title": "USA unter Trump: US-Medien: Kubas Drohnen hätten USA laut CIA nicht erreicht",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T12:07:01.000Z",
-      "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
-      "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-medien-kubas-drohnen-haetten-usa-laut-cia-nicht-erreicht-faz-19444916.html",
-      "image": "https://media0.faz.net/image/49692667a4f5/w4896h2754x0y152/202612/b78250fd-ac94-48d1-9b16-d9f0276cf987/vor-beginn-einer.webp"
-    },
-    {
       "id": "Schlagzeilen:https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026-a-9c4cffc4-7225-46bd-a0f9-213fc86e8457#ref=rss",
       "topic": "Schlagzeilen",
       "title": "Trump ist geschwächt – und gerade deshalb gefährlich. Zehn weltpolitische Lehren aus 2026",
@@ -661,7 +873,7 @@
       "date": "2026-12-31T12:05:00.000Z",
       "summary": "Irans Regime hält dem Krieg stand, Putins Armee kommt kaum voran, Autokraten wurden abgewählt: Welche Gewissheiten 2026 zerbrochen sind – und worauf wir uns im neuen Jahr gefasst machen müssen.",
       "url": "https://www.spiegel.de/ausland/trump-ist-geschwaecht-und-gerade-deshalb-gefaehrlich-zehn-weltpolitische-lehren-aus-2026-a-9c4cffc4-7225-46bd-a0f9-213fc86e8457#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/57e2cba9-bf3a-4a47-9b97-0adbb5f902b5_w520_r2.08_fpx33.17_fpy49.78.jpg"
+      "image": "https://cdn.prod.www.spiegel.de/images/57e2cba9-bf3a-4a47-9b97-0adbb5f902b5_w520_r2.08_fpx49_fpy48.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1709024.html",
@@ -675,171 +887,6 @@
       "image": "https://images.tagesschau.de/image/e187680a-2d7c-4fa9-9a8c-47f1e9f39065/AAABosv6xbk/AAABnSSvrFg/16x9-big/sendungsbild-1850376.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-in-crans-montana-die-wahrheit-muss-ans-licht-kommen-accg-201810623.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach Brandkatastrophe: „Ich will, dass die volle Wahrheit ans Licht kommt“",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T12:00:31.000Z",
-      "summary": "Antonis Kallergis hat vor einem Jahr seine 15 Jahre alte Tochter im Inferno von Crans-Montana verloren. Heute kämpft er für die Aufklärung der Versäumnisse, die zur Katastrophe führten – mit enormem Gegenwind.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/brandkatastrophe-in-crans-montana-die-wahrheit-muss-ans-licht-kommen-accg-201810623.html",
-      "image": "https://media0.faz.net/image/15bae94dbd69/w1920h1080x0y456/202612/621b8b21-1aa3-4677-aae1-5911087834a6/antonis-kallergis-mit-seiner.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1709030.html",
-      "topic": "Schlagzeilen",
-      "title": "Bundeskanzler Merz wirbt in Neujahrsansprache um Zuversicht",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-31T12:00:11.000Z",
-      "summary": "Bundeskanzler Merz wirbt in Neujahrsansprache um Zuversicht",
-      "url": "https://www.tagesschau.de/video/video-1709030.html",
-      "image": "https://images.tagesschau.de/image/cd123c58-0cb1-4172-a17c-94d9b226ee1b/AAABosv4ueY/AAABnSSvrFg/16x9-big/sendungsbild-1850374.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/netzwelt/apps/snapchat-fuer-us-teenager-gilt-bald-ein-90-minuten-tageslimit-a-8d458811-9499-465c-9a6a-5a4b879dc9ec#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Snapchat: Für US-Teenager gilt bald ein 90-Minuten-Tageslimit",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-31T11:59:00.000Z",
-      "summary": "In einem Rechtsstreit um den Schutz von Minderjährigen hat die Snapchat-Mutterfirma Zahlungen in Höhe von bis zu 500 Millionen Dollar zugestimmt. Das Unternehmen will die Nutzung zudem zu bestimmten Uhrzeiten beschränken.",
-      "url": "https://www.spiegel.de/netzwelt/apps/snapchat-fuer-us-teenager-gilt-bald-ein-90-minuten-tageslimit-a-8d458811-9499-465c-9a6a-5a4b879dc9ec#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/6aee1aa6-d1f2-46d4-84ef-549db47b2493_w520_r2.08_fpx39.32_fpy54.99.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/karriere-hochschule/buero-co/pitchen-afk-mega-learning-zeitnah-die-buerosprache-ist-voller-unwoerter-accg-201647983.html",
-      "topic": "Schlagzeilen",
-      "title": "Unworte 2026: Zeitnahe Pitches, mega Learnings",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T11:58:23.000Z",
-      "summary": "Wenn Phrasen gedroschen werden, bleibt der Inhalt oft auf der Strecke. Über diese Begriffe und verbalen Luftnummern wollen wir uns im neuen Jahr lieber nicht mehr aufregen.",
-      "url": "https://www.faz.net/aktuell/karriere-hochschule/buero-co/pitchen-afk-mega-learning-zeitnah-die-buerosprache-ist-voller-unwoerter-accg-201647983.html",
-      "image": "https://media0.faz.net/image/92f304865e0a/w4032h2268x0y0/202612/e22ab7ba-191a-4425-befd-15232085e234/moin-im-buero-wo-sind-die.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/video/zweitaegige-feuerpause-zum-jahreswechsel-201817624.html",
-      "topic": "Schlagzeilen",
-      "title": "Ukrainekrieg: Zweitägige Feuerpause zum Jahreswechsel",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T11:52:36.000Z",
-      "summary": "Und eine weitere Waffenruhe ist geplant. Denn auch während des russisch-orthodoxen Weihnachtsfestes soll es vom 5. bis 7. Januar keine Kämpfe geben. Das US-Militär soll die Feuerpause überwachen.",
-      "url": "https://www.faz.net/video/zweitaegige-feuerpause-zum-jahreswechsel-201817624.html",
-      "image": "https://media0.faz.net/image/78c7754b829d/w6048h3402x0y311/202612/711ab497-125f-4621-8afa-caf85aea16be/dpa.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/russland-und-ukraine-tauschen-hunderte-gefangene-aus-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Zum Jahreswechsel - Russland und Ukraine tauschen hunderte Gefangene aus",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T11:50:58.000Z",
-      "summary": "Die Ukraine und Russland haben ihren bisher größten Gefangenenaustausch seit Kriegsbeginn abgeschlossen. An der Grenze zwischen Belarus und der Ukraine wurden erneut 350 Gefangene von jeder Seite übergeben. Damit wurden seit gestern 1.400 Menschen freigelassen",
-      "url": "https://www.deutschlandfunk.de/russland-und-ukraine-tauschen-hunderte-gefangene-aus-102.html",
-      "image": "https://bilder.deutschlandfunk.de/f6/bc/b7/e7/f6bcb7e7-11f6-4c19-a3cc-c631456b3558/gefangenenaustausch-belarus-100-768x768.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvester - Das Jahr 2027 hat begonnen - zunächst etwa in Neuseeland",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T11:50:58.000Z",
-      "summary": "Nach und nach begrüßen Milliarden Menschen rund um die Welt heute das neue Jahr. Im Atoll Kiritimati hatte 2027 bereits um elf Uhr unserer Zeit begonnen. Es folgten um 12 Uhr Neuseeland und um 14 Uhr ein Teil Australiens. Den Abschluss machen morgen rund um de",
-      "url": "https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
-      "image": "https://bilder.deutschlandfunk.de/51/b8/2a/62/51b82a62-9f79-4683-be43-1a9e475939b4/neujahr-sydney-100-1280x1280.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Zum Jahreswechsel - Austritt der USA aus Unesco wird wirksam",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T11:50:58.000Z",
-      "summary": "Mit dem Jahreswechsel wird der Austritt der USA aus der Unesco wirksam.",
-      "url": "https://www.deutschlandfunk.de/austritt-der-usa-aus-unesco-wird-wirksam-100.html",
-      "image": "https://bilder.deutschlandfunk.de/36/4f/ed/76/364fed76-a85e-403d-8781-05f2eb936a6c/unseco-forschung-zusammenarbeit-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html",
-      "topic": "Schlagzeilen",
-      "title": "USA - Trump unterschreibt Importverbot für chinesische Autos und verhängt Zölle auf Kupfer",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T11:50:58.000Z",
-      "summary": "US-Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autobauer weitgehend vom amerikanischen Markt ausschließt.",
-      "url": "https://www.deutschlandfunk.de/trump-unterschreibt-importverbot-fuer-chinesische-autos-und-verhaengt-zoelle-auf-kupfer-102.html",
-      "image": "https://bilder.deutschlandfunk.de/NO/VA/_8/03/NOVA_8030bbc3d71c396a7abac5c1aad3898d/craft-13589668-asset-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/sport/eishockey/video6b363f245a25007e0a372964/eishockey-nhl-klarer-sieg-fuer-draisaitl-und-die-oilers-gegen-sturms-boston-bruins.html",
-      "topic": "Schlagzeilen",
-      "title": "Klarer Sieg für Draisaitl und die Oilers gegen Sturms Boston Bruins",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T11:46:14.000Z",
-      "summary": "Die Edmonton Oilers mit dem deutschen Superstar Leon Draisaitl feiern einen erfolgreichen Jahresabschluss 2026. Die Oilers setzten sich bei den Boston Bruins mit Trainer Marco Sturm durch. Die Highlights im Video.",
-      "url": "https://www.welt.de/sport/eishockey/video6b363f245a25007e0a372964/eishockey-nhl-klarer-sieg-fuer-draisaitl-und-die-oilers-gegen-sturms-boston-bruins.html",
-      "image": "https://images.welt.de/6b363f245a25007e0a372964/5da326c41f7221eb76ec21595489cfeb-master/ci16x9-w1200/1798690034813-2311554515-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/sport/wintersport/langlauf-vorschau-tour-de-ski-victoria-carl-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Tour de Ski: Zwischen Prosecco und \"Lebensgefahr\"",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T11:46:00.000Z",
-      "summary": "An Neujahr beginnt die Tour de Ski, die extremste Herausforderung der Skilanglauf-Welt. Rückkehrerin Victoria Carl will aufs Podest - doch darf sie auf den brutalen Schlussanstieg?",
-      "url": "https://www.zdfheute.de/sport/wintersport/langlauf-vorschau-tour-de-ski-victoria-carl-100.html",
-      "image": "https://www.zdfheute.de/assets/victoria-carl-144~384x216?cb=1798636368721"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/sport/darts-wm-deutsche-bilanz-ausblick-viertelfinale-100.html",
-      "topic": "Schlagzeilen",
-      "title": "So fällt die Bilanz der Deutschen bei der Darts-WM aus",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T11:42:00.000Z",
-      "summary": "Mit Martin Schindler ist der letzte Deutsche bei der Darts-WM ausgeschieden. Wie ist das Abschneiden zu bewerten? Und wer kann den haushohen Favoriten Luke Littler schlagen?",
-      "url": "https://www.zdfheute.de/sport/darts-wm-deutsche-bilanz-ausblick-viertelfinale-100.html",
-      "image": "https://www.zdfheute.de/assets/martin-schindler-114~384x216?cb=1798710703578"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/wirtschaft/plus6b2bdcbfe9cfd9da2668f37a/karriere-geld-statt-selbstverwirklichung-die-generation-z-wird-pragmatisch.html",
-      "topic": "Schlagzeilen",
-      "title": "Geld statt Selbstverwirklichung – Die Generation Z wird pragmatisch",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T11:36:12.000Z",
-      "summary": "Noch vor wenigen Jahren konnten sich junge Akademiker ihre Arbeitgeber aussuchen. Inzwischen fürchten selbst Studenten einer deutschen Spitzenuniversität um ihren Berufseinstieg. Eine exklusive Umfrage zeigt, wie grundlegend sich ihre Prioritäten verschoben ha",
-      "url": "https://www.welt.de/wirtschaft/plus6b2bdcbfe9cfd9da2668f37a/karriere-geld-statt-selbstverwirklichung-die-generation-z-wird-pragmatisch.html",
-      "image": "https://images.welt.de/6b2bdcbfe9cfd9da2668f37a/522597e27d03ccdfa0b44628d347c83f-master/ci23x11-w1200/gettyimages-1938282145-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Trump verhängt Importverbot für chinesische Autos",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T11:24:00.000Z",
-      "summary": "Präsident Trump hat ein Gesetz zum Einfuhrverbot chinesischer Autos in die USA unterschrieben. Es ist einer der härtesten Schritte Washingtons im Automobilsektor seit Jahrzehnten.",
-      "url": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html",
-      "image": "https://www.zdfheute.de/assets/china-export-autos-100~384x216?cb=1798709270693"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Aktuelles zum Krieg in der Ukraine",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T11:24:00.000Z",
-      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
-    },
-    {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598420/ukraine-krieg-moldau-drohen-stromausfaelle-wegen-russischer-attacken.html",
       "topic": "Schlagzeilen",
       "title": "Ukraine-Krieg: Moldau drohen Stromausfälle wegen russischer Attacken",
@@ -849,28 +896,6 @@
       "summary": "Russische Angriffe kappen Moldaus Stromimporte aus der Ukraine. Jetzt hängt der Nachschub an einer einzigen Leitung – die Behörden schließen Ausfälle nicht aus.",
       "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598420/ukraine-krieg-moldau-drohen-stromausfaelle-wegen-russischer-attacken.html",
       "image": "https://images.t-online.de/2026/12/w2wmqXGqTyws/1978x1111:4458x2508/fit-in/1200x0/stromausfall-in-der-ukrainischen-hauptstadt-kiew-russlands-angriffe-auf-die-energieinfrastruktur-bedrohen-nun-auch-die-nachbarlaender-der-ukraine.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Zalaszentbalazs in Ungarn: Mann tötet Roma-Mädchen",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-31T11:15:00.000Z",
-      "summary": "In einem kleinen Dorf im Westen des Landes soll ein Mann eine Neunjährige nach rassistischen Drohungen mit einer Schrotflinte erschossen haben. Der Fall weckt Erinnerungen an eine Serie von Mordanschlägen gegen Roma.",
-      "url": "https://www.spiegel.de/ausland/zalaszentbalazs-in-ungarn-mann-toetet-roma-maedchen-a-c5d657d7-3214-4201-b8e3-2fe9024a6010#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/5a22591c-f343-4225-8401-78932536b6d6_w520_r2.08_fpx65.35_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/politik/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-",
-      "topic": "Schlagzeilen",
-      "title": "Spritpreise: SPD-Fraktionschef Matthias Miersch sieht keinen Spielraum für neue Steuersenkung auf Kraftstoffe",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-31T11:09:00.000Z",
-      "summary": "Ab Neujahr fällt der Tankrabatt weg – die Spritpreise werden damit wieder deutlich steigen. Von einer Neuauflage der Subvention will SPD-Fraktionschef Miersch aber nichts wissen. Er setzt auf ein anderes Mittel.",
-      "url": "https://www.spiegel.de/politik/spritpreise-spd-fraktionschef-matthias-miersch-sieht-keinen-spielraum-fuer-neue-steuersenkung-auf-kraftstoffe-a-54d5f2cb-585f-48c1-8dc8-425be8f683e5#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/bfc4fd44-0544-4b61-9b95-0d65b5a5e4ff_w520_r2.08_fpx33.33_fpy49.99.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Weltweite-Aufruestung-macht-sogar-Dartpfeile-teurer-id31657319.html",
@@ -906,26 +931,15 @@
       "image": "https://www.n-tv.de/img/31691769/1798715798/Img_4_3/250/624025216.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
-      "topic": "Schlagzeilen",
-      "title": "\"Notwendig und angemessen\": Trump verhängt Zoll auf Kupfer - Preise steigen deutlich",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-31T10:52:01.000Z",
-      "summary": "Die Entscheidung beendet lang anhaltende Spekulationen: Donald Trump führt Zölle auf Kupfer ein - ab Januar werden 15 Prozent fällig, 2028 soll der Satz steigen. Für den US-Präsidenten sind die Abgaben trotz juristischer Rückschläge eine Säule seiner Außen- un",
-      "url": "https://www.n-tv.de/wirtschaft/Trump-verhaengt-Zoll-auf-Kupfer-Preise-steigen-deutlich-id31691756.html",
-      "image": "https://www.n-tv.de/img/31691778/1798715958/Img_4_3/250/2026-12-31T053548Z_92423151_RC2TIPAJ2WKS_RTRMADP_3_USA-TRUMP-COPPER-TARIFFS.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598348/buergerkrieg-im-sudan-ukraine-unterstuetzte-wohl-rsf-miliz-vor-massaker.html",
-      "topic": "Schlagzeilen",
-      "title": "Bürgerkrieg im Sudan: Ukraine unterstützte wohl RSF-Miliz vor Massaker",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-31T09:40:11.000Z",
-      "summary": "Ukrainische Soldaten sollen im Sudan einer Miliz geholfen haben. Die sogenannte RSF wird für Massaker mit Tausenden Toten verantwortlich gemacht.",
-      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598348/buergerkrieg-im-sudan-ukraine-unterstuetzte-wohl-rsf-miliz-vor-massaker.html",
-      "image": "https://images.t-online.de/2026/06/DKYsNvEbfUkM/0x118:2048x1152/fit-in/1200x0/kaempfer-der-rsf-miliz-im-sudan-voriges-jahr-massakrierten-die-truppe.jpg"
+      "id": "Lokales:https://www.merkurist.de/wiesbaden/politikundwirtschaft/innenminister-poseck-kuendigt-hartes-durchgreifen-an-silvester-an-art-29929",
+      "topic": "Lokales",
+      "title": "Innenminister Poseck kündigt hartes Durchgreifen an Silvester an",
+      "source": "Merkurist Wiesbaden",
+      "feed": "Merkurist Wiesbaden",
+      "date": "2026-12-31T12:52:00.000Z",
+      "summary": "Hessens Innenminister Roman Poseck ruft zu einem friedlichen Jahreswechsel auf. Wer Einsatzkräfte angreift, müsse mit schwerwiegenden Konsequenzen rechnen.",
+      "url": "https://www.merkurist.de/wiesbaden/politikundwirtschaft/innenminister-poseck-kuendigt-hartes-durchgreifen-an-silvester-an-art-29929",
+      "image": "https://www.merkurist.de/storage/image/2/2/1/0/40122_silvester_teaser-zweier_1GNAAH_W9mby1.jpg"
     },
     {
       "id": "Lokales:https://wiesbadenaktuell.de/2026/12/31/2026-war-laut-aufregend-und-legendaer-wiesbadenaktuell-sagt-danke-und-wuenscht-einen-galaktischen-start-ins-jahr-2027/",
@@ -1201,17 +1215,6 @@
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OdkhfLXBzN2hybXQzMTdBMzFKNGl4MGV1dk1LelNLNFlKSFpkMXZoUHo4WDJnTGJOdVNMSFZHSk05blVyTFdWVXJzUHlhdUEwN0NrdFNLSmVZcHVyYlRLRHpMUUQ?oc=5",
       "image": ""
-    },
-    {
-      "id": "Lokales:https://wiesbadenaktuell.de/2026/12/30/noch-auf-der-suche-nach-einer-silvesterparty-die-grosse-gala-im-kurhaus-wiesbaden-mit-restkarten-und-club-ticket/",
-      "topic": "Lokales",
-      "title": "Noch auf der Suche nach einer Silvesterparty? Die große Gala im Kurhaus Wiesbaden – mit Restkarten und Club-Ticket",
-      "source": "Wiesbaden aktuell",
-      "feed": "Wiesbaden aktuell",
-      "date": "2026-12-30T09:36:30.000Z",
-      "summary": "Der Countdown zum Jahreswechsel 2026/2027 läuft – und wer noch keine Pläne für die Silvesternacht hat, sollte jetzt schnell sein: Am Donnerstag, 31. Dezember, lädt die traditionelle Silvester-Gala ins Kurhaus Wiesbaden. Hier steigt die größte und schillerndste",
-      "url": "https://wiesbadenaktuell.de/2026/12/30/noch-auf-der-suche-nach-einer-silvesterparty-die-grosse-gala-im-kurhaus-wiesbaden-mit-restkarten-und-club-ticket/",
-      "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/SilvesterGala_Kurhaus_Wiesbaden_2026-1.jpeg"
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeWRVbWV1TWhOdXppQjJYX1gzeHozNDlfNUtyY2NHTVdzLUxobHI5U1BDcEVxU2YxWGRxT09PRl9BdXU0S2dsQ3cyVXFrSDZKN1F4R1ZNclhxTklwU2R4eFl",
@@ -1588,13 +1591,35 @@
       "image": "https://www.n-tv.de/img/31689572/1798633097/Img_4_3/250/2026-12-30T074237Z_642063648_RC27IPANHWPI_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV%20(2).jpg"
     },
     {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html",
+      "topic": "Wirtschaft",
+      "title": "Live-Daten von der Zapfsäule: Das bringt der Jahreswechsel bei Benzin und Diesel",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-31T12:41:34.000Z",
+      "summary": "Drei Monate lang hat der Tankrabatt den Effekt von Krisen und Konflikten auf die Spritpreise in Deutschland zumindest teilweise abgefangen. Mit dem Jahreswechsel droht ein neuer Preissprung an den Tankstellen. Die aktuellen Entwicklungen bei Benzin und Diesel ",
+      "url": "https://www.n-tv.de/wirtschaft/Das-bringt-der-Jahreswechsel-bei-Benzin-und-Diesel-id31691918.html",
+      "image": "https://www.n-tv.de/img/31688760/1798620428/Img_4_3/250/image.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/leben/id_101596854/supermarkt-diese-produkte-verschwinden-aus-den-regalen.html",
+      "topic": "Wirtschaft",
+      "title": "Supermarkt: Diese Produkte verschwinden aus den Regalen",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2026-12-31T12:38:12.000Z",
+      "summary": "Weltweit werden Millionen Hektar Wald gerodet, um Platz für Äcker, Plantagen und Viehweiden zu schaffen. Was das mit Schokolade, Kaffee und Palmöl in deutschen Supermärkten zu tun hat.",
+      "url": "https://www.t-online.de/finanzen/ratgeber/leben/id_101596854/supermarkt-diese-produkte-verschwinden-aus-den-regalen.html",
+      "image": "https://images.t-online.de/2026/12/SSCdiswmNXKS/0x107:2048x1152/fit-in/1200x0/jedes-jahr-werden-grossen-waldflaechen-abgeholzt-symbolbild.jpg"
+    },
+    {
       "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
       "topic": "Wirtschaft",
       "title": "Was das Ende des \"Tankrabatts\" für die Autofahrer bedeutet",
       "source": "Tagesschau Wirtschaft",
       "feed": "Tagesschau Wirtschaft",
       "date": "2026-12-31T11:56:44.000Z",
-      "summary": "Der Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Und was bringt der Spritpreisdeckel?",
+      "summary": "Das Ende des \"Tankrabatts\" sorgt für Staus an den Zapfsäulen. Viele wollen mit einem vollen Tank ins neue Jahr starten, bevor die Preise steigen. Womit müssen Autofahrer rechnen? Und was bringt der Spritpreisdeckel?",
       "url": "https://www.tagesschau.de/wirtschaft/verbraucher/spritpreise-tankrabatt-spritpreisdeckel-100.html",
       "image": "https://images.tagesschau.de/image/1fdc32b0-ebc3-4fe0-aabb-e9334de10c30/AAABostkl2Y/AAABnSSvrFg/16x9-big/tankstelle-456.jpg?width=1920"
     },
@@ -1674,17 +1699,6 @@
       "summary": "Mit der GKV-Reform wollte die Bundesregierung verhindern, dass die Zusatzbeiträge weiter steigen. Doch manche Krankenkasse hebt diesen trotzdem an.",
       "url": "https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/zusatzbeitrag-2027-diese-krankenkassen-erhoehen-die-beitraege.html",
       "image": "https://images.t-online.de/2026/12/L8b8P6mGY6Fn/0x222:4252x2392/fit-in/1200x0/gesundheitskarte-einer-krankenkasse-zahlreiche-kassen-heben-zum-jahreswechsel-ihre-zusatzbeitraege-an-bei-anderen-kassen-sinken-sie-derweil.jpg"
-    },
-    {
-      "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101582942/renten-aenderungen-2027-das-aendert-sich-jetzt-bald-fuer-millionen-rentner.html",
-      "topic": "Wirtschaft",
-      "title": "Renten-Änderungen 2027: Das ändert sich jetzt bald für Millionen Rentner",
-      "source": "t-online Wirtschaft",
-      "feed": "t-online Wirtschaft",
-      "date": "2026-12-31T09:23:50.000Z",
-      "summary": "Neues Jahr, neue Regeln: Das gilt auch bei der Rente. Wo es mehr Geld gibt, wo die Regeln strenger werden und wo Sie noch vor Silvester handeln sollten.",
-      "url": "https://www.t-online.de/finanzen/ratgeber/altersvorsorge/gesetzlicherente/id_101582942/renten-aenderungen-2027-das-aendert-sich-jetzt-bald-fuer-millionen-rentner.html",
-      "image": "https://images.t-online.de/2026/12/QKCvyZJXPwhb/0x77:2120x1192/fit-in/1200x0/aelteres-paar-liest-ein-schreiben-symbolbild-2027-aendern-sich-wieder-einige-regeln-bei-der-rente.jpg"
     },
     {
       "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Musk-kappt-offenbar-kurzzeitig-Zugang-zu-Anthropic-KI-bei-SpaceX-id31691535.html",
@@ -1907,23 +1921,12 @@
       "image": "https://images.tagesschau.de/image/c6dbcf99-9f97-462c-bd1c-648eefe18e0d/AAABosX0h9M/AAABnSSvrFg/16x9-big/obst-gemueseabteilung-100.jpg?width=1920"
     },
     {
-      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/So-schlimm-war-2026-fuer-die-deutsche-Autoindustrie-id31656958.html",
-      "topic": "Wirtschaft",
-      "title": "Werke dicht, Gewinne schmal: So schlimm war 2026 für die deutsche Autoindustrie",
-      "source": "n-tv Wirtschaft",
-      "feed": "n-tv Wirtschaft",
-      "date": "2026-12-30T11:49:02.000Z",
-      "summary": "Deutsche Autobauer melden 2026 teils historische Gewinneinbrüche, drohen ihren Beschäftigten mit Stellenabbau und Werksschließungen. Bei Mercedes fällt die 35-Stunden-Woche, bei VW blickt die IG Metall auf einen Forderungskatalog \"des Grauens\". Ein Horrorjahr ",
-      "url": "https://www.n-tv.de/wirtschaft/So-schlimm-war-2026-fuer-die-deutsche-Autoindustrie-id31656958.html",
-      "image": "https://www.n-tv.de/img/31657171/1797520614/Img_4_3/250/638660506.jpg"
-    },
-    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xxMWFoU0pILVNmcEZHUGFaMGNUSEI5S1JUUVptQXRwc1pDTGRyWS1EZWlnVlFiVF9EMjRYaHhYVDRiV0RpQS1LbGJVM3d4bXo5NDBRMndrNW",
       "topic": "Rente & Soziales",
       "title": "Mindestlohn und Rente: Wie Arbeitsminister Schweitzer den Jobabbau forciert",
       "source": "WELT",
       "feed": "Google News Rente",
-      "date": "2026-12-31T11:40:28.000Z",
+      "date": "2026-12-31T13:10:28.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xxMWFoU0pILVNmcEZHUGFaMGNUSEI5S1JUUVptQXRwc1pDTGRyWS1EZWlnVlFiVF9EMjRYaHhYVDRiV0RpQS1LbGJVM3d4bXo5NDBRMndrNWI3U0tjRk5lQ1hXWGpFemVUS2c2VGo1SXhWSUlEdnNLaXM2OFJxS2JmNmVXLVZUVnRaNzNXR2Q3STdIdFdmYkZSUmRicmhNbHZXOVJsbndpUmFxVXBkMmVNYmE1c2dhdXF2Sk1BN0MxanVILVNrcFhXbnF1dHdGX2c?oc=5",
       "image": ""
@@ -1948,8 +1951,7 @@
       "date": "2026-12-31T10:38:20.000Z",
       "summary": "Wer als Beschäftigter eine Teilrente von mehr als zwei Dritteln der vollen Altersrente bezieht, verliert ab … „Rentenversicherung bis 4. Januar offline: 33 Stunden vor wichtiger Rentenfrist“ weiterlesen Der Beitrag Rentenversicherung bis 4. Januar offline: 33 ",
       "url": "https://www.gegen-hartz.de/news/rentenversicherung-bis-4-januar-offline-33-stunden-vor-wichtiger-rentenfrist",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentenversicherung-rentenfrist-januar.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentenversicherung-rentenfrist-januar.jpeg"
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUc1UG9GRWFjSGVvQW1MMzJqY1plS3ZQdFZWU1ctMTJ0ckc5N3RDZ1hRSk5GSjNzN3RaUmZiNko3S25ZejZEd1JJMFZXenpybUNsRThudm1QY1",
@@ -1971,8 +1973,7 @@
       "date": "2026-12-31T10:23:33.000Z",
       "summary": "Als sich die 63-jährige Sabine M. auf ihren Ruhestand vorbereitet, fällt ihr beim Durchsehen ihrer Rentenunterlagen … „383 Euro mehr Rente im Monat aber nur wer den Antrag V0800 ausgefüllt hat“ weiterlesen Der Beitrag 383 Euro mehr Rente im Monat aber nur wer ",
       "url": "https://www.gegen-hartz.de/news/383-euro-mehr-rente-im-monat-aber-nur-wer-den-antrag-v0800-ausgefllt-hat",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/v-80-antrag-rente.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/v-80-antrag-rente.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/buergergeld-wird-gekuerzt-es-heisst-nur-anders",
@@ -1983,8 +1984,7 @@
       "date": "2026-12-31T09:45:05.000Z",
       "summary": "Wer für 50 Euro in der Woche Lebensmittel einkauft, müsste für denselben Einkauf im kommenden Jahr … „Bürgergeld wird gekürzt, es heisst nur anders“ weiterlesen Der Beitrag Bürgergeld wird gekürzt, es heisst nur anders erschien zuerst auf Gegen-Hartz – Nachric",
       "url": "https://www.gegen-hartz.de/news/buergergeld-wird-gekuerzt-es-heisst-nur-anders",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/10/buergergeld-kuerzungen-ampel.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/10/buergergeld-kuerzungen-ampel.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/rentenversicherung-verweigert-rentenbeitraege-chinesische-forscherin-gewinnt-vor-deutschem-gericht",
@@ -1995,8 +1995,7 @@
       "date": "2026-12-31T08:17:04.000Z",
       "summary": "Eine Doktorandin wollte in die deutsche Rentenversicherung einzahlen, um sich für ihr späteres Leben abzusichern. Zunächst … „Rentenversicherung verweigert Rentenbeiträge – Chinesische Forscherin gewinnt vor deutschem Gericht“ weiterlesen Der Beitrag Rentenver",
       "url": "https://www.gegen-hartz.de/urteile/rentenversicherung-verweigert-rentenbeitraege-chinesische-forscherin-gewinnt-vor-deutschem-gericht",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/11/bundessozialgericht-urteilsspruch.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/11/bundessozialgericht-urteilsspruch.jpeg"
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnpiaFpXenljcVNQd1NRNjV3S0NQbUtBMUZ3dkVkZzE4U0lEQTNiVjZQeEx0T05NQ3NQRVVkSUM3U2R2MkljSU1xSjJleTRaYWZMWmFDWWExZ2",
@@ -2018,8 +2017,7 @@
       "date": "2026-12-31T07:55:39.000Z",
       "summary": "Ein 56-jähriger Beschäftigter verdient in Altersteilzeit einschließlich Aufstockungsbetrag 791 Euro netto und benötigt ergänzende Leistungen vom … „Bürgergeld: Bundesagentur für Arbeit verrechnet sich um 45 Euro“ weiterlesen Der Beitrag Bürgergeld: Bundesagent",
       "url": "https://www.gegen-hartz.de/news/buergergeld-bundesagentur-fuer-arbeit-verrechnet-sich-um-45-euro",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rechenfehler-ba.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rechenfehler-ba.jpeg"
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0V6ZzVjVTNheFFGaFJRRFQxbkVjQW03bGRRSFJiQWs2YlNUQldZeXdoZjNWaS03cWRlTHE1M0VIYnhILUhBRGE0Nk5rY1ZHSnNLSUVBcnZOVE",
@@ -2063,8 +2061,7 @@
       "date": "2026-12-31T06:41:09.000Z",
       "summary": "Am Silvestertag stehen viele pflegende Rentnerinnen und Rentner vor einem ungewöhnlichen Problem: Sie sollen ihren Wunsch … „Gesetz gestern verkündet: Ab 1. Januar endet Vorteil für Rentner“ weiterlesen Der Beitrag Gesetz gestern verkündet: Ab 1. Januar endet ",
       "url": "https://www.gegen-hartz.de/news/gesetz-gestern-verkuendet-ab-1-januar-endet-vorteil-fuer-rentner",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/09/rentenerhoehung-2027-rentner-leer-ausgehen.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/09/rentenerhoehung-2027-rentner-leer-ausgehen.jpeg"
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi0AFBVV95cUxONlM2YkdBOHpHYlVPSjJzVlJQVGhmZnhhT3lHUTZUREFXSDdibzNzS01lVUFNeEs1MjNEb19oUFlNeWVobGZDQU9pVENJY21ORGMyXzJURGVjMW",
@@ -2155,14 +2152,14 @@
       "image": ""
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzVRMXFEdUprRmExalY4MjBRQ2RkTV9uc3lCRnhWQ3cxZTJhbFVRWHQ5dGpaMmliSm81RUpfcjRkVmNSNFNQVUdKdkI4Y2JQdU16bTk2MWlNdE",
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1RrUl8xTU5VU3F1Mmotd0d5Mlh1WTlhVmZvWmlDLWtEcW1pb1Y5STJCal81bmxhLXhraWo5aWlaZ290QU1YTTcxSV9DN1dRdVZFLVJCYXVydF",
       "topic": "Rente & Soziales",
-      "title": "Renten-Auszahlung für Januar 2027: Wann geht das Geld auf dem Konto ein?",
+      "title": "Rentenerhöhung 2027: Warum viele Rentner ab Januar mehr Geld bekommen",
       "source": "Main-Post",
       "feed": "Google News Rente",
-      "date": "2026-12-31T05:34:57.000Z",
+      "date": "2026-12-31T05:35:57.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbzVRMXFEdUprRmExalY4MjBRQ2RkTV9uc3lCRnhWQ3cxZTJhbFVRWHQ5dGpaMmliSm81RUpfcjRkVmNSNFNQVUdKdkI4Y2JQdU16bTk2MWlNdEJKUjNONTA1MnhTSGtRMk1XYW8ybnpmTFdZWjFob2hXX21paDZEWXliTm11TGZkNHEwNTFTeHgyQnJKUGJjVERRa2hFd3l1d1FQUU50dzgtanN5a0QyaUEwN3Q2cktEakZoQm5lQmNwYkk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNS1RrUl8xTU5VU3F1Mmotd0d5Mlh1WTlhVmZvWmlDLWtEcW1pb1Y5STJCal81bmxhLXhraWo5aWlaZ290QU1YTTcxSV9DN1dRdVZFLVJCYXVydFhUNVJiVlFsWkhxSWpmR2JJZHpXQmxFRTEtOVAxR3BWcDcwVEhETkNyMmwtdkJEZVE2M2NRX3ZfR0VyeXJLc0c4QURHcExLSE80ZXJTM1g4UlJjZWgzRmhSVDFfaXZTREZJemZmRy1vdw?oc=5",
       "image": ""
     },
     {
@@ -2174,8 +2171,7 @@
       "date": "2026-12-30T18:52:51.000Z",
       "summary": "Die Ehefrau leidet an Demenz und lebt mit Pflegegrad 4 in einem Pflegeheim. Ihre Erwerbsminderungsrente beträgt … „Ehefrau mit Pflegegrad 4 im Heim: Sozialamt zählt auch die Ersparnisse des Ehemanns“ weiterlesen Der Beitrag Ehefrau mit Pflegegrad 4 im Heim: So",
       "url": "https://www.gegen-hartz.de/urteile/ehefrau-mit-pflegegrad-4-im-heim-sozialamt-zaehlt-auch-die-ersparnisse-des-ehemanns",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/05/erbe-sozialamt.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/05/erbe-sozialamt.jpeg"
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/rente-nach-dem-tod-urteil-vermieter-muss-drv-44798-euro-erstatten/",
@@ -2197,8 +2193,7 @@
       "date": "2026-12-30T18:20:22.000Z",
       "summary": "Wer von einer kleinen Rente lebt und keine Ersparnisse hat, muss dem Gerichtsvollzieher trotzdem Auskunft geben, … „Einmal beim Gerichtsvollzieher: Vier Jahre später noch im Schuldnerverzeichnis“ weiterlesen Der Beitrag Einmal beim Gerichtsvollzieher: Vier Jah",
       "url": "https://www.gegen-hartz.de/news/einmal-beim-gerichtsvollzieher-vier-jahre-spaeter-noch-im-schuldnerverzeichnis",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/schulden-gerichtsvollzieher-verzeichnis.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/schulden-gerichtsvollzieher-verzeichnis.jpeg"
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/erwerbsminderungsrente-ab-4-januar-soll-ein-neues-verfahren-luecken-verhindern",
@@ -2209,8 +2204,18 @@
       "date": "2026-12-30T17:45:33.000Z",
       "summary": "Wer nach einer langen Erkrankung Arbeitslosengeld über die Nahtlosigkeitsregelung bezieht und schließlich eine Erwerbsminderungsrente erhält, steht … „Erwerbsminderungsrente: Ab 4. Januar soll ein neues Verfahren Lücken verhindern“ weiterlesen Der Beitrag Erwe",
       "url": "https://www.gegen-hartz.de/news/erwerbsminderungsrente-ab-4-januar-soll-ein-neues-verfahren-luecken-verhindern",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2023/11/erwerbsminderungsrenten.jpeg",
-      "cached": true
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2023/11/erwerbsminderungsrenten.jpeg"
+    },
+    {
+      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/grundsicherung-geburtstag-entscheidet-ueber-schonvermoegen",
+      "topic": "Rente & Soziales",
+      "title": "Grundsicherung: Geburtstag entscheidet über Schonvermögen",
+      "source": "Gegen Hartz",
+      "feed": "Gegen Hartz",
+      "date": "2026-12-30T17:21:05.000Z",
+      "summary": "Eine alleinstehende 29-Jährige bezieht Grundsicherungsgeld vom Jobcenter und hat 2.000 Euro gespart. Im April erhält sie … „Grundsicherung: Geburtstag entscheidet über Schonvermögen“ weiterlesen Der Beitrag Grundsicherung: Geburtstag entscheidet über Schonverm",
+      "url": "https://www.gegen-hartz.de/urteile/grundsicherung-geburtstag-entscheidet-ueber-schonvermoegen",
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/grundsicherung-schonvermoegen-geburtstag.jpeg"
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/keine-unfallrente-trotz-schwerer-kniefraktur-20-prozent-grenze-nicht-erreicht/",
@@ -2222,18 +2227,6 @@
       "summary": "Ein schwerer Fahrradunfall, ein komplizierter Knochenbruch und mehrere Operationen – dennoch erhält ein Versicherter keine Verletztenrente. Das Landessozialgericht Baden-Württemberg bestätigte die ablehnende Entscheidung der Berufsgenossenschaft. […] Der Beitr",
       "url": "https://rentenbescheid24.de/keine-unfallrente-trotz-schwerer-kniefraktur-20-prozent-grenze-nicht-erreicht/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/urteil_rente_unfall_absicherung-1024x576.jpg"
-    },
-    {
-      "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/buergergeld-jobcenter-ueberweist-miete-aufs-falsche-konto-mieterin-verliert-dennoch-vor-gericht",
-      "topic": "Rente & Soziales",
-      "title": "Bürgergeld: Jobcenter überweist Miete aufs falsche Konto – Mieterin verliert dennoch vor Gericht",
-      "source": "Gegen Hartz",
-      "feed": "Gegen Hartz",
-      "date": "2026-12-30T15:36:29.000Z",
-      "summary": "Die Frau war längst ausgezogen, als das Landgericht Lübeck sie dazu verurteilte, die Zweieinhalbzimmerwohnung samt Keller … „Bürgergeld: Jobcenter überweist Miete aufs falsche Konto – Mieterin verliert dennoch vor Gericht“ weiterlesen Der Beitrag Bürgergeld: J",
-      "url": "https://www.gegen-hartz.de/urteile/buergergeld-jobcenter-ueberweist-miete-aufs-falsche-konto-mieterin-verliert-dennoch-vor-gericht",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/10/erwerbsminderung-ablehnung-urteil.jpeg",
-      "cached": true
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/pflegegeld-fuer-rentnerin-gestoppt-gericht-spricht-ihr-rund-23-700-euro-zu/",
@@ -2256,6 +2249,138 @@
       "summary": "Die Bosch BKK und die Siemens-Betriebskrankenkasse wollen zum 1. Januar 2028 fusionieren. Eine gesetzliche Besonderheit erklärt, warum Rentnerinnen und Rentner trotz gemeinsamer Krankenkasse vorübergehend unterschiedliche […] Der Beitrag Bosch BKK und SBK fusi",
       "url": "https://rentenbescheid24.de/bosch-bkk-und-sbk-fusionieren-warum-rentner-trotz-gleicher-kasse-unterschiedlich-viel-zahlen-koennen/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/krankenkassen_zusatzbeitrag_rente-1024x576.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Oppo-bringt-guenstiges-12-6-Zoll-Android-Tablet-mit-11-000-mAh-Akku-und-Stylus-Support-nach-Deutschland.1492929.0.html",
+      "topic": "Digital",
+      "title": "Oppo bringt günstiges 12,6-Zoll-Android-Tablet mit 11.000-mAh-Akku und Stylus-Support nach Deutschland",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-31T13:08:00.000Z",
+      "summary": "Das Oppo Pad 6 F Lite Edition ist jetzt im Vereinigten Königreich, in Frankreich und in Deutschland erhältlich. Das Tablet mit Android 17 verfügt über ein 12,6-Zoll-Display mit 90 Hz und einen Akku mit 11.000 mAh. Es unterstützt einen aktiven Eingabestift.",
+      "url": "https://www.notebookcheck.com/Oppo-bringt-guenstiges-12-6-Zoll-Android-Tablet-mit-11-000-mAh-Akku-und-Stylus-Support-nach-Deutschland.1492929.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/oppo-pad-6-f-lite-edition-webp-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/Geheimes-FISA-Urteil-FBI-umging-erneut-Datenschutzregeln-bei-der-Ueberwachung-11573683.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Geheimes FISA-Urteil: FBI umging erneut Datenschutzregeln bei der Überwachung",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-31T13:04:00.000Z",
+      "summary": "Nach monatelanger Verzögerung veröffentlicht die US-Regierung ein brisantes Gerichtsurteil zu FISA Section 702. Datenschützer wittern einen Vertuschungsversuch.",
+      "url": "https://www.heise.de/news/Geheimes-FISA-Urteil-FBI-umging-erneut-Datenschutzregeln-bei-der-Ueberwachung-11573683.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/1/2/9/shutterstock_1933964258-07f397f5557b5193.jpeg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/wxnderlist-android-app-ist-jetzt-als-beta-da/",
+      "topic": "Digital",
+      "title": "Wxnderlist: Android-App ist jetzt als Beta da",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-31T13:00:24.000Z",
+      "summary": "Wxnderlist, die To-do-App im Wunderlist-Stil, gibt es jetzt auch als Beta für Android. Erst neulich hatte ich berichtet, dass das Projekt jetzt Open Source ist, nun... Originalartikel: Wxnderlist: Android-App ist jetzt als Beta da Blog unterstützen: Wenn dir u",
+      "url": "https://stadt-bremerhaven.de/wxnderlist-android-app-ist-jetzt-als-beta-da/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/wxwonderlist-for-android-720x378.webp"
+    },
+    {
+      "id": "Digital:https://www.teltarif.de/nr0/dienste/postkarten-apps.html?update=26535822",
+      "topic": "Digital",
+      "title": "Postkarten-Apps im Vergleich: Karten per Handy verschicken",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-31T13:00:00.000Z",
+      "summary": "Mit Postkarten-Apps lassen sich echte Karten mit eigenen Fotos direkt vom Smartphone verschicken. Wir vergleichen Anbieter, Preise, Registrierung, Android- und iOS-Apps.",
+      "url": "https://www.teltarif.de/nr0/dienste/postkarten-apps.html?update=26535822",
+      "image": "https://www.teltarif.de/img/dienste/mms-postcard-2s.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/PS3-Klassiker-Infamous-bekommt-neuen-nativen-PC-Port-mit-bis-zu-278-fps-auf-einer-RTX-2070-Super.1492921.0.html",
+      "topic": "Digital",
+      "title": "PS3-Klassiker Infamous bekommt neuen nativen PC-Port mit bis zu 278 fps auf einer RTX 2070 Super",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-31T12:51:00.000Z",
+      "summary": "Der Fan-Port des ersten Infamous erschien am 29. Dezember 2026 für Windows und Linux und unterstützt 4K-Auflösung sowie Ultrawide-Monitore. Der Infamous-2-Port des Entwicklers bietet mehr Funktionen, beide Ports setzen jedoch eine Kopie des jeweiligen PS3-Spie",
+      "url": "https://www.notebookcheck.com/PS3-Klassiker-Infamous-bekommt-neuen-nativen-PC-Port-mit-bis-zu-278-fps-auf-einer-RTX-2070-Super.1492921.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/infamous-pc-port-lightning-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "NIST verkürzt Fristen: Aus für P-256 und Ed25519 bereits Ende 2027",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-31T12:37:00.000Z",
+      "summary": "Nach ihrer ersten Liste Anfang Dezember kategorisieren US-Behörden nun, welche Verschlüsselung zuerst weg muss. NIST zieht das Aus für P-256 auf 2027 vor.",
+      "url": "https://www.heise.de/news/Post-Quanten-Migration-US-Behoerden-legen-Reihenfolge-und-Fristen-fest-11573969.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/2/7/2/shutterstock_2267597197-aad280d2a0d7f93d.jpeg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Fan-Port-von-Gran-Turismo-5-bringt-Online-Rennen-zurueck-und-unterstuetzt-Ultrawide-Monitore.1492920.0.html",
+      "topic": "Digital",
+      "title": "Fan-Port von Gran Turismo 5 bringt Online-Rennen zurück und unterstützt Ultrawide-Monitore",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-31T12:35:00.000Z",
+      "summary": "GT5 Recomp lässt das PS3-Rennspiel nativ auf einem PC laufen. Version 1.6.1 soll Online-Rennen mit drei oder mehr Spielern reparieren – mehr als zwölf Jahre, nachdem Sony die Online-Dienste des Spiels eingestellt hat. Spieler brauchen ihre eigene PS3-Disc und ",
+      "url": "https://www.notebookcheck.com/Fan-Port-von-Gran-Turismo-5-bringt-Online-Rennen-zurueck-und-unterstuetzt-Ultrawide-Monitore.1492920.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/gran-turismo-5-cars-race-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/Bitcoin-Kurs-erholt-sich-Hoffnung-auf-Schutz-gegen-Quantencomputer-11574029.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "Hoffnung auf Quantenschutz treibt Bitcoin über 50.000 Dollar",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-31T12:34:00.000Z",
+      "summary": "Wegen der Angst vor Quantencomputern war der Bitcoin Anfang Dezember deutlich gefallen. Nun stieg der Kurs wieder auf über 50.000 Dollar.",
+      "url": "https://www.heise.de/news/Bitcoin-Kurs-erholt-sich-Hoffnung-auf-Schutz-gegen-Quantencomputer-11574029.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/3/0/2/shutterstock_1998065048-4ee39522cd1edea5.jpeg-42d584f6526aada2.jpeg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/dreame-produktion-in-einem-werk-wohl-wieder-angelaufen/",
+      "topic": "Digital",
+      "title": "Dreame: Produktion in einem Werk wohl wieder angelaufen",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-31T12:30:35.000Z",
+      "summary": "Der Hersteller Dreame ist hierzulande vor allem für Saugroboter bekannt, die per App gesteuert werden und Böden selbstständig reinigen. Von die Marke, die offiziell zur chinesischen... Originalartikel: Dreame: Produktion in einem Werk wohl wieder angelaufen Bl",
+      "url": "https://stadt-bremerhaven.de/dreame-produktion-in-einem-werk-wohl-wieder-angelaufen/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2025/07/DREAME_Logo_GOLD_100x628_7fc3101b-294a-4984-939c-6c738ba9cf88-720x452.jpg"
+    },
+    {
+      "id": "Digital:https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html",
+      "topic": "Digital",
+      "title": "(g+) Security: KI beschleunigt die Schwachstellensuche und setzt Admins unter Druck",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-31T12:30:02.000Z",
+      "summary": "KI hat in einem Labor mit 40 virtuellen Routern bei der Fehlersuche geholfen. Admins können schon vor dem nächsten Patch handeln - wir erklären, wie. Ein Ratgebertext von Steffen Zahn ( Router-Lücke , PHP )",
+      "url": "https://www.golem.de/news/security-ki-beschleunigt-die-schwachstellensuche-und-setzt-admins-unter-druck-2612-216828.html",
+      "image": "https://www.golem.de/2612/216828-616349-616347_rc.jpg"
+    },
+    {
+      "id": "Digital:https://www.golem.de/news/usa-trump-setzt-importverbot-fuer-chinesische-autos-in-kraft-2612-216858.html",
+      "topic": "Digital",
+      "title": "USA: Trump setzt Importverbot für chinesische Autos in Kraft",
+      "source": "Golem",
+      "feed": "Golem",
+      "date": "2026-12-31T12:27:02.000Z",
+      "summary": "Mindestens 15 Jahre darf China keine Autos in den USA verkaufen - mit Option auf endlose Verlängerung. ( Politik , Donald Trump )",
+      "url": "https://www.golem.de/news/usa-trump-setzt-importverbot-fuer-chinesische-autos-in-kraft-2612-216858.html",
+      "image": "https://www.golem.de/2612/216858-616483-616481_rc.jpg"
+    },
+    {
+      "id": "Digital:https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "topic": "Digital",
+      "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2026-12-31T12:27:00.000Z",
+      "summary": "KI-Avatare Verstorbener versprechen Trost, doch bei Abschaltungen droht ein „Second Loss“. Wir sprachen im Podcast mit Manuel Hofmann über „Grief-Tech“.",
+      "url": "https://www.heise.de/news/Grief-Tech-auf-dem-40C3-Geschaeft-mit-der-Trauer-und-seine-Risiken-11511344.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/1/9/4/6/0/9/Bildschirmfoto_2026-12-31_um_10.45.50_ausschnitt-a96efd5f0d87fd9e.png"
     },
     {
       "id": "Digital:https://www.golem.de/news/suedkorea-nordkorea-soll-kryptowerte-fuer-sieben-milliarden-us-dollar-erbeutet-haben-2612-216857.html",
@@ -2289,6 +2414,17 @@
       "summary": "SMS lassen sich auch über das Internet versenden. Doch welche Anbieter gibt es noch, was kostet der Versand und welche Alternativen stehen Privat- und Geschäftskunden zur Verfügung?",
       "url": "https://www.teltarif.de/nr0/internet/paid-sms.html?update=26535821",
       "image": "https://www.teltarif.de/img/internet/paid-sms-1s.jpg"
+    },
+    {
+      "id": "Digital:https://www.netzwelt.de/news/262597-silvester-2026-zdf-quiz-champion-bekommt-besonderes-special.html",
+      "topic": "Digital",
+      "title": "Silvester 2026 im ZDF: \"Der Quiz-Champion\" bekommt ein besonderes Special",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-31T12:00:00.000Z",
+      "summary": "100.000 Euro, prominente Quiz-Gegner und ein Finale kurz vor Mitternacht im ZDF: Johannes B. Kerner macht Silvester 2026 mit \"Der Quiz-Champion - Das Silvester-Special\" zum großen Wissensduell. Dieser Artikel wurde einsortiert unter Download , ZDF , Live-TV , ",
+      "url": "https://www.netzwelt.de/news/262597-silvester-2026-zdf-quiz-champion-bekommt-besonderes-special.html",
+      "image": "https://img.netzwelt.de/dw400_dh400_sw0_sh0_sx0_sy0_sr1x1_nu0/picture/original/2026/12/johannes-b-kerner-laedt--quiz-champion-silvester-special-2026-483094.jpeg"
     },
     {
       "id": "Digital:https://www.heise.de/news/Recht-auf-Reparatur-ist-vielen-noch-unbekannt-11573989.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
@@ -2355,6 +2491,17 @@
       "summary": "Vivo hat in Indien den Nachfolger des günstigen 5G-Smartphones T5 Lite angekündigt. Den bisherigen Teasern zufolge übernimmt das neue Modell offenbar fast die gesamte Hardware seines Vorgängers und bietet kaum Neuerungen.",
       "url": "https://www.notebookcheck.com/Guenstiges-5G-Smartphone-vorgestellt-6-500-mAh-Akku-44-Watt-Schnellladen-und-50-MP-Kamera.1492896.0.html",
       "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/vivo_t6_lite_5g_smartphone-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.netzwelt.de/news/262709-google-macht-pixel-handy-durchsichtig-13-hintergrundbilder-gibt-kostenlos.html",
+      "topic": "Digital",
+      "title": "Google macht euer Pixel-Handy durchsichtig: Diese 13 Hintergrundbilder gibt es kostenlos",
+      "source": "Netzwelt",
+      "feed": "Netzwelt",
+      "date": "2026-12-31T11:25:00.000Z",
+      "summary": "Wie sieht euer Pixel-Handy von innen aus? Google hat 13 kostenlose Hintergrundbilder veröffentlicht, die das Innenleben von zehn Jahren Smartphone-Technik zeigen. Ihr könnt die Motive bei Netzwelt herunterladen. Dieser Artikel wurde einsortiert unter Google , ",
+      "url": "https://www.netzwelt.de/news/262709-google-macht-pixel-handy-durchsichtig-13-hintergrundbilder-gibt-kostenlos.html",
+      "image": ""
     },
     {
       "id": "Digital:https://www.teltarif.de/nr0/sicherheit-google-android-sicherheitsupdate-quantencomputer/news/108994.html",
@@ -2434,158 +2581,15 @@
       "image": "https://www.pcwelt.de/wp-content/uploads/2026/12/3321760-0-90175100-1798714464-Solakon-One-Pro-im-Test.png"
     },
     {
-      "id": "Digital:https://www.notebookcheck.com/Neues-Mittelklasse-Smartphone-soll-200-MP-Kamera-7-200-mAh-Akku-und-100-W-Laden-bieten.1492788.0.html",
-      "topic": "Digital",
-      "title": "Neues Mittelklasse-Smartphone soll 200-MP-Kamera, 7.200-mAh-Akku und 100-W-Laden bieten",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-31T10:49:00.000Z",
-      "summary": "Ein neuer Leak verrät weitere Details zum Huawei Nova 17, das am 5. Januar in China vorgestellt wird. Das Smartphone könnte eine 200-MP-Hauptkamera, eine 50-MP-Periskop-Telekamera und einen 7.200-mAh-Akku bieten.",
-      "url": "https://www.notebookcheck.com/Neues-Mittelklasse-Smartphone-soll-200-MP-Kamera-7-200-mAh-Akku-und-100-W-Laden-bieten.1492788.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/huawei-nova-17-blue-gradient-png-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.pcwelt.de/article/2859997/ssk-externe-ssd-1-tb-usb-c-usb-a-mit-15-prozent-rabatt-amazon.html",
-      "topic": "Digital",
-      "title": "1-TB-SSD im USB-Stick-Format mit 2 Anschlüssen endlich wieder günstiger bei Amazon",
-      "source": "PC-WELT",
-      "feed": "PC-WELT",
-      "date": "2026-12-31T10:49:00.000Z",
-      "summary": "-15 % SSD als USB-Stick mit 2 Anschlüssen deutlich günstiger Nur 118,99 Euro statt 139,99 Euro UVP Jetzt ansehen (function () { document.querySelector(\"#sticky-promo-block a\").addEventListener(\"click\", function(e) { const debug = document.location.host.search(",
-      "url": "https://www.pcwelt.de/article/2859997/ssk-externe-ssd-1-tb-usb-c-usb-a-mit-15-prozent-rabatt-amazon.html",
-      "image": "https://www.pcwelt.de/wp-content/uploads/2025/08/SSK-Externer-SSD-Stick.png"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Steam-Deck-2026-Warum-fast-keine-neuen-AAA-Titel-in-den-Top-30-landen.1492785.0.html",
-      "topic": "Digital",
-      "title": "Steam Deck 2026: Warum fast keine neuen AAA-Titel in den Top 30 landen",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-31T10:31:00.000Z",
-      "summary": "Slay the Spire 2 führt Valves Jahresrangliste der meistgespielten Steam-Deck-Spiele an. Nur drei der Top 30 erschienen erstmals 2026, während 19 aus dem Jahr 2023 oder aus früheren Jahren stammen.",
-      "url": "https://www.notebookcheck.com/Steam-Deck-2026-Warum-fast-keine-neuen-AAA-Titel-in-den-Top-30-landen.1492785.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Slay-The-Spire-2-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/audible-jetzt-vier-monate-fuer-je-099-euro-plus-15-euro-guthaben/",
-      "topic": "Digital",
-      "title": "Audible: Jetzt vier Monate für je 0,99 Euro plus 15 Euro Guthaben",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-31T10:30:02.000Z",
-      "summary": "Audible legt bei seiner Aktion einen Monat drauf. Statt drei gibt es das Standard-Abo jetzt vier Monate lang für je 0,99 Euro, dazu kommen 15 Euro... Originalartikel: Audible: Jetzt vier Monate für je 0,99 Euro plus 15 Euro Guthaben Blog unterstützen: Wenn dir",
-      "url": "https://stadt-bremerhaven.de/audible-jetzt-vier-monate-fuer-je-099-euro-plus-15-euro-guthaben/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2022/08/Audible-720x378.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Red-Dead-Redemption-2-Gratis-Mod-liefert-bis-zu-110-FPS-auf-der-PS4-Slim.1492899.0.html",
-      "topic": "Digital",
-      "title": "Red Dead Redemption 2: Gratis-Mod liefert bis zu 110 FPS auf der PS4 Slim",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-31T10:29:14.000Z",
-      "summary": "Ein kostenloses Open-Source-Plugin ermöglicht auf modifizierten PlayStation-4-Konsolen eine Bildausgabe mit 120 Hz sowie eine bis zu vierfache Frame-Generierung. Selbst auf der PS4 Slim lässt sich Red Dead Redemption 2 damit mit über 100 FPS darstellen – aller",
-      "url": "https://www.notebookcheck.com/Red-Dead-Redemption-2-Gratis-Mod-liefert-bis-zu-110-FPS-auf-der-PS4-Slim.1492899.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/sony-ps4-slim-frame-generation-120hz-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html",
-      "topic": "Digital",
-      "title": "SpaceX: Grok soll heimlich mit Claude trainiert worden sein",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-31T10:09:01.000Z",
-      "summary": "SpaceX soll seinen Chatbot Grok unerlaubt mit KI-Modellen von Anthropic trainiert haben. Nach einer Beschwerde wurde der Zugang gesperrt. ( Anthropic , KI )",
-      "url": "https://www.golem.de/news/spacex-grok-soll-heimlich-mit-claude-trainiert-worden-sein-2612-216849.html",
-      "image": "https://www.golem.de/2612/216849-616443-616441_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "40C3: Warum Helfer im Drohnenkrieg selbst zur Zielscheibe werden können",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-31T10:09:00.000Z",
-      "summary": "Wie rasant neue Technik den Kriegsalltag verändert, zeigte die Hilfsorganisation CADUS auf dem 40C3. Ruben Neugebauer erklärt im Interview, wie CADUS reagiert.",
-      "url": "https://www.heise.de/news/40C3-Warum-Helfer-im-Drohnenkrieg-selbst-zur-Zielscheibe-werden-koennen-11569464.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/4/0/3/6/40C3_Thumb_Cadus-6518d1a051b423bd.png"
-    },
-    {
-      "id": "Digital:https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2026-12-31T10:07:00.000Z",
-      "summary": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
-      "url": "https://www.heise.de/news/Tag-4-des-40C3-KI-Ueberwachung-KI-Rechenzentren-und-Sicherheitsalbtraeume-11573575.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/0/7/5/40C3Symbolbild2-78fb40969119ca72.jpeg"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/owlglass-kostenlose-taskleiste-schubst-das-dock-vom-mac/",
-      "topic": "Digital",
-      "title": "OwlGlass: Kostenlose Taskleiste schubst das Dock vom Mac",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-31T10:00:30.000Z",
-      "summary": "Es gibt Leute, die sitzen vor ihrem Mac und denken sich: \"Schön hier, aber eine Windows-Taskleiste wäre noch was.\" Für die hat Nadim Kobeissi nun OwlGlass... Originalartikel: OwlGlass: Kostenlose Taskleiste schubst das Dock vom Mac Blog unterstützen: Wenn dir ",
-      "url": "https://stadt-bremerhaven.de/owlglass-kostenlose-taskleiste-schubst-das-dock-vom-mac/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/orbit-studio-720x475.webp"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/whatsapp-silvester-neujahr-nachrichten-planen/news/108750.html",
-      "topic": "Digital",
-      "title": "WhatsApp: Neujahrsgrüße um Mitternacht automatisch verschicken",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-31T10:00:00.000Z",
-      "summary": "Wer an Silvester mit Familie und Freunden auf das neue Jahr anstoßen möchte, kann seine WhatsApp-Grüße schon jetzt vorbereiten. Der Messenger verschickt sie zum gewünschten Zeitpunkt.",
-      "url": "https://www.teltarif.de/nr0/whatsapp-silvester-neujahr-nachrichten-planen/news/108750.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw51/whatsapp-silvester-neujahr-nachrichten-planen-2s.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Xiaomi-launcht-guenstiges-Wireless-Lavaliermikrofon-mit-KI-Geraeuschunterdrueckung-und-bis-zu-36-Stunden-Akkulaufzeit.1492819.0.html",
-      "topic": "Digital",
-      "title": "Xiaomi launcht günstiges Wireless-Lavaliermikrofon mit KI-Geräuschunterdrückung und bis zu 36 Stunden Akkulaufzeit",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-31T10:00:00.000Z",
-      "summary": "Xiaomi hat in China ein kabelloses Lavaliermikrofon-Set vorgestellt. Es bietet KI-Geräuschunterdrückung und eine recht lange Akkulaufzeit und kostet weniger als 40 Euro.",
-      "url": "https://www.notebookcheck.com/Xiaomi-launcht-guenstiges-Wireless-Lavaliermikrofon-mit-KI-Geraeuschunterdrueckung-und-bis-zu-36-Stunden-Akkulaufzeit.1492819.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Xiaomi-Lavalier-Microphone-featured-jpeg-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/bgh-urteil-lange-lieferzeit-rechtfertigt-keinen-teureren-tesla-nach-unfall-2612-216848.html",
-      "topic": "Digital",
-      "title": "BGH-Urteil: Lange Lieferzeit rechtfertigt keinen teureren Tesla nach Unfall",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-31T09:54:01.000Z",
-      "summary": "Neuer Tesla kaputt, baugleicher Ersatz erst in Monaten lieferbar: Wer sich dann für ein teureres Modell entscheidet, bleibt auf dem Aufpreis sitzen. ( Tesla , Elektroauto )",
-      "url": "https://www.golem.de/news/bgh-urteil-lange-lieferzeit-rechtfertigt-keinen-teureren-tesla-nach-unfall-2612-216848.html",
-      "image": "https://www.golem.de/2612/216848-616437-616435_rc.jpg"
-    },
-    {
-      "id": "Digital:https://www.netzwelt.de/news/262683-neue-e-rechnungspflicht-ab-112027-solaranlage-muss-handeln.html",
-      "topic": "Digital",
-      "title": "Neue E-Rechnungspflicht ab 1.1.2027: Wer eine Solaranlage hat, muss handeln",
-      "source": "Netzwelt",
-      "feed": "Netzwelt",
-      "date": "2026-12-31T09:45:00.000Z",
-      "summary": "Für alle, die Solarstrom ins öffentliche Netz einspeisen, steht eine Änderung an. EWE Netz stellt seine Abrechnungen zum Jahreswechsel um. Was ihr als PV-Besitzer jetzt wissen solltet. Dieser Artikel wurde einsortiert unter Internet & Netzwelt , Technology , A",
-      "url": "https://www.netzwelt.de/news/262683-neue-e-rechnungspflicht-ab-112027-solaranlage-muss-handeln.html",
-      "image": "https://img.netzwelt.de/dw400_dh400_sw1080_sh1080_sx420_sy0_sr1x1_nu0/picture/original/2026/12/ab-2027-stellt-ewe-netz-einspeiseabrechnungen-betreiber-photovoltaikanlagen-elektronische-rechnungsformat-zugferd--483211.png"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/tesla-cybercab-faehrt-80-km-h-im-winter-und-bei-regen-gar-nicht-2612-216853.html",
-      "topic": "Digital",
-      "title": "Tesla: Cybercab fährt 80 km/h, im Winter und bei Regen gar nicht",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-31T09:39:01.000Z",
-      "summary": "Der Youtuber MKBHD ist einer der ersten Kunden des Tesla Cybercab. Laut einer eigenen Wette muss er sich eventuell den Kopf rasieren. ( Tesla , Video-Community )",
-      "url": "https://www.golem.de/news/tesla-cybercab-faehrt-80-km-h-im-winter-und-bei-regen-gar-nicht-2612-216853.html",
-      "image": "https://www.golem.de/2612/216853-616461-616459_rc.jpg"
+      "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-watch-gt-7-pro-neue-firmware-7-0-0-138/",
+      "topic": "Honor Huawei",
+      "title": "HUAWEI WATCH GT 7 Pro: Neue Firmware 7.0.0.138",
+      "source": "Huawei Blog",
+      "feed": "Huawei Blog",
+      "date": "2026-12-31T13:00:00.000Z",
+      "summary": "Kurz vor dem Jahreswechsel legt HUAWEI noch einmal nach: In der Huawei Health-App wartet die nächste Firmware für die HUAWEI WATCH GT 7 Pro auf euch. Nach der Version 7.0.0.123 von Anfang Dezember ist jetzt die 7.0.0.138 an der Reihe. Im Mittelpunkt steht dies",
+      "url": "https://www.huaweiblog.de/news/huawei-watch-gt-7-pro-neue-firmware-7-0-0-138/",
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/watch-gt-7-pro-firmware-changelog-400x1000-1.jpg"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMijAFBVV95cUxNQlNVWks1aWs4SmlheTU2V3lTNEgyQ05oZjg0d1JJcWFYWTFlQkQtR2R5b0k1dEppUHdTNU5tVTh2VUZ3XzZiSERGYTVXMG1CTmhlZll4WVdFRzFacH",
@@ -2907,23 +2911,12 @@
       "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/EMUI_Update_400x1000.jpg"
     },
     {
-      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMizgFBVV95cUxPMHZmeTNlQzN1SWFOZDVHSGd6b3RfX1FqTmx6Ni1FNmRBWEtKeDRhdnRVN1YyeUw4NlVDeXdmQnB0elRzR0xiTzhsTC1ETHhpdGcyemdMY05kN0xNZ0",
-      "topic": "Honor Huawei",
-      "title": "Blutdruck messen wie beim Arzt - direkt am Handgelenk: Für wen die HUAWEI WATCH D3 das ideale Weihnachtsgeschenk ist",
-      "source": "Netzwelt",
-      "feed": "Huawei",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMHZmeTNlQzN1SWFOZDVHSGd6b3RfX1FqTmx6Ni1FNmRBWEtKeDRhdnRVN1YyeUw4NlVDeXdmQnB0elRzR0xiTzhsTC1ETHhpdGcyemdMY05kN0xNZ0tMRUJRTUFsSHBDYWZDRWEwb1FZRVVPMVJiU1VnU2tfMFRNdlBFdGdxQzh3QWFhbzY5Qm1CLVc2Y0JCcGxtNTVvc0k5T1h3Vi1oOVR5OFFIRWxCZGJVZktPNG5DbFAxWUxLOEd1VzFpTWNoY21xbUxzQQ?oc=5",
-      "image": ""
-    },
-    {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMipwFBVV95cUxNWlpPY3hKX2JzNzdvY0lUMGhrTzdMLXRSX1hzQlJOWm5ndm4yMHhHZkJoY3V4LXVJUHlWRWVLb1lHTDdjdERLcWNfT2RQNldLZzBUbGJ0QmZpR1ptZWV4VWN4",
       "topic": "E-Bike",
       "title": "Von günstig bis teuer: Welches E-Bike fuhr pannenfrei durchs Jahr?",
       "source": "BikeX",
       "feed": "Google News E-Bike",
-      "date": "2026-12-31T06:33:05.000Z",
+      "date": "2026-12-31T06:08:54.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWlpPY3hKX2JzNzdvY0lUMGhrTzdMLXRSX1hzQlJOWm5ndm4yMHhHZkJoY3V4LXVJUHlWRWVLb1lHTDdjdERLcWNfT2RQNldLZzBUbGJ0QmZpR1ptZWV4VWN4SUlWejM2MUdPZjlQLUVUazNMYmhqX1lDT3BGUTJuU01fV3NtSmNQUWMyZEVEeHdsM3JUbjZhOWx6NGltNVFCbzB5UXBrWQ?oc=5",
       "image": ""
@@ -2959,8 +2952,7 @@
       "date": "2026-12-30T17:00:02.000Z",
       "summary": "Amflow TL Carbon im Test: 3.499 Euro, 800er-Akku & Avinox M2: Amflow packt viel Technik ins TL Carbon. Spannend, wie trailtauglich es ist.",
       "url": "https://www.emtb-news.de/news/amflow-tl-carbon-test/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/amflow-tl-carbon-im-test-titelbild-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/amflow-tl-carbon-im-test-titelbild-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbzNiQ0RVQUtyMFpqQzlidkJMbmdFcUhkOEtOSTdZVFR4ZF9kNF9qOUNoVnFBRzZFOXdoREVpaTVNRnowV283ZGJZRHdfLURxTWVyeU90MW1xMEtIaldlZW54",
@@ -2971,6 +2963,17 @@
       "date": "2026-12-30T14:45:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbzNiQ0RVQUtyMFpqQzlidkJMbmdFcUhkOEtOSTdZVFR4ZF9kNF9qOUNoVnFBRzZFOXdoREVpaTVNRnowV283ZGJZRHdfLURxTWVyeU90MW1xMEtIaldlZW54c29SODJCWHBTUUZjLUFUZnVLWk5DekstbVRjU1h0NXpyM1RMQzN0MjNFOVhLbUxhQ0NIWTFGTjVJMmtBanF6cW5pdVdFQ2JHQXlrY0x0OWkwMmNfa25CQlloVXNuc2lTNWxOckVxbnRXWThCRTh4d0VwRA?oc=5",
+      "image": ""
+    },
+    {
+      "id": "E-Bike:https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pRlU3MUgtUGVudXJpTkZHMGEycm1hMzJxOHhIdXAwM3FHZ0d0cW5hcnBkSjg3WUsyY21rZm12SGxRV1g5bHMtUlJTYnQzcmg0SkltZnpB?oc=5",
+      "topic": "E-Bike",
+      "title": "Batteriepass 2027: Was sich für E-Auto, E-Bike und Solarspeicher ändert",
+      "source": "Trendlupe",
+      "feed": "Google News E-Bike",
+      "date": "2026-12-30T13:56:13.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pRlU3MUgtUGVudXJpTkZHMGEycm1hMzJxOHhIdXAwM3FHZ0d0cW5hcnBkSjg3WUsyY21rZm12SGxRV1g5bHMtUlJTYnQzcmg0SkltZnpB?oc=5",
       "image": ""
     },
     {
@@ -3004,8 +3007,7 @@
       "date": "2026-12-29T06:00:17.000Z",
       "summary": "Welche drei Vergleichstests und 15 Modelle haben uns am meisten beschäftigt? Der Rückblick nennt auch die wildeste Testphase.",
       "url": "https://www.emtb-news.de/news/best-of-test-2026-e-bike/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/best-of-test-2026-titelbild-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/best-of-test-2026-titelbild-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/autofahren-2027-was-die-neuen-regeln-fuers-rad-bedeuten/",
@@ -3027,8 +3029,7 @@
       "date": "2026-12-28T10:00:56.000Z",
       "summary": "10,4 Mio. Räder aus der EU: Rumänien führt, und „produziert“ heißt meist nur montiert.",
       "url": "https://www.emtb-news.de/news/fahrradproduktion-europa-2025-statistik/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/fahrradproduktion-europa-2025-statistik/",
@@ -3061,8 +3062,7 @@
       "date": "2026-12-27T09:00:50.000Z",
       "summary": "Mit Pivot-E-MTBs und ortskundigen Guides geht’s für Bernard Kerr und seine Freunde auf die Trails von Finale Ligure.",
       "url": "https://www.emtb-news.de/news/bernard-kerr-finale-ligure-e-mtb/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
@@ -3073,8 +3073,7 @@
       "date": "2026-12-26T09:00:03.000Z",
       "summary": "Bergauf zieht Hayden Cavanah ein zweites Bike, bergab wartet im Bikepark Kanuga ein rund 15 Meter weiter Sprung.",
       "url": "https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
@@ -3085,8 +3084,7 @@
       "date": "2026-12-25T09:00:24.000Z",
       "summary": "Matt und Jono Jones stellen sich fünf Aufgaben auf Brendan Faircloughs Hometrails. Schon die erste Kurve hat es in sich.",
       "url": "https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
@@ -3097,8 +3095,7 @@
       "date": "2026-12-24T09:00:59.000Z",
       "summary": "Am Klínovec fahren Lukas Knopf und Danny zwei unpräparierte Skipisten hinunter. Der Schnee reicht bis zur Bremsscheibe.",
       "url": "https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
@@ -3109,8 +3106,7 @@
       "date": "2026-12-23T10:25:28.000Z",
       "summary": "Die Forx Nox wiegt rund 90 g mehr als die gleich lange Hex 2. Was bringen die geschlossenen Kurbelarme?",
       "url": "https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
@@ -3121,8 +3117,7 @@
       "date": "2026-12-23T07:47:00.000Z",
       "summary": "In der neuen TQ-App vergleicht ihr die drei Fahrmodi direkt. Der Ride-Screen zeigt jetzt auch die Tageskilometer.",
       "url": "https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/tq-praesentiert-neue-e-bike-app-2-0-fuer-alle-aktuellen-antriebssysteme/673570/",
@@ -3144,8 +3139,7 @@
       "date": "2026-12-22T09:00:54.000Z",
       "summary": "Nach den Craft Bike Days baut Dedicated die ersten 25 Faster. Das E-Enduro aus Siegen kostet ab 12.899 €.",
       "url": "https://www.emtb-news.de/news/dedicated-faster-serie-infos-preise/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://ebike-mtb.com/neues-dedicated-faster-bike-2027/",
@@ -3178,8 +3172,7 @@
       "date": "2026-12-22T06:00:34.000Z",
       "summary": "Wasserbremse, Linkage-Federgabel, Druckluft-Schaltung & Co.: Diese Bike-Innovationen sind von der Bildfläche verschwunden.",
       "url": "https://www.emtb-news.de/news/14-verrueckte-irrwege-der-bike-industrie/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg",
-      "cached": true
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg"
     },
     {
       "id": "E-Bike:https://ebike-mtb.com/neue-e-mountainbike-ausgabe-045/",
@@ -3246,17 +3239,6 @@
       "summary": "Das BAM! – Bicycle Adventure Meeting schlägt ein neues Kapitel auf: Nach zwei Ausgaben in der Villa Contarini zieht das europäische Treffen für Radreisende 2027 nach Bologna . Vom 11. bis Der Beitrag BAM! 2027 zieht nach Bologna erschien zuerst auf Pedelecs un",
       "url": "https://pedelec-elektro-fahrrad.de/news/bam-2027-zieht-nach-bologna/673466/",
       "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/Bam-2026-11-437f33.jpg"
-    },
-    {
-      "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/tout-terrain-kiso-neues-e-gravelbike-mit-bosch-antrieb-vorgestellt/673438/",
-      "topic": "E-Bike",
-      "title": "Tout Terrain Kiso: Neues E-Gravelbike mit Bosch-Antrieb vorgestellt",
-      "source": "Pedelec & Elektro-Fahrrad",
-      "feed": "Pedelec & Elektro-Fahrrad",
-      "date": "2026-12-17T12:43:40.000Z",
-      "summary": "Mit dem Kiso stellt die Fahrradmanufaktur Tout Terrain ein neues E-Gravelbike vor, das gleich mehrere Premieren mit sich bringt. Es ist das erste Pedelec der Freiburger Marke mit Antriebstechnologie von Der Beitrag Tout Terrain Kiso: Neues E-Gravelbike mit Bos",
-      "url": "https://pedelec-elektro-fahrrad.de/news/tout-terrain-kiso-neues-e-gravelbike-mit-bosch-antrieb-vorgestellt/673438/",
-      "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/KISO-GT-Select-7.1-Lifestyle-112026-002.jpg"
     },
     {
       "id": "Kochen:https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2RYNmN4d01YZ3BRelpPUUJDOWpnUFNiQVVDdWJibU5qZnBUQmphWVlIY0x6UmZ0b2NMRjdNbVFlMjFndFBPYTloTklTaUZxUkgtSk1hTXM0NnhNeGMyVGI5",
@@ -3622,7 +3604,8 @@
       "date": "2026-12-31T10:11:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR1B0UzZsUUxDV3pkSFVmdjVBcWhVUllYd1I3SG9QQ3ZlZUxrVE15bzJGN1JpNWt0TVh0ZmpoRU5Qd2xFR0MwV3phaFpmOG9MUU81M1VFWm16ZlJaaFFVdFpSWHlqYXJrNFptM3R2TkxDLXpka2xfbjNXdnM4bjF4bnViX2ZYdm13M0tJUExqdFByUWhsbG5pLWdTZHlyV2NKVXN6azNBU0RXTU5Ta0dpUHFVVlIyMm5ZUEtrV05KY3dJdw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/dinkelsemmeln/id=67e932ad3a515908a211beee",
@@ -3710,7 +3693,8 @@
       "date": "2026-12-14T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQQ2xfam0xUDNVcFhmQmNrajJQUWNuSlhuZkh2aVQ0QkZrWDMwQzRidzdmSkdGcXdkSVJQc1B1QVFTdVN3c0hzMDdLSDdwWkZJNkZqWWMwZUFlMUFNTDBBelYwd0ZXY2xYT2p3akdTR29OekNHLWJURl9aY2FaUzJlYzAxYjYyZTRwOVgwVVdUaWdOOUZ5U0ljblhQa0EzeWpWQ2NNZ0VUbmw1SDc5akZEdjVBa0ZocEJYM2tpZEpJcVhvb25nYVZmcUpRREZnZF9NMk40VExLSzA3aXBIYnpmNQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/buttercroissants-mit-sauerteig/id=6718e93a05e49065a616d18e",
@@ -3754,7 +3738,8 @@
       "date": "2026-12-09T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZHFOUDg3RFdKNllrMV91VHcyS3h6eVJ2cDV0UkZRV0ZNaGFtVXBNbGNXZXFPMzN6eGtVZHFJbzZmbkI1QW5XRFVSbUZSb1Y4MjhHVXlFdGdSZ1JwXzMtX0Rvb0FCUklndC12VkNRMmw0QWtBT1VUYl9wcFg5cDhLcmZNYkxSUUpoOU5KT3M4emd3Zw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDZwRnpENEI1OHUwRFJZZXNrN3JRNXBaamVRdlR0V3dBZVlNWnNCb2hmRnN3Zmt4VHdZM1JfektiejJlc04wRU43QXMxM3huTG1ndGJrN1R0MGpnd2V",
@@ -3765,7 +3750,8 @@
       "date": "2026-12-09T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdDZwRnpENEI1OHUwRFJZZXNrN3JRNXBaamVRdlR0V3dBZVlNWnNCb2hmRnN3Zmt4VHdZM1JfektiejJlc04wRU43QXMxM3huTG1ndGJrN1R0MGpnd2VJdUJTUktUN2FnaFFqclY4UVJoTlVlRmRMM3ZpZ2RfNFhIN0NCYzdSZEdZeUI5b0w0WDBHZGtGY0MzNU9Oc2ZnU1FFVXJwWVlxU1NZeHBCYm9GUFFn?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMiywFBVV95cUxNSm5XT2g2ay1mZGVmaFJ0Q2R0NTJtcEM1TkdtS0xEWkRKcUFOS2V1SEZ5VDhjemcwU3BsdXI4djVUWTcyZW45NVViSlFhdlJtdFktelhrc194eExUQV8",
@@ -3776,7 +3762,8 @@
       "date": "2026-12-09T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSm5XT2g2ay1mZGVmaFJ0Q2R0NTJtcEM1TkdtS0xEWkRKcUFOS2V1SEZ5VDhjemcwU3BsdXI4djVUWTcyZW45NVViSlFhdlJtdFktelhrc194eExUQV8wZDFhVHZYaTFWVU5ybnNEOU9CM25xTEN0VDBGM3VGZDA4ZEpBU1BSaFNyMElHYXg3U1pRbloxdDNzWEJINUNPNER4TnRZMzZSREFkaFVaX3hXaXczcTdicnpyMW9YTE1CNjI0OG00WVZranBTWQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGJDZTZ2anFITGh4RUlUZF9XWmtsaHRLRG11RWZiTUpsalBMYTZ6Z0pfQVdOZ3RTRl9vUzFxX1FTa2xrM3hEUEZhdFFOY05KX2l1TnBhUlRmU0JobVF",
@@ -3787,7 +3774,8 @@
       "date": "2026-12-08T17:46:35.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGJDZTZ2anFITGh4RUlUZF9XWmtsaHRLRG11RWZiTUpsalBMYTZ6Z0pfQVdOZ3RTRl9vUzFxX1FTa2xrM3hEUEZhdFFOY05KX2l1TnBhUlRmU0JobVFub3NTLTF5bko1RmNWYmdRbG1FUDNOYmhoUnl3VXJtUGRsdVZhMy1YWmswQk03OFF3UEI1cWpXLS1nMjFQZ25XNmFBZXQ1d0dLSXI1TGxiaXVJS1BVMmk1a3c5R0VSUU5jVjcwUHlHY3dZU0p3?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMihwJBVV95cUxNWE84WF9jQmFrX2g1YktQZUE3Rmg0emZNemVYTHZTWmxaelF1YXdsc3ZRa2ZTRkgwRTZqTzRtMUI5dy12WkVQMElPTkdpeVR6UE9FSmFHYl9CYlN6ZlN",
@@ -3798,7 +3786,8 @@
       "date": "2026-12-08T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNWE84WF9jQmFrX2g1YktQZUE3Rmg0emZNemVYTHZTWmxaelF1YXdsc3ZRa2ZTRkgwRTZqTzRtMUI5dy12WkVQMElPTkdpeVR6UE9FSmFHYl9CYlN6ZlNIbzhMMUUyUzBjZE9GbXo4N0tiWHdqVG0xOTFqd0h4SkNCMnNGd2k2SGR2a3Y1NTFMTHlWdTQ3TnVGcEJHV19KZDRzSWk0cElJUU1mYXUyNWs0Q2IzVXJNOG5jOW5oVTZzb3JNZFVPTGlmMGFIQkVDSnQzSWcwS08xa1F6UXpnWksxZ1hsZlJQdWxOUkFmYzE2dHJoUUNEc29kM0F1a1ZZUUNOcTBwWTdCYw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3RmYTNEUkt1d0w5aVRqY01yYVdrQ1JqV004TEFYN1FWVF9qakEyMzhpVGF6MHBPVGNFNkxtQW9UT19VdWtaNnMyWUFDSjI5NzFBa0p4TjJrWjVwYm9",
@@ -3809,7 +3798,8 @@
       "date": "2026-12-08T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOS3RmYTNEUkt1d0w5aVRqY01yYVdrQ1JqV004TEFYN1FWVF9qakEyMzhpVGF6MHBPVGNFNkxtQW9UT19VdWtaNnMyWUFDSjI5NzFBa0p4TjJrWjVwYm9fM05iTU5SVzBOeDVseDZ2bVVDU1VfSmJXREV4enZXS0tvMmdnNFo4S2llT1FEaU5uS2M1Y1JCMmpwQ0J2YnFXUVA4MUg2Nk5LcXRvOFRscUhvSg?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/shokupan-originalrezept-aus-japan/id=66fd579f28ea316c41e948ca",
@@ -3842,7 +3832,8 @@
       "date": "2026-12-06T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUtVNzZESkRxanNSdEJOTDNjSkVYX3RpRXRiWmY3NWd4WWZpOEtFS3VwYmd6aXdVNkJZQm1UUk5sYldMQnJqRWVjOTg5c0lfZTlBVDVyWmctQ2Z3NGlpRXNZTTlyc1lXWW1yVkt2dW9SU0xNTWNQT2pvR3FxNl90YUVkQmE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/bergluft-baguette/id=684a80fd23bc1619548a8d47",
@@ -3864,7 +3855,8 @@
       "date": "2026-12-04T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNWFIUGd6aGRZb3pqYnppT28xMG9uZnFYTTVzWHl4OGxPSnBVMFRkOFB5SE9QZ2tLTmJKVUdicFRzMWtTV0RvT2gxN3gwNnprb215Q3RtT21jekkyOE1td2NnTTRxMk9fQ09HeUF5RE9ZTlZtb2RPYVhtWm9tV2RXc015THpBcEVabUFrMWlTQXRUNDVSUFVNRDJST3RLVm8z?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Brot backen:https://www.ploetzblog.de/rezepte/rauriser-roggenbroetchen/id=672f924d00c3ac4652e9f48a",
@@ -3886,7 +3878,8 @@
       "date": "2026-12-02T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcUltODRlanhTSEVYVVgxeFpCR1YtaVBaRkloN09KaWVuWjVZb1J5U0tjeW5VSnp2Z2FnWkFDVklnVUt6ZldGNWhVbjJEQVZYYm55ZXRYR3NnMXhVUnBnZ0NNcUdiUjRQaUU3cURfeHM4S2ZaOHdLOWNOcks0RUNnaW1IdjdLOUtGM0E?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Ninja Küche:https://news.google.com/rss/articles/CBMivwFBVV95cUxObkMyblFPeXRNTU0xZlBOMkhHbjM4MzhlN1NtNDVuWjNTdjFEc1MzQk5ZYnlublZ5RDRtUG1xcWNfSDB0dXFRbXRDM1l3bllMZ2MycmN2WDhoeV9KWUV",
@@ -4012,7 +4005,8 @@
       "date": "2026-12-30T23:32:30.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE14bk5MMTFmeGJGZlIwYWZmMW82R2ZvbEtLNU9Relg4NHRRb0FSRVVRWG1WUUpBdHhhMWV2NGFFOFlPdUhNbVc2Wkg1T1hQcnBtXy1ISmdNUE9CeHQ2Z0FuOTFGUjU2enYxNi1SMXI1dnlJenR4RjJ4T1ZlYw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMickFVX3lxTFBkRGFOMEU4VUhiRWZaV2U0RFloU2cwdXFGdmJtUHdIQWFSNmRCeHZ0azVOX29FRnBjLWRSYnRFNzVEMEJ6cmpkbUt3bmZUcG5CYVgyQ3JscWQ1MF9aZVh",
@@ -4023,7 +4017,8 @@
       "date": "2026-12-30T23:32:28.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkRGFOMEU4VUhiRWZaV2U0RFloU2cwdXFGdmJtUHdIQWFSNmRCeHZ0azVOX29FRnBjLWRSYnRFNzVEMEJ6cmpkbUt3bmZUcG5CYVgyQ3JscWQ1MF9aZVh3S25IUmJsLVBRa0N6dlRNTlJCZw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUM4UGJLRlZJOVV4SlIzYk15amZqdVBUT2V1WTIwLU5Ga09sSkN0NV9HMHJsYkU2RHVEQjhDMzZsN1U4aGllYmxVWG0tODl1cjhmY2llaHhNNEV1bm4",
@@ -4034,7 +4029,8 @@
       "date": "2026-12-30T19:21:22.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUM4UGJLRlZJOVV4SlIzYk15amZqdVBUT2V1WTIwLU5Ga09sSkN0NV9HMHJsYkU2RHVEQjhDMzZsN1U4aGllYmxVWG0tODl1cjhmY2llaHhNNEV1bm4xTkYwSXZVT05hcWRoU2tCNGxNUDFaOGxnODBsYUFEanhWYWlvM0dNbXh6TGtmWnVYNGRfdjVsRTJhQkNMcS1GMHpzT0dTa25US2JrOEp4UVRxdzBZb9IBuwFBVV95cUxOdXNMUXhTeDVGN1Nnc3dPYUFVQnh0bXZEMGxGcXJONTY2QW5ObHA1UW1KVExfUVlXWGF4VXdvZ3RhOWMwcTZjTzBSWmdGSVptckdlZUVldmMyRXVCLTBRLXRnSTBaY1Y5cm9tVWFQSXFQVURYd0llSFhlU2xsekNVQ3QtYmdGNnVQVWVLTklfTHBTRnU0NkVGWFpPdkI2Uk1tVzhucWpfRzUyVHRhdGlwZkFaN3hRRVdQWlc4?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMirwFBVV95cUxQSm1idFg1eVVaMkRCRFB1czRNTWdsVVgxS1k3MTE4NXI2cGlrdGhCV05jRkhDRHNJdDA5WlJRelpFZDdnOURueG4tSmlBTXVpOVFiOF8yaUNNa3l3V2t",
@@ -4045,7 +4041,8 @@
       "date": "2026-12-30T08:12:14.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSm1idFg1eVVaMkRCRFB1czRNTWdsVVgxS1k3MTE4NXI2cGlrdGhCV05jRkhDRHNJdDA5WlJRelpFZDdnOURueG4tSmlBTXVpOVFiOF8yaUNNa3l3V2tsVlhjckwyWlR2NFFBel9PNHlUa0hLQUJxLTlhd2w1MUoycFQ5cHUwR0Njai1aVGpINDZXdUNIMFBxMVMzSVBwdFUzSEN6RzBBVUV6cFU4OHdJ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRndVc1VOdjlYelpXcjF1MERIQ1JoQkx4SGppdENFWHRtd29HVElyYWNlZU5aNkJEek51QldQVVc1QThYNUlhQjgwRllxV3dmbTBfUHUxZHNuNWJqcEx",
@@ -4056,7 +4053,8 @@
       "date": "2026-12-28T10:54:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRndVc1VOdjlYelpXcjF1MERIQ1JoQkx4SGppdENFWHRtd29HVElyYWNlZU5aNkJEek51QldQVVc1QThYNUlhQjgwRllxV3dmbTBfUHUxZHNuNWJqcExYMGd1eE54NTlQRFhDMThMS19qMnZJbzVvWGJTSzVXUTdXTWJBUEE0bEZ1b2l4Y1Frd3gyWkxMT2h4LWVzb2NqWmJQRlhuS3Zud1FtWUluc3pZamNHLXFUUWthNFJ0UEtGRVpqeFRfX1llc2hSTE9QVURwckVabjZNaGQ5LXdwaHNfVVEyX2xST0FqY05OSw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMizAFBVV95cUxPU04xTHZZcHR0VW9NVmdYTlpVaGRXaWxXX1BmZkk5OFRSTlY3MTlrLUhiZVVjMVAyTDZTXzdRMHJqQXVvTU5zaHpESm9HaWc5NHRlX05xcl8wT3YwWEF",
@@ -4067,7 +4065,8 @@
       "date": "2026-12-28T08:20:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPU04xTHZZcHR0VW9NVmdYTlpVaGRXaWxXX1BmZkk5OFRSTlY3MTlrLUhiZVVjMVAyTDZTXzdRMHJqQXVvTU5zaHpESm9HaWc5NHRlX05xcl8wT3YwWEFWWkFQVDVJMzBqUUFVMjJCd0JrSVg0Y2Mtb016OElhZldIODZ3YnZLQ2lRbHVUQXJXV184Q2VnOU1XdjJWZTlFMWVfcENsWVMtUW5OQ3hzbW05VDFLQlpyUHN1Uld0dzFPcW5oQUkwb2F1YWRORjk?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/422780/hans-paul-steiner-verstorben-trauer-um-den-sternekoch-aus-dem-hirschen-in-sulzburg/",
@@ -4089,7 +4088,8 @@
       "date": "2026-12-27T10:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZWNxRFFfYWttTDg3RmJqSGFUcURzNDMyazVNcG00UmI4Qm9ncDZzSVpuWjJIVnVWOXRvck1paFRMdnN3TjNSb0JRRmhvYVZ0TU5mdDh4UXgxMDJkQWdPaXByOVdTSDZPRlVsbWk2YlJZQnlnZzRSRjlpZU14NEZLMm5JcWQ4MERPZDMzNXpla3BiN3AydDVWWWVkbm9vTjVvR0ZVSWxGazdLQXgyUmdObFBxeVBvS0VkOTU3el8wWHpQYllpdVREMHlKal9CN2RGcjViVjNoRC11RGto?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/422468/michelin-ungarn-2026-14-neue-restaurants-5-neue-bib-gourmand-und-vier-sonderpreise/",
@@ -4133,7 +4133,8 @@
       "date": "2026-12-24T13:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQeU14dGU5c0ZLNjVWUURjYW1BbGFySHNjSFhyVEVjTzdXRTNsTzNycl83bHE5VTdrR3ZMNnV4cmo0TDBCbVhUQkFnRzZXeTBYVGloU0NBLTBaVlpsOXpKaF9qOE9IcVMwdS1jTnU0aEZ1TEhRRXVCR2pZSU9LSlU4Zkx0eWxKbzQ2V3ZiUDBLblQ5WkdRbVp6RWNVQndTQ21aSjlxdXc2YVhZbVhmOHlDbGJzOEVhUWdUR2h5ZHFtTQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/422689/bernhard-steinmann-im-restaurant-haerlin/",
@@ -4155,7 +4156,8 @@
       "date": "2026-12-22T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHpvVGhfUHk5dUxhOGlLZkJBUXpDTmNZN3FXanRZTF9SRXZnblphbURGNlJGQ1Eydm1ZTlNVV2NaU1pVeU16SkQxN0pFaFVxY1BrWk1Xa0w1MTZUSm5SX0NmOV9jM1E0dmY4UXhOdTNkWk5Mek9MazBmNkpsUTZHdDlOWUZxZHJQY1R0S0ZsU3pGQWFJSTlJOVZqWi1wUVBzRUxnUzZqV2d3cVpDUnRVUWxjdWVPUEFReVhnLWtleUs4OHRsRVBF?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/422298/katja-baum-uebernimmt-gastropatenschaft-im-clash-kitchens-bar-in-berlin-koepenick/",
@@ -4177,7 +4179,8 @@
       "date": "2026-12-22T06:49:40.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHdBbTdmdXJEYzgzcl9yM3djUHdSdC11c3BubVNtXzhvOHhYWkt0YnJnSnBJRU43dkh0c2FxazRyMExwWUNaMmN5MExlYW5rOWVsYXpKQ1ladjNIb2EtNXd0cWdwWjV4bFQ2VERzU2lMRU5mT3FxdGthMExYMC1FLWk2LTh3eWl1cWdKMnZ4QTMxTlBtdGg5TmxBa0hWQmZPM2FtTTVZaUVpMzZZcmNuMVowRmRJeFQ1SzNkbg?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3RKNTVYNmthVFQ0WS16WkxHSlR0SkhhS0VGRzBkNlpUWDg5ZWNoS3lQcmNwY3FZX0VYODhNOUR0RlJxOXJwaDY0MDEwOW9STVRlVzlNWjhGVVVpTzd",
@@ -4188,7 +4191,8 @@
       "date": "2026-12-22T04:21:24.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3RKNTVYNmthVFQ0WS16WkxHSlR0SkhhS0VGRzBkNlpUWDg5ZWNoS3lQcmNwY3FZX0VYODhNOUR0RlJxOXJwaDY0MDEwOW9STVRlVzlNWjhGVVVpTzdIRmMzaFp3RVdDNkpmX2MxdnVmOG8yVDBNdWhORVlIbjE2S1dxTGVLb2JuR3pocmxJTEprci1OZlNyRk9meDQ0VTByUDBvazJ1WjZwUlZmNnJ5RUFhSjBxZGVQTDZkbEFPX0R0OHZVQ1ZPRy1LelhBVnR2LTFFWFg5MA?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiqwFBVV95cUxORElrZUN6Y1hGLVdiRVVndDY2WEpFVl9wUkZyWm01ZlhPbnZTbl82T1l5N0o5MlExd0k1RUlONUI2RGJVeEluVUU0d01EcFB0Ujlkb18ycEQwTzZfNUZ",
@@ -4199,7 +4203,8 @@
       "date": "2026-12-21T08:31:43.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORElrZUN6Y1hGLVdiRVVndDY2WEpFVl9wUkZyWm01ZlhPbnZTbl82T1l5N0o5MlExd0k1RUlONUI2RGJVeEluVUU0d01EcFB0Ujlkb18ycEQwTzZfNUZ4ejYxOHdxcmZ4TXhqbXhhRnRQQVlTN1k2MmRhamtFNXVfRm1wRFBUQVlHZEY5U2FZMU15N1EtQ1c4Ymt1YmViMHYzd1RfOFhwa2lFS2c?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2dRS3MwdGF3UTcyYkdFLWNEWE9sTDN6WWtxTFJEYkNlMHZjM2ZrTktLUkRyRmFsR05kY1lDN0NLTUhOTkRtbGRPMk02QVpHZjc0WFMyYkpsdGFkZ1J",
@@ -4210,7 +4215,8 @@
       "date": "2026-12-21T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ2dRS3MwdGF3UTcyYkdFLWNEWE9sTDN6WWtxTFJEYkNlMHZjM2ZrTktLUkRyRmFsR05kY1lDN0NLTUhOTkRtbGRPMk02QVpHZjc0WFMyYkpsdGFkZ1JTSTVGQWdJX0xYdk04X3pQcUowV1ZqcHZCUnB0ZTNhOV9saEcyRUQzWE45R2RGbmlGajlFcVhfRDM0NXpaLUNhWXVHaDgyTERVMURiMjJvMlFVNTg1VEMwTF9BUmlfZWNzSXlYZEp2bEx6NGc3ZDJlNG8?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2gxNUp5eVdqWVNVUVpUclFBY0R1MmtFcF9yN1l5bmQyZzQwY2Y3eGlpNHJEOThHRUZfRmZfVTRNS3JIWHg4c21ZcU9ZVXkzcldva3NBSHRqOXZ1OE1",
@@ -4221,7 +4227,8 @@
       "date": "2026-12-21T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQN2gxNUp5eVdqWVNVUVpUclFBY0R1MmtFcF9yN1l5bmQyZzQwY2Y3eGlpNHJEOThHRUZfRmZfVTRNS3JIWHg4c21ZcU9ZVXkzcldva3NBSHRqOXZ1OE14RFhzV2RRUkh5dm91dE5pY1JZTWVSVTdFU3J0T0FlUk5raTc4SHlGcHFJWXBfUXJ0MWZmNEVnRnhaZFhwaWVJZkpwLUxoQ1ZPRVNULUhMS0ZXSGNmYUhhM2p3cUxJdUxzaGg?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt",
@@ -4232,7 +4239,8 @@
       "date": "2026-12-20T21:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt0dzY1N2F6ZGlfTWpyUUlzTzZLM1lhY0tlWkwzOXBySkpuUFJfTW4wQm44LWNXVHZpdGRQLTZzbXFrLV9aaUlUZndsM3RXQ1dIQ21KeVFzOG9TYkdFU0UwXzh5VmZ2N0h3MTM?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEw0ZjRPaVpMd0RaOWlScGNaNlE5VDBUb2JyR1ZtUVhXeGFfNWtUY05nbW5OYzBzVWxOSWZ5cE1ScWZzeHo2clBhcmU3R1dBaW5OcnM4TWF3UFNwMUx",
@@ -4243,7 +4251,8 @@
       "date": "2026-12-20T11:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEw0ZjRPaVpMd0RaOWlScGNaNlE5VDBUb2JyR1ZtUVhXeGFfNWtUY05nbW5OYzBzVWxOSWZ5cE1ScWZzeHo2clBhcmU3R1dBaW5OcnM4TWF3UFNwMUxhVVZsUjF6TVdlQWllbm5id1NiNkZ6czZOazRBV0JTX0g3SUM5V3Jhb29yaWdudlZ4ekJaeFB5WFpsWFhOcm94eFR2TS1kR0FUOVc2UVFZUVJDSDAzWjd0cXh3ZGxUMzdKMEhMZHdna0pvMXFOWQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMirgFBVV95cUxPLV9tdmYtazV0cGlLNGNpWjJMZWxsa2pTOGo4SE9WZ3lYZTc5cGNKMnRaa0pGbGtlMVhQUThCNVd2T1lwMkZFQUdtTktMYXMtNlFlZ1hXaVI2VFh1dDI",
@@ -4254,7 +4263,8 @@
       "date": "2026-12-18T10:38:06.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLV9tdmYtazV0cGlLNGNpWjJMZWxsa2pTOGo4SE9WZ3lYZTc5cGNKMnRaa0pGbGtlMVhQUThCNVd2T1lwMkZFQUdtTktMYXMtNlFlZ1hXaVI2VFh1dDI1RlhfRTJ0aHlUTFdKWkZPd25MbS1iYUtlUzJzVWlaR0NIb0JUZ3g4ZlZhOUpFZkJ6aXAyck5zNXBTQjItcEdyek5NekJ1TDllUVA2Z0dpMEE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDN",
@@ -4265,7 +4275,8 @@
       "date": "2026-12-18T10:31:03.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDNlVkUwZldUU0tzLTNMR3hkZkI4WEoyZVk3SFpnRHQwSHFYcC1vb0xqOUhvX0QwZkZlSG1DR1RIWjlIeFZILVFaS3dZenBNdmtZOFF3WXJlTG5aVzlFRVk3bnIyTmhr?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUR",
@@ -4276,7 +4287,8 @@
       "date": "2026-12-18T10:28:51.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUROMTdiN3RUOU54Tm5MRldsM2VGMFNOb20xS25CenM0R2pZZ1RHTUJrS0toZ2R3bUpBUHRNWWpmUjRya2ViQzFPSzBqTExCOUR3NEZ1MDkzTWRWY2JCX01nOXFPdVVoc21laHRsUQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1o1S0pKNThkamVwZmhuNWZCSzhxZ0hkRVd4dXNDSTU4dlZPM0FfdUVzZUdONHRJS1dIc3d5ZTc3ZzdwNEdkMWc0enRzQ21WTGt5MUVpNEhlWmVhQXJ",
@@ -4287,7 +4299,8 @@
       "date": "2026-12-17T17:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1o1S0pKNThkamVwZmhuNWZCSzhxZ0hkRVd4dXNDSTU4dlZPM0FfdUVzZUdONHRJS1dIc3d5ZTc3ZzdwNEdkMWc0enRzQ21WTGt5MUVpNEhlWmVhQXJ6bFhBSkl3SW04Tld2SE5GaVQzT25WMUxWZHhRbVlFYUxJa2RmbFJxQnhWMTlOaEZrbjdUS2I1X0paMVRuYzdLbk5NcmxtajNidkotbm92aS1KbTdFQkFTekc0M2ZR?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnlZZXNESGFBV3ZnREdWbnNZby1JM0kyM3JlMF9GQ0FfVVhzWVY2Smo2QW5lOG5JQ2FIaHRYcFJ3dThaVllmQmxqeGU3c2dKQjc0Q19ncUhwOVh2UXh",
@@ -4298,7 +4311,8 @@
       "date": "2026-12-17T12:24:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnlZZXNESGFBV3ZnREdWbnNZby1JM0kyM3JlMF9GQ0FfVVhzWVY2Smo2QW5lOG5JQ2FIaHRYcFJ3dThaVllmQmxqeGU3c2dKQjc0Q19ncUhwOVh2UXhYUHlXZFNMR3RyQlJQTHpvRVF2YU0tWll0WklzbnpJcFJiS2lNb193OWJuUnlFazRRRUc4VW8tZmRSQWVSR0lOaUZYMFlPT182TkNha3JOR1hUcWtBNlZDeUVDWG9RY3BzbWhHdVZVLXRKa3hSOU1feVhmRGJXbEk1aXNPQ3N4VkM0T05uY3dMTjlt?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnFBbXBqSHZNTUJuam45bkxVWWdCSlJaUlRWYkgtTVh3UmpiQTg1SDlVMkhRcjhyVzIwb3Bxd2U5VmFLeDZBdzBvTG0xdVp0Z092VzNPQTJJdnJ1UUw",
@@ -4309,7 +4323,8 @@
       "date": "2026-12-17T09:38:16.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnFBbXBqSHZNTUJuam45bkxVWWdCSlJaUlRWYkgtTVh3UmpiQTg1SDlVMkhRcjhyVzIwb3Bxd2U5VmFLeDZBdzBvTG0xdVp0Z092VzNPQTJJdnJ1UUwtczBTVElnT0xucnVOM2g1MmN4cmJQLVJNdWhnQkVPSU5COVJqdTBXUWFxc0VwbXRpMDZlT1lhLV9LWWZnMmhIVWdEdW9FTFJFWWNZQTEy?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFvaDZtV2J2TmcxUjFGNnhkTjJESnowNDRSb2M3U3lTZ0xDMDhOaHlVOS1JUlNFNGY5eTlRNVpxR1gzTG9TZm5yU01XekhpdFdSTUFiQ09iLTFLcEQ",
@@ -4320,7 +4335,8 @@
       "date": "2026-12-17T08:00:28.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFvaDZtV2J2TmcxUjFGNnhkTjJESnowNDRSb2M3U3lTZ0xDMDhOaHlVOS1JUlNFNGY5eTlRNVpxR1gzTG9TZm5yU01XekhpdFdSTUFiQ09iLTFLcEQ4Z1l3TVBNeDlWTS1zTV9RMHo1TTdZVzlSQ09IY3k0cTJfeGZYc2pZLTB6QmtKcE9oVHF4Wk03MHd1MWVnaHZNLUMxZW1yekUzajM0b1FNdWdNMTNVanFxOHFYTTBVSjB3?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGhjR0ItYmtFNkhlM2loRWRlWWVXWGhKVjRnVFhKWVdUTkhnd1lmRHFlczR4U3RTNlpad3pwbFhJTlNaM1FUX2hOWjdtbWRRbzUtUzg4U3pLVktySkh",
@@ -4331,7 +4347,8 @@
       "date": "2026-12-17T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGhjR0ItYmtFNkhlM2loRWRlWWVXWGhKVjRnVFhKWVdUTkhnd1lmRHFlczR4U3RTNlpad3pwbFhJTlNaM1FUX2hOWjdtbWRRbzUtUzg4U3pLVktySkhoTXlxV2NXaDdDMHZmUDlhN2V3SGNBamZsaGJOR1hfcDlaYnFsQk1mUE5kZ2x0Rw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/home-assistant-os-19-0-sd-karte-emmc/",
@@ -4364,7 +4381,8 @@
       "date": "2026-12-31T08:00:43.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nZWNKVmUwdTNNMlRoajZTM0tqeXdqaDVsVTVCaWMwcmcwM2lJbkU1Smh2b0VCQlFtVXJtSVF3ZngxTi1GRm1Jel9ZRkZmUmdIckxNaks2Zlg5LWJnQk9xYVFUM0l4am9sc09OVUxXOXlCdVF5VDE2VUxnTGFMUQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/home-assistant-2027-1-beta-fernwaerme-grundpreis/",
@@ -4419,7 +4437,8 @@
       "date": "2026-12-31T06:00:46.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZVZUZTJsX3BMemZkbmxlYmVtTkU4MDloWVM1bTZ1YVFhbEdBNE93enNkTi1EWGVvcFhKR0lEYm9BNkJTdXdJNGdUZV9CdEEwNWw3UFdWSnYyMVAtbENKLTZETDJYUDRWMDJKdWJ1Z1UyM3Z1ZV83MUhVWWJYUnIwa3FIUkhCeUk?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHFrWHFRckxZVzJ2bDZWUVVvY3B6WmVxTmZRdVByNHFtZVJBREVSX1A3bHZVYVVHZm5XRFZzeDhONFIzTUVVdU5maTVubDBFeHJkZ3l2ZGFvdzhBYlE5",
@@ -4430,7 +4449,8 @@
       "date": "2026-12-30T21:30:14.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHFrWHFRckxZVzJ2bDZWUVVvY3B6WmVxTmZRdVByNHFtZVJBREVSX1A3bHZVYVVHZm5XRFZzeDhONFIzTUVVdU5maTVubDBFeHJkZ3l2ZGFvdzhBYlE5bjdERkR2WUVoa3hlVG1xM29MamVhUnpqQy1jMGpoazIyb0JqUkludnV2c2pDN0UtTk53MlYtMmJvNGVVQmdqQ0pjYXJfLXRJRi1oaXVWejJvSjF1cGJIVUU?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVNsM2hpZEVqWEh2YmlaUXZiSUc2QTViSzc4OEd2S24xbjFzck44U0c0aUJVQUFadVFjOFBBTUFtUXhFZGItZ2ljX2pUcU05N0pkN2F4YS1IVVZlam9H",
@@ -4441,7 +4461,8 @@
       "date": "2026-12-30T20:00:35.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeVNsM2hpZEVqWEh2YmlaUXZiSUc2QTViSzc4OEd2S24xbjFzck44U0c0aUJVQUFadVFjOFBBTUFtUXhFZGItZ2ljX2pUcU05N0pkN2F4YS1IVVZlam9HVTNBTkk2M2NTMXZkbHFtTlZNSVJYcy1KNTJxR2I4OE1jdGJjYkg4NTgwOHVjQTVfanJCVzhJd3Z3ZXh3VlQ2blhyZ19NbGRtQ01iWWd1Y2dBdWpVNWxLM3dFczg5ZFZoSQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/tineco-reinigungsmittel/",
@@ -4485,7 +4506,8 @@
       "date": "2026-12-30T14:07:42.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGhwRVl4QnpWdzhQMG13U2pZc0VFX3R5S0FSdGZHX05zMi1IRWhTbFpEX2llU0FFSlFNWUhSWEp5MzR4Nnh4QnBPRFZSRjVvbW5kcmZxMkFNYlp2UnBSX2ZMSk1FNnprampQVXZTM1c3Q21hbHJaTS0tTnRndEtsbzAtNXc1ZnVKdEVmd0stWXM3SG8?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMirwJBVV95cUxOcEtIa1MtU3pHdG9UNTJpWDh2cFRvVU5ZTkI3Zm04eXdDNUxaX0t0YnFpQkVEdjFFZTZBX3N3QVNZZHo4b2o1UVgxRTNjSXJiOTVnbkVPTjJteEtTRHN4",
@@ -4496,7 +4518,8 @@
       "date": "2026-12-30T10:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxOcEtIa1MtU3pHdG9UNTJpWDh2cFRvVU5ZTkI3Zm04eXdDNUxaX0t0YnFpQkVEdjFFZTZBX3N3QVNZZHo4b2o1UVgxRTNjSXJiOTVnbkVPTjJteEtTRHN4WlFSd09OZGk1ZWJFdUFWdFVzcVBEdzQxcXBIY2txUFluV2c0U0tRVlVZNHBKOEpzVXdNRUNLMTVaX0J5WWJvYVVHNEtoQjFxd3NYdVM2eWtVX0hnN3Z6SFVPbGRVbjBWOWpGa3FaWTdWc2pQUFJ3VVpwYXdUcWNYNURZQm5lWXRMUjNMRmNxUDUyek52WHVLcnRMazlQQTk3SElpM3hvclo5cFQyRzJocGxNUHBLcl81Y0h4UHFfaFRUcUJmbHJDN1duWlJtRklkQ2xkUTBUV1k?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/somfy-protect-home-assistant-integration/",
@@ -4518,7 +4541,8 @@
       "date": "2026-12-30T09:00:32.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRjZPajR0dmpzeEo0MDZValplcm9QaDduQlZfVDdDbk1IekdnUk5RX3ZDZnJ0VHFqWHJTMk9QMUM4YW5YUzAybHNRNVllejNIdEs3ZGVFTXA5U3VKOTZRUWZEa0RlSDdEX014TERSNXlvcXp4QlFlMmh3akpmUFFDZU8xY0RGSXZRajhTVHl30gGTAUFVX3lxTE5kbGY3bVpaX01fMElqTDllc204enQ1ZzRfMWJGc0JON0tNWmpfSjBQX0p6LXV3M0FVeVo4b3ZQSWF6UVBDbEs1RXNDRGFRZVIzd0NVQUUxTUNSdjN3ZFZwOFhsRzdYaDJRSGRDWHBLNXNtZ0QzZUVyUUJYZWxtSENGMTBQM3lvdHg2UUl5N190dV9DTQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXFyYXJCUXRUeEx2ZURYa25JTFBGc1BXUS1Fd3BnUEphRG9CeTNHZWZMaUprMzE3WEVTbFVwa3NDNlJKOWcxN082ejVUVmNpTDBCd0FhbkdaOXVoSjdw",
@@ -4529,7 +4553,8 @@
       "date": "2026-12-30T07:09:56.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPMXFyYXJCUXRUeEx2ZURYa25JTFBGc1BXUS1Fd3BnUEphRG9CeTNHZWZMaUprMzE3WEVTbFVwa3NDNlJKOWcxN082ejVUVmNpTDBCd0FhbkdaOXVoSjdwTm5yRDJFcnB6Ym5jR1MwN21wcWZsV2NCeHgwcXRnV2ZmVE5DbXZXLXhDMFpPZHBjaF95RXNw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnBmM245VlZRY3M0a1MtbDJSZkN3ZUxsczZCbWFkN0xBMXNlN3ZqNUJJb2E5enhRbFBpNnJTMnAzdC1LOVhfRG1iWXFXeEpEWTR1S1d3dmpVQ1hhZnU5",
@@ -4540,7 +4565,8 @@
       "date": "2026-12-30T06:53:49.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnBmM245VlZRY3M0a1MtbDJSZkN3ZUxsczZCbWFkN0xBMXNlN3ZqNUJJb2E5enhRbFBpNnJTMnAzdC1LOVhfRG1iWXFXeEpEWTR1S1d3dmpVQ1hhZnU5Tm5pc2dWX2NBSTZuZHVQNnhzczQtS0MwZ3ZITm5ydzkxa0dMV2N3V3V6bHctVjQtcXhPNGJETzltWS1PSno1SlJIcHZQVmpjX3hiZXZPWDNXLXlPTENoeGxOMEVZYkJuUVJ5bnJvUXVTRDlnVFBEY182NGxN?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/petkit-ohne-cloud-localkit-home-assistant/",
@@ -4584,7 +4610,8 @@
       "date": "2026-12-29T05:30:04.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQi11czd1cDRYYTg2M3BQZGpPSDgxRXRQc1pqOXpTNHcxRExIZy1leXBwb2NmR3F1ZlFBTkR5bTR5eHM2bS1PWnBORFNLR3JFcHBJMl9xMVRLekdQQjFhbnExeHVKa1k0bnI5R05KemMtM1FydWJrZ2hRTFlyQnl4TFR4b253VXBtTDZDRFhoY0lnSGthcVdybVEtTlV6djY0SmgwSWtUeFdnTlpUWHc?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjVUellibHIxaWFVeWcweURMRUN0X1g0emRUaUpzNmZjUFo0TDdSNHg2VklBcER6aFRJT21LZ0hyVTBRNnBtZENYU2dxcDZXRWZHR1EwTHAxdDNHNUlu",
@@ -4595,7 +4622,8 @@
       "date": "2026-12-28T19:15:49.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZjVUellibHIxaWFVeWcweURMRUN0X1g0emRUaUpzNmZjUFo0TDdSNHg2VklBcER6aFRJT21LZ0hyVTBRNnBtZENYU2dxcDZXRWZHR1EwTHAxdDNHNUluS1p2aUJ0OTVYaV9EV0JHRnBjT1BXTEtJbEI1OTMxU0Rmd3lfTFl5d1g2a29LcHVXY0E1SUY5aXdrcUpZR29GTXN0LTVHdVdLaXZ5V0HSAbABQVVfeXFMUFhtc1M1V2wxdW9zTC10Tm1RdnM3b2Q1Umd1cFduZjhLa0JDaThKSHhsbnpQYzNxdkcxaVlqczVzemhaV01GVlI2eW9pdlRHQjVmbEpsaE4yUVFPamx5a2pNSVBnRmRuai1zeFBfU1Z5SkJiNlZicG51UlJsai0xaWQ3dklOWWpwR1VVZlJMaTZPVk1LSFpfekJja1Z3QUdUT1FBTUl4T19BZnFiWDlFQ1c?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMimAFBVV95cUxOOF8tQUNULVdpcDlDLWljUDI5a0pBal9ndzE2anRPMXUxYnEyQnhDdDB4cGxPUUwtVFVGc2FlbGxsUGVBWlB6TG5vUkJPOE9nX2VpRXFrcFNfLXlWS205",
@@ -4606,7 +4634,8 @@
       "date": "2026-12-28T19:00:10.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOF8tQUNULVdpcDlDLWljUDI5a0pBal9ndzE2anRPMXUxYnEyQnhDdDB4cGxPUUwtVFVGc2FlbGxsUGVBWlB6TG5vUkJPOE9nX2VpRXFrcFNfLXlWS205UmRFS1BVMGY5Vm5yT2pkZTdpX1BaczZTV3Jrd2pUcUYxTWFPX3pyTXhSOTB4QU5JTXVBd1dlU203SQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmFMWms4TF9xdl9iNFZJTTVhTU55VjRTS2pERTVKT2wyRkxaUmgwZUdHZWk1WVdXTzhRODl0bTNGZS1FenVhZE5hTW43TEJWRFhRS2J1OXNyNkxSNDlS",
@@ -4617,7 +4646,8 @@
       "date": "2026-12-28T17:30:39.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRmFMWms4TF9xdl9iNFZJTTVhTU55VjRTS2pERTVKT2wyRkxaUmgwZUdHZWk1WVdXTzhRODl0bTNGZS1FenVhZE5hTW43TEJWRFhRS2J1OXNyNkxSNDlSa1JicUxzM2YtWkFIM3dLaDdKTjdTQTdRTDluaGhCQU5ud3NPLUU3SDh4dE9DeEdhcGsydGZOTkhadEJqMl9wYzliZGZITXVtMlMtSFAzcEFKbEhkZE8tQXZNeHlvR1VkN0EtTWhhcVdr?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMU1aMFljajJ3OUVrOHBRWC1BaG9xYWVrWXBUVEVkbW9DYmgxc2xkLXI5QzNOS2czdl8wZUdBN2Q2RUNXNUppLS1VODhmRmtITTNna3VVajNWcUg0bXpu",
@@ -4628,7 +4658,8 @@
       "date": "2026-12-28T08:45:04.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMU1aMFljajJ3OUVrOHBRWC1BaG9xYWVrWXBUVEVkbW9DYmgxc2xkLXI5QzNOS2czdl8wZUdBN2Q2RUNXNUppLS1VODhmRmtITTNna3VVajNWcUg0bXpuNFU2ekpBMFFYVDJkZlZWNHZlNDF0LXdMSlgzdG80MGZ2b1Uwc0dsTmJVb1lOQVAxcWI4emd4d19vQVJfVi1vSFdHMzQzYW9GQzIwbDVOakJscW4tV05UbExscUstMzFVVlNHbUN2MnlxQ3pramp4cEhxOUpoWVRGdXQ5S0h0YWdGSDFuSlhLRlpFLXhMVA?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMidEFVX3lxTFBNU01PMTJYeThySkxLRTdtRGZPNkxBVURMby1TUkNQeEFDcU9oa09seFdUdXhTck1Xd3BtMlVPX2U5b0hxT0Y3c2VteVNSRnZKeHhDeDNSX3dTQjZZZEF6",
@@ -4639,7 +4670,8 @@
       "date": "2026-12-27T19:06:07.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNU01PMTJYeThySkxLRTdtRGZPNkxBVURMby1TUkNQeEFDcU9oa09seFdUdXhTck1Xd3BtMlVPX2U5b0hxT0Y3c2VteVNSRnZKeHhDeDNSX3dTQjZZZEF6UFRvMVYwS0hTTnpEWEhqUl9uUnZI?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVhpNkNXRVdCcndWNUg0QmFQQy1HUjF6dXZMa3QyS1AzbFNUbEFxNVBmTzZSU0NOZXg5TlhNdHpqeHM1T3czZVpXVjdOdm9TMXFIanpzdEUybmhKVEMt",
@@ -4650,7 +4682,8 @@
       "date": "2026-12-27T18:00:11.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLVhpNkNXRVdCcndWNUg0QmFQQy1HUjF6dXZMa3QyS1AzbFNUbEFxNVBmTzZSU0NOZXg5TlhNdHpqeHM1T3czZVpXVjdOdm9TMXFIanpzdEUybmhKVEMtQVgwNV9JeWl0NzBEaEdIUDZ6SE9aUHl5U2FmNGpSek1WNVNZN0d1Q1RQM3hzS3A5THRQM3pkNWhYMDNxRDNlbTFCbWJBOGtqczg0TWFESzFDaGtOaXBqU29mbUZv?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXlFNnppWmo0YTAyV3k1ekV6cm1wbkttZGtJZTJqWC00TkdaNlJfZi1sNzhTVWRIOHI2RWhqOHNNbTFNc1B5X29oc1l2UUhTbXQxdUtxN1phYXlVM05u",
@@ -4661,7 +4694,8 @@
       "date": "2026-12-27T12:00:30.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZXlFNnppWmo0YTAyV3k1ekV6cm1wbkttZGtJZTJqWC00TkdaNlJfZi1sNzhTVWRIOHI2RWhqOHNNbTFNc1B5X29oc1l2UUhTbXQxdUtxN1phYXlVM05ubG5obFFqYTJwZ2l3ZmN0OHFUcmpoMVVLUWdpbWtlbVJiRVg1eS16MnhSMmx5ZEszQTUtaEpKV1B3RWRkVzdtckVhT2hJaUdDRXl0MzFTNXlyQVRMU3R3cmk3eVZZ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSTBfcFZwdTQ0RDAwbmktejVIRGZlbU1JY0VydnlOVm9uQUg4djEtVGZBUmV2dnNVVmVmWGVMSWU5RDhOS1FtLWllUDZFN2RxZ1dhTy1qaVpiNl9pMV",
@@ -4672,7 +4706,8 @@
       "date": "2026-12-30T22:04:02.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSTBfcFZwdTQ0RDAwbmktejVIRGZlbU1JY0VydnlOVm9uQUg4djEtVGZBUmV2dnNVVmVmWGVMSWU5RDhOS1FtLWllUDZFN2RxZ1dhTy1qaVpiNl9pMVdHY1hOUFBOZGZQWWNsYmhERzljbmFlSkNkNnVKRHlIYml1Rm9KZjJBdmY2V240?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd09jNTlBQVo5cjJDNmM3U1gxZUdoa1Y0Wi1BTENPVGpXWWxHRXc5aEpjWU51cnFIWTlCWWJfcDJWX05mZnZNTzAxVFg3ck5sVFF5UExScy1JVHdKd3",
@@ -4683,7 +4718,8 @@
       "date": "2026-12-30T15:00:27.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd09jNTlBQVo5cjJDNmM3U1gxZUdoa1Y0Wi1BTENPVGpXWWxHRXc5aEpjWU51cnFIWTlCWWJfcDJWX05mZnZNTzAxVFg3ck5sVFF5UExScy1JVHdKd3RXOTZBRm55ZEVmNVJyeUJyNzJ1cUMzUE0tRHlVcExQQkFCczNrZktNaVF4WWRTQkk2Y3k5WFlzalpwU0JROUdpdjhxZkhMbXJ0UDh1RmZkcUwtV0k1NGQyOGpYVEVtZUVwTEQ2M2EyWUQtUy1tTXBqb05qSUE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RWGo3RHZLa0pTZDFNQXZxS0lPeWJBMS1ydldxeWJCRTgyTWJUV0NKc2NiS2l4dGNac2g3QjVEX0ljS2s0OWhqakg0UnZYUQ?oc=5",
@@ -4694,7 +4730,8 @@
       "date": "2026-12-29T14:30:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RWGo3RHZLa0pTZDFNQXZxS0lPeWJBMS1ydldxeWJCRTgyTWJUV0NKc2NiS2l4dGNac2g3QjVEX0ljS2s0OWhqakg0UnZYUQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTM3S2NfdFZ2bzVydzFLSmVSTGJIM3JfNjdSWktGb2FLM1VlOFdyZkxjcVZUeU1acF95eUN0ZnZDZFdvcnBNTlpSRXF3S0x5TDZDVS1DcmpZUnJlan",
@@ -4705,7 +4742,8 @@
       "date": "2026-12-29T10:30:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQTM3S2NfdFZ2bzVydzFLSmVSTGJIM3JfNjdSWktGb2FLM1VlOFdyZkxjcVZUeU1acF95eUN0ZnZDZFdvcnBNTlpSRXF3S0x5TDZDVS1DcmpZUnJlanRRa1BBQVJPSndGbXZZVkg2eTIzVnpBNzJIVFB0el9YRk1CRUFIZw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHhGaVdBM3lJOFNNdllMVGFNcWRtOE1tQmNxaENLSTloWDZ1cERrRDRJdlk5ZU1wX3ltdC15WEdpMVpvUml5dXhKYWtrRGVXV1hKQ09EUW5HSEh3ak",
@@ -4716,7 +4754,8 @@
       "date": "2026-12-29T07:07:09.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcHhGaVdBM3lJOFNNdllMVGFNcWRtOE1tQmNxaENLSTloWDZ1cERrRDRJdlk5ZU1wX3ltdC15WEdpMVpvUml5dXhKYWtrRGVXV1hKQ09EUW5HSEh3akhrcDcxS2YxX25ySzl1djVVdzRycVRtRWJMMFVNdkwyQ2k1eVEyUEl4Qk9TZFVZT0diWm5wLXp5SmhISjhqd2QyYW5NdVBJdW9fRFBfN2Z5MkRoYg?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMikwFBVV95cUxONl9VUTZJWUxmTzZEU0R2WkRoek9SRWNUbHg0VzJYQXppNmFBaVlXR0wxVzZkeUJ6M0dycjdNeTNBeFlGMGxkSE03eXFpa0ZfV09RX3A2OXFYeHhDWk",
@@ -4727,7 +4766,8 @@
       "date": "2026-12-29T04:42:21.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONl9VUTZJWUxmTzZEU0R2WkRoek9SRWNUbHg0VzJYQXppNmFBaVlXR0wxVzZkeUJ6M0dycjdNeTNBeFlGMGxkSE03eXFpa0ZfV09RX3A2OXFYeHhDWkp5RnlFNE82Qm5oZ0N1TVQ5V01kTWMxdTlKSzZkNkRrb0hlSTlIN01ucTdZbnVTTnNKX0N3MlU?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZTZpdU0zcUtfTWV0STZHZm5hWVFLR0xiOVRGTjJZSEY3TFRCcDdiVWo1Z0NfdjZLR1owT0FiczJrQXQ0Z2RTXzdDaVVISDVnSlgxSVh3ZHZEXzQ0a0",
@@ -4738,7 +4778,8 @@
       "date": "2026-12-28T11:44:57.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZTZpdU0zcUtfTWV0STZHZm5hWVFLR0xiOVRGTjJZSEY3TFRCcDdiVWo1Z0NfdjZLR1owT0FiczJrQXQ0Z2RTXzdDaVVISDVnSlgxSVh3ZHZEXzQ0a0hIUTdmb0VfTXJzcGZhS0dnZTk5bFlVQ3VvRmRUVmhleG5UVW1iY2dNZmE2WlJBWlhOMG5BMVhoeDNyTFBZcjJMbmQ1dG9Eek8wZkNFU0VHOE9Ic1liN0pSSkRhMG1wcU9QYXY0VDVqWkNSNFlYU3E5QW1veHBVN1FEOXN1b0VI0gHiAUFVX3lxTE1uYjRia3I5Y1BENjRfbE9mTkRvRzVkczc4WVdtRnYwTE51U3NmYWZ6cmY3YURXNHQ1MjlBN1JwRUZtbGYxeF9kcnpFVmhzdmNPRWNRUGE3NjRwRnMtMVJOOVNBWHBUMnlyOU5IX0RKUm1idi1ZYml3MHowVlhjOU1rUnJRLVpRZEdxc2EybnpycDVMLTFieDgxR1U2MS1oakE4NTAwakdpeHZPclVXNUI3R09IRG56dzZkd0M3R2U4WUlqX3RaLUFGdHczZDNubUpfQWo2T01HcHQyaFk4Ulp2aEE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaV81dGpkeV9fcHQzdWlFY2lST2tEbXZxNGFWQThtMDRQRmUtTjIwUXJ5ZHNub0toVnRadTlTUzd0Z1NJLWJpU2NsZnJ1dExmbmt6R1VycmtpRXFBSi",
@@ -4749,7 +4790,8 @@
       "date": "2026-12-26T14:00:21.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaV81dGpkeV9fcHQzdWlFY2lST2tEbXZxNGFWQThtMDRQRmUtTjIwUXJ5ZHNub0toVnRadTlTUzd0Z1NJLWJpU2NsZnJ1dExmbmt6R1VycmtpRXFBSi1YV1pHa25wc3hzekhNZmh4dUpkeGc3RVJCUk1WSS0xMUZFNGlvaUpObEk2QjNZQ1p6MDV6WDYyYkp1Mzl6LTFEdlU2RDNLMlhJN1lhdVU0bUluQ2xqMFZXU1FiQW8tR1JPZC16SnBKX0pvS0JNMGZNdXF1NFRBY1hTa3FqS2gt0gHiAUFVX3lxTFBsYWRhVGY3aldMLTRiRHRCS2NwaENZTWFNZlljYm84S21HS1Zac0tLYWE2SkhFVTVCbnh4ZUNjYTZPNUdDYmRudmZqZGw2Z2lMMTlId3lHN0tMMk9fZFVPVEY3WVJSVlNrMTVPZjYwVTIwTzlNN3hLWEc0NmIyYlNHQWZhVV8zZjN3RUdTelpZOEN4c1BKbXg0eWFpWlZCX0VEMEhrZjUtUDBtUWwyd2FZajFUTm1hLWl0clFlU2EwVTZScTZNYS1TZllNa3dOTGlnNVg1TDVIYVFoQWFpNHhZV2c?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWR3OFo5WUhXUlh1WTdYeTRndHRpd0dIT2ktc0dPR2NCQjJEZ01SN3hQRE9GVXg4X2d5V0dVR3ZZdUthek9WSmhFS2NVdjdjeDExUTAyeWQ2WEV5cl",
@@ -4760,7 +4802,8 @@
       "date": "2026-12-25T19:45:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMWR3OFo5WUhXUlh1WTdYeTRndHRpd0dIT2ktc0dPR2NCQjJEZ01SN3hQRE9GVXg4X2d5V0dVR3ZZdUthek9WSmhFS2NVdjdjeDExUTAyeWQ2WEV5clJkbTdnYW5qXzNyalNSUXBlTnljdUtLMzhyRkpsSDlKUW1Ra0ZwbjVMeWlfR2pfWUVERQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMidkFVX3lxTE9XLS1SQzh1WkhBeS15RnZ2Xzl0c211VXN5ZEttREhBZkxhX2VTYzIxUy11eVYtUVNQelotd2lfT1FaTDNiWC1leVlYWjJtTUgzb1IzUl9YUHprSG1OVj",
@@ -4771,7 +4814,8 @@
       "date": "2026-12-25T14:00:39.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9XLS1SQzh1WkhBeS15RnZ2Xzl0c211VXN5ZEttREhBZkxhX2VTYzIxUy11eVYtUVNQelotd2lfT1FaTDNiWC1leVlYWjJtTUgzb1IzUl9YUHprSG1OVjZCbW9YYjZBU0Jscy1uYnp0OF9CTEluQ1HSAXtBVV95cUxQdmM5amM5WWJ3ZU9xeWREWDJNY2hMczFha3ZOZUdHSEQ1WFlabG96bEZzSUJMOWVLOEhMeDFlejNHVU9udWM3cTN1WlFFbEVid3ZNbHhtT3UyaVBFcEJuamc3bmN6RXF5VUNZRjRncjZtcnMwLUl6d2ROR3M?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMinAFBVV95cUxOb3BSVW53eExMTDBQRzVsblF4NEJsMkdPd0Q0bXBUQXNlSmh3eGJJUjI0Z0NCM2RwWEl1M0JudWZZbGFtVmNDVmozOWctTm5YUkdWdnlCaTNKREs5NW",
@@ -4782,7 +4826,8 @@
       "date": "2026-12-25T13:38:06.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb3BSVW53eExMTDBQRzVsblF4NEJsMkdPd0Q0bXBUQXNlSmh3eGJJUjI0Z0NCM2RwWEl1M0JudWZZbGFtVmNDVmozOWctTm5YUkdWdnlCaTNKREs5NWhvNTRrVVZGam5lNS1CREZYTjBKT0laY3ZpcTRlWGdQYkNQX1pJTWlVZk9nQTlRUXlLd0l5c0l1MV9MZ21Hams?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PZXYyMHFVTGs0OHlLQThBNi14SnZwWWRqb3M5VWo3QzVSdnRqY2FwZjFnSXdvYVBGYTNld09hVFliREpWZDJOT2VPRUR4T0NyV1HSAdsBQVVfeXFMTV",
@@ -4793,7 +4838,8 @@
       "date": "2026-12-25T08:00:36.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5PZXYyMHFVTGs0OHlLQThBNi14SnZwWWRqb3M5VWo3QzVSdnRqY2FwZjFnSXdvYVBGYTNld09hVFliREpWZDJOT2VPRUR4T0NyV1HSAdsBQVVfeXFMTVlzRUxZYTVUcTVCdjdzZzd1emliQzdPOUQ1MGdvRkI5QzNLYlBibzFDc2d0YXNLT1VMTmJSMTFCYnc1aEczSlNraURsTVRsclNIWXVrVFV6bzhvMFpRNmF1VVk4YXFfMDJoUVBqcVJ2dFBONzB4SEszelZKbWwyOGhBeVFFU29FRU5SQUZHZjNlOEttdFBxTGZVZ29IZG1CeVNlX0xjTHJrM0JKeXc4ZTBmOHJjbzhsUEFnZU9xMFhkX0M2dkI2aWVpTlN0VS1GdFc5dndLbW5wSUxV?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWZBVHBxTzZUVERSamRUUnRHZC05LWVYcEhONzBYQ0hZaE5uNlRzYXJZWjVkTVh2SmthTlZKMkk0TjNGVDhWc1U3WXlHY2VfTHhFOHplU29hY2xtTj",
@@ -4804,7 +4850,8 @@
       "date": "2026-12-24T19:49:08.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVWZBVHBxTzZUVERSamRUUnRHZC05LWVYcEhONzBYQ0hZaE5uNlRzYXJZWjVkTVh2SmthTlZKMkk0TjNGVDhWc1U3WXlHY2VfTHhFOHplU29hY2xtTjNzWWJfd0t6bEZrOHk1bjE3cWQwMnc5V1h6OThJNVZUYmpLT0Z5d1hWSTBnZ2I5T0I1Qy1BeTFNRVltU24tdnEwMmU1a1BZ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi2wFBVV95cUxQam5LQTM0c1MtRnluTHNpTnZGb09GMEVRaXRJd05XRUJVQTV4YnNEaE1OQkFxZnRoTVpuT2h3NHdTajZtVUZhVGZyLWtURG5kNG1zeUFSdlVHSzE2c2",
@@ -4815,7 +4862,8 @@
       "date": "2026-12-24T18:34:41.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQam5LQTM0c1MtRnluTHNpTnZGb09GMEVRaXRJd05XRUJVQTV4YnNEaE1OQkFxZnRoTVpuT2h3NHdTajZtVUZhVGZyLWtURG5kNG1zeUFSdlVHSzE2c284YUNneXVycFpybnpzdVplRkx5ZlBjaVd3VzdBVFRnMVFkWnhCWk9UaVQyOHpDSW5uME44VF9JdEdUd1dLVjRLMlh2YTlJUG9iVUE3SW9LclhJSk9VTTE5NWl2TjlrVTkwS1ZoNlhmSnVMUzd6ckw1ei00cjA4blVkZTNwT2c?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWW5VcTNvQTB1cW1CUkNQVUthS3R3bm9pcllKYVhiZWNZQnZzUmh3Ynh4eko5Z1NDcXB3T25Hc1pCZXZkMm80bGlHU3hIdDRlVkNQeXdxLUhiZF91WW",
@@ -4826,7 +4874,8 @@
       "date": "2026-12-24T14:25:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWW5VcTNvQTB1cW1CUkNQVUthS3R3bm9pcllKYVhiZWNZQnZzUmh3Ynh4eko5Z1NDcXB3T25Hc1pCZXZkMm80bGlHU3hIdDRlVkNQeXdxLUhiZF91WW9selhGX0QwS0VRTUJ4aE1uZVVaWHVfTEllS3B2M2FKYTVtZ05aRzhvR0xqY3Y0cGJYX2w5VjJ5VU9VWm1yOXZyNXhxUEsxd0J1WHBBSFVDUFVKeWtKeG1odDdacmUydzd6Y2d3Qm92MVpUVEFscmxtaU15ZlhOME9QaHA0a2dKUGh5NUM3NA?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2RfTGRmOUxDd2tVbUtqRWYycTlZX3lBLU9mZldVcjF3YVo3TFl2T0c2QmdIRDltS2t0dTVrRXpCSDhhUUl4NW5ERVhJcTdfX2xaZnZnY21BWUwyRn",
@@ -4837,7 +4886,8 @@
       "date": "2026-12-23T17:00:11.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNN2RfTGRmOUxDd2tVbUtqRWYycTlZX3lBLU9mZldVcjF3YVo3TFl2T0c2QmdIRDltS2t0dTVrRXpCSDhhUUl4NW5ERVhJcTdfX2xaZnZnY21BWUwyRnhlWkpTUzM1MzRHV3IwbnhBMDh3RXpfS1BobXNuVE11NHZZalZndTctOXZFMWlkM2RVNWp5U29EMFI5NzlxbWRLUV9uTjVzaQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU29DQ2QzQVNScWVBLW45bVlzMWJ4UDZINEZVSUJZTUpReUg5R2NWd0Jsa0xQWkFZZXBja1JoTk81VlZpcnZjc3I1RmJEbWFUcDgycnp3M1duS1IwaE",
@@ -4848,7 +4898,8 @@
       "date": "2026-12-23T13:21:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU29DQ2QzQVNScWVBLW45bVlzMWJ4UDZINEZVSUJZTUpReUg5R2NWd0Jsa0xQWkFZZXBja1JoTk81VlZpcnZjc3I1RmJEbWFUcDgycnp3M1duS1IwaEpfTVRwQjdRNnFGZE5rMG5Wc3BCTkx4WGgtTEhabnVieFRKMWxoSkZoZlF4amEzM3JkSGV4bU10c3VGM1hRMkt4RG1saFVKNGlDd2NndUhIdUtTRHFsYTZWb09IcXVNTmhEeTNydVdONDJHUzJ3YzdnTVlIS1I1dUVLSnhuUDJDNmhRYUtUYVNxU3RxSWlzMQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHFRSGVXQkdkeWpRRDhkMS1vZ05qZjh0YUc3OE5FYldvN0JtTUxIR19zZkxROTVPWDE0cElQeHJ3c1RiMndYU0g2QUh6QTQyOHU4X2dHRXhBNFlJdj",
@@ -4859,7 +4910,8 @@
       "date": "2026-12-23T00:42:53.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOHFRSGVXQkdkeWpRRDhkMS1vZ05qZjh0YUc3OE5FYldvN0JtTUxIR19zZkxROTVPWDE0cElQeHJ3c1RiMndYU0g2QUh6QTQyOHU4X2dHRXhBNFlJdjNWNktMZ3lTWlE0SDR0Nm8wREZUSmFMLUd5WW9DbFNNYS1WR3VoRDRYVlFLbHByTVJCcnRHZWZCOERPejg3Q19OWnJsbnpsb3BoaUN1Y1ozUkdUTg?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiugFBVV95cUxQbENGVTZuMkhZbFF0TWdaYnFKV3RTakZtSUpQNUZ6MUxjRFgxZkhPRENiNVhENENyc3RkQ293QnFyQjJzT0o1SnlxaE9xU1kzVzBmZEZFYkV6ZnJ5VE",
@@ -4870,7 +4922,8 @@
       "date": "2026-12-22T08:11:30.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbENGVTZuMkhZbFF0TWdaYnFKV3RTakZtSUpQNUZ6MUxjRFgxZkhPRENiNVhENENyc3RkQ293QnFyQjJzT0o1SnlxaE9xU1kzVzBmZEZFYkV6ZnJ5VE55a0ZyYXJBNzNLT0g0SGVoNjgzLXgxSlZhWmplcnM2cFJMRTVIbmw5d3ZrUnA2WW1JakVJS0ZneEQwNkhieW5ZYUVDR1FwYl83R3dYX0I1UC1jb2o2b0xQeGV0OEE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkhKLW1nMWpSNGJmVWZZMDlsRllzMHZjSWZZUGZyeTQ4TXFnZnVtUmZJMHZJWGxsb2dWSHRkQmhQWVJ6a1N1aDlNc1ZVWGYwREtVMkY3b0QtcFVLU2",
@@ -4881,7 +4934,8 @@
       "date": "2026-12-22T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkhKLW1nMWpSNGJmVWZZMDlsRllzMHZjSWZZUGZyeTQ4TXFnZnVtUmZJMHZJWGxsb2dWSHRkQmhQWVJ6a1N1aDlNc1ZVWGYwREtVMkY3b0QtcFVLU29sZUpoQ05fS2dSV3NaUVdidXdVMTUtZk1lanpLUHgwc3FzMEI0b3NsOThBS2ZScQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2NFWDBOeTRkck9oUWlDX1owZlB6UW9FNktqZVR1Ym0xaWFvNHdpLUNVYWNDMWNuSzY0MVBrVjQxc1dua3VNSkkwR1VtOVFDejE5V05xZXFxZHFZYm",
@@ -4892,7 +4946,8 @@
       "date": "2026-12-22T05:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM2NFWDBOeTRkck9oUWlDX1owZlB6UW9FNktqZVR1Ym0xaWFvNHdpLUNVYWNDMWNuSzY0MVBrVjQxc1dua3VNSkkwR1VtOVFDejE5V05xZXFxZHFZYmtlc0NpZ2JrLUI4Y21tM3dKNURCQlJ5Q1dBUS1FVmhuV3p3bWJUaWhROEN1ZWF3VnJaRWpDV1B3OFNOYmwteV8xV0VYRkxacHVmWWYwQTdoLUFXR3ZOZXg?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZmlzTklGNGlBN2lxSzEzYWF1ZGpjR05wQllJSHZOSC1PVzRkTXpTbjg3Q093endnc05rdTRMM2NzbkZxc3VXVWx1WHVCS1VkVWNfZ0JvZndLejRWUk",
@@ -4903,7 +4958,8 @@
       "date": "2026-12-21T11:31:01.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNZmlzTklGNGlBN2lxSzEzYWF1ZGpjR05wQllJSHZOSC1PVzRkTXpTbjg3Q093endnc05rdTRMM2NzbkZxc3VXVWx1WHVCS1VkVWNfZ0JvZndLejRWUklkcnI0Ui1QNGpocFQxc3Y4bFBQcjlqcTVuQWpBTHRYNEt4TGJqaXFVNzB0dnlsVWVsSFBsdGFwRFRIQnFQQ3BkU3NJcnRkaldYQ005eVVsdVZoZURfQjhIVzJWanFELUtDcTdRQlFRN0lYY1FCYzdWaTAyLUhnSTBBTzMwZHExZUZuenhQaVBkcUJiTDA4M3JSY3laaFY5S3NXdjZlQnFqYTJMTzNLMjY2VDd1X1FEdVRkUHQzUmE2bnRKRHc5eGFZNldkX25hYmN3LWxn?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnp5bTBTS2tOQ0tITTdfWFRncEF1elUwazF2WGZzN0FVendaRTNxS0hUNnptUFp3d29NaHk3ODlzV3dwbXNZRFV1dVl2WFhMQzlqUjlRdllIcjFhN3",
@@ -4914,7 +4970,8 @@
       "date": "2026-12-21T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVnp5bTBTS2tOQ0tITTdfWFRncEF1elUwazF2WGZzN0FVendaRTNxS0hUNnptUFp3d29NaHk3ODlzV3dwbXNZRFV1dVl2WFhMQzlqUjlRdllIcjFhN3BSbzNZYzEwbUFRY0hXVmRrbVV4T1hKMEJhb3BIb0xFUEh4NUJBem1xaURqSHVuRV9WQTVGOWpQSHlNdGp2NzRXV1NfYm4yTnVlRmFxWVBJVWZYYnRCcUJGckRaNFpjYjFR?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMivAFBVV95cUxPMUozQ0s5ZmJtZi10dWRqMmxZQ3U2bW5GSFgwd19zMFowR3VQUkVqTGxYRFZ5RkFwWjlvQlJudzE1MzJPQjd3Z28zd2lHZDdvOU5tTzlLNjJRSndGaX",
@@ -4925,7 +4982,8 @@
       "date": "2026-12-21T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMUozQ0s5ZmJtZi10dWRqMmxZQ3U2bW5GSFgwd19zMFowR3VQUkVqTGxYRFZ5RkFwWjlvQlJudzE1MzJPQjd3Z28zd2lHZDdvOU5tTzlLNjJRSndGaXRnZmw5dXpaY1NBaVZjRWU1SDNLQWdzZzF1RFd5YkUyNkdHaVlsdG9ySlEtem5TeldxelJyVVhsUUhiSzBjM0s4aFVXV3lJY1pTbUpSNVdEUDdnTGpCeUVUd3pfbURxSw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWsydURrb29sQmh0aFkwbS1uV050VEdNWkZ5WUFsODlaTFFpdzBVanNMbzlENmU4T3N3YWpIMDBYaWxJQl9oR2pMbkJjVHdqSUlMd3h0aXBFRERwSk",
@@ -4936,7 +4994,8 @@
       "date": "2026-12-21T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbWsydURrb29sQmh0aFkwbS1uV050VEdNWkZ5WUFsODlaTFFpdzBVanNMbzlENmU4T3N3YWpIMDBYaWxJQl9oR2pMbkJjVHdqSUlMd3h0aXBFRERwSkVRR2tNTFJncXI1R1g5bS1lam1EVmtKNU11XzlSVzlhdHlEd3QwTkc?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiggFBVV95cUxQTElHcVRjYl94aEEzRUM1VWdqWmxvdzlMYjJtZXREUE1uTUFYcjR4TFR3Tzl2MGtINkx1WEthcVNyX0Z3X1RCT2dmLW8xTTlWUUV3TUx0OHBYbmVYZT",
@@ -4947,7 +5006,8 @@
       "date": "2026-12-21T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTElHcVRjYl94aEEzRUM1VWdqWmxvdzlMYjJtZXREUE1uTUFYcjR4TFR3Tzl2MGtINkx1WEthcVNyX0Z3X1RCT2dmLW8xTTlWUUV3TUx0OHBYbmVYZTJpbjRhZUhjVGV1S0dsdkJsWE9aY01rX3B0TzI4TGtYYVRPUkZR?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiakFVX3lxTE5OaTh3cnlPemk3cE9vQzNXX1hsTjhkRmVLbTdTb1d3Vm5ETzdMN3VnWFpScGppMmQ0LWk0LThuc2szSlpfbkxnNnZOUGd0V3lEb3FoX291SVVBZk1XUC",
@@ -4958,7 +5018,8 @@
       "date": "2026-12-20T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OaTh3cnlPemk3cE9vQzNXX1hsTjhkRmVLbTdTb1d3Vm5ETzdMN3VnWFpScGppMmQ0LWk0LThuc2szSlpfbkxnNnZOUGd0V3lEb3FoX291SVVBZk1XUC1XYTFfelQybTBKQkE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMif0FVX3lxTE1UckwxS01rVnBEWTlMejBEZDFZLVUzb1BuNmI3bFBCaXBYX2xtdTJMWkR4MWlzRFI5a3JENzZNVE15T0w3cURRTWxjOUpmRWxKZXllbk5TcHpJSEFfSF",
@@ -4969,7 +5030,8 @@
       "date": "2026-12-20T07:00:46.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UckwxS01rVnBEWTlMejBEZDFZLVUzb1BuNmI3bFBCaXBYX2xtdTJMWkR4MWlzRFI5a3JENzZNVE15T0w3cURRTWxjOUpmRWxKZXllbk5TcHpJSEFfSFMzSGhCMHVnRjBHdXVsY29idklJcm1xMWhybldsTGY0c3M?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNTdsM1ZMX0tHak5sdUtMZ0pkX0ludzYzbUk4X0NyQl9aVDVYV1Y4OHBCWFYzMjdNemhkeEY0bXVNZmE1MWdSRHRLN29xWW1jZ0FlQ1Zxbm9vWlA3X0",
@@ -4980,7 +5042,8 @@
       "date": "2026-12-20T06:00:03.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNTdsM1ZMX0tHak5sdUtMZ0pkX0ludzYzbUk4X0NyQl9aVDVYV1Y4OHBCWFYzMjdNemhkeEY0bXVNZmE1MWdSRHRLN29xWW1jZ0FlQ1Zxbm9vWlA3X0lkblpGdGllNVdkSHdhX0tGalg3STlrdHd5bUh5UmVzWEJJMU1faDBsN0pHQlpMaF93cUVySmxpejBaZFZaMjdUSzhtcmxOYU9MRGRDdF9lLWFja3MtQ281OEVYU1JBRU5XX2JuNktpS3FoZ2o2XzBBb2I3cFdOR0gweVQ2b0N10gHiAUFVX3lxTFB0T3dDMHhVVExvR2kwdkdvUU9NY1U2RlBJRzNjeE5yWmFxamFyR0U2NDBvaVZWMi1jbTktSGlKZ2htNUF6N1NYRVRac1NyNXlCOGo0eXB0OWpIaWxra241U3gzWEtxWHVkWUp4SzFBNVFEekxEdTJLdWdPT0RyTmQ0dUxMalBaazJjSkNIQTlKRnNjUWszOXhkNGgwX01iWkZEWWs5YTJwcWR4RkExa05qOS1vay1hUV85cHJiVEZhLXkyTWgtM1kzYkJGVDdVejRZbGxGTGpPVTM3TUg4MHJxQ2c?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMieEFVX3lxTE42cllrOTVwQUpGbnlObHY3RlZWWnJ6bERZVlFqd21DQy1JZnZFb25VRW1taDIwV1NZdDY0Q3k1cjVZa0F1Nlk2VnJ2LXV0T3dHeXRkSzc4NEtLNjBZLU",
@@ -4991,7 +5054,8 @@
       "date": "2026-12-19T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE42cllrOTVwQUpGbnlObHY3RlZWWnJ6bERZVlFqd21DQy1JZnZFb25VRW1taDIwV1NZdDY0Q3k1cjVZa0F1Nlk2VnJ2LXV0T3dHeXRkSzc4NEtLNjBZLUNrZ0tMLW1Rdk5lc1RXeVF3Q3pFUHlHR2lfMQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcnZpZGJXY192c1dUS3VkQnR5aFhFNWtqd0t0S2ZzMnkxdWNVSTJYb255NS0tbkNsUVNmcmFiaGFIeUdMTDhvQXRGMkx1TC02SmhEQmRWTjdOQ0NuNTlUZmY",
@@ -5002,7 +5066,8 @@
       "date": "2026-12-31T09:11:18.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcnZpZGJXY192c1dUS3VkQnR5aFhFNWtqd0t0S2ZzMnkxdWNVSTJYb255NS0tbkNsUVNmcmFiaGFIeUdMTDhvQXRGMkx1TC02SmhEQmRWTjdOQ0NuNTlUZmY0TDF0TFd5V2lBQl9ncWZRclF4MUFsTjYzbXh0TDZiSnltdGtqclZJYnRaVTBXaVlJekFUMkFNMVNrOUdoSkRIbmxReHFpMUNLRkNzQXZGYWpSaE9aRUxTUVBRSzJaUlN3VFdZdzVrMUFVYzl6eHFPQ0YzN2ppTldfNHE5cWxmMNIB_AFBVV95cUxOdHQ5dGhKbzV1Ylpwc1ZneXNIa2YySEtQWGYxV1JGa2lJNkZWMThEbklHbmtGMkR6MTFmX3JRazNmY0E0SWw5UEk5QTBHSzNsQlhTQTgxQ2ZvaDdMM3ZBenQ0U25GVDQ5WjJ5ekpWVFFualFHdzJpRDJ2VzFzNkNKdWtCeF9qa2JXbjkwS2QtWmh3eWVaWkw3ZFFZd0U4enVZYS1qRjlBMGNCSjhITnhiMjVWM0M3dmFKcDBYeFhPaGRvWlJRbXpVVmhnUldsZmtteFJjZzdyaERtM3pOZklPTFE2Rk9EcFlCcGxEUV82QVdDV3hCc0NjQVJtS1I?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUlTUDM4QjZpX21BN2F3VTk2ekpMRW9uVHFaR1QtRnVzbUZqSTVnWmltck9iY3d4S3NENUdMWGFEUjNOYkxyaUlPVkREMTJQS1JteHB2cmIybFBBMTdtTjh",
@@ -5013,7 +5078,8 @@
       "date": "2026-12-31T07:44:18.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSUlTUDM4QjZpX21BN2F3VTk2ekpMRW9uVHFaR1QtRnVzbUZqSTVnWmltck9iY3d4S3NENUdMWGFEUjNOYkxyaUlPVkREMTJQS1JteHB2cmIybFBBMTdtTjhTeDNPM0ZRUTJ0YTBXNTh1Z3UwMnRMUkpGd3NfR1oxZTdqaUR4R2tESkt2SXRKYzZlV0VnbTAyOHRSSjloMUdiVFJXQUhnT0N4ckU?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaThDOHN0d3VBQWhrenVhYjFvUjVmcHp3SE1pMG5fMjZrS1lGZDlUX0haQ1d2eXBaaEhaWWVWSU04Z0Y0NXFGVm5sMHhGWlVCUktMVFhfbWxWNU9LZHYweHJ",
@@ -5024,7 +5090,8 @@
       "date": "2026-12-30T19:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaThDOHN0d3VBQWhrenVhYjFvUjVmcHp3SE1pMG5fMjZrS1lGZDlUX0haQ1d2eXBaaEhaWWVWSU04Z0Y0NXFGVm5sMHhGWlVCUktMVFhfbWxWNU9LZHYweHJ5ZWZTRHFIN0drcVVWbWhmRlZSb2xvRlloN2xpSjB5Zjc0TS13Q3N1ZHVCZHRSX084NTZ4WnE2bTlFaWZwSm9XQ3ZDTjR6UE04ZnJ0NHZaZllNdFdibTlpdXk1SmNrbkU?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkN5a0MwWGM4ckk1MDFGWEtqSEhiVU56SVA5TUNuWTctOURYY3JPOHZkRDY3a21NTXFkQmhSVzhNQUhUM0p2ZnA5aVZNZXVXSUVNbDY2OTNZX2hxTTdUSHQ",
@@ -5035,7 +5102,8 @@
       "date": "2026-12-30T16:59:28.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNkN5a0MwWGM4ckk1MDFGWEtqSEhiVU56SVA5TUNuWTctOURYY3JPOHZkRDY3a21NTXFkQmhSVzhNQUhUM0p2ZnA5aVZNZXVXSUVNbDY2OTNZX2hxTTdUSHQ1Z05SbXMwVzdEeko0cjlVcV9OeWVBd0FGX3VzN3lCeVY4S0NDem9lTnkwaGo1R0h6dWFFSkFQa3NjRQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGkwWE1xWVlKNWZuQ1dVbkRpR2h3N0F2cjNpYzFnOVFNWWlXR19uRURLZDFrUUVBTmtkbzlLcmF4a2MwQVJvODR6dmpXaWJ1Q0ZqbktoeVVGM09Qa0dpTUV",
@@ -5046,7 +5114,8 @@
       "date": "2026-12-30T16:58:04.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGkwWE1xWVlKNWZuQ1dVbkRpR2h3N0F2cjNpYzFnOVFNWWlXR19uRURLZDFrUUVBTmtkbzlLcmF4a2MwQVJvODR6dmpXaWJ1Q0ZqbktoeVVGM09Qa0dpTUVLLVFmUmFlTS1paTJXOHVLYVFYVWgxamltV1pvOGpiU3ZBMlZSX0k?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eXpVM05qeGl6Sks2aG55Z1hfVzBTc0tEbXNXWENTcTgwODIzS3hMXzlMb1VXRGlXWDhyT2plSUd1T1dieTFvVGhkeFBwVkVncjJJ?oc=5",
@@ -5057,7 +5126,8 @@
       "date": "2026-12-30T14:45:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eXpVM05qeGl6Sks2aG55Z1hfVzBTc0tEbXNXWENTcTgwODIzS3hMXzlMb1VXRGlXWDhyT2plSUd1T1dieTFvVGhkeFBwVkVncjJJ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMifkFVX3lxTE1PRVQ5RDVoak1fX3AxcWZnT3lfQ3YwTnZXa0RIR2xHOVZwb1BjLWZtSGFxSzRtM2NKTTBtck9NRkV5eVRwbkFyNy1wM0FqWk82b19PV2hQb2R5QnpMeUdNX2N",
@@ -5068,7 +5138,8 @@
       "date": "2026-12-30T14:00:53.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PRVQ5RDVoak1fX3AxcWZnT3lfQ3YwTnZXa0RIR2xHOVZwb1BjLWZtSGFxSzRtM2NKTTBtck9NRkV5eVRwbkFyNy1wM0FqWk82b19PV2hQb2R5QnpMeUdNX2N6aDJ2OHdMd2xfa011cGZqMEVsVnExY0lZUWI4QQ?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMilAFBVV95cUxObFQ5YWZNXzY5Y0ZUOUZlT2lVTURRcDlFVWpqb0JVNWNZaWY4aTJWY1BrQ1VQbmJ4bTFPQU5VVHJiUG13OFVueVZVenphM1plVWNCWUE4eWJJMUFyS3lGdlJ",
@@ -5079,7 +5150,8 @@
       "date": "2026-12-30T14:00:04.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObFQ5YWZNXzY5Y0ZUOUZlT2lVTURRcDlFVWpqb0JVNWNZaWY4aTJWY1BrQ1VQbmJ4bTFPQU5VVHJiUG13OFVueVZVenphM1plVWNCWUE4eWJJMUFyS3lGdlJWZHQtYUpNZG5RbkFVV3ZPd3pxMEdDUko3WlREb0phWnpBLTlxSTd1NXVQTDhuN0V4R1hp?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVgzSmZwQS01d3Q2cEhITzJIZHl0bF9MbUpMb3JQaHMzLWxNNGhsV2pLX1ByWnBfU3VjNmNxX1pVN01JYUwwS3RuaXdBTzJKMzNWc3I2YUh4M1BkbGYwVi1",
@@ -5090,7 +5162,8 @@
       "date": "2026-12-30T13:51:40.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYVgzSmZwQS01d3Q2cEhITzJIZHl0bF9MbUpMb3JQaHMzLWxNNGhsV2pLX1ByWnBfU3VjNmNxX1pVN01JYUwwS3RuaXdBTzJKMzNWc3I2YUh4M1BkbGYwVi1DZ3ZpQjFBTlRjVzdiTTZCODFYVUV0V1dqVTZFTkpTT1hmUHo3ZjhpSDQxTXNoNWk0VXhjdTRFRFVVMk9mVzEyaXg2SnAxeGhCbURhOXJN?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ19CdE9VUUNHX1lUUW05NWlHUXFfS1hKbzJhWXdtZEdHYTljMGtvSmM3V1paVkZKTjUyemRBR1FQMHFmRWE5U1pYTlBvOWRYQm9VTkhTM3ZJWlplX08yTXR",
@@ -5101,7 +5174,8 @@
       "date": "2026-12-30T13:40:36.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQ19CdE9VUUNHX1lUUW05NWlHUXFfS1hKbzJhWXdtZEdHYTljMGtvSmM3V1paVkZKTjUyemRBR1FQMHFmRWE5U1pYTlBvOWRYQm9VTkhTM3ZJWlplX08yTXRKWUUxSmFRdmpKekJHa0FlWWZfTVhLR2lvTTNhSHV4SjFJSGxsVFZWU1lLcDU2b3NDX3dleVExbG9va25kZ29Nb0tBXzlvRGE4Y24wRnBjS2NNTzhnS0NfTkktdDlSZzVkWlhQM293ZjlaRkhMcXlHOWRaMURXTHpDVXZLdHNtVVhXRllvZw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsYXRqZXdqNndsTHBIZG05NDBQcEN0Q0w0eFJsZXpDZ0Q4OV94LWdEazlYbXVVMlRFOG5GUWgyamtqSjZSRzY3TW9iSWxPZGhNNlpOMnQ1WWR3bFlmS1E?oc=",
@@ -5112,7 +5186,8 @@
       "date": "2026-12-30T13:31:05.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBsYXRqZXdqNndsTHBIZG05NDBQcEN0Q0w0eFJsZXpDZ0Q4OV94LWdEazlYbXVVMlRFOG5GUWgyamtqSjZSRzY3TW9iSWxPZGhNNlpOMnQ1WWR3bFlmS1E?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMixwFBVV95cUxORVdmQlBEa1lST2dZejFvbm9uUG9FSHQ3cW5tNFVhRlZfVnJCZmpRU2NpZDhEWUZqRThQWmU4ODcxUWJzU2ptaEFDbWxtTENCRUFJa0I1dzBiSF9QUXhSMVF",
@@ -5123,7 +5198,8 @@
       "date": "2026-12-30T13:16:24.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVdmQlBEa1lST2dZejFvbm9uUG9FSHQ3cW5tNFVhRlZfVnJCZmpRU2NpZDhEWUZqRThQWmU4ODcxUWJzU2ptaEFDbWxtTENCRUFJa0I1dzBiSF9QUXhSMVFTUUdVX01saWtJdGFLTEJVaGlVb1U0YjlUSHgzaXAyWC1ERnZJUWtqRXBOZl9ZMEliYTRLSmhSUFM4dGhqYlFrQWZKNGhZS01XVVppcUxZUXlnTVZSNUU3b1BtSUJ6cFhUbFJSbktV?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMioAFBVV95cUxNVklfQmROcGtTUHFoUExUNlhvRlZqYVowZ1ZqZ3pGUm11aWY3bEd4cG1sRENRM2dhcXlkUHVsT1piRGsza1JoZTJhMUhmeWhOMklsYkNhaDhsREdxYmZFMmV",
@@ -5134,7 +5210,8 @@
       "date": "2026-12-30T13:04:38.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVklfQmROcGtTUHFoUExUNlhvRlZqYVowZ1ZqZ3pGUm11aWY3bEd4cG1sRENRM2dhcXlkUHVsT1piRGsza1JoZTJhMUhmeWhOMklsYkNhaDhsREdxYmZFMmVjX3hiTUc3bk14N0M3Wmdyb3c2WHdMRWp4V0FrUTJIZ19WRUlpc2dBc0xWN3ZtNUNHV1NHNG9PZ3N2LVd0Rldr?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDJGVFEtY2ZxMFRjQ3g3Q0hUeWpQS0hDNXQ5Y2F0aDlkekg1LVNPYm9WQl9hRU9NT3RYOWlCSlB1Q0RVWmhTUXplMjBKRDh5UXctN0NKaEowR0ozQVFJSWU",
@@ -5145,7 +5222,8 @@
       "date": "2026-12-30T12:03:40.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDJGVFEtY2ZxMFRjQ3g3Q0hUeWpQS0hDNXQ5Y2F0aDlkekg1LVNPYm9WQl9hRU9NT3RYOWlCSlB1Q0RVWmhTUXplMjBKRDh5UXctN0NKaEowR0ozQVFJSWU0a2FQbXdmeWNlVzVOM1g5YVpEdzBHeHNiYzZtd0tJaVdOYjc5bUU4RnljMGZDQlU3LUhBQWxlUHR1RGN3WnNnM0kwSTVvMnY3WnZHMTlQNTVEanJnWUZpR21yMnJScTNJS200c0RPT1hiR2Qwd25fNF9B?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMikwFBVV95cUxPX09wTUd2V1ZOSUhqSVVqUks1MVNwTVlkMFhpYVViaUJMQzA5U1k1TDd5MXIyRHJ4TUxyd0NCWFFjS21NV3hKSE13eF9MeklMTTFTZEpuU1RNb3RJRklPQk0",
@@ -5156,7 +5234,8 @@
       "date": "2026-12-30T12:01:34.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX09wTUd2V1ZOSUhqSVVqUks1MVNwTVlkMFhpYVViaUJMQzA5U1k1TDd5MXIyRHJ4TUxyd0NCWFFjS21NV3hKSE13eF9MeklMTTFTZEpuU1RNb3RJRklPQk02RlM4c0lTa1FSQTVrN2syZmxsMDlXREUxQi0zckdQUkw5b2w0RGcxQVdsaTNpbzdnRk0?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://www.golem.de/news/openai-wie-eigenstaendig-habe-ki-agenten-ihre-hochzeit-wirklich-geplant-2612-216830.html",
@@ -5178,7 +5257,8 @@
       "date": "2026-12-30T10:23:51.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVGhFOHN4eG9sUFZ1dnRQMjFvMWJlaVVtOEFEelFjT1BsX2JEX3ZXUnlZR191a1hvMlZMZEZLQjFpRUloQW5nZ0p6ZFYzbV9YaXZkNUtHX3NxbU5xYUd4THZmU01BZWNENkl3WksxSEw3VnowMGlaX2YySkxudkEtRFlzNXhCVTZLUWxMcFRYYkVBazVuOVAxU01DbjZ0djNkaklzQ1NfeFhheTlfZ1hvdnB0N3hZVHktMjZMV2s5U0luaXc1YmtZX21JTkJhZw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmhCaDFRdjBpd2ZJV29vRS13Rm9oQURCNTVYMm9pUVo4ZzIwVDkwaHYxY0t6LUxzTk1fNFpKMU1wRG9fNDFVME1uYVF6bkxxbWJmd2FDbGtkc1d2dDFFMzF",
@@ -5189,7 +5269,8 @@
       "date": "2026-12-30T09:19:09.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmhCaDFRdjBpd2ZJV29vRS13Rm9oQURCNTVYMm9pUVo4ZzIwVDkwaHYxY0t6LUxzTk1fNFpKMU1wRG9fNDFVME1uYVF6bkxxbWJmd2FDbGtkc1d2dDFFMzF5dkhCMXJGdGI4d3JzU092bzJTUE9HeUdwMWtxdGZPWkNXQXJacVZqNEJNWE1lMDR3bURZenNtZU9sS0w?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMihAFBVV95cUxOT0RrRHIyT1AzWGtFa0JHVHdsU3RDTUYxV2M1ZFdsYzY5czBISENrbUk1TVlETERud0tzYlVYV19SVU9UOTdyRHhPWlFPY0FSUkpuN0xwVVdhX0RqRzZEVnh",
@@ -5200,7 +5281,8 @@
       "date": "2026-12-30T08:32:02.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT0RrRHIyT1AzWGtFa0JHVHdsU3RDTUYxV2M1ZFdsYzY5czBISENrbUk1TVlETERud0tzYlVYV19SVU9UOTdyRHhPWlFPY0FSUkpuN0xwVVdhX0RqRzZEVnhzTmh6aTZJT0NDRlhJQS1RaW5lVk5ORGIyODQ0UlE0NUxsdXk?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmFTeW1icXdwb1hjSkVEMXF2d25QdWFzQlY4dkl5NWcwcTVmR0l5ak51Y1JPaG01Xy14eEhaVHdHb01paUw0SE1pNXptVm9OZURvVkdKSTZzSFYyV0VIcko",
@@ -5211,7 +5293,8 @@
       "date": "2026-12-30T07:44:41.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUmFTeW1icXdwb1hjSkVEMXF2d25QdWFzQlY4dkl5NWcwcTVmR0l5ak51Y1JPaG01Xy14eEhaVHdHb01paUw0SE1pNXptVm9OZURvVkdKSTZzSFYyV0VIckoxZUJGWWstTVZ1aTBHM2xtMEZOYjYzMFlLanVsSFBtMGV2bjJtcE9CTE1HRHhsczRDZw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMihwFBVV95cUxPbFNPd09MeWw2c2VjcDdITGU3MzR3amJlbkJTR1A4Um5USld1VFo2aGZuWS1ZR3JaWm1kWXVSU1FQZ0g3WUQ1UDE4OTJhVmlOOGhLUGZxYVktQW54MW9zQml",
@@ -5222,7 +5305,8 @@
       "date": "2026-12-30T07:25:06.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbFNPd09MeWw2c2VjcDdITGU3MzR3amJlbkJTR1A4Um5USld1VFo2aGZuWS1ZR3JaWm1kWXVSU1FQZ0g3WUQ1UDE4OTJhVmlOOGhLUGZxYVktQW54MW9zQmlidDVJeUFTSnNMaEVidEdfc3NFS003X01nS2N5bExkUmlzZXNfZHc?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlM3bzVRNFVFQ2dZWDBrZWJfU1R6MURWQnFEUXJhelZuM0JhN3drTlZuZWFWZHZsSE5IVVdHSVd5TGlIODR6UzFEb0U2aWpWUDNkYnRQSFJ5ZXZWdzhBZGl",
@@ -5233,7 +5317,8 @@
       "date": "2026-12-30T06:54:03.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlM3bzVRNFVFQ2dZWDBrZWJfU1R6MURWQnFEUXJhelZuM0JhN3drTlZuZWFWZHZsSE5IVVdHSVd5TGlIODR6UzFEb0U2aWpWUDNkYnRQSFJ5ZXZWdzhBZGlMa3p4SFNjY2F5UXA3MGFyYk9hYXJUbGJLUk5La29kSVNvSWtTbGtiT0VWcWREdWY0TEhSNnd4WA?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnRaX1hrQW5RSlU4M3Z1SnBOZFRqbmlJbFVhdV9GeFROQWp5Y3duWG16Xzk2dWVmZ2hhbUxwWktNd3o0X0hOME1Zb2pDZ2RucDJ2ODJhQTY5ajRVclRFZTg",
@@ -5244,7 +5329,8 @@
       "date": "2026-12-30T04:08:06.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnRaX1hrQW5RSlU4M3Z1SnBOZFRqbmlJbFVhdV9GeFROQWp5Y3duWG16Xzk2dWVmZ2hhbUxwWktNd3o0X0hOME1Zb2pDZ2RucDJ2ODJhQTY5ajRVclRFZTg1TlRQNTEtTTFQeWlHSkExd3lRV1ptT2ZKZW9FMjZUdWFYeTU?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjJSd0w0Rkh0WTg1RmNkRWJrYVZ0WjBTYi1rOHd2azVpWkhwYmhPY2dPLWV1UFdlMDRiVTJmeEljSldNcTBlMjMwQnpFdmlWTV9nbWp5bG05TTFLQmUtSzN",
@@ -5255,7 +5341,8 @@
       "date": "2026-12-30T01:54:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjJSd0w0Rkh0WTg1RmNkRWJrYVZ0WjBTYi1rOHd2azVpWkhwYmhPY2dPLWV1UFdlMDRiVTJmeEljSldNcTBlMjMwQnpFdmlWTV9nbWp5bG05TTFLQmUtSzN1cEhKRGU4YVBIVXU5MEpxU2dmWUc4aFE4cG5tQmVlZnZiRjdFNzVMamtDc1ZDdUpJYTk4eEE?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RNC16bWhNaW9qZmxiT0J3eTl2OHZlOTBTVS1razNkZHpRaVFmb2t5bnlURHdVVGFJQThyZW5BNFI0c0Qxa3QtdTV4M2NrcUt5alVxVnQtX2ZLWGlUX2ZMUlZ",
@@ -5266,7 +5353,8 @@
       "date": "2026-12-30T00:36:26.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RNC16bWhNaW9qZmxiT0J3eTl2OHZlOTBTVS1razNkZHpRaVFmb2t5bnlURHdVVGFJQThyZW5BNFI0c0Qxa3QtdTV4M2NrcUt5alVxVnQtX2ZLWGlUX2ZMUlZ0VVk?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXY2WWpPTVF3ZGY5dHBRazFzdlh1X2xLRE9NZHZXOWpRT1VUdkFYakU4ZElMUWlYelVKSlJZdm4ySFRsd2JLQ29PZ01NMnJTQV83a0EwMGQySVdLalFSY09",
@@ -5277,7 +5365,8 @@
       "date": "2026-12-29T23:27:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOLXY2WWpPTVF3ZGY5dHBRazFzdlh1X2xLRE9NZHZXOWpRT1VUdkFYakU4ZElMUWlYelVKSlJZdm4ySFRsd2JLQ29PZ01NMnJTQV83a0EwMGQySVdLalFSY093RnhyYmNaTldQQThNazZHb3Q2emNFUkZJeHZpUTlSdzhOSVduZw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlZycVJmSlFpN0xkaVFVdWlXdG9ySjhYOFpsdWh6bmlmUmdHNEN5YXVsY0ZveG9QcE9hR1hyNjR6QlZkdG9DUmZRbnVOTkt0aVNUSUpwX1lnY042aHNSMWl",
@@ -5288,7 +5377,8 @@
       "date": "2026-12-29T21:10:08.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZlZycVJmSlFpN0xkaVFVdWlXdG9ySjhYOFpsdWh6bmlmUmdHNEN5YXVsY0ZveG9QcE9hR1hyNjR6QlZkdG9DUmZRbnVOTkt0aVNUSUpwX1lnY042aHNSMWlfRWxVdFhERk5vTmRxUEhEblZHWThzNkNucGpCU2cwNFpaUmN0eGZnRGZ0RjJQQzRtcEthSDdUcUtqTi1oVkty?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWpGT1hwTHdBOGloQl9zNkp4X3FuQnIxMHpacjhLT0ljWmtwNGRKUFg3el9aaUIxM2JaTzZtbFVtSFdKcnVaVW1sQUNIM0tab0xDdlU5ZS1DcERac2thamF",
@@ -5299,7 +5389,8 @@
       "date": "2026-12-29T19:02:49.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWpGT1hwTHdBOGloQl9zNkp4X3FuQnIxMHpacjhLT0ljWmtwNGRKUFg3el9aaUIxM2JaTzZtbFVtSFdKcnVaVW1sQUNIM0tab0xDdlU5ZS1DcERac2thamFQdE95RkExeE90VUkza1pfSjdGWEk1YWVWd0RyN3JzektSSW5YSWUwWm5NVzRReWRlTzRzMkVidnRkbHJ6ZjVFZS0yamc1aDdLb1NX?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMie0FVX3lxTE0wOTc3NUxFRURibUt2MTc2LUxmbmpVY1I5UzRKcXRfQXRaamZKLXV3clN1Yi1pbnprdFU1NXppN2FoUDhHNXJaTjRZQXB0d0VUYnk5bXI0WHd6Tno2YWFXZzB",
@@ -5310,7 +5401,8 @@
       "date": "2026-12-29T17:02:51.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0wOTc3NUxFRURibUt2MTc2LUxmbmpVY1I5UzRKcXRfQXRaamZKLXV3clN1Yi1pbnprdFU1NXppN2FoUDhHNXJaTjRZQXB0d0VUYnk5bXI0WHd6Tno2YWFXZzBPQ2I3ZlE1eGNaUl9NQnR4X09FbjJVWlBMYw?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMimgFBVV95cUxQejJSbHFDWm5ac2U2RjFVUGcxLUZOYjk4ajFGeks4SnZEamZESHAzTHJ6ZEFQRDRTMUZmMmtWYWFoWWV0enZFczlZNzl0eVBhQWNRMURiN1B0S1F0QTF2S3J",
@@ -5321,7 +5413,8 @@
       "date": "2026-12-29T15:49:48.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejJSbHFDWm5ac2U2RjFVUGcxLUZOYjk4ajFGeks4SnZEamZESHAzTHJ6ZEFQRDRTMUZmMmtWYWFoWWV0enZFczlZNzl0eVBhQWNRMURiN1B0S1F0QTF2S3JYNk1oT2JpeTNZam9DWFM4YzRWdTE3YUF1SmFENmZXVlo4dGhkRVpFcF9yc20tREJjZWhjR1JISVNB?oc=5",
-      "image": ""
+      "image": "",
+      "cached": true
     }
   ]
 }
