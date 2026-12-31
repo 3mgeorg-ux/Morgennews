@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T00:24:08.389Z",
-  "checkedAt": "2026-12-31T00:24:08.389Z",
+  "generatedAt": "2026-12-31T00:38:07.568Z",
+  "checkedAt": "2026-12-31T00:38:07.568Z",
   "maxPerTopic": 30,
   "totalArticles": 423,
   "topics": [
@@ -114,14 +114,14 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 76,
+          "entries": 74,
           "accepted": 37
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 86
+          "accepted": 87
         }
       ]
     },
@@ -235,7 +235,7 @@
     {
       "topic": "Digital",
       "count": 30,
-      "failed": 1,
+      "failed": 0,
       "feeds": [
         {
           "name": "heise online",
@@ -251,8 +251,9 @@
         },
         {
           "name": "Teltarif",
-          "ok": false,
-          "error": "fetch failed"
+          "ok": true,
+          "entries": 20,
+          "accepted": 17
         },
         {
           "name": "Notebookcheck",
@@ -350,7 +351,7 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 48
+          "accepted": 47
         }
       ]
     },
@@ -405,7 +406,7 @@
           "name": "Google News Kochen",
           "ok": true,
           "entries": 83,
-          "accepted": 64
+          "accepted": 63
         }
       ]
     },
@@ -429,7 +430,7 @@
         {
           "name": "Google News Brot backen",
           "ok": true,
-          "entries": 36,
+          "entries": 37,
           "accepted": 10
         }
       ]
@@ -486,13 +487,13 @@
           "name": "Gastro Fachmedien",
           "ok": true,
           "entries": 100,
-          "accepted": 18
+          "accepted": 14
         },
         {
           "name": "Kita Verpflegung",
           "ok": true,
-          "entries": 46,
-          "accepted": 33
+          "entries": 47,
+          "accepted": 34
         },
         {
           "name": "Kita Fachquellen",
@@ -553,8 +554,8 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 50,
-          "accepted": 36
+          "entries": 48,
+          "accepted": 35
         }
       ]
     },
@@ -2029,17 +2030,6 @@
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2023/11/erwerbsminderungsrenten.jpeg"
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMilwFBVV95cUxOUTZwWFJlaktKNk9FMVloczZ0aF9VSjh2Nzgzc1EyNkdFeEk5cDBUX1B3d2dsVkM4cTd1b3J0NEVnRDJ2aFdwNEwxQUVsQ1lZQ3ZzdWlRbnBZYn",
-      "topic": "Rente & Soziales",
-      "title": "Tränen-Abschied in der ARD: Beliebte TV-Ikone sagt Tschüss und geht in Rente",
-      "source": "Express",
-      "feed": "Google News Rente",
-      "date": "2026-12-30T17:42:16.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOUTZwWFJlaktKNk9FMVloczZ0aF9VSjh2Nzgzc1EyNkdFeEk5cDBUX1B3d2dsVkM4cTd1b3J0NEVnRDJ2aFdwNEwxQUVsQ1lZQ3ZzdWlRbnBZYnA5R0tKdnpnWWhXTlVHY1FqeDZvQ1ZaVHljN1h2cGVYaUR0MjdUUFBrTXFHZ3IyLTQ3d0ozVmN4VEtjcW9n?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/grundsicherung-geburtstag-entscheidet-ueber-schonvermoegen",
       "topic": "Rente & Soziales",
       "title": "Grundsicherung: Geburtstag entscheidet über Schonvermögen",
@@ -2205,6 +2195,17 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/krankenkassen_zusatzbeitrag_rente-1024x576.jpg"
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcmFvVmlBM21KNUg3ZElGQ25USnEtcWRrMkxNRnA0VEE5cDdmMjRDOGpGY2YyQzRnemtuOGNvdW10NWpLNS1kcVB1ZU16YmNxWDZDNmYzMENmV1",
+      "topic": "Rente & Soziales",
+      "title": "Altersvorsorgedepot, Frühstart- und Kapitalrente: Das erwartet Sie 2027 bei der Rente",
+      "source": "WirtschaftsWoche",
+      "feed": "Google News Rente",
+      "date": "2026-12-30T12:04:40.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcmFvVmlBM21KNUg3ZElGQ25USnEtcWRrMkxNRnA0VEE5cDdmMjRDOGpGY2YyQzRnemtuOGNvdW10NWpLNS1kcVB1ZU16YmNxWDZDNmYzMENmV1Y0S190Z2Q4RzgxQU5xQ251eXVTa0x5TWhxQmRBaG1DYVpDVWlkcHZ5S3lkSlVhQXNJSWtkRUtVQkhMYThBZTFyX3UxcXNTZHlVeGpoUWtJT2ZPUU5Vak82R1h5Sms0a2ZKQ0dtTGthY1JqNE5rTUhqdnZ5dHEtMlVfVA?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/em-rente-2027-50-euro-mehr-lohn-und-trotzdem-weniger-rentenabzug",
       "topic": "Rente & Soziales",
       "title": "EM-Rente 2027: 50 Euro mehr Lohn und trotzdem weniger Rentenabzug",
@@ -2257,8 +2258,7 @@
       "date": "2026-12-30T23:00:00.000Z",
       "summary": "Günstige Tablets eignen sich nicht nur zum Surfen auf dem Sofa, sondern auch als Ersatz für ein Smart Display. Wir verraten Ihnen, wie das funktioniert.",
       "url": "https://www.teltarif.de/nr0/smart-home-smart-display-tablet-diy-anleitung/news/108988.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/smart-home-smart-display-tablet-diy-anleitung-tipps-11s.jpg",
-      "cached": true
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/smart-home-smart-display-tablet-diy-anleitung-tipps-11s.jpg"
     },
     {
       "id": "Digital:https://stadt-bremerhaven.de/home-assistant-local-web-uis-packt-die-weboberflaechen-aus-dem-heimnetz-ins-smart-home/",
@@ -2445,8 +2445,7 @@
       "date": "2026-12-30T18:00:00.000Z",
       "summary": "Wer an Silvester noch einkaufen möchte, sollte die verkürzten Öffnungszeiten beachten. Wir zeigen, wann Aldi, Lidl, Edeka, Rewe und weitere Supermärkte, Discounter und Drogerien schließen.",
       "url": "https://www.teltarif.de/nr0/silvester-oeffnungszeiten-supermarkt-aldi-lidl/news/108986.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/silvester-oeffnungszeiten-supermarkt-aldi-lidl-1s.jpg",
-      "cached": true
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/silvester-oeffnungszeiten-supermarkt-aldi-lidl-1s.jpg"
     },
     {
       "id": "Digital:https://www.notebookcheck.com/Think-smaller-Asus-teasert-neuen-Laptop-zur-CES-2027-an.1492340.0.html",
@@ -2515,6 +2514,17 @@
       "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/Lenovo-ThinkBook-6-in-1-AI-PC-Concept-with-its-two-screens-side-by-side-and-the-keyboard-detached-720x405.webp"
     },
     {
+      "id": "Digital:https://www.teltarif.de/nr0/ray-ban-meta-smartglasses-datenschutz-recht/news/108985.html",
+      "topic": "Digital",
+      "title": "Ray-Ban Meta: Was Brillenträger dürfen und wie sich Gefilmte wehren",
+      "source": "Teltarif",
+      "feed": "Teltarif",
+      "date": "2026-12-30T17:30:00.000Z",
+      "summary": "In den Niederlanden hat ein Gericht Meta den Verkauf seiner smarten Kamerabrillen untersagt. Doch welche rechtlichen Grenzen gelten in Deutschland? Und wie können sich heimlich gefilmte Menschen wehren?",
+      "url": "https://www.teltarif.de/nr0/ray-ban-meta-smartglasses-datenschutz-recht/news/108985.html",
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/ray-ban-meta-smartglasses-datenschutz-recht-1s.jpg"
+    },
+    {
       "id": "Digital:https://www.notebookcheck.com/Citizen-veroeffentlicht-Chronographen-im-Taucheruhren-Design-mit-Saphirglas.1492335.0.html",
       "topic": "Digital",
       "title": "Citizen veröffentlicht Chronographen im Taucheruhren-Design mit Saphirglas",
@@ -2537,18 +2547,6 @@
       "image": "https://img.netzwelt.de/dw400_dh400_sw900_sh900_sx350_sy0_sr1x1_nu0/picture/original/2026/12/viele-smartphones-netzwelt-hintergrund-483187.png"
     },
     {
-      "id": "Digital:https://www.teltarif.de/nr0/ray-ban-meta-smartglasses-datenschutz-recht/news/108985.html",
-      "topic": "Digital",
-      "title": "Ray-Ban Meta: Was Brillenträger dürfen und wie sich Gefilmte wehren",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-30T17:30:00.000Z",
-      "summary": "In den Niederlanden hat ein Gericht Meta den Verkauf seiner smarten Kamerabrillen untersagt. Doch welche rechtlichen Grenzen gelten in Deutschland? Und wie können sich heimlich gefilmte Menschen wehren?",
-      "url": "https://www.teltarif.de/nr0/ray-ban-meta-smartglasses-datenschutz-recht/news/108985.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/ray-ban-meta-smartglasses-datenschutz-recht-1s.jpg",
-      "cached": true
-    },
-    {
       "id": "Digital:https://www.teltarif.de/nr0/o2-telefonica-mailbox-stoerung-fehlersuche/news/108984.html",
       "topic": "Digital",
       "title": "o2 Mailbox: Störung dauert weiter an",
@@ -2557,8 +2555,7 @@
       "date": "2026-12-30T17:26:24.000Z",
       "summary": "An Weihnachten gibt es einen Network Freeze. Trotzdem hat sich ein hartnäckiger Fehler in das Sprachmailbox-System von o2-Telefónica eingeschlichen. Die Fehlersuche läuft auf Hochtouren.",
       "url": "https://www.teltarif.de/nr0/o2-telefonica-mailbox-stoerung-fehlersuche/news/108984.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/o2-telefonica-mailbox-stoerung-fehlersuche-1s.jpg",
-      "cached": true
+      "image": "https://www.teltarif.de/img/arch/2026/kw53/o2-telefonica-mailbox-stoerung-fehlersuche-1s.jpg"
     },
     {
       "id": "Digital:https://www.netzwelt.de/news/222419-harry-potter-keine-magie-genialer-trick-sieht-hagrid-filmen-so-gross-01112024.html",
@@ -2816,10 +2813,10 @@
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMinAFBVV95cUxOeC0zYlZGLTFTUnJMLWZKekdzSk1CcThmdFFweE5XRlNjZnlBalJHVlk2a1JoX1VVRzlpVkI4RWxXTFV6Z28tUXlHUkhKSWx2T2NRdlI5bml4Xy1SRT",
       "topic": "Honor Huawei",
-      "title": "Honor Magic V6: Faltgerät wiegt 219 Gramm und bietet IP68/IP69-Schutz",
+      "title": "Honor Magic V6: Faltgerät wiegt 219 Gramm und bietet IP68/IP69-⁠Schutz",
       "source": "BornCity",
       "feed": "Honor",
-      "date": "2026-12-20T18:45:06.000Z",
+      "date": "2026-12-20T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeC0zYlZGLTFTUnJMLWZKekdzSk1CcThmdFFweE5XRlNjZnlBalJHVlk2a1JoX1VVRzlpVkI4RWxXTFV6Z28tUXlHUkhKSWx2T2NRdlI5bml4Xy1SRTFVODlfZmhKTldIUEZFb2d6X1RNdGlFOHZuU25OeHhodkpGQW5zazBxcUxRM2FFQU90VTJNYzNudlh0UXFxckI?oc=5",
       "image": ""
@@ -2913,17 +2910,6 @@
       "image": ""
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzNZTGF6Z21MYmE3TUtWdGFKem1nOERjd05sR25fdDhZZ2ZCSjNhRy05RUlTVDl5YW83bjhRSndXT0RaakpmOUxQZGZDQzdjLXVMTDBIMWc5SzY3X05RUG5q",
-      "topic": "E-Bike",
-      "title": "Lieferdienste nach Oktober: Vom E-Moped zum E-Bike",
-      "source": "ORF ON",
-      "feed": "Google News E-Bike",
-      "date": "2026-12-30T18:03:01.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzNZTGF6Z21MYmE3TUtWdGFKem1nOERjd05sR25fdDhZZ2ZCSjNhRy05RUlTVDl5YW83bjhRSndXT0RaakpmOUxQZGZDQzdjLXVMTDBIMWc5SzY3X05RUG5qbFYzYTllZk9iOEFvTWI2bjlIU1VhUjV0SWtMdldzLWktdjN4LXBfWEZWaXd2bnd1R0NfYUE?oc=5",
-      "image": ""
-    },
-    {
       "id": "E-Bike:https://www.emtb-news.de/news/amflow-tl-carbon-test/",
       "topic": "E-Bike",
       "title": "Amflow TL Carbon SUV-E-Bike im Test: Das ideale Adventure-E-Bike?",
@@ -2977,6 +2963,17 @@
       "summary": "Ein ereignisreiches Jahr liegt hinter der Fahrrad- und E-Bike-Branche. Neue Antriebsgenerationen, digitale Funktionen, ungewöhnliche Fahrzeugkonzepte und weitreichende Veränderungen bei etablierten Herstellern haben die Schlagzeilen geprägt. Gleichzeitig ist d",
       "url": "https://pedelec-elektro-fahrrad.de/news/die-zehn-meistgelesenen-artikel-des-jahres-2026-das-hat-unsere-leser-bewegt/673585/",
       "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/rueckblick_2026_ausblick_2027.jpg"
+    },
+    {
+      "id": "E-Bike:https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzlONFpFYy0tQl9sc3hBNDBYNUhveVVRYVVaNmRXWWNaUXczNWlOQmdfclYxQmZrU0RQRTh2LXRrRW9tUjVwNUp6ajFDc0Z2dFNLVTVqblF0cTZTMjhQUG5h",
+      "topic": "E-Bike",
+      "title": "Kalkhoff Image 5+: Starke E-Bike-Bilanz nach 1160 Kilometern",
+      "source": "BikeX",
+      "feed": "Google News E-Bike",
+      "date": "2026-12-29T07:12:37.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzlONFpFYy0tQl9sc3hBNDBYNUhveVVRYVVaNmRXWWNaUXczNWlOQmdfclYxQmZrU0RQRTh2LXRrRW9tUjVwNUp6ajFDc0Z2dFNLVTVqblF0cTZTMjhQUG5hNWxCZ3B1OXVhRjlNT0RXZ2kyd3ZnaFN5NGd5a0x3WWJSSHozSjBydWthTFJmX0lvaEZfZ25IcA?oc=5",
+      "image": ""
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/best-of-test-2026-e-bike/",
@@ -4012,39 +4009,6 @@
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMidEFVX3lxTFA5MllOdDZVdzNKTkw1bUY5N1oxZHBNTWtVbmtJMkpMY3dtUEpwbDhGNUxOVjM5MldMOUl1cmdlOEhXNVZhQnNWMlNXM1FlcE9jT0hJSVJJYmo3TVB6all",
-      "topic": "Gastro/Kita",
-      "title": "Küchenhilfe – (w/m/d) - Nebenjob",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-29T23:14:49.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5MllOdDZVdzNKTkw1bUY5N1oxZHBNTWtVbmtJMkpMY3dtUEpwbDhGNUxOVjM5MldMOUl1cmdlOEhXNVZhQnNWMlNXM1FlcE9jT0hJSVJJYmo3TVB6alliZW5obVEzTm9vV0dWdFEtNzJMZV8z?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMieEFVX3lxTE1qVFpzUi04TTl5SllFNTAtRGkwU0o2MU5SWTY1ZW9POXZNcXROUno3eXNPbGViRVd5cVh0aFZqd3BERkdOaHJYUjE5dUZxaW1DMUZMZWd1NnJ3SUpqQ0l",
-      "topic": "Gastro/Kita",
-      "title": "Cateringhilfe – (w/m/d) – Stadion – Millerntor – VIP-Bereich",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-29T23:12:55.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qVFpzUi04TTl5SllFNTAtRGkwU0o2MU5SWTY1ZW9POXZNcXROUno3eXNPbGViRVd5cVh0aFZqd3BERkdOaHJYUjE5dUZxaW1DMUZMZWd1NnJ3SUpqQ0lTTnJDeE00X01Fc2Yxc29nTVFMa01WblBnXw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMifkFVX3lxTE1sWmFNcVJMNmxWZjdYNDNNWmNMSHMyOWVnR2R3NkE3QnJ2c0d6RnVwRk1zNXg2V21jU0x2MFBjZE9NOEt2OFVMYko1UkxtWGNrRm9kNmVVZWZBMl9OVGF",
-      "topic": "Gastro/Kita",
-      "title": "Veranstaltungslogistiker – (w/m/d) – Catering - Eventgastronomie",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-29T23:11:46.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sWmFNcVJMNmxWZjdYNDNNWmNMSHMyOWVnR2R3NkE3QnJ2c0d6RnVwRk1zNXg2V21jU0x2MFBjZE9NOEt2OFVMYko1UkxtWGNrRm9kNmVVZWZBMl9OVGFkcVByaTgyUnRaalAydWFJN3dLRllpMVlUdkM3eXZUdw?oc=5",
-      "image": ""
-    },
-    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMif0FVX3lxTE1kQmR5ZThoOThuWGtURFN4SG5qcmp6VUF1YmZVMU9YQ2dxYUMxM250SmxqRFlWX3A2WjRTYno2ZGs1XzBwUDdvSlU2SDY5WEtUMUhvS2ZSNmxaWW1JR3Z",
       "topic": "Gastro/Kita",
       "title": "Studentenjob – (w/m/d) - Gastronomie",
@@ -4100,6 +4064,17 @@
       "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hans-Paul-Steiner-Traueranzeige.avif"
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0ZMYmk0MDR4V29BbUpra3lOMjVlNG5EODM5SDBvUUVubWJ5QjdRYWJEZnJ6dm5TNmVaT1FrMy1veTJIMGpnR1BtUVZFbWZnRnBXQ2I0MWMybjZNbVp",
+      "topic": "Gastro/Kita",
+      "title": "Disponent – Service (w/m/d) – Gastronomie-Personal",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-27T23:34:01.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc0ZMYmk0MDR4V29BbUpra3lOMjVlNG5EODM5SDBvUUVubWJ5QjdRYWJEZnJ6dm5TNmVaT1FrMy1veTJIMGpnR1BtUVZFbWZnRnBXQ2I0MWMybjZNbVpKU01RNlVyS3hqUmE2eW5ZeFBrZ0RNT1QtNUlvRTFJUGRxa1dxWEc3QlM0Z1lpRmZULXEybjloVnhR?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZWNxRFFfYWttTDg3RmJqSGFUcURzNDMyazVNcG00UmI4Qm9ncDZzSVpuWjJIVnVWOXRvck1paFRMdnN3TjNSb0JRRmhvYVZ0TU5mdDh4UXgxMDJkQWd",
       "topic": "Gastro/Kita",
       "title": "Kita, Hort, Schule in Oderberg: Warum Kinder in Oderberg zum Testen von Essen eingeladen wurden",
@@ -4120,17 +4095,6 @@
       "summary": "Der neue Guide MICHELIN Ungarn 2026 ist veröffentlicht. Die Selektion umfasst 88 Restaurants, darunter ein Zwei-Sterne-Restaurant, acht Ein-Sterne-Restaurants und 17 Bib-Gourmand-Adressen. Der Beitrag MICHELIN Ungarn 2026: 14 neue Restaurants, 5 neue Bib Gourm",
       "url": "https://www.gourmet-report.de/artikel/422468/michelin-ungarn-2026-14-neue-restaurants-5-neue-bib-gourmand-und-vier-sonderpreise/",
       "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Stand-Budapest.avif"
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNzRHYzlKZHBVQnlvX0tmZ1BNLTNxaS1CNUctYW1qR1ZiVjdELXBPaUcwdHJJdTV6dHFhdVdnR0xzbGF0aEFrLWFyQm9US1pGVFpwOFctalhxT2dORHV",
-      "topic": "Gastro/Kita",
-      "title": "Spüler – (w/m/d) - Küche - Gastronomie",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:43:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoNzRHYzlKZHBVQnlvX0tmZ1BNLTNxaS1CNUctYW1qR1ZiVjdELXBPaUcwdHJJdTV6dHFhdVdnR0xzbGF0aEFrLWFyQm9US1pGVFpwOFctalhxT2dORHVMS1N4TVlodWNobTNoQ0d4TGF2SmVQN1E?oc=5",
-      "image": ""
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMidkFVX3lxTE1PS1A1Zy1uM2h1Wk1KOHhpS2ZzaTF6QndwUEZXRHUzVEJGSHVTZkM2ajVlR2ZUTGJVdk9aZHZnZzJZNDdEaC13ZWFsMndCaVItVWs1NGI1bWRuMUJYWFM",
@@ -4306,6 +4270,39 @@
       "date": "2026-12-18T10:38:06.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLV9tdmYtazV0cGlLNGNpWjJMZWxsa2pTOGo4SE9WZ3lYZTc5cGNKMnRaa0pGbGtlMVhQUThCNVd2T1lwMkZFQUdtTktMYXMtNlFlZ1hXaVI2VFh1dDI1RlhfRTJ0aHlUTFdKWkZPd25MbS1iYUtlUzJzVWlaR0NIb0JUZ3g4ZlZhOUpFZkJ6aXAyck5zNXBTQjItcEdyek5NekJ1TDllUVA2Z0dpMEE?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDN",
+      "topic": "Gastro/Kita",
+      "title": "B&B Hotels wird offizieller Hotelpartner der Handball-WM 2027",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-18T10:31:03.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDNlVkUwZldUU0tzLTNMR3hkZkI4WEoyZVk3SFpnRHQwSHFYcC1vb0xqOUhvX0QwZkZlSG1DR1RIWjlIeFZILVFaS3dZenBNdmtZOFF3WXJlTG5aVzlFRVk3bnIyTmhr?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUR",
+      "topic": "Gastro/Kita",
+      "title": "„The 50 Best Restaurants“ werden 2027 in Montréal gekürt",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-18T10:28:51.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUROMTdiN3RUOU54Tm5MRldsM2VGMFNOb20xS25CenM0R2pZZ1RHTUJrS0toZ2R3bUpBUHRNWWpmUjRya2ViQzFPSzBqTExCOUR3NEZ1MDkzTWRWY2JCX01nOXFPdVVoc21laHRsUQ?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1o1S0pKNThkamVwZmhuNWZCSzhxZ0hkRVd4dXNDSTU4dlZPM0FfdUVzZUdONHRJS1dIc3d5ZTc3ZzdwNEdkMWc0enRzQ21WTGt5MUVpNEhlWmVhQXJ",
+      "topic": "Gastro/Kita",
+      "title": "Kritik eines Kreuznacher Stadtrats an Kitaessen: Caterer weist Vorwürfe zurück",
+      "source": "Allgemeine Zeitung",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-17T17:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1o1S0pKNThkamVwZmhuNWZCSzhxZ0hkRVd4dXNDSTU4dlZPM0FfdUVzZUdONHRJS1dIc3d5ZTc3ZzdwNEdkMWc0enRzQ21WTGt5MUVpNEhlWmVhQXJ6bFhBSkl3SW04Tld2SE5GaVQzT25WMUxWZHhRbVlFYUxJa2RmbFJxQnhWMTlOaEZrbjdUS2I1X0paMVRuYzdLbk5NcmxtajNidkotbm92aS1KbTdFQkFTekc0M2ZR?oc=5",
       "image": ""
     },
     {
@@ -4727,17 +4724,6 @@
       "image": ""
     },
     {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUUdYU0hTd29WRUhuVnZLMDZmaE81a2I1aWw4U1NRMU5UdTlGR3ZyMGRuUEVFaDRUV3FFWGdGY0VtOXVEcDZleWhzcjNWOVh0aEpoVExucGw0c2UwbU",
-      "topic": "Android Auto",
-      "title": "Android Auto im F10 über USB im Handschuhfach (evtl wlan dongle) mittels Software von github",
-      "source": "Motor-Talk",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-26T22:14:49.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUUdYU0hTd29WRUhuVnZLMDZmaE81a2I1aWw4U1NRMU5UdTlGR3ZyMGRuUEVFaDRUV3FFWGdGY0VtOXVEcDZleWhzcjNWOVh0aEpoVExucGw0c2UwbURnUzJGb2JaU3N1TUQyMndDUTdkeEhrQmo1a0FobmJLR0pVdnlZSVlfVFhMQU0xRUZ2bG5OQ3h5RS1mUWxiQWdqb1FoTENtakNvNE96ZTk4eDFQVmR6empvek00bHZIUldwZ1pIWHhwSEpzeFBFaHExODBndkdKWW9QaTRrTDEyUDFYSEI3VFRMQQ?oc=5",
-      "image": ""
-    },
-    {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaV81dGpkeV9fcHQzdWlFY2lST2tEbXZxNGFWQThtMDRQRmUtTjIwUXJ5ZHNub0toVnRadTlTUzd0Z1NJLWJpU2NsZnJ1dExmbmt6R1VycmtpRXFBSi",
       "topic": "Android Auto",
       "title": "Android Auto: So könnt ihr das große Update und den neuen Launcher schon jetzt nutzen - einfacher Wechsel",
@@ -4969,6 +4955,17 @@
       "image": ""
     },
     {
+      "id": "Android Auto:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNTdsM1ZMX0tHak5sdUtMZ0pkX0ludzYzbUk4X0NyQl9aVDVYV1Y4OHBCWFYzMjdNemhkeEY0bXVNZmE1MWdSRHRLN29xWW1jZ0FlQ1Zxbm9vWlA3X0",
+      "topic": "Android Auto",
+      "title": "Android Auto: Das sind die neuen Widgets für die Auto-Plattform - und so werden sie sich aktivieren lassen",
+      "source": "GoogleWatchBlog",
+      "feed": "Google News Android Auto",
+      "date": "2026-12-20T06:00:03.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNTdsM1ZMX0tHak5sdUtMZ0pkX0ludzYzbUk4X0NyQl9aVDVYV1Y4OHBCWFYzMjdNemhkeEY0bXVNZmE1MWdSRHRLN29xWW1jZ0FlQ1Zxbm9vWlA3X0lkblpGdGllNVdkSHdhX0tGalg3STlrdHd5bUh5UmVzWEJJMU1faDBsN0pHQlpMaF93cUVySmxpejBaZFZaMjdUSzhtcmxOYU9MRGRDdF9lLWFja3MtQ281OEVYU1JBRU5XX2JuNktpS3FoZ2o2XzBBb2I3cFdOR0gweVQ2b0N10gHiAUFVX3lxTFB0T3dDMHhVVExvR2kwdkdvUU9NY1U2RlBJRzNjeE5yWmFxamFyR0U2NDBvaVZWMi1jbTktSGlKZ2htNUF6N1NYRVRac1NyNXlCOGo0eXB0OWpIaWxra241U3gzWEtxWHVkWUp4SzFBNVFEekxEdTJLdWdPT0RyTmQ0dUxMalBaazJjSkNIQTlKRnNjUWszOXhkNGgwX01iWkZEWWs5YTJwcWR4RkExa05qOS1vay1hUV85cHJiVEZhLXkyTWgtM1kzYkJGVDdVejRZbGxGTGpPVTM3TUg4MHJxQ2c?oc=5",
+      "image": ""
+    },
+    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3Y1b1pIS3AxcjU5YzEtWU55OGlKMTg4Z2VnR3RHV292WHl0Q0JEYk8ya1ZkZUxwc2EyNVVHQ2dfRXJBclVnTVNKZUptRVp5cTh2V0t0MTJuTHZ1ZXVKMVl",
       "topic": "ChatGPT",
       "title": "Milliardenkampf um KI: Warum Anthropic für Microsoft und OpenAI zur Gefahr werden könnte",
@@ -4999,6 +4996,17 @@
       "date": "2026-12-30T16:58:04.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVGkwWE1xWVlKNWZuQ1dVbkRpR2h3N0F2cjNpYzFnOVFNWWlXR19uRURLZDFrUUVBTmtkbzlLcmF4a2MwQVJvODR6dmpXaWJ1Q0ZqbktoeVVGM09Qa0dpTUVLLVFmUmFlTS1paTJXOHVLYVFYVWgxamltV1pvOGpiU3ZBMlZSX0k?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eXpVM05qeGl6Sks2aG55Z1hfVzBTc0tEbXNXWENTcTgwODIzS3hMXzlMb1VXRGlXWDhyT2plSUd1T1dieTFvVGhkeFBwVkVncjJJ?oc=5",
+      "topic": "ChatGPT",
+      "title": "Eigene iPhone-Apps in 5 Minuten erstellen ohne App Store: OpenAI revolutioniert die App-Entwicklung für jedermann",
+      "source": "36Kr",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T14:45:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eXpVM05qeGl6Sks2aG55Z1hfVzBTc0tEbXNXWENTcTgwODIzS3hMXzlMb1VXRGlXWDhyT2plSUd1T1dieTFvVGhkeFBwVkVncjJJ?oc=5",
       "image": ""
     },
     {
@@ -5076,6 +5084,17 @@
       "date": "2026-12-30T12:03:40.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDJGVFEtY2ZxMFRjQ3g3Q0hUeWpQS0hDNXQ5Y2F0aDlkekg1LVNPYm9WQl9hRU9NT3RYOWlCSlB1Q0RVWmhTUXplMjBKRDh5UXctN0NKaEowR0ozQVFJSWU0a2FQbXdmeWNlVzVOM1g5YVpEdzBHeHNiYzZtd0tJaVdOYjc5bUU4RnljMGZDQlU3LUhBQWxlUHR1RGN3WnNnM0kwSTVvMnY3WnZHMTlQNTVEanJnWUZpR21yMnJScTNJS200c0RPT1hiR2Qwd25fNF9B?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMikwFBVV95cUxPX09wTUd2V1ZOSUhqSVVqUks1MVNwTVlkMFhpYVViaUJMQzA5U1k1TDd5MXIyRHJ4TUxyd0NCWFFjS21NV3hKSE13eF9MeklMTTFTZEpuU1RNb3RJRklPQk0",
+      "topic": "ChatGPT",
+      "title": "SAT.1-Frühstücksfernsehen am Samstag: Auf einen Klick: ChatGPT- Jugendschutz und Kühlschrank-Trick",
+      "source": "Joyn",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T12:01:34.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX09wTUd2V1ZOSUhqSVVqUks1MVNwTVlkMFhpYVViaUJMQzA5U1k1TDd5MXIyRHJ4TUxyd0NCWFFjS21NV3hKSE13eF9MeklMTTFTZEpuU1RNb3RJRklPQk02RlM4c0lTa1FSQTVrN2syZmxsMDlXREUxQi0zckdQUkw5b2w0RGcxQVdsaTNpbzdnRk0?oc=5",
       "image": ""
     },
     {
@@ -5274,28 +5293,6 @@
       "date": "2026-12-29T11:21:04.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWkszMmhJdkp4MEJhUGJMZHFKbl9KaVFVRXJEUllIXzdlbGNzM291VlpRM3NNSzlLQklfaG5pNndic19mdmRUSTQyWU5hcnFpcmF4YzBISF9kOHBoaHd1R3pDV3M4d3g0Z2V4TlZXYmg3VG5TQlVHYWdRRS1rUEoyWXNTZDJCdzA?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWtjMjEzZlNZLTdZTUhXdk52Q0thazNVVG1NUDVyOFc0US0zUUUtSFQ5cjVJVHdaWE0ySS01a0Q3dTFUTmRETGYyZEpObjBwWkg0Q2VsXzAtdnVWRE1XLU4",
-      "topic": "ChatGPT",
-      "title": "OpenAI-Investoren erwarten vor dem Börsengang 2027 eine Krisenphase",
-      "source": "aktien.news",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-29T10:40:40.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWtjMjEzZlNZLTdZTUhXdk52Q0thazNVVG1NUDVyOFc0US0zUUUtSFQ5cjVJVHdaWE0ySS01a0Q3dTFUTmRETGYyZEpObjBwWkg0Q2VsXzAtdnVWRE1XLU43U2RzQllWSG1wV2NrMEY0TFVGcURVbzBQSnVLUkJjRlBnX3BwRlR3UXE4LWxyeVRuOFhxMkE?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2ZwX2JBQ2lBMlo2aHAzejZsXzU4S3FIMUlVM0hLdEtLREREODU1Q0F1OGNCOUVLYWt2SUlUb2VMSGxOUTcyTzRyRGdtWDJ2LTE4cEJmaGZLX2h1bzdvd3p",
-      "topic": "ChatGPT",
-      "title": "Macht ChatGPT uns dumm? Was die Forschung tatsächlich zeigt",
-      "source": "PC Games Hardware",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-29T09:45:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2ZwX2JBQ2lBMlo2aHAzejZsXzU4S3FIMUlVM0hLdEtLREREODU1Q0F1OGNCOUVLYWt2SUlUb2VMSGxOUTcyTzRyRGdtWDJ2LTE4cEJmaGZLX2h1bzdvd3pSLUVibTRmeUVGWWJzb1ZWRHNybjlpRXZBNGQ2bDBxNHc4OWhLZGpuY3hCTVV2SWp1V2lRdE9VakdzTXdnY01HR0Y1OUVWSXdCUWg4YXVNMmZaYmlzSzkzdWNDWFJwWkNLMEE?oc=5",
       "image": ""
     }
   ]
