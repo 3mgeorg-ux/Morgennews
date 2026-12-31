@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T03:24:12.436Z",
-  "checkedAt": "2026-12-31T03:24:12.436Z",
+  "generatedAt": "2026-12-31T04:24:10.372Z",
+  "checkedAt": "2026-12-31T04:24:10.372Z",
   "maxPerTopic": 30,
   "totalArticles": 423,
   "topics": [
@@ -29,14 +29,14 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 60,
-          "accepted": 60
+          "entries": 55,
+          "accepted": 55
         },
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 36,
-          "accepted": 36
+          "entries": 37,
+          "accepted": 37
         },
         {
           "name": "ZDFheute",
@@ -59,8 +59,8 @@
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 40,
-          "accepted": 39
+          "entries": 41,
+          "accepted": 40
         },
         {
           "name": "WELT",
@@ -114,14 +114,14 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 72,
-          "accepted": 35
+          "entries": 74,
+          "accepted": 37
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 88
+          "accepted": 87
         }
       ]
     },
@@ -405,8 +405,8 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 84,
-          "accepted": 65
+          "entries": 86,
+          "accepted": 67
         }
       ]
     },
@@ -455,7 +455,7 @@
         {
           "name": "Ninja SLUSHi",
           "ok": true,
-          "entries": 31,
+          "entries": 32,
           "accepted": 2
         },
         {
@@ -498,7 +498,7 @@
         {
           "name": "Kita Fachquellen",
           "ok": true,
-          "entries": 2,
+          "entries": 1,
           "accepted": 0
         }
       ]
@@ -554,8 +554,8 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 48,
-          "accepted": 35
+          "entries": 50,
+          "accepted": 36
         }
       ]
     },
@@ -600,6 +600,138 @@
   "sourceBackoffUntil": {},
   "articles": [
     {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/Trump-erwaegt-offenbar-neue-Angriffe-gegen-den-Iran-id31691241.html",
+      "topic": "Schlagzeilen",
+      "title": "Beratungen in Mar-a-Lago: Trump erwägt offenbar neue Angriffe gegen den Iran",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-31T04:21:18.000Z",
+      "summary": "Werden die USA den Krieg gegen den Iran wieder aufnehmen? Letzte Woche hatte US-Präsident Trump solchen Überlegungen noch eine Absage erteilt. Doch jetzt könnte wieder Bewegung in die Sache kommen.",
+      "url": "https://www.n-tv.de/politik/Trump-erwaegt-offenbar-neue-Angriffe-gegen-den-Iran-id31691241.html",
+      "image": "https://www.n-tv.de/img/31691265/1798693892/Img_4_3/250/641607109.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Nach US-Angriff: Kubas mögliches Verhandlungskalkül mit dem Kapital",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-31T04:10:29.000Z",
+      "summary": "Wie geht es weiter nach dem US-Angriff auf Kuba? Die wirtschaftliche Not im Land wächst, Reformen geraten ins Stocken. Doch die Führung in Havanna könnte Investitionen und Privatisierungen als Verhandlungsmasse einsetzen. Von Fabian Grieger.",
+      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html",
+      "image": "https://images.tagesschau.de/image/fc44b9d4-dac6-47ef-baae-8b8edfeba66f/AAABosmlmOA/AAABnSSvrFg/16x9-big/kuba-428.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708968.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau in 100 Sekunden",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-31T04:06:47.000Z",
+      "summary": "tagesschau in 100 Sekunden",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708968.html",
+      "image": "https://images.tagesschau.de/image/2f07be33-95e5-4eae-960c-368e8174a1b4/AAABospCcX0/AAABnSSvrFg/16x9-big/sendungsbild-1850278.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598166/berichte-anwaeltin-soll-fuer-china-us-diplomaten-umgarnt-haben.html",
+      "topic": "Schlagzeilen",
+      "title": "Berichte: Anwältin soll für China US-Diplomaten umgarnt haben",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-31T04:05:35.000Z",
+      "summary": "Eine chinesische Anwältin soll ihren Job bei einer renommierten US-Kanzlei zur Spionage genutzt haben. Das US-Justizministerium ermittelt Medienberichten zufolge.",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598166/berichte-anwaeltin-soll-fuer-china-us-diplomaten-umgarnt-haben.html",
+      "image": "https://images.t-online.de/2026/12/IdREXLmpCz7x/0x75:800x450/fit-in/1200x0/botschaft-der-vereinigten-staaten-in-peking.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b35ce635a25007e0a3722e1/un-organisation-die-tuer-fuer-eine-rueckkehr-bleibt-offen-austritt-der-usa-aus-unesco-wird-wirksam.",
+      "topic": "Schlagzeilen",
+      "title": "„Die Tür für eine Rückkehr bleibt offen“ – Austritt der USA aus Unesco wird wirksam",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-31T04:02:48.000Z",
+      "summary": "Zum Jahreswechsel endet die US-Mitgliedschaft in der Unesco – zum dritten Mal seit 1984. Die Organisation hält die Tür für eine Rückkehr offen.",
+      "url": "https://www.welt.de/politik/ausland/article6b35ce635a25007e0a3722e1/un-organisation-die-tuer-fuer-eine-rueckkehr-bleibt-offen-austritt-der-usa-aus-unesco-wird-wirksam.html",
+      "image": "https://images.welt.de/6b35ce635a25007e0a3722e1/f86854bd0595eafb6333efe631f874b6-master/ci23x11-w1200/597732902-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T03:38:58.000Z",
+      "summary": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten Neujahrsansprache. Der Kanzler mahnte i",
+      "url": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
+      "image": "https://bilder.deutschlandfunk.de/1a/d0/1f/9a/1ad01f9a-e552-44ad-b017-f0946504793a/bundeskanzler-merz-neujahrsansprache-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/laumann-cdu-fuer-wohngeld-auch-in-pflegeheimen-104.html",
+      "topic": "Schlagzeilen",
+      "title": "Kostenfalle - Laumann (CDU) für Wohngeld auch in Pflegeheimen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T03:38:58.000Z",
+      "summary": "Angesichts fortwährend steigender Kosten für Pflegebedürftige in Heimen bringt Nordrhein-Westfalens Gesundheits- und Sozialminister Laumann eine Entlastung über das Wohngeld ins Gespräch.",
+      "url": "https://www.deutschlandfunk.de/laumann-cdu-fuer-wohngeld-auch-in-pflegeheimen-104.html",
+      "image": "https://bilder.deutschlandfunk.de/38/bc/7e/e4/38bc7ee4-1803-4f37-91c1-b53055533842/pflegeheim-rollstuhl-pflegekraft-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Elektromobilität - Verkehrsminister Bilger: \"Gut jeder 4. Neuwagen war 2026 ein E-Auto\"",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T03:38:58.000Z",
+      "summary": "Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.",
+      "url": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
+      "image": "https://bilder.deutschlandfunk.de/84/00/2d/0c/84002d0c-d355-421c-b5b1-12d16c341db2/elektroauto-102-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Kraftstoffe - Der Tankrabatt läuft aus, in einer Woche folgt der \"Spritpreisdeckel\"",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T03:38:58.000Z",
+      "summary": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Kraftstoffe.",
+      "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html",
+      "image": "https://bilder.deutschlandfunk.de/bf/7f/fd/d7/bf7ffdd7-7abf-4cd4-9475-268ba0c7a24f/tanken-116-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-nacht-der-gewalt-gegen-unsere-polizei-gdp-chef-warnt-vor-gezielten-angriffen-auf-einsatzkraef",
+      "topic": "Schlagzeilen",
+      "title": "„Nacht der Gewalt gegen unsere Polizei“ – GdP-Chef warnt vor gezielten Angriffen auf Einsatzkräfte",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-31T03:31:00.000Z",
+      "summary": "Die Gewerkschaft der Polizei (GdP) befürchtet an Silvester neue Gewalt gegen Einsatzkräfte. „Das Gewaltpotenzial ist weiterhin hoch“, erklärt GdP-Chef Kopelke. Problematisch sei der gezielte Beschuss mit Pyrotechnik.",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-nacht-der-gewalt-gegen-unsere-polizei-gdp-chef-warnt-vor-gezielten-angriffen-auf-einsatzkraefte.html",
+      "image": "https://images.welt.de/6b351b735a25007e0a371a4c/f71b80195081414bdeca186f938b4406/ci23x11-w1200/dpa-com-261212-935-1803281-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-trump-erwaegt-laut-us-medien-neue-angriffe-gegen-den-iran-faz-200583539.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog Nahost: Trump erwägt laut US-Medien neue Angriffe gegen den Iran",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-31T03:26:00.000Z",
+      "summary": "Wenige Tage nach dem US-Angriff auf Kuba +++ Staatsmedien: Israelische Soldaten in Ortschaft in Südsyrien vorgerückt +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-trump-erwaegt-laut-us-medien-neue-angriffe-gegen-den-iran-faz-200583539.html",
+      "image": "https://media0.faz.net/image/f072b7c0a84e/w3936h2214x0y209/202612/3d9d6bd9-0ece-42a1-b62f-34ca9d9f4de7/us-praesident-donald-trump.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/laut-kubas-regierung-gibt-es-keinen-formellen-dialog-mit-washington-a-edacd388-a515-4bc7-adaf-220931fa8d22#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Laut Kubas Regierung gibt es keinen formellen Dialog mit Washington",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-31T03:21:00.000Z",
+      "summary": "Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna sprach Donald Trump von »äußerst guten Gesprächen« mit Kuba. Die Regierung in Havanna hat eine andere Sicht.",
+      "url": "https://www.spiegel.de/ausland/laut-kubas-regierung-gibt-es-keinen-formellen-dialog-mit-washington-a-edacd388-a515-4bc7-adaf-220931fa8d22#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/34206332-b96b-4cf7-96c4-db8a7f63efa0_w520_r2.08_fpx66.17_fpy44.86.jpg"
+    },
+    {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/inland/liveblog-politik-deutschland-bilger-mehr-als-800-000-neue-elektroautos-2026-zugelassen-faz-110093143.html",
       "topic": "Schlagzeilen",
       "title": "Deutschland Liveblog: Bilger: Mehr als 800.000 neue Elektroautos 2026 zugelassen",
@@ -611,48 +743,15 @@
       "image": "https://media0.faz.net/image/9708d8b1f262/w6000h3375x0y487/202612/85e712e2-041c-4f0e-97a7-4aa9962d625e/bundesverkehrsminister-steffen.webp"
     },
     {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598136/mosambik-34-maenner-enthauptet-alle-waren-christen.html",
       "topic": "Schlagzeilen",
-      "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T03:13:10.000Z",
-      "summary": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten Neujahrsansprache. Der Kanzler mahnte i",
-      "url": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
-      "image": "https://bilder.deutschlandfunk.de/1a/d0/1f/9a/1ad01f9a-e552-44ad-b017-f0946504793a/bundeskanzler-merz-neujahrsansprache-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/laumann-cdu-fuer-wohngeld-auch-in-pflegeheimen-104.html",
-      "topic": "Schlagzeilen",
-      "title": "Kostenfalle - Laumann (CDU) für Wohngeld auch in Pflegeheimen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T03:13:10.000Z",
-      "summary": "Angesichts fortwährend steigender Kosten für Pflegebedürftige in Heimen bringt Nordrhein-Westfalens Gesundheits- und Sozialminister Laumann eine Entlastung über das Wohngeld ins Gespräch.",
-      "url": "https://www.deutschlandfunk.de/laumann-cdu-fuer-wohngeld-auch-in-pflegeheimen-104.html",
-      "image": "https://bilder.deutschlandfunk.de/38/bc/7e/e4/38bc7ee4-1803-4f37-91c1-b53055533842/pflegeheim-rollstuhl-pflegekraft-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Elektromobilität - Verkehrsminister Bilger: \"Gut jeder 4. Neuwagen war 2026 ein E-Auto\"",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T03:13:10.000Z",
-      "summary": "Bundesverkehrsminister Bilger sieht die Elektromobilität in Deutschland weiter auf Wachstumskurs.",
-      "url": "https://www.deutschlandfunk.de/verkehrsminister-bilger-gut-jeder-4-neuwagen-war-2026-ein-e-auto-102.html",
-      "image": "https://bilder.deutschlandfunk.de/84/00/2d/0c/84002d0c-d355-421c-b5b1-12d16c341db2/elektroauto-102-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Kraftstoffe - Der Tankrabatt läuft aus, in einer Woche folgt der \"Spritpreisdeckel\"",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T03:13:10.000Z",
-      "summary": "Am heutigen Silvestertag endet der sogenannte Tankrabatt, also die befristete Senkung der Energiesteuer auf Kraftstoffe.",
-      "url": "https://www.deutschlandfunk.de/der-tankrabatt-laeuft-aus-in-einer-woche-folgt-der-spritpreisdeckel-100.html",
-      "image": "https://bilder.deutschlandfunk.de/bf/7f/fd/d7/bf7ffdd7-7abf-4cd4-9475-268ba0c7a24f/tanken-116-1920x1920.jpg"
+      "title": "Mosambik: 34 Männer enthauptet – alle waren Christen",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-31T03:15:22.000Z",
+      "summary": "Ein Erzbischof berichtet von einem Massaker an Gläubigen. Nun nennt die Polizei in Mosambik eine Opferzahl – und die grausame Art ihres Todes.",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598136/mosambik-34-maenner-enthauptet-alle-waren-christen.html",
+      "image": "https://images.t-online.de/2026/12/GsFAmiip3idv/0x75:800x450/fit-in/1200x0/das-dorf-mkularini-am-rande-von-palma-in-der-provinz-cabo-delgado-in-mosambik.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.n-tv.de/sport/Spektakulaeres-Comeback-bei-Darts-WM-bleibt-ungekroent-id31691149.html",
@@ -675,6 +774,17 @@
       "summary": "Seine aufwendig von Hand animierten Knetfiguren kennt jedes Kind: \"Wallace und Gromit\" oder \"Shaun das Schaf\" prägten Generationen. Jetzt wird der britische Filmemacher Nick Park für sein jahrzehntelanges Wirken vom Britischen Königsaus geehrt.",
       "url": "https://www.n-tv.de/leute/Wallace-Gromit-Schoepfer-wird-zum-Ritter-geschlagen-id31691150.html",
       "image": "https://www.n-tv.de/img/31691157/1798689639/Img_4_3/250/532957745%20(1).jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598052/kater-larry-wartet-andy-burnham-auf-seinen-tod-.html",
+      "topic": "Schlagzeilen",
+      "title": "Kater Larry: Wartet Andy Burnham auf seinen Tod?",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-31T02:50:23.000Z",
+      "summary": "In London geht ein Gerücht herum. Könnte es sein, dass der charismatische Premier Andy Burnham einen Bewohner der 10 Downing Street gerne los wäre?",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101598052/kater-larry-wartet-andy-burnham-auf-seinen-tod-.html",
+      "image": "https://images.t-online.de/2026/12/1P0t0fCTwggE/0x75:800x450/fit-in/1200x0/britischer-premier-andy-burnham-und-kater-larry.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b35af06a11b8fcd3184fc47/medienberichte-trump-regierung-erwaegt-offenbar-neue-angriffe-gegen-den-iran.html",
@@ -765,28 +875,6 @@
       "image": "https://cdn.prod.www.spiegel.de/images/f5512a9a-1360-4b59-a47a-851c590d6624_w520_r2.08_fpx59.32_fpy46.98.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-streit-mit-anthropic-musk-schaltet-ab.html",
-      "topic": "Schlagzeilen",
-      "title": "USA-News: Streit mit Anthropic – Musk schaltet ab",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-31T01:49:20.000Z",
-      "summary": "US-Geheimdienste sehen keinen Effekt des US-Drucks auf Kuba. Musk streitet sich mit Anthropic. Alle Entwicklungen im Newsblog.",
-      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-streit-mit-anthropic-musk-schaltet-ab.html",
-      "image": "https://images.t-online.de/2026/12/OI7Z7fSizUAa/217x0:3792x2133/fit-in/1200x0/elon-musk-der-unternehmer-verteidigt-die-starlink-einschraenkungen-und-kritisiert-einen-us-abgeordneten-archivbild.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html",
-      "topic": "Schlagzeilen",
-      "title": "Keine Hinweise auf Diebstahl: Anthropic vereitelt Angriff auf KI-Systeme",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-31T01:21:22.000Z",
-      "summary": "Erst Google, jetzt Anthropic: Der KI-Konzern soll Eindringversuche in seine Systeme entdeckt haben, gerade noch rechtzeitig. Für Sicherheitsexperten ist dies erst der Anfang.",
-      "url": "https://www.n-tv.de/wirtschaft/Anthropic-vereitelt-Angriff-auf-KI-Systeme-id31691112.html",
-      "image": "https://www.n-tv.de/img/31691113/1798683451/Img_4_3/250/image.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/menschen/wallace-gromit-schoepfer-nick-park-wird-zum-ritter-geschlagen-accg-201817009.html",
       "topic": "Schlagzeilen",
       "title": "Königliche Ehre: „Wallace & Gromit“-Schöpfer Nick Park wird zum Ritter geschlagen",
@@ -809,50 +897,6 @@
       "image": "https://www.zdfheute.de/assets/kiew-ukraine-102~384x216?cb=1798679878597"
     },
     {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598070/spd-politiker-frau-reiche-schuetzt-die-ticket-mafia-.html",
-      "topic": "Schlagzeilen",
-      "title": "SPD-Politiker: \"Frau Reiche schützt die Ticket-Mafia\"",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-31T01:10:13.000Z",
-      "summary": "Ein SPD-Rechtspolitiker attackiert die Wirtschaftsministerin in einem Brief. Er wirft ihr vor, ein wichtiges Gesetz zu blockieren.",
-      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598070/spd-politiker-frau-reiche-schuetzt-die-ticket-mafia-.html",
-      "image": "https://images.t-online.de/2026/12/uigrOd7rDsTx/0x304:5906x3322/fit-in/1200x0/bundeswirtschaftsministerin-katherina-reiche-sie-wird-von-der-spd-kritisiert-archivbild.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708962.html",
-      "topic": "Schlagzeilen",
-      "title": "tagesschau in 100 Sekunden",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-31T01:00:32.000Z",
-      "summary": "tagesschau in 100 Sekunden",
-      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1708962.html",
-      "image": "https://images.tagesschau.de/image/1d9cd3da-02ee-41fa-9ea8-abac18bc229c/AAABosmbBHI/AAABnSSvrFg/16x9-big/sendungsbild-1850262.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b35a06ea11b8fcd3184fc2e/nach-us-militaerschlag-kuba-bestreitet-formellen-dialog-mit-washington-schicksal-von-regierungskrit",
-      "topic": "Schlagzeilen",
-      "title": "Kuba bestreitet formellen Dialog mit Washington – Schicksal von Regierungskritiker unklar",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T00:50:08.000Z",
-      "summary": "Trump sprach zuletzt von täglichen Kontakten mit Havanna – Kubas Regierung bestreitet formelle Verhandlungen. Derweil berichten Menschenrechtler über stärkere Maßnahmen gegen kubanische Dissidenten. Einer bleibt bislang verschwunden.",
-      "url": "https://www.welt.de/politik/ausland/article6b35a06ea11b8fcd3184fc2e/nach-us-militaerschlag-kuba-bestreitet-formellen-dialog-mit-washington-schicksal-von-regierungskritiker-unklar.html",
-      "image": "https://images.welt.de/6b35a06ea11b8fcd3184fc2e/30010f1b5c8cb28c7621f2b783337a4c-master/ci23x11-w1200/dpa-com-261230-99-700955-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html",
-      "topic": "Schlagzeilen",
-      "title": "Merz in Neujahrsansprache: \"Keine Spaltung zulassen\"",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-31T00:22:40.000Z",
-      "summary": "Bundeskanzler Friedrich Merz appelliert in seiner Neujahrsansprache an den Zusammenhalt der Gesellschaft. Er wirbt für Geduld beim Reformkurs.",
-      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101598066/merz-in-neujahrsansprache-keine-spaltung-zulassen-.html",
-      "image": "https://images.t-online.de/2026/12/YZG184Fh4dty/0x290:5564x3130/fit-in/1200x0/neujahrsansprache-2027-von-bundeskanzler-friedrich-merz-zum-jahreswechsel-bundeskanzler-friedrich-merz-im-portrait-bei-der-neujahrsansprache-zum-neuen-jahr-2027-im-tv-set-in-der-skylounge-des-bundeskanzleramtes-in-berlin-berlin-berlin-deutschland-2027-new-year-s-address-by-federal-chancellor-friedrich-merz-at-the-turn-of-the-year-a-portrait-of-federal-chancellor-friedrich-merz-during-his-new-year-s-address-for-2027-on-the-tv-set-in-the-skylounge-of-the-federal-chancellery-in-berlin-berlin-germany.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
       "topic": "Schlagzeilen",
       "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
@@ -873,50 +917,6 @@
       "summary": "Seit Jahrzehnten erfreut Nick Park die Zuschauer mit seinen Knet-Animationen. Nun wird er für seine Verdienste mit dem Ritterschlag ausgezeichnet. Gerechnet hatte er damit nach eigenen Angaben nicht.",
       "url": "https://www.spiegel.de/panorama/nick-park-macher-von-wallace-und-gromit-wird-zum-ritter-geschlagen-a-b366f201-d1bc-492b-8f14-8adf9b6b3713#ref=rss",
       "image": "https://cdn.prod.www.spiegel.de/images/ee1d979a-7d50-4253-9c85-6a10d5ff7c3a_w520_r2.08_fpx43_fpy54.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
-      "topic": "Schlagzeilen",
-      "title": "UNHCR-Statistik für 2026: Tausende Vermisste und Tote auf Fluchtrouten über das Meer",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-31T00:03:17.000Z",
-      "summary": "Mindestens 4.400 Menschen sind laut der UN 2026 bei ihrer Flucht über eine der sechs größten Meeresrouten entweder gestorben oder werden vermisst. Besonders gefährlich bleibt das Mittelmeer.",
-      "url": "https://www.tagesschau.de/ausland/amerika/fluchtroute-meer-tote-unhcr-100.html",
-      "image": "https://images.tagesschau.de/image/e1ed313b-afb0-4824-8f54-ed53d5542fd5/AAABoslJz4Q/AAABnSSvrFg/16x9-big/flucht-mittelmeer-116.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitige",
-      "topic": "Schlagzeilen",
-      "title": "Zweite von drei Feuerpausen im Ukraine-Krieg läuft – nach heftigen gegenseitigen Angriffen",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-30T23:51:16.000Z",
-      "summary": "Die zweite Waffenruhe im Ukraine-Krieg ist in Kraft getreten. Zunächst gab es keine Berichte über Luftangriffe. Vor dem Start jedoch kam es zu tödlichen Angriffen auf beiden Seiten.",
-      "url": "https://www.welt.de/politik/ausland/article6b35922ea11b8fcd3184fbf7/silvester-waffenruhe-zweite-von-drei-feuerpausen-im-ukraine-krieg-laeuft-nach-heftigen-gegenseitigen-angriffen.html",
-      "image": "https://images.welt.de/6b35922ea11b8fcd3184fbf7/4adc8815b117e7843ca0c2716ef5b729-master/ci23x11-w1200/dpa-com-261228-935-1832550-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau/ts-82904.html",
-      "topic": "Schlagzeilen",
-      "title": "tagesschau",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-30T23:20:41.000Z",
-      "summary": "tagesschau",
-      "url": "https://www.tagesschau.de/tagesschau/ts-82904.html",
-      "image": "https://images.tagesschau.de/image/92cca0ca-3dd5-4aa7-946a-0348577f51fb/AAABoslBA0Y/AAABnSSvrFg/16x9-big/sendungsbild-1850260.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf36",
-      "topic": "Schlagzeilen",
-      "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-30T23:07:00.000Z",
-      "summary": "Kanzler Merz bittet in seiner Neujahrsansprache um Verständnis für das schrittweise Angehen von Reformen. »Seien wir geduldig, wenn die Demokratie Zeit braucht«, heißt es laut vorab verbreitetem Redetext.",
-      "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/438caa46-8ee0-4c8e-9333-58db55457a98_w520_r2.08_fpx45.98_fpy48.99.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html",
@@ -1260,6 +1260,17 @@
       "image": "https://wiesbadenaktuell.de/wp-content/uploads/2026/12/Verkehrsunfall_Pkw_gegen_-E-Scooter_Saarstrasse_Ecke_Stielstrasse_Wiesbaden-Schierstein_29_12_2026_07.jpg"
     },
     {
+      "id": "Politik:https://www.n-tv.de/politik/Trump-erwaegt-offenbar-neue-Angriffe-gegen-den-Iran-id31691241.html",
+      "topic": "Politik",
+      "title": "Beratungen in Mar-a-Lago: Trump erwägt offenbar neue Angriffe gegen den Iran",
+      "source": "n-tv Politik",
+      "feed": "n-tv Politik",
+      "date": "2026-12-31T04:21:18.000Z",
+      "summary": "Werden die USA den Krieg gegen den Iran wieder aufnehmen? Letzte Woche hatte US-Präsident Trump solchen Überlegungen noch eine Absage erteilt. Doch jetzt könnte wieder Bewegung in die Sache kommen.",
+      "url": "https://www.n-tv.de/politik/Trump-erwaegt-offenbar-neue-Angriffe-gegen-den-Iran-id31691241.html",
+      "image": "https://www.n-tv.de/img/31691265/1798693892/Img_4_3/250/641607109.jpg"
+    },
+    {
       "id": "Politik:https://nius.de/politik/spd-ratsfrau-volles-gehalt",
       "topic": "Politik",
       "title": "SPD-Ministerium erließ Ratsfrau halbe Arbeitszeit bei vollem Gehalt",
@@ -1577,17 +1588,6 @@
       "summary": "Bundesjustizministerin will Kindern zwei Mütter ermöglichen.",
       "url": "https://nius.de/politik/abstammungsrecht-hubig-spd-mutterschaft-familienrecht",
       "image": "https://api.nius.de/api/assets/office-hr/82a4d46a-e544-4f12-9ce6-db5a75b9c065?width=1400&height=1000&mode=CropUpsize"
-    },
-    {
-      "id": "Politik:https://nius.de/medien/fabian-koester-interview-zdf-afd",
-      "topic": "Politik",
-      "title": "Für ZDF-Komiker gelten bei AfD-Politikern andere Regeln",
-      "source": "NIUS",
-      "feed": "NIUS",
-      "date": "2026-12-30T06:45:54.000Z",
-      "summary": "Köster will eigentlich gar nicht so viel über die AfD sprechen.",
-      "url": "https://nius.de/medien/fabian-koester-interview-zdf-afd",
-      "image": "https://api.nius.de/api/assets/office-hr/0c857d3e-4b86-459a-9819-bc87c9f03fcd?width=1400&height=1000&mode=CropUpsize"
     },
     {
       "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/versicherungen/krankenversicherung/id_101594364/krankenkassen-im-vergleich-die-guenstigsten-kassen-beim-zusatzbeitrag-2027.html",
@@ -1920,14 +1920,25 @@
       "image": "https://www.n-tv.de/img/31687984/1798589017/Img_4_3/250/image.jpg"
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMixAFBVV95cUxNSVlZa2VqRDgxS2tvYkptTURWMDNEQ0hYYWN0M2FpWURYdXc5S3J0OUFLTDRWWTJ5N1Z5c1dZSmtkYW5BcXdkN2E5TzE0YTFvdEYtdDNYZnVueE",
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiugFBVV95cUxPVkJhdV9RNVBWV21EX3pYd2twcEp6aU9zWFBkUHRuZXVaRTltQ1dWbW0wa010UVlENE1HeFpqVmFXWk5EbVN0SDZFbklFN18tZU0tYlBrVVVObV",
+      "topic": "Rente & Soziales",
+      "title": "Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
+      "source": "Gießener Allgemeine",
+      "feed": "Google News Rente",
+      "date": "2026-12-31T03:05:25.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVkJhdV9RNVBWV21EX3pYd2twcEp6aU9zWFBkUHRuZXVaRTltQ1dWbW0wa010UVlENE1HeFpqVmFXWk5EbVN0SDZFbklFN18tZU0tYlBrVVVObVVEbThpc2ZlY2dSaGJJdTBRdW5vQVJrTmVkWWxvVGJWNy1CV1pyeGdhX3p2WnF1UHppREJuMVlTdW1VNmdEbzBDWHlUWTNFNUVnbXR0SllUUWlPaG5XUWdqWHNnejh5X2c?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEpLbkMzUHRxNEkwbXVheU9lLWZNbjFLcmFCMVI3MGtBR1UzRklZYkxvSlRTNDRoTXhJVU5EelRpalNSV29UNVh1NzdsNktuRl9pbC1aa2JvSX",
       "topic": "Rente & Soziales",
       "title": "Jahreswechsel: Rente, Mindestlohn und was sich 2027 im Geldbeutel ändert",
-      "source": "Augsburger Allgemeine",
+      "source": "Der Tagesspiegel",
       "feed": "Google News Rente",
-      "date": "2026-12-31T03:00:36.000Z",
+      "date": "2026-12-31T03:05:10.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNSVlZa2VqRDgxS2tvYkptTURWMDNEQ0hYYWN0M2FpWURYdXc5S3J0OUFLTDRWWTJ5N1Z5c1dZSmtkYW5BcXdkN2E5TzE0YTFvdEYtdDNYZnVueEVCMDdaQTFENnhhZUhHd29GNWRIUmhpa2QyeGRUR2IxbHFyUlR4cnl4clRqa0EwRUlWZzN1WmJpamlIRy1UZlJJc01YRmhkMm44TWx4ekxNQ3ZiTDhFS2M2WkpSNE53ZzRvendmN0lWMFFV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWEpLbkMzUHRxNEkwbXVheU9lLWZNbjFLcmFCMVI3MGtBR1UzRklZYkxvSlRTNDRoTXhJVU5EelRpalNSV29UNVh1NzdsNktuRl9pbC1aa2JvSXlIcEdJTjZuX1NwU0lKVG84LWo3NHJaWElabVkyenJ6ZUR5NkloWk9jZW56TkhLZVFJdFo1bS1jWDM2T0oySU1IaFdsY2VrYnVTZHNOcnZuQmUzRjJVT0ZJM3ZwWENkMkZFQ3N4SGNnZw?oc=5",
       "image": ""
     },
     {
@@ -2195,17 +2206,6 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/krankenkassen_zusatzbeitrag_rente-1024x576.jpg"
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcmFvVmlBM21KNUg3ZElGQ25USnEtcWRrMkxNRnA0VEE5cDdmMjRDOGpGY2YyQzRnemtuOGNvdW10NWpLNS1kcVB1ZU16YmNxWDZDNmYzMENmV1",
-      "topic": "Rente & Soziales",
-      "title": "Altersvorsorgedepot, Frühstart- und Kapitalrente: Das erwartet Sie 2027 bei der Rente",
-      "source": "WirtschaftsWoche",
-      "feed": "Google News Rente",
-      "date": "2026-12-30T12:04:40.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcmFvVmlBM21KNUg3ZElGQ25USnEtcWRrMkxNRnA0VEE5cDdmMjRDOGpGY2YyQzRnemtuOGNvdW10NWpLNS1kcVB1ZU16YmNxWDZDNmYzMENmV1Y0S190Z2Q4RzgxQU5xQ251eXVTa0x5TWhxQmRBaG1DYVpDVWlkcHZ5S3lkSlVhQXNJSWtkRUtVQkhMYThBZTFyX3UxcXNTZHlVeGpoUWtJT2ZPUU5Vak82R1h5Sms0a2ZKQ0dtTGthY1JqNE5rTUhqdnZ5dHEtMlVfVA?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/em-rente-2027-50-euro-mehr-lohn-und-trotzdem-weniger-rentenabzug",
       "topic": "Rente & Soziales",
       "title": "EM-Rente 2027: 50 Euro mehr Lohn und trotzdem weniger Rentenabzug",
@@ -2248,6 +2248,17 @@
       "summary": "Mit einer gesetzlichen Bruttorente von 2.000 Euro im Monat können Rentner auch 2027 unter bestimmten Voraussetzungen ohne Einkommensteuer bleiben. Selbst wer erst im Januar 2027 […] Der Beitrag 2.000 Euro Rente und keine Einkommensteuer zahlen: 3 Beispiele, wi",
       "url": "https://rentenbescheid24.de/2-000-euro-rente-und-keine-einkommensteuer-zahlen-3-beispiele-wie-es-2027-klappen-kann/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/rente-steuern-einkommen-seniorin-freude-1024x576.jpg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/usa-behoerden-druecken-bei-post-quanten-verschluesselung-wegen-ki-funden-aufs-tempo/",
+      "topic": "Digital",
+      "title": "NSA: Erste Verschlüsselungsverfahren sollen wegen KI-Funden sofort raus",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-31T04:00:41.000Z",
+      "summary": "Eigentlich ist zwischen den Jahren ja eher Resteessen angesagt. NSA, CISA, NIST und die Büros der nationalen Geheimdienst- und Cyberdirektoren sehen das offenbar anders und haben... Originalartikel: NSA: Erste Verschlüsselungsverfahren sollen wegen KI-Funden s",
+      "url": "https://stadt-bremerhaven.de/usa-behoerden-druecken-bei-post-quanten-verschluesselung-wegen-ki-funden-aufs-tempo/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/national-security-agency-720x329.webp"
     },
     {
       "id": "Digital:https://www.teltarif.de/nr0/smart-home-smart-display-tablet-diy-anleitung/news/108988.html",
@@ -2567,17 +2578,6 @@
       "summary": "HBOs \"Harry Potter\"-Serie macht aus Schauspieler Nick Frost den Halbriesen Hagrid. Dafür wird keine Magie gebraucht, sondern technische Tricks am Set. Dieser Artikel wurde einsortiert unter TV-Serie / Webserie , Entertainment , HBO , Serien , HBO Max , Harry P",
       "url": "https://www.netzwelt.de/news/222419-harry-potter-keine-magie-genialer-trick-sieht-hagrid-filmen-so-gross-01112024.html",
       "image": "https://img.netzwelt.de/dw400_dh400_sw0_sh0_sx0_sy0_sr1x1_nu0/picture/original/2026/03/harry-potter-erste-staffel-hbo-max-serie-adaptiert--stein-weisen-459720.jpg"
-    },
-    {
-      "id": "Digital:https://www.golem.de/news/keine-eu-genehmigung-pv-branche-befuerchtet-fehlstart-ins-solarjahr-2027-2612-216847.html",
-      "topic": "Digital",
-      "title": "Keine EU-Genehmigung: PV-Branche befürchtet Fehlstart ins Solarjahr 2027",
-      "source": "Golem",
-      "feed": "Golem",
-      "date": "2026-12-30T17:14:02.000Z",
-      "summary": "Die Koalition hat lange um die Reform des EEG gerungen. Nun gibt es noch keine EU-Genehmigung für die neuen Förderregeln für Solarstrom. ( Solarenergie , Politik )",
-      "url": "https://www.golem.de/news/keine-eu-genehmigung-pv-branche-befuerchtet-fehlstart-ins-solarjahr-2027-2612-216847.html",
-      "image": "https://www.golem.de/2612/216847-616433-616431_rc.jpg"
     },
     {
       "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-nova-13-pro-sicherheitspatch-dez-2026-incoming/",
@@ -2910,14 +2910,14 @@
       "image": ""
     },
     {
-      "id": "E-Bike:https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzNZTGF6Z21MYmE3TUtWdGFKem1nOERjd05sR25fdDhZZ2ZCSjNhRy05RUlTVDl5YW83bjhRSndXT0RaakpmOUxQZGZDQzdjLXVMTDBIMWc5SzY3X05RUG5q",
+      "id": "E-Bike:https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXlWM2NxQXpuTThncWFKUFQ5LUFvNDlvTm1Lei1xU0dVWkVVM2JYOG41eW96OEI2X25KMXpoRmp4OFVFV3ladG5weUl6OHlGOEI5U0NtMl9xYjBQV2w5U1p4",
       "topic": "E-Bike",
       "title": "Lieferdienste nach Oktober: Vom E-Moped zum E-Bike",
       "source": "ORF ON",
       "feed": "Google News E-Bike",
       "date": "2026-12-30T18:03:01.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRzNZTGF6Z21MYmE3TUtWdGFKem1nOERjd05sR25fdDhZZ2ZCSjNhRy05RUlTVDl5YW83bjhRSndXT0RaakpmOUxQZGZDQzdjLXVMTDBIMWc5SzY3X05RUG5qbFYzYTllZk9iOEFvTWI2bjlIU1VhUjV0SWtMdldzLWktdjN4LXBfWEZWaXd2bnd1R0NfYUE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOaXlWM2NxQXpuTThncWFKUFQ5LUFvNDlvTm1Lei1xU0dVWkVVM2JYOG41eW96OEI2X25KMXpoRmp4OFVFV3ladG5weUl6OHlGOEI5U0NtMl9xYjBQV2w5U1p4aUxPZ1U3YTlwVG9jazJuNjhobDZtNkJsX3JYaUxTeXVXNnZwWUpKclpGX2g3UE9ZR2w2X0Zfc01vWVdjeThDQllxNEt2WDRoZ1RjV010R21TRnhDVGhQMnh5bg?oc=5",
       "image": ""
     },
     {
@@ -3240,6 +3240,28 @@
       "image": "https://pedelec-elektro-fahrrad.de/wp-content/uploads/2026/12/urwahn-mkt-ka-footage-preorder-softirde-nova-03-nf-1.jpg"
     },
     {
+      "id": "Kochen:https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2RYNmN4d01YZ3BRelpPUUJDOWpnUFNiQVVDdWJibU5qZnBUQmphWVlIY0x6UmZ0b2NMRjdNbVFlMjFndFBPYTloTklTaUZxUkgtSk1hTXM0NnhNeGMyVGI5",
+      "topic": "Kochen",
+      "title": "So kriegen Sie Fasnachtsküchle gebacken: Drei Rezepte für den leckeren Klassiker",
+      "source": "Südkurier",
+      "feed": "Google News Kochen",
+      "date": "2026-12-31T03:29:51.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2RYNmN4d01YZ3BRelpPUUJDOWpnUFNiQVVDdWJibU5qZnBUQmphWVlIY0x6UmZ0b2NMRjdNbVFlMjFndFBPYTloTklTaUZxUkgtSk1hTXM0NnhNeGMyVGI5QUdTcmRVcWNqNW5nZlU1cUpMM0Y1SXlQQUhKRWExajYzYnlJNU9mS1lnMFRTUE9PaEZobnB1RTZn?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Kochen:https://news.google.com/rss/articles/CBMizwFBVV95cUxPMHVaZ1BjalZ3ZGNZanRkRGdYVmItNHF1YjFTUFN5UFpQQVZTeGlNeHRHTjJlTmgtT1RtTjRUcDM4dXdlaGNhX3JhWWp5NXpLZDh4aDczb3FMOGhob0gxTXpf",
+      "topic": "Kochen",
+      "title": "Küchenklassiker der DDR: Steffen Henssler zeigt Rezept zum Nachkochen",
+      "source": "t-online – Hamburg",
+      "feed": "Google News Kochen",
+      "date": "2026-12-31T03:22:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMHVaZ1BjalZ3ZGNZanRkRGdYVmItNHF1YjFTUFN5UFpQQVZTeGlNeHRHTjJlTmgtT1RtTjRUcDM4dXdlaGNhX3JhWWp5NXpLZDh4aDczb3FMOGhob0gxTXpfNFFGVnhLRHNwa3N5OXo0SThISXR6MjBReG9zNGFnWkdRY1piNXRzM1VSNzRfVUlIRGRaaDczWlJ2OUFDWlRPZzlxU2dRekRLeXJrVXFKSEo3X2t1SW00TmdrUEdfMFlyZWhDdHNVTVFoNEZySFk?oc=5",
+      "image": ""
+    },
+    {
       "id": "Kochen:https://news.google.com/rss/articles/CBMihwFBVV95cUxOcEJxdUcydGd5Umh6LUlBWjF3cDR1ZWxJN0NMMTZUcW80ZmN0Rjc4MTRjNWw4eC10QTNPRmdYTE1YMDhsZWZscFpxMFBUWGNYb2lQbG1PbjVZMm5iOGJzQkg2",
       "topic": "Kochen",
       "title": "Die 13 besten Marmorkuchen-Rezepte: Klassikern und neue Backideen",
@@ -3248,28 +3270,6 @@
       "date": "2026-12-30T22:07:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOcEJxdUcydGd5Umh6LUlBWjF3cDR1ZWxJN0NMMTZUcW80ZmN0Rjc4MTRjNWw4eC10QTNPRmdYTE1YMDhsZWZscFpxMFBUWGNYb2lQbG1PbjVZMm5iOGJzQkg2aGZlS0xtQkszS0g2U0k5Ymw4X05qTW5oQ2RmanhuLXZsMF82Y00?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OUncwWWlydnMyclBjZlpRbzE4UE52T0xmXzZpNnlSYjRqQ1NHbnNDUkQ0cm1LUHhIWmpyTHNWLWtJUzBIcTNkVXZtWEowUjFBS0cyN3Ntc3h4MVNOYkUxd3RR",
-      "topic": "Kochen",
-      "title": "Italienische Rezepte-Quiz – 10 Bilderfragen",
-      "source": "italien.news",
-      "feed": "Google News Kochen",
-      "date": "2026-12-30T17:16:17.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5OUncwWWlydnMyclBjZlpRbzE4UE52T0xmXzZpNnlSYjRqQ1NHbnNDUkQ0cm1LUHhIWmpyTHNWLWtJUzBIcTNkVXZtWEowUjFBS0cyN3Ntc3h4MVNOYkUxd3RR?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Kochen:https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUNQRGZLQTlmRHFMRlpnUzdzQ0k4a2Zua1ZVRkxtUU50ckRMcHFoQnRxQkZVREZZaU10Z211a25PWDBmRDZmWFZoOG9xWWdKWDZOQnNMeEZGT251RDVVSU5q",
-      "topic": "Kochen",
-      "title": "Dota 2 Midway of Madness: Alle 26 Antik-Item-Rezepte",
-      "source": "games.gg",
-      "feed": "Google News Kochen",
-      "date": "2026-12-30T16:39:25.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNaUNQRGZLQTlmRHFMRlpnUzdzQ0k4a2Zua1ZVRkxtUU50ckRMcHFoQnRxQkZVREZZaU10Z211a25PWDBmRDZmWFZoOG9xWWdKWDZOQnNMeEZGT251RDVVSU5qSVVwbVVha1dBVC1XMUpaNnlVNGg5TFpYcGtDbkV2ZTk0S3U3U2pRTzVDaVFHOE9MX0toR0IyM2c5NU9sUGNnWmc?oc=5",
       "image": ""
     },
     {
@@ -3994,7 +3994,7 @@
       "feed": "Kita Verpflegung",
       "date": "2026-12-30T19:21:22.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUM4UGJLRlZJOVV4SlIzYk15amZqdVBUT2V1WTIwLU5Ga09sSkN0NV9HMHJsYkU2RHVEQjhDMzZsN1U4aGllYmxVWG0tODl1cjhmY2llaHhNNEV1bm4xTkYwSXZVT05hcWRoU2tCNGxNUDFaOGxnODBsYUFEanhWYWlvM0dNbXh6TGtmWnVYNGRfdjVsRTJhQkNMcS1GMHpzT0dTa25US2JrOEp4UVRxdzBZb9IBtgNBVV95cUxNZVBhckhCRmJlNGFDQUxKYWJNdXpuT1ZPMzVIYUtYZWRtbmlfcG9iOWQxWGhNa1Q4TkZPMU5fd3htREhOVG9pd1UyNXVZT1lUenRQNHFJYXJzbDdlMlQwQUFYOHgwMVZ1VUVlaUZjUVBTS2RwQ1p5YlEwQ0p6dkdnclRtQ3BKSWx0RC1TMW1XUHljY2ZMOWczLVo1RVo4N3ZjdmZDU2p6UzZqQmp0TXRaX2Q3XzMxZ2FaczczTHZCZXpMLWY0RU5YLVBHUWxIT3dFZWpGVmRlMDc4blV6dFU0bGhHRHdUeHU5WFlCN3dWbEZheW9QVXVYUkdvNjc4TjRGYjd3dkU4cXU3QmxQS3RVTUEyd3o4WjhwamU4T09pd1k1RVh3enpEWUhtUHpqMG5tcXdhSUJsUDdWTUIwNmFvUTlDY2QxLXpZNEN2YkFRVVpVbzhscDBldFhZb0o5MG9oY2d3ZHBSbEhZbGN5Y01LOTB3dmJ4X2t2dzhuWFpWQUhQRHF5dUdsSFdHcFBRZjhfcmtHUzlidlNiUEp4NmoyanlCSGttZUNkWkthTmVDU1doNm9aM2c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUM4UGJLRlZJOVV4SlIzYk15amZqdVBUT2V1WTIwLU5Ga09sSkN0NV9HMHJsYkU2RHVEQjhDMzZsN1U4aGllYmxVWG0tODl1cjhmY2llaHhNNEV1bm4xTkYwSXZVT05hcWRoU2tCNGxNUDFaOGxnODBsYUFEanhWYWlvM0dNbXh6TGtmWnVYNGRfdjVsRTJhQkNMcS1GMHpzT0dTa25US2JrOEp4UVRxdzBZb9IBuwFBVV95cUxOdXNMUXhTeDVGN1Nnc3dPYUFVQnh0bXZEMGxGcXJONTY2QW5ObHA1UW1KVExfUVlXWGF4VXdvZ3RhOWMwcTZjTzBSWmdGSVptckdlZUVldmMyRXVCLTBRLXRnSTBaY1Y5cm9tVWFQSXFQVURYd0llSFhlU2xsekNVQ3QtYmdGNnVQVWVLTklfTHBTRnU0NkVGWFpPdkI2Uk1tVzhucWpfRzUyVHRhdGlwZkFaN3hRRVdQWlc4?oc=5",
       "image": ""
     },
     {
@@ -4311,7 +4311,7 @@
       "title": "Home Assistant: Local Web UIs packt die Weboberflächen aus dem Heimnetz ins Smart Home",
       "source": "Caschys Blog",
       "feed": "Google News Smart Home",
-      "date": "2026-12-30T21:30:14.000Z",
+      "date": "2026-12-31T03:21:39.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVHFrWHFRckxZVzJ2bDZWUVVvY3B6WmVxTmZRdVByNHFtZVJBREVSX1A3bHZVYVVHZm5XRFZzeDhONFIzTUVVdU5maTVubDBFeHJkZ3l2ZGFvdzhBYlE5bjdERkR2WUVoa3hlVG1xM29MamVhUnpqQy1jMGpoazIyb0JqUkludnV2c2pDN0UtTk53MlYtMmJvNGVVQmdqQ0pjYXJfLXRJRi1oaXVWejJvSjF1cGJIVUU?oc=5",
       "image": ""
@@ -4724,6 +4724,17 @@
       "image": ""
     },
     {
+      "id": "Android Auto:https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUUdYU0hTd29WRUhuVnZLMDZmaE81a2I1aWw4U1NRMU5UdTlGR3ZyMGRuUEVFaDRUV3FFWGdGY0VtOXVEcDZleWhzcjNWOVh0aEpoVExucGw0c2UwbU",
+      "topic": "Android Auto",
+      "title": "Android Auto im F10 über USB im Handschuhfach (evtl wlan dongle) mittels Software von github",
+      "source": "Motor-Talk",
+      "feed": "Google News Android Auto",
+      "date": "2026-12-26T22:14:49.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUUdYU0hTd29WRUhuVnZLMDZmaE81a2I1aWw4U1NRMU5UdTlGR3ZyMGRuUEVFaDRUV3FFWGdGY0VtOXVEcDZleWhzcjNWOVh0aEpoVExucGw0c2UwbURnUzJGb2JaU3N1TUQyMndDUTdkeEhrQmo1a0FobmJLR0pVdnlZSVlfVFhMQU0xRUZ2bG5OQ3h5RS1mUWxiQWdqb1FoTENtakNvNE96ZTk4eDFQVmR6empvek00bHZIUldwZ1pIWHhwSEpzeFBFaHExODBndkdKWW9QaTRrTDEyUDFYSEI3VFRMQQ?oc=5",
+      "image": ""
+    },
+    {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMi3AFBVV95cUxPaV81dGpkeV9fcHQzdWlFY2lST2tEbXZxNGFWQThtMDRQRmUtTjIwUXJ5ZHNub0toVnRadTlTUzd0Z1NJLWJpU2NsZnJ1dExmbmt6R1VycmtpRXFBSi",
       "topic": "Android Auto",
       "title": "Android Auto: So könnt ihr das große Update und den neuen Launcher schon jetzt nutzen - einfacher Wechsel",
@@ -4955,17 +4966,6 @@
       "image": ""
     },
     {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNTdsM1ZMX0tHak5sdUtMZ0pkX0ludzYzbUk4X0NyQl9aVDVYV1Y4OHBCWFYzMjdNemhkeEY0bXVNZmE1MWdSRHRLN29xWW1jZ0FlQ1Zxbm9vWlA3X0",
-      "topic": "Android Auto",
-      "title": "Android Auto: Das sind die neuen Widgets für die Auto-Plattform - und so werden sie sich aktivieren lassen",
-      "source": "GoogleWatchBlog",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-20T06:00:03.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNTdsM1ZMX0tHak5sdUtMZ0pkX0ludzYzbUk4X0NyQl9aVDVYV1Y4OHBCWFYzMjdNemhkeEY0bXVNZmE1MWdSRHRLN29xWW1jZ0FlQ1Zxbm9vWlA3X0lkblpGdGllNVdkSHdhX0tGalg3STlrdHd5bUh5UmVzWEJJMU1faDBsN0pHQlpMaF93cUVySmxpejBaZFZaMjdUSzhtcmxOYU9MRGRDdF9lLWFja3MtQ281OEVYU1JBRU5XX2JuNktpS3FoZ2o2XzBBb2I3cFdOR0gweVQ2b0N10gHiAUFVX3lxTFB0T3dDMHhVVExvR2kwdkdvUU9NY1U2RlBJRzNjeE5yWmFxamFyR0U2NDBvaVZWMi1jbTktSGlKZ2htNUF6N1NYRVRac1NyNXlCOGo0eXB0OWpIaWxra241U3gzWEtxWHVkWUp4SzFBNVFEekxEdTJLdWdPT0RyTmQ0dUxMalBaazJjSkNIQTlKRnNjUWszOXhkNGgwX01iWkZEWWs5YTJwcWR4RkExa05qOS1vay1hUV85cHJiVEZhLXkyTWgtM1kzYkJGVDdVejRZbGxGTGpPVTM3TUg4MHJxQ2c?oc=5",
-      "image": ""
-    },
-    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ3Y1b1pIS3AxcjU5YzEtWU55OGlKMTg4Z2VnR3RHV292WHl0Q0JEYk8ya1ZkZUxwc2EyNVVHQ2dfRXJBclVnTVNKZUptRVp5cTh2V0t0MTJuTHZ1ZXVKMVl",
       "topic": "ChatGPT",
       "title": "Milliardenkampf um KI: Warum Anthropic für Microsoft und OpenAI zur Gefahr werden könnte",
@@ -5073,6 +5073,17 @@
       "date": "2026-12-30T12:03:40.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZDJGVFEtY2ZxMFRjQ3g3Q0hUeWpQS0hDNXQ5Y2F0aDlkekg1LVNPYm9WQl9hRU9NT3RYOWlCSlB1Q0RVWmhTUXplMjBKRDh5UXctN0NKaEowR0ozQVFJSWU0a2FQbXdmeWNlVzVOM1g5YVpEdzBHeHNiYzZtd0tJaVdOYjc5bUU4RnljMGZDQlU3LUhBQWxlUHR1RGN3WnNnM0kwSTVvMnY3WnZHMTlQNTVEanJnWUZpR21yMnJScTNJS200c0RPT1hiR2Qwd25fNF9B?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMikwFBVV95cUxPX09wTUd2V1ZOSUhqSVVqUks1MVNwTVlkMFhpYVViaUJMQzA5U1k1TDd5MXIyRHJ4TUxyd0NCWFFjS21NV3hKSE13eF9MeklMTTFTZEpuU1RNb3RJRklPQk0",
+      "topic": "ChatGPT",
+      "title": "SAT.1-Frühstücksfernsehen am Samstag: Auf einen Klick: ChatGPT- Jugendschutz und Kühlschrank-Trick",
+      "source": "Joyn",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T12:01:34.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPX09wTUd2V1ZOSUhqSVVqUks1MVNwTVlkMFhpYVViaUJMQzA5U1k1TDd5MXIyRHJ4TUxyd0NCWFFjS21NV3hKSE13eF9MeklMTTFTZEpuU1RNb3RJRklPQk02RlM4c0lTa1FSQTVrN2syZmxsMDlXREUxQi0zckdQUkw5b2w0RGcxQVdsaTNpbzdnRk0?oc=5",
       "image": ""
     },
     {
@@ -5282,17 +5293,6 @@
       "date": "2026-12-29T10:40:40.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQOWtjMjEzZlNZLTdZTUhXdk52Q0thazNVVG1NUDVyOFc0US0zUUUtSFQ5cjVJVHdaWE0ySS01a0Q3dTFUTmRETGYyZEpObjBwWkg0Q2VsXzAtdnVWRE1XLU43U2RzQllWSG1wV2NrMEY0TFVGcURVbzBQSnVLUkJjRlBnX3BwRlR3UXE4LWxyeVRuOFhxMkE?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2ZwX2JBQ2lBMlo2aHAzejZsXzU4S3FIMUlVM0hLdEtLREREODU1Q0F1OGNCOUVLYWt2SUlUb2VMSGxOUTcyTzRyRGdtWDJ2LTE4cEJmaGZLX2h1bzdvd3p",
-      "topic": "ChatGPT",
-      "title": "Macht ChatGPT uns dumm? Was die Forschung tatsächlich zeigt",
-      "source": "PC Games Hardware",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-29T09:45:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2ZwX2JBQ2lBMlo2aHAzejZsXzU4S3FIMUlVM0hLdEtLREREODU1Q0F1OGNCOUVLYWt2SUlUb2VMSGxOUTcyTzRyRGdtWDJ2LTE4cEJmaGZLX2h1bzdvd3pSLUVibTRmeUVGWWJzb1ZWRHNybjlpRXZBNGQ2bDBxNHc4OWhLZGpuY3hCTVV2SWp1V2lRdE9VakdzTXdnY01HR0Y1OUVWSXdCUWg4YXVNMmZaYmlzSzkzdWNDWFJwWkNLMEE?oc=5",
       "image": ""
     }
   ]
