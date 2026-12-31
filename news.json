@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T18:54:17.463Z",
-  "checkedAt": "2026-12-31T18:54:17.463Z",
+  "generatedAt": "2026-12-31T20:24:21.423Z",
+  "checkedAt": "2026-12-31T20:24:21.423Z",
   "maxPerTopic": 30,
   "totalArticles": 424,
   "topics": [
@@ -35,14 +35,14 @@
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 58,
-          "accepted": 58
+          "entries": 60,
+          "accepted": 60
         },
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 192,
-          "accepted": 190
+          "entries": 195,
+          "accepted": 193
         },
         {
           "name": "n-tv",
@@ -53,14 +53,14 @@
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 167,
-          "accepted": 167
+          "entries": 162,
+          "accepted": 162
         },
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 38,
-          "accepted": 38
+          "entries": 37,
+          "accepted": 37
         },
         {
           "name": "WELT",
@@ -114,14 +114,14 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 68,
-          "accepted": 33
+          "entries": 72,
+          "accepted": 36
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 86
+          "accepted": 87
         }
       ]
     },
@@ -228,7 +228,7 @@
           "name": "Google News Rente",
           "ok": true,
           "entries": 100,
-          "accepted": 98
+          "accepted": 97
         }
       ]
     },
@@ -301,8 +301,8 @@
         {
           "name": "Honor",
           "ok": true,
-          "entries": 38,
-          "accepted": 15
+          "entries": 39,
+          "accepted": 16
         },
         {
           "name": "Huawei",
@@ -351,14 +351,14 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 48
+          "accepted": 51
         }
       ]
     },
     {
       "topic": "Kochen",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Gaumenfreundin",
@@ -398,15 +398,14 @@
         },
         {
           "name": "MakeItSweet",
-          "ok": true,
-          "entries": 20,
-          "accepted": 18
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Google News Kochen",
           "ok": true,
           "entries": 83,
-          "accepted": 63
+          "accepted": 64
         }
       ]
     },
@@ -449,7 +448,7 @@
         {
           "name": "Ninja CREAMi",
           "ok": true,
-          "entries": 28,
+          "entries": 29,
           "accepted": 0
         },
         {
@@ -487,7 +486,7 @@
           "name": "Gastro Fachmedien",
           "ok": true,
           "entries": 100,
-          "accepted": 7
+          "accepted": 9
         },
         {
           "name": "Kita Verpflegung",
@@ -554,7 +553,7 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 43,
+          "entries": 42,
           "accepted": 32
         }
       ]
@@ -592,13 +591,211 @@
           "name": "Google News ChatGPT",
           "ok": true,
           "entries": 100,
-          "accepted": 90
+          "accepted": 91
         }
       ]
     }
   ],
   "sourceBackoffUntil": {},
   "articles": [
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/article6b36a7d55a25007e0a372fc4/raub-drogenhandel-gewalt-hunderte-mutmassliche-straftaeter-keine-abschiebung-kriminelle-grossfa",
+      "topic": "Schlagzeilen",
+      "title": "Hunderte mutmaßliche Straftäter, keine Abschiebung – kriminelle Großfamilien beschäftigen Köln",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-31T20:19:51.000Z",
+      "summary": "Mehr als 200 mutmaßliche Straftäter aus Großfamilien hat die Polizei in Köln im Visier. Gegen einzelne Verdächtige laufen Dutzende Ermittlungsverfahren. Viele sind ausreisepflichtig, dürfen aber weiterhin in Deutschland bleiben.",
+      "url": "https://www.welt.de/politik/deutschland/article6b36a7d55a25007e0a372fc4/raub-drogenhandel-gewalt-hunderte-mutmassliche-straftaeter-keine-abschiebung-kriminelle-grossfamilien-beschaeftigen-koeln.html",
+      "image": "https://images.welt.de/6b36a7d55a25007e0a372fc4/2b4541b7aa1d3b652857c44234e56c33-master/ci23x11-w1200/dpa-com-261219-935-1818785-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=",
+      "topic": "Schlagzeilen",
+      "title": "Krieg gegen die Ukraine: Kyjiw wirft Russland massive Verstöße gegen Neujahrswaffenruhe vor",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-31T20:14:00.000Z",
+      "summary": "Zwischen Russland und der Ukraine sollte über den Jahreswechsel Feuerpause herrschen. Kyjiw spricht allerdings von schweren Angriffen, vor allem mit Drohnen. Dabei sollen drei Menschen ums Leben gekommen sein.",
+      "url": "https://www.spiegel.de/ausland/krieg-gegen-die-ukraine-kyjiw-wirft-russland-massive-verstoesse-gegen-neujahrswaffenruhe-vor-a-f40f1043-2d33-4139-adf2-2d7a0b05fd03#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/f9cf065c-2e08-4949-ab62-1b9521516174_w520_r2.08_fpx62_fpy55.01.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester - Das Jahr 2027 hat begonnen - zunächst etwa in Neuseeland",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T20:13:38.000Z",
+      "summary": "Nach und nach begrüßen Milliarden Menschen rund um die Welt heute das neue Jahr. Im Atoll Kiritimati hatte 2027 bereits um elf Uhr unserer Zeit begonnen. Es folgte um 12 Uhr Neuseeland.",
+      "url": "https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
+      "image": "https://bilder.deutschlandfunk.de/51/b8/2a/62/51b82a62-9f79-4683-be43-1a9e475939b4/neujahr-sydney-100-1280x1280.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/silvesterfeiern-zu-2027-weltweit-grosse-feier-am-brandenburger-tor-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester - Silvesterfeiern zu 2027 weltweit - große Feier am Brandenburger Tor",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T20:13:38.000Z",
+      "summary": "Am Brandenburger Tor in Berlin beginnt zur Stunde die große Silvesterparty.",
+      "url": "https://www.deutschlandfunk.de/silvesterfeiern-zu-2027-weltweit-grosse-feier-am-brandenburger-tor-102.html",
+      "image": "https://bilder.deutschlandfunk.de/29/ad/43/26/29ad4326-e5ae-4820-8430-26b5b197c01b/silvester-handy-datenvolumen-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T20:13:38.000Z",
+      "summary": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten Neujahrsansprache. Der Kanzler mahnte i",
+      "url": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
+      "image": "https://bilder.deutschlandfunk.de/1a/d0/1f/9a/1ad01f9a-e552-44ad-b017-f0946504793a/bundeskanzler-merz-neujahrsansprache-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/papst-ruft-zum-jahresende-zu-perspektivwechsel-auf-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Vatikan - Papst ruft zum Jahresende zu Perspektivwechsel auf",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2026-12-31T20:13:38.000Z",
+      "summary": "Papst Leo XIV. hat zum Jahresende zu einem Perspektivwechsel aufgerufen.",
+      "url": "https://www.deutschlandfunk.de/papst-ruft-zum-jahresende-zu-perspektivwechsel-auf-100.html",
+      "image": "https://bilder.deutschlandfunk.de/0e/ce/30/04/0ece3004-8008-4f35-af5d-41830b319221/papst-140-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
+      "topic": "Schlagzeilen",
+      "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-31T20:09:08.000Z",
+      "summary": "Menschen auf der ganzen Welt begrüßen in diesen Stunden das neue Jahr. Zu den Feiern gibt es längst nicht nur Feuerwerk. Vielerorts wird getanzt, gebetet und sogar Sport in ungewöhnlicher Montur gemacht. Die Bilder von Feiern rund um den Globus.",
+      "url": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
+      "image": "https://images.tagesschau.de/image/28987079-5070-4421-aa34-580b4ef4d0ae/AAABoswyYf8/AAABnSSvrFg/16x9-big/polen-silvester-100.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=r",
+      "topic": "Schlagzeilen",
+      "title": "Silvester: Sprit-Probleme bei Berliner Feuerwehr, Männer beim Böllern schwer verletzt – News",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-31T19:58:00.000Z",
+      "summary": "Deutschland feiert Silvester, und das heißt: Es wird geböllert. Kliniken und Notdienste haben sich besonders auf diese Nacht vorbereitet. In Berlin wird das Ende des Tankrabatts zur Herausforderung für die Einsatzkräfte.",
+      "url": "https://www.spiegel.de/panorama/silvester-sprit-probleme-bei-berliner-feuerwehr-maenner-beim-boellern-schwer-verletzt-news-a-959f5b54-958f-4312-8381-45b538106996#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/b8080d61-d53f-4a5f-bf1d-94c44a5e9df6_w520_r2.08_fpx65.35_fpy50.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-aufgrund-des-hohen-ansturms-an-den-tankstellen-berliner-feuerwehr-geht-das-benzin-aus.html",
+      "topic": "Schlagzeilen",
+      "title": "„Aufgrund des hohen Ansturms an den Tankstellen“ – Berliner Feuerwehr geht das Benzin aus",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2026-12-31T19:53:00.000Z",
+      "summary": "Aufgrund des Andrangs tagsüber gibt es am Abend Versorgungsengpässe an den Tankstellen der Hauptstadt. Das bekommt auch Berlins Feuerwehr zu spüren. Mehr zu Silvester im Live-Ticker.",
+      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-aufgrund-des-hohen-ansturms-an-den-tankstellen-berliner-feuerwehr-geht-das-benzin-aus.html",
+      "image": "https://images.welt.de/6b351b735a25007e0a371a4c/d5c185d55029249548fa8dd0c0ec5c68/ci23x11-w1200/dpa-com-261230-935-1838630-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/roma-maedchen-erschossen-ungarn-rassismus-drohung-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Neunjähriges Roma-Mädchen in Ungarn erschossen",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-31T19:50:00.000Z",
+      "summary": "In Ungarn soll ein Mann aus rassistischen Motiven ein neunjähriges Roma-Mädchen aus seiner Nachbarschaft getötet haben. Der Tatverdächtige wurde noch am Tatort festgenommen.",
+      "url": "https://www.zdfheute.de/politik/ausland/roma-maedchen-erschossen-ungarn-rassismus-drohung-100.html",
+      "image": "https://www.zdfheute.de/assets/ungarn-roma-maedchen-getoetet-100~384x216?cb=1798743432598"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-31T19:41:00.000Z",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-31T19:41:00.000Z",
+      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_20_uhr/video-1709154.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau 20:00 Uhr",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-31T19:30:05.000Z",
+      "summary": "Tausende Menschen zur Silvesterfeier vor dem Brandenburger Tor erwartet, Gedenken an Opfer der Brandkatastrophe in Crans Montana vor einem Jahr, Gefangenenaustausch zwischen Russland und der Ukraine während erneuter Waffenruhe, Podestplatz für Anna-Frey Scharf",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709154.html",
+      "image": "https://images.tagesschau.de/image/cb352179-0c8d-4549-8551-b399a7f59f2a/AAABos2Gpn8/AAABnSSvrFg/16x9-big/sendungsbild-1850544.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12464.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau mit Gebärdensprache",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-31T19:27:39.000Z",
+      "summary": "tagesschau mit Gebärdensprache",
+      "url": "https://www.tagesschau.de/tagesschau_mit_gebaerdensprache/tsg-12464.html",
+      "image": "https://images.tagesschau.de/image/81557d16-7cd7-40b1-a342-5bb4332edad4/AAABos2R1E0/AAABnSSvrFg/16x9-big/sendungsbild-1850546.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/rhein-main/frankfurt-etwa-100-teilnehmer-bei-gen-z-regelt-demo-an-silvester-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+      "topic": "Schlagzeilen",
+      "title": "Rhein-Main-Liveblog: Frankfurt: Etwa 100 Teilnehmer bei „Gen Z regelt“-Demo an Silvester",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-31T19:26:45.000Z",
+      "summary": "Was ist los in Frankfurt & Hessen? Lesen Sie aktuelle News & Nachrichten im News-Ticker von heute ► Was heute wichtig ist, erfahren Sie bei der F.A.Z.",
+      "url": "https://www.faz.net/aktuell/rhein-main/frankfurt-etwa-100-teilnehmer-bei-gen-z-regelt-demo-an-silvester-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
+      "image": "https://media0.faz.net/image/0bf8f55991d7/w8256h4644x0y860/5138d53a-71dc-466f-a046-85da4ecf56fa-_1VL8243.jpg/nach-einer-kundgebung-am-willy.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Vermutlich mindestens 65 Tote nach Lawinen-Abgang in Kaschmir",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2026-12-31T19:18:26.000Z",
+      "summary": "Schwere Schneefälle haben im indisch kontrollierten Teil Kaschmirs ganze Ortschaften von der Außenwelt abgeschnitten. Im Gurez-Tal verschüttete eine Lawine ein Dorf. Die Behörden gehen davon aus, dass mindestens 65 Menschen starben.",
+      "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html",
+      "image": "https://images.tagesschau.de/image/5a80eefe-b5ce-4924-8a7f-7ec67d2104be/AAABosyawUo/AAABnSSvrFg/16x9-big/kaschmir-lawine-102.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359",
+      "topic": "Schlagzeilen",
+      "title": "Drohnenshowpilot werden: Jonas Kern erzählt, wie aus einer Silvesteridee ein Unternehmen entstand",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2026-12-31T19:06:00.000Z",
+      "summary": "Jonas Kern programmiert Lichtshows mit Drohnen und bringt Menschen zum Staunen. Hier erzählt er, wie aus einer spontanen Silvesteridee sein eigenes Unternehmen wurde.",
+      "url": "https://www.spiegel.de/karriere/drohnenshowpilot-werden-jonas-kern-erzaehlt-wie-aus-einer-silvesteridee-ein-unternehmen-entstand-a-32e4610f-a4a0-4390-b7e5-e6b15fa14359#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/c7bb2b51-0524-4936-8e46-400dfde8f52e_w520_r2.08_fpx55_fpy22.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/video/panorama-tuerkei-busunglueck-tote-video-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Viele Tote bei Busunglück in der Türkei",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2026-12-31T19:01:19.000Z",
+      "summary": "Im Osten der Türkei sind bei einem Busunglück 23 Menschen gestorben und 25 verletzt worden.",
+      "url": "https://www.zdfheute.de/video/panorama-tuerkei-busunglueck-tote-video-100.html",
+      "image": "https://www.zdfheute.de/assets/tuerkei-busunglueck-tote-100~384x216?cb=1798743780616"
+    },
     {
       "id": "Schlagzeilen:https://www.welt.de/politik/deutschland/article6b369d825a25007e0a372f35/summen-ab-35-000-euro-grossspenden-an-parteien-brechen-um-75-prozent-ein-sieger-liegt-weit-vor-",
       "topic": "Schlagzeilen",
@@ -622,20 +819,31 @@
       "image": "https://images.welt.de/6b366376a11b8fcd31850580/0f591a62bd033c0c14b51f907c1a9356-master/ci23x11-w1200/dpa-com-261229-935-1834963-jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-48-aufenthaltsverbote-fuer-silvester-in-hessen-verhaengt-innenminister-fordert-haftstrafen.ht",
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/finanzen/ezb-vor-schwerem-jahr-fuehrungswechsel-inflation-und-frankreichs-schulden-201812419.html",
       "topic": "Schlagzeilen",
-      "title": "48 Aufenthaltsverbote für Silvester in Hessen verhängt – Innenminister fordert Haftstrafen",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T18:46:00.000Z",
-      "summary": "Nach den Halloween-Krawallen in Frankfurt greift Hessen vor Silvester durch. Innenminister Roman Poseck kündigt scharfe Kontrollen an. Zwei Tatverdächtige wurden bereits abgeschoben. Mehr zu Silvester im Live-Ticker.",
-      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-48-aufenthaltsverbote-fuer-silvester-in-hessen-verhaengt-innenminister-fordert-haftstrafen.html",
-      "image": "https://images.welt.de/6b351b735a25007e0a371a4c/924654c76a4669356072675c1790a1eb/ci23x11-w1200/dpa-com-261231-935-1840241-jpg"
+      "title": "Geldpolitik: Der Euro steht vor seinem schwierigsten Test",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-31T18:41:31.000Z",
+      "summary": "Die Europäische Zentralbank bekommt 2027 eine neue Führung. Sie trifft auf eine hohe Inflation. Doch das wird nicht mal ihr größtes Problem.",
+      "url": "https://www.faz.net/aktuell/finanzen/ezb-vor-schwerem-jahr-fuehrungswechsel-inflation-und-frankreichs-schulden-201812419.html",
+      "image": "https://media0.faz.net/image/2afabb5bd9e3/w5921h3331x0y205/12e6d46a-3899-4a5e-9a6c-b94846036f04-201641114_Innenstadt_Nebel_041.jpg/die-euro-skulptur-in-frankfurt.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/ausland/spanien-wie-buergermeister-ihre-sterbenden-doerfer-retten-201781054.html",
+      "topic": "Schlagzeilen",
+      "title": "Landflucht in Spanien: Ein Bäcker auf Rädern, sonst nichts",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2026-12-31T18:38:10.000Z",
+      "summary": "Sogar Lappland ist dichter besiedelt als das bergige Zentrum Spaniens. Findige Bürgermeister versuchen, ihre Dörfer vor dem Aussterben zu bewahren.",
+      "url": "https://www.faz.net/aktuell/politik/ausland/spanien-wie-buergermeister-ihre-sterbenden-doerfer-retten-201781054.html",
+      "image": "https://media0.faz.net/image/ddf9f268518c/w1024h576x0y148/202612/5898a722-6856-45bc-b014-b7727ec8c05c/fast-ausgestorben-blick-ueber.webp"
     },
     {
       "id": "Schlagzeilen:https://www.spiegel.de/ausland/antonio-guterres-verlaesst-uno-ohne-illusionen-ueber-den-zustand-unserer-welt-a-f0945ef5-60dc-46cc-8160-fe3a58216f47#ref=rss",
       "topic": "Schlagzeilen",
-      "title": "Antonio Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt«",
+      "title": "António Guterres verlässt Uno »ohne Illusionen über den Zustand unserer Welt«",
       "source": "DER SPIEGEL",
       "feed": "DER SPIEGEL",
       "date": "2026-12-31T18:36:00.000Z",
@@ -666,116 +874,6 @@
       "image": "https://www.n-tv.de/img/31671881/1797943995/Img_4_3/250/846753_025_gefuelltes%20Hirschcarpaccio_128.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-interessantesten-serienstarts-im-januar-201797655.html",
-      "topic": "Schlagzeilen",
-      "title": "Streamer und Sender: Diese Serien starten im Januar",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T18:31:18.000Z",
-      "summary": "Von der Verfilmung des Cyberpunk-Romans „Neuromancer“ über den Island-Krimi „The Darkness: Tod im Eis“ bis zu „Perfekt zusammen?!“ mit Anke Engelke und Bastian Pastewka: Wichtige Serienstarts im Januar.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/serien/das-sind-die-interessantesten-serienstarts-im-januar-201797655.html",
-      "image": "https://media0.faz.net/image/0d6d55214395/w2785h1567x116y37/202405/43601.0.315990709/sie-kehren-mit-einer-zweiten.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/kolumnen/iranische-autorin-schreibt-letzten-brief-aus-dem-krieg-201811928.html",
-      "topic": "Schlagzeilen",
-      "title": "Brief aus dem Krieg: Ich wünschte, ich würde mich verlieben",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T18:30:05.000Z",
-      "summary": "Fast ein Jahr lang erzählte unsere iranische Autorin unter Pseudonym jede Woche von ihrem Leben mit und aus dem Irankrieg. Nun erscheint ihr Brief zum vorerst letzten Mal.",
-      "url": "https://www.faz.net/aktuell/feuilleton/kolumnen/iranische-autorin-schreibt-letzten-brief-aus-dem-krieg-201811928.html",
-      "image": "https://media0.faz.net/image/a6aa4ff3e602/w6000h3375x0y313/202611/6ce83879-b4b0-4ae8-8855-0959a0219e04/sonnenuntergang-und-smog-ueber.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Wetter Deutschland: Wolken, Temperaturen, Wind und Aussichten",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-31T18:29:46.000Z",
-      "summary": "Das neue Jahr beginnt mit einzelnen Regen- oder Schneeschauern, aber ab Mittag breiten sich von Westen teilweise kräftige Regen- und Schneefälle aus, dabei wird es stürmisch. 0 bis 10 Grad.",
-      "url": "https://www.tagesschau.de/wetter/deutschland/wettervorhersage-deutschland-100.html",
-      "image": "https://images.tagesschau.de/image/e7904a01-0786-494a-996d-b1dfd43b3049/AAABos1Off8/AAABnSSvrFg/16x9-big/teaserbild-124.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b3696e85a25007e0a372ed1/santos-torwart-25-ich-flehte-ihn-an-diogenes-witwe-erhebt-nach-toedlichem-bootsunfall-vorwuerfe-gegen-k",
-      "topic": "Schlagzeilen",
-      "title": "„Ich flehte ihn an“ – Diógenes-Witwe erhebt nach tödlichem Bootsunfall Vorwürfe gegen Kapitän",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T18:29:25.000Z",
-      "summary": "Maria Clara Coutinho verlor bei einem Bootsunglück vor der brasilianischen Küste ihren Ehemann, Santos-Torwart Diógenes, und drei weitere Familienangehörige. Nun erhebt die Witwe schwere Vorwürfe gegen den Kapitän.",
-      "url": "https://www.welt.de/vermischtes/article6b3696e85a25007e0a372ed1/santos-torwart-25-ich-flehte-ihn-an-diogenes-witwe-erhebt-nach-toedlichem-bootsunfall-vorwuerfe-gegen-kapitaen.html",
-      "image": "https://images.welt.de/6b3696e85a25007e0a372ed1/09875e3ddb534591e514dee8ee0a367d-master/ci23x11-w1200/641591029-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/kriminalitaet/allahu-akbar-rufe-in-strassburger-muenster-sorgen-kurzzeitig-fuer-aufruhr-201818135.html",
-      "topic": "Schlagzeilen",
-      "title": "Vorfall an Silvester: Straßburger Münster nach „Allahu Akbar“-Ruf evakuiert",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T18:26:49.000Z",
-      "summary": "Zahlreiche Menschen haben das Straßburger Münster am frühen Nachmittag hastig verlassen, nachdem ein Mann „Allahu Akbar“ rief. Die Polizei nimmt ihn fest.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/kriminalitaet/allahu-akbar-rufe-in-strassburger-muenster-sorgen-kurzzeitig-fuer-aufruhr-201818135.html",
-      "image": "https://media0.faz.net/image/1d381304b125/w5914h3327x0y0/202612/9ce629ae-f652-4b87-b44e-0dc0861b28a1/ein-militaerangehoeriger.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
-      "topic": "Schlagzeilen",
-      "title": "Feiern, Feuerwerk, Traditionen: Die Bilder zum Jahreswechsel 2027",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-31T18:25:21.000Z",
-      "summary": "Menschen auf der ganzen Welt begrüßen in diesen Stunden das neue Jahr. Zu den Feiern gibt es längst nicht nur Feuerwerk. Vielerorts wird getanzt, gebetet und sogar Sport gemacht. Die Bilder von Feiern rund um den Globus.",
-      "url": "https://www.tagesschau.de/multimedia/bilder/jahreswechsel-162.html",
-      "image": "https://images.tagesschau.de/image/4bfd9eed-6dee-4a0e-a183-cabb1e276b6e/AAABoswk1_I/AAABnSSvrFg/16x9-big/silvester-438.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvester - Das Jahr 2027 hat begonnen - zunächst etwa in Neuseeland",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T18:15:18.000Z",
-      "summary": "Nach und nach begrüßen Milliarden Menschen rund um die Welt heute das neue Jahr. Im Atoll Kiritimati hatte 2027 bereits um elf Uhr unserer Zeit begonnen. Es folgten um 12 Uhr Neuseeland und um 14 Uhr ein Teil Australiens. Den Abschluss machen morgen rund um de",
-      "url": "https://www.deutschlandfunk.de/das-jahr-2027-hat-begonnen-zunaechst-etwa-in-neuseeland-100.html",
-      "image": "https://bilder.deutschlandfunk.de/51/b8/2a/62/51b82a62-9f79-4683-be43-1a9e475939b4/neujahr-sydney-100-1280x1280.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T18:15:18.000Z",
-      "summary": "Bundeskanzler Merz dringt darauf, dass die Regierung im neuen Jahr ihren Reformkurs fortsetzt. Andernfalls wäre der Sozialstaat für die nächste Generation nicht mehr bezahlbar, sagte Merz in seiner vorab veröffentlichten Neujahrsansprache. Der Kanzler mahnte i",
-      "url": "https://www.deutschlandfunk.de/merz-wirbt-fuer-zuversicht-und-geduld-koalition-wird-reformkurs-fortsetzen-100.html",
-      "image": "https://bilder.deutschlandfunk.de/1a/d0/1f/9a/1ad01f9a-e552-44ad-b017-f0946504793a/bundeskanzler-merz-neujahrsansprache-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/mindestens-ein-todesopfer-bei-unfaellen-auf-a-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Hagelschauer und Glätte - Mindestens ein Todesopfer bei Unfällen auf A31",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T18:15:18.000Z",
-      "summary": "Hagelschauer und Glätte haben auf der Autobahn 31 in Niedersachsen zu mehreren schweren Unfällen geführt.",
-      "url": "https://www.deutschlandfunk.de/mindestens-ein-todesopfer-bei-unfaellen-auf-a-100.html",
-      "image": "https://bilder.deutschlandfunk.de/8a/45/ff/a4/8a45ffa4-0554-4375-97e7-5d4ac5bb6de9/unfall-102-512x512.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Frankreich - Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T18:15:18.000Z",
-      "summary": "In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.",
-      "url": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html",
-      "image": "https://bilder.deutschlandfunk.de/a6/a3/16/21/a6a31621-3330-4465-8c67-4f9ae1b4a414/hotel-de-matignon-paris-regierungssitz-100-1920x1920.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.n-tv.de/sport/Wintersport/Erschoepfte-Biathletin-Grotian-erklaert-endgueltiges-Saison-Aus-id31692357.html",
       "topic": "Schlagzeilen",
       "title": "Ausführliche Untersuchung: Erschöpfte Biathletin Grotian erklärt endgültiges Saison-Aus",
@@ -798,17 +896,6 @@
       "image": "https://www.n-tv.de/img/31692421/1798742972/Img_4_3/250/606619424.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Unfall auf A31: Mindestens ein Toter bei Unfällen wegen Glätte und Hagel",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-31T18:12:00.000Z",
-      "summary": "Auf der Autobahn 31 im Westen von Niedersachsen ist es wegen der Wetterbedingungen zu mindestens sieben schweren Unfällen gekommen. Eine Person starb. Die Polizei bezeichnet die Lage als chaotisch.",
-      "url": "https://www.spiegel.de/panorama/unfall-auf-a31-mindestens-ein-toter-bei-unfaellen-wegen-glaette-und-hagel-a-2b8d31aa-1115-4c46-8c31-c9464acc3c78#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/10e15d6d-30ef-4c68-bf4b-7938e7bee7f2_w520_r2.08_fpx33.34_fpy50.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-angriff-auf-kuba-cia-widerspricht-trump.html",
       "topic": "Schlagzeilen",
       "title": "USA-News | Angriff auf Kuba: CIA widerspricht Trump",
@@ -818,94 +905,6 @@
       "summary": "Die CIA schätzt Kubas Drohnen nicht als Bedrohung ein. Ein neuer US-Zoll lässt den Preis für ein Metall in die Höhe schießen. Alle Entwicklungen im Newsblog.",
       "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-angriff-auf-kuba-cia-widerspricht-trump.html",
       "image": "https://images.t-online.de/2026/12/d2w6eKTPhtQa/0x30:1557x876/fit-in/1200x0/image.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Aktuelles zum Krieg in der Ukraine",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T18:04:00.000Z",
-      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
-      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
-      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T18:04:00.000Z",
-      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
-      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Vierschanzentournee: Newcomerin Anna-Fay Scharfenberg begeistert mit Rang drei",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-31T18:02:00.000Z",
-      "summary": "Während die deutschen Skisprung-Männer wie Steine vom Himmel fallen, begeistert bei den Frauen Newcomerin Anna-Fay Scharfenberg mit Rang drei an Silvester. Ihr Geheimnis? Ganz viel Spaß und gedrehte Hände.",
-      "url": "https://www.spiegel.de/sport/wintersport/vierschanzentournee-newcomerin-anna-fay-scharfenberg-begeistert-mit-rang-drei-a-386d2349-ec1a-417b-8b54-21fc27f93bb5#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/a19f31d0-ea9a-4776-82d7-32a3184aa031_w520_r2.08_fpx51.34_fpy45.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/sport/Wintersport/DSV-Adler-fliegen-der-Weltspitze-in-Garmisch-deutlich-hinterher-id31692425.html",
-      "topic": "Schlagzeilen",
-      "title": "Quali für Neujahrsspringen: DSV-Adler fliegen der Weltspitze in Garmisch deutlich hinterher",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-31T18:01:53.000Z",
-      "summary": "Die deutschen Skispringer können auch in Garmisch-Partenkirchen bei der Qualifikation für das Neujahrsspringen nicht mit den Top-Athleten mithalten. Olympiasieger Geiger kommt auf Platz 20. Die Favoriten auf den Gesamtsieg liefern sich dagegen einen wilden Sch",
-      "url": "https://www.n-tv.de/sport/Wintersport/DSV-Adler-fliegen-der-Weltspitze-in-Garmisch-deutlich-hinterher-id31692425.html",
-      "image": "https://www.n-tv.de/img/31692423/1798743209/Img_4_3/250/641831326.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/video/panorama-sydyney-neujahr-feuerwerk-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Sydney lässt es krachen und begrüßt 2027",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T17:58:00.000Z",
-      "summary": "Während Deutschland noch auf den Jahreswechsel wartet, hat 2027 in der Südsee, Asien und in Australien bereits begonnen.",
-      "url": "https://www.zdfheute.de/video/panorama-sydyney-neujahr-feuerwerk-100.html",
-      "image": "https://www.zdfheute.de/assets/panorama-sydney-silvester-100~384x216?cb=1798738647676"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html",
-      "topic": "Schlagzeilen",
-      "title": "Unfälle bei Hagelschauern - Toter und Verletzte",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-31T17:52:12.000Z",
-      "summary": "Bei schweren Hagelschauern und Glätte haben sich auf der Autobahn 31 in Niedersachsen am Silvestertag mehrere Verkehrsunfälle ereignet. Etwa 20 Fahrzeuge waren beteiligt, mindestens ein Mensch starb.",
-      "url": "https://www.tagesschau.de/inland/regional/niedersachsen/heftige-hagelschauer-sperrung-der-a31-nach-mehreren-unfaellen-ein-toter,hagel-158.html",
-      "image": "https://images.ndr.de/image/d5055308-0346-4155-b414-899b6a6e9d79/AAABos0LMrk/AAABnSSvrFg/16x9-big/geeste-164.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/sport/video/scharfenberg-104.html",
-      "topic": "Schlagzeilen",
-      "title": "Furioser Sprung: Skispringerin jubelt über Podestplatz",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T17:49:15.000Z",
-      "summary": "Anna-Fay Scharfenberg jubelt nach ihrem zweiten Sprung bei der Vierschanzentournee in Garmisch-Partenkirchen. Da weiß sie noch gar nicht, dass es sie bis aufs Podest gehen wird.",
-      "url": "https://www.zdfheute.de/sport/video/scharfenberg-104.html",
-      "image": "https://www.zdfheute.de/assets/scharfenberg-102~384x216?cb=1798739294380"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Frankreich: Straßburger Münster nach »Allahu Akbar«-Ruf evakuiert",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-31T17:38:00.000Z",
-      "summary": "Ein Mann hat in der Kathedrale Straßburger Münster mit einem »Allahu Akbar«-Ruf für Panik gesorgt. Das Gebäude wurde evakuiert. Erst kurz vorher hatte es einen ähnlichen Vorfall gegeben.",
-      "url": "https://www.spiegel.de/ausland/frankreich-strassburger-muenster-nach-allahu-akbar-ruf-evakuiert-a-378f1531-1b03-43e6-a8ba-633746a5995a#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/39693720-8425-49a1-839a-da375c449c7a_w520_r2.08_fpx33.33_fpy49.99.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/id_101598700/mann-ruft-allahu-akbar-menschen-fluechten-aus-strassburger-muenster.html",
@@ -1049,6 +1048,17 @@
       "summary": "Großbrände, schwere Unfälle und eine Geburt im Rettungswagen: Die Wiesbadener Feuerwehr und der Rettungsdienst waren 2026 bei zahlreichen außergewöhnlichen Einsätzen gefordert.",
       "url": "https://www.merkurist.de/wiesbaden/blaulicht/spektakulaere-rettungsaktion-und-eine-geburt-das-feuerwehr-jahr-2026-in-wiesbaden-art-29925",
       "image": "https://www.merkurist.de/storage/image/2/7/9/1/61972_feuerwehr-symbolbild_teaser-zweier_1GTSpM_rEfmNY.jpg"
+    },
+    {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQnpHa0FQWDRWU0ZOb0tsbEJydHltUU9od29lWTNMaUNXcDdfWHZWUTVYUXRWY0ZGZjJVQ1dWM3ExX19XRzQtTDA1dGdpMUpza1RYN2c0WEVTS3pKTWQ5VWx",
+      "topic": "Lokales",
+      "title": "Wetter Rüdesheim 7 Tage: Vorhersage für die Woche",
+      "source": "wetter.net",
+      "feed": "Rheingau und Walluf",
+      "date": "2026-12-31T06:38:22.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQnpHa0FQWDRWU0ZOb0tsbEJydHltUU9od29lWTNMaUNXcDdfWHZWUTVYUXRWY0ZGZjJVQ1dWM3ExX19XRzQtTDA1dGdpMUpza1RYN2c0WEVTS3pKTWQ5VWxWb1Z0ZkFnMENV?oc=5",
+      "image": ""
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMiiwJBVV95cUxPV0hQU2o1dTBfdkkxZGcwWVlOWHFPOUljaFdBZ0hSX0NpRV9zUnZ3T0U3QWhRZzhBVUlOWkl4TDF6eVJEMHBKOXpYMFZaVVhDUUZUNHpqNG9ELVFZZ2o0ZUc",
@@ -1246,17 +1256,6 @@
       "date": "2026-12-30T10:03:00.000Z",
       "summary": "Aufgrund von Kranarbeiten in der Vorderstraße in Kloppenheim kann die Linie 24 ab Dienstag, 5. Januar, die Haltestelle „Stiegelstraße“ nicht regulär anfahren.",
       "url": "https://www.wiesbaden.de/pressemitteilungen/pressereferat/2026/dezember/umleitung-linie-24-wegen-sperrung-der-vorderstrasse-in-kloppenheim",
-      "image": ""
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OdkhfLXBzN2hybXQzMTdBMzFKNGl4MGV1dk1LelNLNFlKSFpkMXZoUHo4WDJnTGJOdVNMSFZHSk05blVyTFdWVXJzUHlhdUEwN0NrdFNLSmVZcHVyYlRLRHp",
-      "topic": "Lokales",
-      "title": "POL-WI: 15-Jährige aus Wiesbaden vermisst",
-      "source": "Presseportal",
-      "feed": "Wiesbaden",
-      "date": "2026-12-30T09:43:18.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OdkhfLXBzN2hybXQzMTdBMzFKNGl4MGV1dk1LelNLNFlKSFpkMXZoUHo4WDJnTGJOdVNMSFZHSk05blVyTFdWVXJzUHlhdUEwN0NrdFNLSmVZcHVyYlRLRHpMUUQ?oc=5",
       "image": ""
     },
     {
@@ -1925,7 +1924,7 @@
       "title": "Wichtige Änderungen für Millionen Rentner: Das ändert sich 2027 bei der Rente",
       "source": "T-Online",
       "feed": "Google News Rente",
-      "date": "2026-12-31T18:47:35.000Z",
+      "date": "2026-12-31T19:54:32.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQcWNSSWFEUWVZZ1V4MTRwMTFLcF9EZ2pjakRMcHhRdk1ZcWZwd1Z4LVJVRGtmSXRGUE9ETk8yQl9zX2h0MlEwV1pZT0hYcnhzQXZSdUlzSmJhaFBkRGhrTWZSUEhMdDduYmVuQkI0V2ZBeVJBTmc4a2ZQR3JvN3pyZDVHaGlNNkRlanZsaXJMSmRwY2JrQW8tRmZhcXNWMm0xZzZXaGFmT0RuZXF4TjkyeTkwNnJmTWlSWFVnRFVyQzRtOGRDQktuMHR0VUNMdHFnMkdzbVdzSG4tSlVNb0o3OEcwYUU4c2phTDZyc0J4b3VFN1pzd1Bxd01n?oc=5",
       "image": ""
@@ -2096,6 +2095,17 @@
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/11/bundessozialgericht-urteilsspruch.jpeg"
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHNXNy1QT29WLTVaODVaYlBUZVdRLXpnZU9hN294dVgtdWpwWEtzaU4wRFBOWlp4SWQtT2wtVGEtMkNoQ1dENzNvVFhHajZ1NVNYWnp6Y0I0ek",
+      "topic": "Rente & Soziales",
+      "title": "Merz-Neujahrsansprache: Reformen für Wirtschaft, Rente und Pflege – was bedeutet das für den DAX? Wer zahlt den Umbau?",
+      "source": "AktienCheck.de",
+      "feed": "Google News Rente",
+      "date": "2026-12-31T08:13:30.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHNXNy1QT29WLTVaODVaYlBUZVdRLXpnZU9hN294dVgtdWpwWEtzaU4wRFBOWlp4SWQtT2wtVGEtMkNoQ1dENzNvVFhHajZ1NVNYWnp6Y0I0ekloR2NKX3BuandXRnlxRzk4NzRudHdsNWwxVGRrLTAyWDY5QUJQa0EwRnl1TUt6OUl5LWIwdG9hdzJoa24wdE4xY3YtamFabjRkU1JNQjhqUC10?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMizgFBVV95cUxQTnpiaFpXenljcVNQd1NRNjV3S0NQbUtBMUZ3dkVkZzE4U0lEQTNiVjZQeEx0T05NQ3NQRVVkSUM3U2R2MkljSU1xSjJleTRaYWZMWmFDWWExZ2",
       "topic": "Rente & Soziales",
       "title": "Altersvorsorgedepot, Frühstart- und Kapitalrente: Das erwartet Sie bei der Rente",
@@ -2116,17 +2126,6 @@
       "summary": "Ein 56-jähriger Beschäftigter verdient in Altersteilzeit einschließlich Aufstockungsbetrag 791 Euro netto und benötigt ergänzende Leistungen vom … „Bürgergeld: Bundesagentur für Arbeit verrechnet sich um 45 Euro“ weiterlesen Der Beitrag Bürgergeld: Bundesagent",
       "url": "https://www.gegen-hartz.de/news/buergergeld-bundesagentur-fuer-arbeit-verrechnet-sich-um-45-euro",
       "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rechenfehler-ba.jpeg"
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWhXWmloX1BGakhJWjJvVWFjd0lNdmhWNmFHanZucU5veEt5QWdZSFdBLV9pWXRoQVdnSGVGQ2FMUlpMRlJlbld6NTJpd3F2SGRLdHFqQkh5RU",
-      "topic": "Rente & Soziales",
-      "title": "Auch im Ruhestand kann das Finanzamt regelmäßige Zahlungen fordern. Für welche Rentner das gilt",
-      "source": "Joyn",
-      "feed": "Google News Rente",
-      "date": "2026-12-31T07:51:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeWhXWmloX1BGakhJWjJvVWFjd0lNdmhWNmFHanZucU5veEt5QWdZSFdBLV9pWXRoQVdnSGVGQ2FMUlpMRlJlbld6NTJpd3F2SGRLdHFqQkh5RUdFbno1dk44ZjY0OWMxNElaSndnYjFVdlREWm5qUUxNUlVBN1lOQ2RLazhaem1Z?oc=5",
-      "image": ""
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0V6ZzVjVTNheFFGaFJRRFQxbkVjQW03bGRRSFJiQWs2YlNUQldZeXdoZjNWaS03cWRlTHE1M0VIYnhILUhBRGE0Nk5rY1ZHSnNLSUVBcnZOVE",
@@ -2195,6 +2194,17 @@
       "image": ""
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHE1V3JCOEtJTWVNOG10V1NrOFVFRFlabTE2eXV5YTgwR0YwaGdWQ01RYkNkakt1cXUzaU42WFpmbjZVa19TSU15RWpzNnZPdUVRMkFhdU9GMz",
+      "topic": "Rente & Soziales",
+      "title": "Rente: Wie hoch ist sie, wenn man nie gearbeitet hat?",
+      "source": "Main-Post",
+      "feed": "Google News Rente",
+      "date": "2026-12-31T06:22:59.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbHE1V3JCOEtJTWVNOG10V1NrOFVFRFlabTE2eXV5YTgwR0YwaGdWQ01RYkNkakt1cXUzaU42WFpmbjZVa19TSU15RWpzNnZPdUVRMkFhdU9GMzZSbjlGeUs3YXUxa0hKLURkMThTbk1hNmZSU0JlNjFudWhOWlE0UE9GcmFZN0JfY0Zqb2Rib1hPRmZMb3VDeW1ZVVdUMl9tTVkwQw?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMirwFBVV95cUxOUHZJaEhZZzhCbXI2QmlKeldPak15TTRiaFF1bVUtdVloUmhMUzdWRXk0enFLZWpGaXh2WUctV1pfWFdUSkVWQW1oUnRZU1BmVzRocFM4cEFwbk",
       "topic": "Rente & Soziales",
       "title": "Steuern, Rente, Mindestlohn – was sich 2027 im Geldbeutel ändert",
@@ -2214,17 +2224,6 @@
       "date": "2026-12-31T05:56:06.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSmZSVFlqSEV3QlN1M0drYWxiRllLYXNTNkRIVE8yOUZKZXR1MXV3ZzFGaV9KcXA2TzNVd01QMEJQa05XbTRIN082VTlkWl9hYlFwcVYwMWxEcVVFVnp0cUhZUTJ0eEFRc2lyaDA1S1libE9mOW1rNS1TbURPeE9RZzB0RU9QNWZpQThhN0NCdjdYVVFsU1FSYkMtZ2NsUW5YekZaSg?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTNldmVwdGNrWXBHbkVqSVFYWnc4Y0dNVGNaOE1XNWNONjlPR0tELXdyNGNabjl2Rzdyc09NODhJZmhlOHpEZGdQaEh1WXl2bTZiNGlkclFqRn",
-      "topic": "Rente & Soziales",
-      "title": "Rente 2027: Wann ist die Auszahlung? Alle Termine im Überblick",
-      "source": "Main-Post",
-      "feed": "Google News Rente",
-      "date": "2026-12-31T05:37:57.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZTNldmVwdGNrWXBHbkVqSVFYWnc4Y0dNVGNaOE1XNWNONjlPR0tELXdyNGNabjl2Rzdyc09NODhJZmhlOHpEZGdQaEh1WXl2bTZiNGlkclFqRndwYUdlRWZqb0R5RDc5cG5YSXZ6OUNBVFM1eDFTTHdfaEZPMHpBY2VRMkozRDRPQjBkVVlBOXJiTk5qSDIzS24zYURRNERsZVlLREItY2F6ZmExWnhPcjFLb0loZw?oc=5",
       "image": ""
     },
     {
@@ -2248,6 +2247,61 @@
       "summary": "Ein schwerer Fahrradunfall, ein komplizierter Knochenbruch und mehrere Operationen – dennoch erhält ein Versicherter keine Verletztenrente. Das Landessozialgericht Baden-Württemberg bestätigte die ablehnende Entscheidung der Berufsgenossenschaft. […] Der Beitr",
       "url": "https://rentenbescheid24.de/keine-unfallrente-trotz-schwerer-kniefraktur-20-prozent-grenze-nicht-erreicht/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/urteil_rente_unfall_absicherung-1024x576.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Dieser-guenstige-Mini-PC-mit-veralteter-AMD-CPU-schafft-ueber-40-FPS-in-Forza-Horizon-6.1493166.0.html",
+      "topic": "Digital",
+      "title": "Dieser günstige Mini-PC mit veralteter AMD-CPU schafft über 40 FPS in Forza Horizon 6",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-31T20:13:00.000Z",
+      "summary": "Der kürzlich erschienene GMKtec M10 Plus kombiniert einen fast vier Jahre alten AMD Ryzen 7 mit 24GB Arbeitsspeicher. Trotz der älteren Hardware laufen auf dem Mini-PC auch einige recht anspruchsvolle AAA-Spiele, wenn auch mit gewissen Abstrichen.",
+      "url": "https://www.notebookcheck.com/Dieser-guenstige-Mini-PC-mit-veralteter-AMD-CPU-schafft-ueber-40-FPS-in-Forza-Horizon-6.1493166.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/gmktec-m10-plus-amd-ryzen-7-7735hs-radeon-680m-mini-pc-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/toque-alternative-oberflaeche-fuer-den-monsieur-cuisine-bekommt-ki-assistenten/",
+      "topic": "Digital",
+      "title": "Toque: Alternative Oberfläche für den Monsieur Cuisine bekommt KI-Assistenten",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-31T20:00:37.000Z",
+      "summary": "Toque ist ein kostenloser Open-Source-Ersatz für die Original-Oberfläche der Lidl-Küchenmaschine Monsieur Cuisine Connect, läuft direkt auf deren eingebautem Tablet und nutzt weiterhin die offiziellen Lidl-Rezepte. Der... Originalartikel: Toque: Alternative Ob",
+      "url": "https://stadt-bremerhaven.de/toque-alternative-oberflaeche-fuer-den-monsieur-cuisine-bekommt-ki-assistenten/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/kuerbissuppe-720x449.webp"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/Xbox-sagt-Fable-Vertonung-offenbar-wegen-KI-Klausel-ab.1493164.0.html",
+      "topic": "Digital",
+      "title": "Xbox sagt Fable-Vertonung offenbar wegen KI-Klausel ab",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2026-12-31T19:37:00.000Z",
+      "summary": "Fable erscheint ohne französische, kastilisch-spanische und italienische Sprachausgabe. Einem Leak zufolge löste Microsoft die Verträge mit Synchronsprechern auf, die eine Klausel zum Training generativer KI ablehnten. Berichten zufolge ersetzte Xbox auch bei ",
+      "url": "https://www.notebookcheck.com/Xbox-sagt-Fable-Vertonung-offenbar-wegen-KI-Klausel-ab.1493164.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/FableBannerNewest-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/asus-alte-notebooks-muessen-wegen-touchpad-luecke-doch-nicht-in-rente/",
+      "topic": "Digital",
+      "title": "ASUS: Alte Notebooks müssen wegen Touchpad-Lücke doch nicht in Rente",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-31T19:30:23.000Z",
+      "summary": "Kommando zurück. ASUS hat den Supportbeitrag zur Sicherheitslücke im Touchpad-Treiber überarbeitet, Stand ist der 31. Dezember. Vor ein paar Tagen klang das noch so, als sollten... Originalartikel: ASUS: Alte Notebooks müssen wegen Touchpad-Lücke doch nicht in",
+      "url": "https://stadt-bremerhaven.de/asus-alte-notebooks-muessen-wegen-touchpad-luecke-doch-nicht-in-rente/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/01/Asus-Logo-Modern-Design-720x539.jpg"
+    },
+    {
+      "id": "Digital:https://stadt-bremerhaven.de/libreelec-x-cb1-r3-0-0-bringt-neue-oberflaeche-smartphone-fernbedienung-und-neuen-audio-renderer/",
+      "topic": "Digital",
+      "title": "LibreELEC × CB1: R3.0.0 bringt neue Oberfläche, Smartphone-Fernbedienung und neuen Audio-Renderer",
+      "source": "Caschys Blog",
+      "feed": "Caschys Blog",
+      "date": "2026-12-31T19:00:50.000Z",
+      "summary": "Wer sein Wohnzimmer mit Kodi befeuert, kennt vielleicht auch LibreELEC. Das schlanke Linux-System macht im Grunde nur eins, nämlich Kodi starten. LibreELEC × CB1 ist ein... Originalartikel: LibreELEC × CB1: R3.0.0 bringt neue Oberfläche, Smartphone-Fernbedienu",
+      "url": "https://stadt-bremerhaven.de/libreelec-x-cb1-r3-0-0-bringt-neue-oberflaeche-smartphone-fernbedienung-und-neuen-audio-renderer/",
+      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/home-screen-720x405.webp"
     },
     {
       "id": "Digital:https://stadt-bremerhaven.de/android-bekommt-post-quanten-verschluesselung-fuer-netzwerkverbindungen/",
@@ -2523,61 +2577,6 @@
       "summary": "China geht hart gegen Rufschädigung im Netz vor, wenn Elektroautomarken betroffen sind. Der jüngste Fall ist ein großer Erfolg für Xiaomi. Das Urteil markiert den bislang härtesten Schritt Chinas im Kampf gegen gezielte Rufschädigung in der Elektroautobranche.",
       "url": "https://www.notebookcheck.com/Xiaomi-Influencer-muss-nach-inszeniertem-SU7-Crash-ins-Gefaengnis.1493071.0.html",
       "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/SU7-crash-test-video-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.t-online.de/digital/aktuelles/id_100305764/neujahrs-gruesse-fuer-whatsapp-witzige-silvester-sprueche-zum-weiterschicken.html",
-      "topic": "Digital",
-      "title": "Neujahrs-Grüße für WhatsApp: Witzige Silvester-Sprüche zum Weiterschicken",
-      "source": "t-online Digital",
-      "feed": "t-online Digital",
-      "date": "2026-12-31T14:41:55.000Z",
-      "summary": "Neujahr ist die Zeit für WhatsApp-Grüße. Wir zeigen Ihnen Sätze, mit denen Sie Ihre Freunde, Familie und Kollegen zum Schmunzeln bringen.",
-      "url": "https://www.t-online.de/digital/aktuelles/id_100305764/neujahrs-gruesse-fuer-whatsapp-witzige-silvester-sprueche-zum-weiterschicken.html",
-      "image": "https://images.t-online.de/2026/12/nZW4Lih-vnsF/0x293:5600x3150/fit-in/1200x0/goldene-folienballonzahlen-2027-in-einer-horizontalen-reihe-eingerahmt-von-hell-leuchtenden-sternfoermigen-lichterketten-auf-einem-schimmernden-goldenen-glitzerhintergrund-festliche-neujahrsgrusskarte-als-flatlay-golden-foil-balloon-numbers-2027-in-a-horizontal-series-framed-from-bright-shining-star-light-chains-at-a-shimmering-golden-glitter-background-festive-neujahrsgrusskarte-as-flatlay-1102843055.jpg"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/huawei-watchgt7pro-test-skifahren-dolomiten/news/107044.html",
-      "topic": "Digital",
-      "title": "Huawei Watch GT 7 Pro im Skitest: Was die Smartwatch auf der Piste leistet",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-31T14:34:08.000Z",
-      "summary": "Über 112 Kilometer Abfahrt, 45 registrierte Abfahrten und mehr als 3.000 erfasste Schwünge: Wir haben die Huawei Watch GT 7 Pro drei Tage lang in den Dolomiten getestet. Besonders die detaillierte Streckenaufzeichnung hat uns überrascht.",
-      "url": "https://www.teltarif.de/nr0/huawei-watchgt7pro-test-skifahren-dolomiten/news/107044.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw43/huawei-watchgt7pro-test-skifahren-dolomiten-26s.jpg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/2-75-mm-flacher-Laptop-Kuehler-schafft-33-mehr-Abwaerme-ohne-Luefter.1493016.0.html",
-      "topic": "Digital",
-      "title": "2,75 mm flacher Laptop-Kühler schafft 33% mehr Abwärme ohne Lüfter",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2026-12-31T14:32:00.000Z",
-      "summary": "Frore Systems nimmt erneut den klassischen Laptop-Lüfter ins Visier. Der neue AirJet Mini G3 wiegt nur 7 g und führt bis zu 10 W Wärme ab, ganz ohne rotierende Lüfterblätter. Laptops mit dieser Technik sollen auf der CES 2027 vorgestellt werden.",
-      "url": "https://www.notebookcheck.com/2-75-mm-flacher-Laptop-Kuehler-schafft-33-mehr-Abwaerme-ohne-Luefter.1493016.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/frore-airjet-mini-g3-laptop-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/eu-roaming-ab-januar-gibt-es-mehr-datenvolumen-im-ausland/",
-      "topic": "Digital",
-      "title": "EU-Roaming: Ab Januar gibt es mehr Datenvolumen im Ausland",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-31T14:30:30.000Z",
-      "summary": "Zum 1. Januar 2027 gibt es beim EU-Roaming einen kleinen Nachschlag. Der Höchstpreis, den sich die Netzbetreiber untereinander pro Gigabyte berechnen dürfen, sinkt laut EU-Verordnung von... Originalartikel: EU-Roaming: Ab Januar gibt es mehr Datenvolumen im Au",
-      "url": "https://stadt-bremerhaven.de/eu-roaming-ab-januar-gibt-es-mehr-datenvolumen-im-ausland/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/12/smartphone-junge-mann-hand-social-media-720x540.webp"
-    },
-    {
-      "id": "Digital:https://www.teltarif.de/nr0/speicherloesungen-balkonkraftwerke-aliexpress/news/108995.html",
-      "topic": "Digital",
-      "title": "Solarspeicher für Balkonkraftwerke: Ab Mitternacht doppelt sparen",
-      "source": "Teltarif",
-      "feed": "Teltarif",
-      "date": "2026-12-31T14:30:00.000Z",
-      "summary": "Mit einem Speicher lässt sich überschüssiger Solarstrom auch im neuen Jahr besser nutzen, statt ihn ungenutzt ins Netz einzuspeisen. Für die Nachrüstung gibt es verschiedene Lösungen, die sich bei Kapazität, Ausstattung und Kompatibilität unterscheiden.",
-      "url": "https://www.teltarif.de/nr0/speicherloesungen-balkonkraftwerke-aliexpress/news/108995.html",
-      "image": "https://www.teltarif.de/img/arch/2026/kw53/speicherloesungen-balkonkraftwerke-aliexpress-4s.jpg"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiygFBVV95cUxNaUdFektmaHZYSzRXWXpkQ3FoU09tOGFuTERxQl9rOGhJZmpzeWk3aTFzOGtIbHpNdmtFVDQ1Z0k4bVNQS203VWtrZ2xOMnRzak4zRm9hYTJSTFRuOE",
@@ -2915,7 +2914,7 @@
       "title": "Oberbergische Kreispolizeibehörde: Neue Termine für Pedelec-Trainings stehen fest",
       "source": "RP Online",
       "feed": "Google News E-Bike",
-      "date": "2026-12-31T18:38:18.000Z",
+      "date": "2026-12-31T20:08:18.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVl9jX0NZenExdVJqLUpiWURBd1RleTVERjMwaWJZUldqRXFzTU1BQVlid3NfLXZVekJRWFFWMXprN0ltNGRJM3FwLVByTnRrd0RMT1RNRnBtQjctTVlaYk42ZThpdFBpYl9iaUpnRXd5ZzJRd0hTdmdZN3VReDk1VHJWTEdoT2U2RzhLelpGTW5FZ0poM0Z5NzZ1ekNfS1dfUnhpcV9YWWRrWmc?oc=5",
       "image": ""
@@ -3251,6 +3250,17 @@
       "image": "https://www.s-kueche.com/wp-content/uploads/2026/12/baka_d-busk.jpg"
     },
     {
+      "id": "Kochen:https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWmpVMXJab0tNak82ME1BSTgtNnI1VnB3cUtNZGlwV1hiNzFMbmZxc3U5bS0wYTBjRC1WTnJsMDBVM1lieXBRREhTWlVnY1lvcXFnczZERWNwajJVWUJfYTI2",
+      "topic": "Kochen",
+      "title": "Leckere Raclette-Rezepte für Silvester 2026: Fünf Ideen, an die kaum jemand denkt",
+      "source": "Ruhr Nachrichten",
+      "feed": "Google News Kochen",
+      "date": "2026-12-31T06:25:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQWmpVMXJab0tNak82ME1BSTgtNnI1VnB3cUtNZGlwV1hiNzFMbmZxc3U5bS0wYTBjRC1WTnJsMDBVM1lieXBRREhTWlVnY1lvcXFnczZERWNwajJVWUJfYTI2amEzckNsZFljTkFiYmhJcm5nMzNqZnE4dnF3X3J6cl9fT2N1amFrdUNva2tLdjYxejJqSFdWYnJ6Q21Ra1VIaUxSS256QlEzbnRRRkNnRjlUNVlGdzhWdVhrTWdrZ1JEdnJxdEZGbVZpbUlCTTh2ZU9HNGZTdW9scHYxSDIyVkU4amUyUEx2dUxYZGxvRFltQQ?oc=5",
+      "image": ""
+    },
+    {
       "id": "Kochen:https://news.google.com/rss/articles/CBMimgFBVV95cUxPN2RYNmN4d01YZ3BRelpPUUJDOWpnUFNiQVVDdWJibU5qZnBUQmphWVlIY0x6UmZ0b2NMRjdNbVFlMjFndFBPYTloTklTaUZxUkgtSk1hTXM0NnhNeGMyVGI5",
       "topic": "Kochen",
       "title": "So kriegen Sie Fasnachtsküchle gebacken: Drei Rezepte für den leckeren Klassiker",
@@ -3352,7 +3362,8 @@
       "summary": "Cremige Spätzle mit Schinken, Käse, Erbsen und Sahne in 20 Minuten aus einer Pfanne. Einfaches Feierabendgericht mit Supermarkt-Zutaten.",
       "url": "https://makeitsweet.de/spaetzle-mit-schinken-kaese-erbsen-und-sahne-in-der-pfanne/",
       "image": "https://makeitsweet.de/wp-content/uploads/2026/12/Spaetzle-mit-Schinken-Kaese-Erbsen-Sahne-Rezept-Pfannengericht-einfach.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.gaumenfreundin.de/hot-dog-raclette/",
@@ -3580,18 +3591,6 @@
       "summary": "Meine Blätterteig-Tannenbäume mit Schinken und Käse sind herzhaft, festlich und in 35 Minuten fertig. Zwischen den knusprigen Schichten aus fertigem Blätterteig stecken Kräuterfrischkäse, Schinken und Gouda. Obendrauf kommt ein Gouda-Stern, damit sie als Vorsp",
       "url": "https://www.gaumenfreundin.de/blaetterteig-tannenbaeume-schinken-kaese/",
       "image": "https://www.gaumenfreundin.de/wp-content/uploads/2026/12/Blaetterteig-Tannenbaeume.jpg",
-      "recipeCategory": true
-    },
-    {
-      "id": "Kochen:https://www.einfachmalene.de/weihnachts-crunch-popcorn/",
-      "topic": "Kochen",
-      "title": "Weihnachts-Crunch – Popcorn mit weißer Schokolade",
-      "source": "Einfach Malene",
-      "feed": "Einfach Malene",
-      "date": "2026-12-17T18:59:19.000Z",
-      "summary": "Weihnachts-Crunch aus Popcorn, weißer Schokolade, Brezeln und Schokolinsen: ohne Backen, schnell fest und in Tüten ein Geschenk aus der Küche. ------- Der Beitrag Weihnachts-Crunch – Popcorn mit weißer Schokolade stammt vom Blog Einfach Malene .",
-      "url": "https://www.einfachmalene.de/weihnachts-crunch-popcorn/",
-      "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Weihnachts-Crunch-Popcorn-mit-weisser-Schokolade-1-683x1024.jpg",
       "recipeCategory": true
     },
     {
@@ -4084,6 +4083,17 @@
       "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Stand-Budapest.avif"
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMif0FVX3lxTE1kQmR5ZThoOThuWGtURFN4SG5qcmp6VUF1YmZVMU9YQ2dxYUMxM250SmxqRFlWX3A2WjRTYno2ZGs1XzBwUDdvSlU2SDY5WEtUMUhvS2ZSNmxaWW1JR3Z",
+      "topic": "Gastro/Kita",
+      "title": "Studentenjob – (w/m/d) - Gastronomie",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-26T23:33:36.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kQmR5ZThoOThuWGtURFN4SG5qcmp6VUF1YmZVMU9YQ2dxYUMxM250SmxqRFlWX3A2WjRTYno2ZGs1XzBwUDdvSlU2SDY5WEtUMUhvS2ZSNmxaWW1JR3ZpSlJXcHQzT2hHdS1JbEQxd2VrVFNreUpPMnhMSUlPZlk?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/421834/cook-inseln-gourmetreise-zu-fisch-taro-und-kokos-im-suedpazifik/",
       "topic": "Gastro/Kita",
       "title": "Cook-Inseln: Gourmetreise zu Fisch, Taro und Kokos im Südpazifik",
@@ -4150,6 +4160,28 @@
       "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/KatjaBaum.avif"
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMixAFBVV95cUxONFgzU3RTZVg4dS02S2RkNjUxVXNhTTdlLVVHZ2F1cjVNR2JaM2tFNFRxNGxaUVJiOGpGQkItZEdCem84Yk1lWWljTmxXT3ltY0R4MXpJOXlCd1RsbFl",
+      "topic": "Gastro/Kita",
+      "title": "Dormero übernimmt Hotel Metropol",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-22T07:34:15.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxONFgzU3RTZVg4dS02S2RkNjUxVXNhTTdlLVVHZ2F1cjVNR2JaM2tFNFRxNGxaUVJiOGpGQkItZEdCem84Yk1lWWljTmxXT3ltY0R4MXpJOXlCd1RsbFlrWkF2dDJiR3dxZ3lGekpNdE1EaHVJeXV6b09ZT2w1TF93UWxZT1V4ankwYTM4UzYxM3RIVWY2dFRLNlp6czhUTnQ5bTZlRTd4ZTB0U0Y1Y3poV1pyUmNRZEJDSWxTc2lSem1sUm0x?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHdBbTdmdXJEYzgzcl9yM3djUHdSdC11c3BubVNtXzhvOHhYWkt0YnJnSnBJRU43dkh0c2FxazRyMExwWUNaMmN5MExlYW5rOWVsYXpKQ1ladjNIb2E",
+      "topic": "Gastro/Kita",
+      "title": "Kartenzahlung in der Gastronomie: Große regionale Unterschiede",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-22T06:49:40.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHdBbTdmdXJEYzgzcl9yM3djUHdSdC11c3BubVNtXzhvOHhYWkt0YnJnSnBJRU43dkh0c2FxazRyMExwWUNaMmN5MExlYW5rOWVsYXpKQ1ladjNIb2EtNXd0cWdwWjV4bFQ2VERzU2lMRU5mT3FxdGthMExYMC1FLWk2LTh3eWl1cWdKMnZ4QTMxTlBtdGg5TmxBa0hWQmZPM2FtTTVZaUVpMzZZcmNuMVowRmRJeFQ1SzNkbg?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3RKNTVYNmthVFQ0WS16WkxHSlR0SkhhS0VGRzBkNlpUWDg5ZWNoS3lQcmNwY3FZX0VYODhNOUR0RlJxOXJwaDY0MDEwOW9STVRlVzlNWjhGVVVpTzd",
       "topic": "Gastro/Kita",
       "title": "Bad Wörishofen streicht die umstrittene Servicepauschale fürs Kita-Mittagessen",
@@ -4194,6 +4226,17 @@
       "image": ""
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt",
+      "topic": "Gastro/Kita",
+      "title": "Mittenaar prüft Kita-Essen in Bicken und Ballersbach",
+      "source": "Mittelhessen",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-20T21:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt0dzY1N2F6ZGlfTWpyUUlzTzZLM1lhY0tlWkwzOXBySkpuUFJfTW4wQm44LWNXVHZpdGRQLTZzbXFrLV9aaUlUZndsM3RXQ1dIQ21KeVFzOG9TYkdFU0UwXzh5VmZ2N0h3MTM?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEw0ZjRPaVpMd0RaOWlScGNaNlE5VDBUb2JyR1ZtUVhXeGFfNWtUY05nbW5OYzBzVWxOSWZ5cE1ScWZzeHo2clBhcmU3R1dBaW5OcnM4TWF3UFNwMUx",
       "topic": "Gastro/Kita",
       "title": "Vorfall in Winzenheimer Kita: Kinder mit roten Flecken: Kita-Essen war nicht schuld",
@@ -4202,28 +4245,6 @@
       "date": "2026-12-20T11:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEw0ZjRPaVpMd0RaOWlScGNaNlE5VDBUb2JyR1ZtUVhXeGFfNWtUY05nbW5OYzBzVWxOSWZ5cE1ScWZzeHo2clBhcmU3R1dBaW5OcnM4TWF3UFNwMUxhVVZsUjF6TVdlQWllbm5id1NiNkZ6czZOazRBV0JTX0g3SUM5V3Jhb29yaWdudlZ4ekJaeFB5WFpsWFhOcm94eFR2TS1kR0FUOVc2UVFZUVJDSDAzWjd0cXh3ZGxUMzdKMEhMZHdna0pvMXFOWQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt",
-      "topic": "Gastro/Kita",
-      "title": "Mittenaar prüft Kita-Essen in Bicken und Ballersbach",
-      "source": "Mittelhessen",
-      "feed": "Kita Verpflegung",
-      "date": "2026-12-20T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt0dzY1N2F6ZGlfTWpyUUlzTzZLM1lhY0tlWkwzOXBySkpuUFJfTW4wQm44LWNXVHZpdGRQLTZzbXFrLV9aaUlUZndsM3RXQ1dIQ21KeVFzOG9TYkdFU0UwXzh5VmZ2N0h3MTM?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDN",
-      "topic": "Gastro/Kita",
-      "title": "B&B Hotels wird offizieller Hotelpartner der Handball-WM 2027",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-18T10:31:03.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDNlVkUwZldUU0tzLTNMR3hkZkI4WEoyZVk3SFpnRHQwSHFYcC1vb0xqOUhvX0QwZkZlSG1DR1RIWjlIeFZILVFaS3dZenBNdmtZOFF3WXJlTG5aVzlFRVk3bnIyTmhr?oc=5",
       "image": ""
     },
     {
@@ -4290,28 +4311,6 @@
       "date": "2026-12-17T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGhjR0ItYmtFNkhlM2loRWRlWWVXWGhKVjRnVFhKWVdUTkhnd1lmRHFlczR4U3RTNlpad3pwbFhJTlNaM1FUX2hOWjdtbWRRbzUtUzg4U3pLVktySkhoTXlxV2NXaDdDMHZmUDlhN2V3SGNBamZsaGJOR1hfcDlaYnFsQk1mUE5kZ2x0Rw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmN6bFVuSWtnc19hbnBsb1lqOG94NGp5cUtOb1E1NGVfYVlaTXFsVWZNbXlDQ0M5NW9zTEk0UnVVU191bzd5UFJWX3lMbk9qZ1Rwczc0YlhMUkx6ZGN",
-      "topic": "Gastro/Kita",
-      "title": "Prävention: DANK fordert verbindliche Regeln für Werbung, Kita-Essen und Kennzeichnung",
-      "source": "food-monitor",
-      "feed": "Kita Verpflegung",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmN6bFVuSWtnc19hbnBsb1lqOG94NGp5cUtOb1E1NGVfYVlaTXFsVWZNbXlDQ0M5NW9zTEk0UnVVU191bzd5UFJWX3lMbk9qZ1Rwczc0YlhMUkx6ZGN1b3E3NE5EVUlsclRPejJUZ3JrQ0dFcEI3dlVhWDgyZmNrS3hVY2VWVGJVM3dOekZmXzJXRFBydUpHMEtrWHhRaHh2RTA4R3dtcnNYR09TU2pUMWktTEJUczJPUV9hME9fNDA?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnZpMXJocUwxNlUyYm5vSnIwTERISkFCVGFOdjNMUGxwSDA5aEp5SmFiTHR5RnBwZTdfQkY5ekpSUkVVNi1Qam10YkN0Z0F3cmRtNTVXRDJYR1Nhd2Z",
-      "topic": "Gastro/Kita",
-      "title": "Mit 37 Jahren wieder Azubi: Essener Manuel Peplow auf dem Weg zu seinem Traumjob",
-      "source": "WAZ",
-      "feed": "Kita Verpflegung",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnZpMXJocUwxNlUyYm5vSnIwTERISkFCVGFOdjNMUGxwSDA5aEp5SmFiTHR5RnBwZTdfQkY5ekpSUkVVNi1Qam10YkN0Z0F3cmRtNTVXRDJYR1Nhd2ZtVGdIdjA1N0hOdGNUMzFDWWkyUDlyMC1GZGNEb2ZWVzZlak42Y1p6WkpGaWozQWZUVWh0Mm9ZM2NZX2VSZ2tISDc4amp6RUQ3YzA5R19YNTBsNnFRQ0FLRnc0ZkhvR1pvak9WQjlNZk9GSUFrdXFLbzg?oc=5",
       "image": ""
     },
     {
@@ -4975,6 +4974,28 @@
       "image": ""
     },
     {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOGdMNVBnb2hrTmJmaWE5MWM2MmpDTkZYTkswd0FEdTh4YkVmTHlsbjVkSXEwVi1CYS1OY2VlcEJxSnVRZW5NZFBsM1hrQ2xGdXM3YmVWRDdLRmR4eFhtSmZ",
+      "topic": "ChatGPT",
+      "title": "ChatGPT-Störung aktuell: Probleme beim Senden und Empfangen von Nachrichten am Donnerstagabend",
+      "source": "Netzwelt",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-31T20:00:59.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOGdMNVBnb2hrTmJmaWE5MWM2MmpDTkZYTkswd0FEdTh4YkVmTHlsbjVkSXEwVi1CYS1OY2VlcEJxSnVRZW5NZFBsM1hrQ2xGdXM3YmVWRDdLRmR4eFhtSmZ4U2VxcGRiRnBHbVd6aXRZejZPRHFHNGdpQVhmaHIwZmhSZ1FTVjRBWmRyNE5UcHIxS05raTl0blpwcVMydm0zWkJncm1lRmVJMkFvRDlkVFY2bVdBaDRGd0ZYS1dIZkI?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiggFBVV95cUxPZU95OTdHa2JQRjlWYTVLa2xNMjV2R2lYRWVKWXRXN2hVQUdGYnhtczRmbW9fd0NXeDI3ZWxyZWJEUFE5NkVDSWx1bFVISUJJNWdLVEwwNUdaTXVWeXRUQjV",
+      "topic": "ChatGPT",
+      "title": "openai-python v3.77.0 führt Paginierung für Modelllisten ein",
+      "source": "remio",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-31T19:03:12.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZU95OTdHa2JQRjlWYTVLa2xNMjV2R2lYRWVKWXRXN2hVQUdGYnhtczRmbW9fd0NXeDI3ZWxyZWJEUFE5NkVDSWx1bFVISUJJNWdLVEwwNUdaTXVWeXRUQjVZRHdpUmU2bExWakIySGdWT3pYMUwwTkhHbDl4Rkk4MFd3?oc=5",
+      "image": ""
+    },
+    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMi4AFBVV95cUxOcnZpZGJXY192c1dUS3VkQnR5aFhFNWtqd0t0S2ZzMnkxdWNVSTJYb255NS0tbkNsUVNmcmFiaGFIeUdMTDhvQXRGMkx1TC02SmhEQmRWTjdOQ0NuNTlUZmY",
       "topic": "ChatGPT",
       "title": "KI-Glaskugel: Was Siegen laut ChatGPT & Co. 2027 erwartet",
@@ -5280,28 +5301,6 @@
       "date": "2026-12-30T04:08:06.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnRaX1hrQW5RSlU4M3Z1SnBOZFRqbmlJbFVhdV9GeFROQWp5Y3duWG16Xzk2dWVmZ2hhbUxwWktNd3o0X0hOME1Zb2pDZ2RucDJ2ODJhQTY5ajRVclRFZTg1TlRQNTEtTTFQeWlHSkExd3lRV1ptT2ZKZW9FMjZUdWFYeTU?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjJSd0w0Rkh0WTg1RmNkRWJrYVZ0WjBTYi1rOHd2azVpWkhwYmhPY2dPLWV1UFdlMDRiVTJmeEljSldNcTBlMjMwQnpFdmlWTV9nbWp5bG05TTFLQmUtSzN",
-      "topic": "ChatGPT",
-      "title": "Arthur Hayes nennt Anthropic und OpenAI „schlechte Unternehmen“, setzt aber nicht gegen sie",
-      "source": "Yahoo! Finanzen Deutschland",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-30T01:54:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRjJSd0w0Rkh0WTg1RmNkRWJrYVZ0WjBTYi1rOHd2azVpWkhwYmhPY2dPLWV1UFdlMDRiVTJmeEljSldNcTBlMjMwQnpFdmlWTV9nbWp5bG05TTFLQmUtSzN1cEhKRGU4YVBIVXU5MEpxU2dmWUc4aFE4cG5tQmVlZnZiRjdFNzVMamtDc1ZDdUpJYTk4eEE?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RNC16bWhNaW9qZmxiT0J3eTl2OHZlOTBTVS1razNkZHpRaVFmb2t5bnlURHdVVGFJQThyZW5BNFI0c0Qxa3QtdTV4M2NrcUt5alVxVnQtX2ZLWGlUX2ZMUlZ",
-      "topic": "ChatGPT",
-      "title": "arteficial - Warum hat Europa kein ChatGPT? - Die ganze Doku",
-      "source": "ARTE.tv",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-30T00:36:26.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1RNC16bWhNaW9qZmxiT0J3eTl2OHZlOTBTVS1razNkZHpRaVFmb2t5bnlURHdVVGFJQThyZW5BNFI0c0Qxa3QtdTV4M2NrcUt5alVxVnQtX2ZLWGlUX2ZMUlZ0VVk?oc=5",
       "image": ""
     }
   ]
