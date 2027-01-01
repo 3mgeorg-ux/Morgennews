@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-01T18:49:22.302Z",
-  "checkedAt": "2027-01-01T18:49:22.302Z",
+  "generatedAt": "2027-01-01T19:24:38.732Z",
+  "checkedAt": "2027-01-01T19:24:38.732Z",
   "maxPerTopic": 30,
-  "totalArticles": 422,
+  "totalArticles": 420,
   "topics": [
     "Schlagzeilen",
     "Lokales",
@@ -29,38 +29,38 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 51,
-          "accepted": 49
+          "entries": 52,
+          "accepted": 50
         },
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 42,
-          "accepted": 42
+          "entries": 39,
+          "accepted": 39
         },
         {
           "name": "ZDFheute",
           "ok": true,
-          "entries": 160,
-          "accepted": 158
+          "entries": 161,
+          "accepted": 159
         },
         {
           "name": "n-tv",
           "ok": true,
-          "entries": 46,
-          "accepted": 44
+          "entries": 47,
+          "accepted": 45
         },
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 163,
-          "accepted": 163
+          "entries": 164,
+          "accepted": 164
         },
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 31,
-          "accepted": 31
+          "entries": 30,
+          "accepted": 30
         },
         {
           "name": "WELT",
@@ -121,7 +121,7 @@
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 87
+          "accepted": 89
         }
       ]
     },
@@ -134,7 +134,7 @@
           "name": "Tagesschau Politik",
           "ok": true,
           "entries": 49,
-          "accepted": 21
+          "accepted": 22
         },
         {
           "name": "Deutschlandfunk Politik",
@@ -158,7 +158,7 @@
           "name": "COMPACT",
           "ok": true,
           "entries": 10,
-          "accepted": 4
+          "accepted": 3
         },
         {
           "name": "NIUS (Google News)",
@@ -210,7 +210,7 @@
     {
       "topic": "Rente & Soziales",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Rentenbescheid24",
@@ -220,9 +220,8 @@
         },
         {
           "name": "Gegen Hartz",
-          "ok": true,
-          "entries": 24,
-          "accepted": 17
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Google News Rente",
@@ -290,13 +289,12 @@
     {
       "topic": "Honor Huawei",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Huawei Blog",
-          "ok": true,
-          "entries": 10,
-          "accepted": 8
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Honor",
@@ -307,7 +305,7 @@
         {
           "name": "Huawei",
           "ok": true,
-          "entries": 99,
+          "entries": 98,
           "accepted": 62
         }
       ]
@@ -315,7 +313,7 @@
     {
       "topic": "E-Bike",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "wattmoves",
@@ -331,9 +329,8 @@
         },
         {
           "name": "eMTB-News",
-          "ok": true,
-          "entries": 20,
-          "accepted": 11
+          "ok": false,
+          "error": "HTTP 403"
         },
         {
           "name": "Nimms Rad",
@@ -351,14 +348,14 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 44
+          "accepted": 45
         }
       ]
     },
     {
       "topic": "Kochen",
       "count": 30,
-      "failed": 0,
+      "failed": 2,
       "feeds": [
         {
           "name": "Gaumenfreundin",
@@ -368,15 +365,13 @@
         },
         {
           "name": "Einfach Malene",
-          "ok": true,
-          "entries": 10,
-          "accepted": 10
+          "ok": false,
+          "error": "HTTP 415"
         },
         {
           "name": "Emmi kocht einfach",
-          "ok": true,
-          "entries": 10,
-          "accepted": 10
+          "ok": false,
+          "error": "HTTP 415"
         },
         {
           "name": "S-Küche",
@@ -405,8 +400,8 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 94,
-          "accepted": 69
+          "entries": 97,
+          "accepted": 70
         }
       ]
     },
@@ -449,7 +444,7 @@
         {
           "name": "Ninja CREAMi",
           "ok": true,
-          "entries": 27,
+          "entries": 28,
           "accepted": 0
         },
         {
@@ -487,7 +482,7 @@
           "name": "Gastro Fachmedien",
           "ok": true,
           "entries": 100,
-          "accepted": 8
+          "accepted": 12
         },
         {
           "name": "Kita Verpflegung",
@@ -542,7 +537,7 @@
     },
     {
       "topic": "Android Auto",
-      "count": 28,
+      "count": 26,
       "failed": 0,
       "feeds": [
         {
@@ -554,15 +549,15 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 43,
-          "accepted": 28
+          "entries": 42,
+          "accepted": 26
         }
       ]
     },
     {
       "topic": "ChatGPT",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "heise online",
@@ -584,9 +579,8 @@
         },
         {
           "name": "The Decoder",
-          "ok": true,
-          "entries": 10,
-          "accepted": 2
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Google News ChatGPT",
@@ -605,10 +599,175 @@
       "title": "Was Alkoholverzicht dem Körper bringt",
       "source": "ZDFheute",
       "feed": "ZDFheute",
-      "date": "2027-01-01T18:49:20.000Z",
+      "date": "2027-01-01T19:23:47.000Z",
       "summary": "Was Alkoholverzicht dem Körper bringt",
       "url": "https://zdfheute-stories-scroll.zdf.de/gesundheit-alkohol-verzicht-vorteile/index.html",
       "image": "https://www.zdfheute.de/assets/scroll-alkohol-verzicht-100~384x216?cb=1797867736942"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/sport/darts/Martin-Schindler-erreicht-naechsten-Meilenstein-id31694327.html",
+      "topic": "Schlagzeilen",
+      "title": "Als erster Deutscher: Martin Schindler erreicht nächsten Meilenstein",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2027-01-01T19:21:09.000Z",
+      "summary": "Die Darts-Weltmeisterschaften streben seit dem Viertelfinale ohne deutsche Beteiligung dem Finale entgegen. Doch besonders die Leistung von Martin Schindler hallt nach: Der liefert nicht nur einen Neun-Darter ab, sondern wird für seinen Achtelfinaleinzug auch ",
+      "url": "https://www.n-tv.de/sport/darts/Martin-Schindler-erreicht-naechsten-Meilenstein-id31694327.html",
+      "image": "https://www.n-tv.de/img/31681834/1798408040/Img_4_3/250/imago1087552755h.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_20_uhr/ts-82952.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2027-01-01T19:17:47.000Z",
+      "summary": "tagesschau",
+      "url": "https://www.tagesschau.de/tagesschau_20_uhr/ts-82952.html",
+      "image": "https://images.tagesschau.de/image/db576861-aaed-4cca-ab87-e299f328a383/AAABotKvlrg/AAABnSSvrFg/16x9-big/sendungsbild-1850896.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/iran-usa-spannungen-grossbritannien-zieht-botschaftspersonal-aus-iran-ab-a-8f84283d-0880-48d5-b62b-7b51396e1f0f#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Iran-USA-Spannungen: Großbritannien zieht Botschaftspersonal aus Iran ab",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2027-01-01T19:10:00.000Z",
+      "summary": "Wegen wachsender Spannungen zwischen den USA und Iran bringen die Briten Botschaftsmitarbeiter in Sicherheit. Trump hatte kurz zuvor Spekulationen über bevorstehende US-Schläge widersprochen.",
+      "url": "https://www.spiegel.de/ausland/iran-usa-spannungen-grossbritannien-zieht-botschaftspersonal-aus-iran-ab-a-8f84283d-0880-48d5-b62b-7b51396e1f0f#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/5bb796ac-0a71-4536-af39-d418004ea0a9_w520_r2.08_fpx59.32_fpy55.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/kuba-usa-angriff-revolution-trump-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Kubas Führung ruft nach US-Angriff zu Geschlossenheit auf",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2027-01-01T19:05:00.000Z",
+      "summary": "Kubas Führung gibt sich trotz des US-Angriffs zuversichtlich. US-Präsident Trump erwartet, dass die Castro-Familie die Karibikinsel verlässt, und schließt eine Invasion nicht aus.",
+      "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriff-revolution-trump-100.html",
+      "image": "https://www.zdfheute.de/assets/kuba-havanna-us-angriff-100~384x216?cb=1798732312004"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1709484.html",
+      "topic": "Schlagzeilen",
+      "title": "tagesschau in 100 Sekunden",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2027-01-01T19:02:00.000Z",
+      "summary": "tagesschau in 100 Sekunden",
+      "url": "https://www.tagesschau.de/tagesschau_in_100_sekunden/video-1709484.html",
+      "image": "https://images.tagesschau.de/image/fe2f2e0a-44d9-408f-b448-828a5474e77d/AAABotKhRx8/AAABnSSvrFg/16x9-big/sendungsbild-1850886.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2027-01-01T19:00:49.000Z",
+      "summary": "Ein schwerer Sturm hat Frankreich getroffen, 400.000 Haushalte waren zeitweise ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+      "image": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Aktuelles zum Krieg in der Ukraine",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2027-01-01T19:00:00.000Z",
+      "summary": "Seit Februar 2022 führt Russland einen Angriffskrieg gegen die Ukraine, die Kämpfe dauern an. Alle Entwicklungen und Ukraine-News im Liveticker.",
+      "url": "https://www.zdfheute.de/politik/ausland/ukraine-russland-konflikt-blog-102.html",
+      "image": "https://www.zdfheute.de/assets/ukraine-krieg-zerstoerung-nach-russischem-raketenangriff-kiew-100~384x216?cb=1798016471512"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2027-01-01T19:00:00.000Z",
+      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-briten-ziehen-botschaftspersonal-aus-iran-ab-faz-200583539.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog Nahost: Briten ziehen Botschaftspersonal aus Iran ab",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2027-01-01T18:56:56.000Z",
+      "summary": "London begründet Schritt mit Sicherheitslage +++ Trump tritt Spekulationen über mögliche amerikanische Militärschläge gegen Iran entgegen +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-briten-ziehen-botschaftspersonal-aus-iran-ab-faz-200583539.html",
+      "image": "https://media0.faz.net/image/df089342d94f/w3000h1687x0y60/201508/431.0.32738649/die-britische-botschaft-in.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/sport/fussball/arthur-sales-mit-24-jahren-gestorben-fussballprofi-erliegt-verletzungen-accg-201820197.html",
+      "topic": "Schlagzeilen",
+      "title": "Nach Trainingsunfall: Brasilianischer Fußball-Profi gestorben",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2027-01-01T18:55:45.000Z",
+      "summary": "Bei einem Zusammenprall im Training verletzte sich Arthur Sales schwer. Jetzt, rund zwei Wochen später, ist der Spieler der Mamelodi Sundows aus Südafrika verstorben.",
+      "url": "https://www.faz.net/aktuell/sport/fussball/arthur-sales-mit-24-jahren-gestorben-fussballprofi-erliegt-verletzungen-accg-201820197.html",
+      "image": "https://media0.faz.net/image/c48221d21855/w3558h2001x0y0/202612/84b43663-1f6a-45fe-9bf4-f14ad2fbac5a/arthur-sales-rechts-im.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/libanon-unifil-blauhelme-beginnen-geordneten-rueckzug-aus-dem-sueden-a-3b7f8bfb-a3fe-4838-8d5b-2597437cd2c1#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Libanon: Unifil-Blauhelme beginnen geordneten Rückzug aus dem Süden",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2027-01-01T18:54:00.000Z",
+      "summary": "Nach fast 50 Jahren endet der Einsatz der Unifil-Friedenstruppe im Libanon. Die USA hatten darauf gedrängt. Beobachter befürchten nun ein Sicherheitsvakuum im Süden des Landes.",
+      "url": "https://www.spiegel.de/ausland/libanon-unifil-blauhelme-beginnen-geordneten-rueckzug-aus-dem-sueden-a-3b7f8bfb-a3fe-4838-8d5b-2597437cd2c1#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/945b7ee6-d88b-415d-83f5-f3efbc017485_w520_r2.08_fpx38.67_fpy50.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Neujahrsansprachen - Ministerpräsidenten werben für Zusammenhalt und Zuversicht",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T18:49:13.000Z",
+      "summary": "Mehrere Regierungschefs der Bundesländer haben in ihren Neujahrsansprachen zu Zusammenhalt und Zuversicht aufgerufen. Nordrhein-Westfalens Ministerpräsident Wüst hielt seine Rede in einem Kiosk in Gelsenkirchen. Der CDU-Politiker betonte, besonders wünsche er ",
+      "url": "https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-100.html",
+      "image": "https://bilder.deutschlandfunk.de/c3/c3/d6/36/c3c3d636-1c4c-4153-bec9-054acd142e11/hendrik-wuest-neujahrsansprache-gelsenkirchen-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-400-000-haushalte-ohne-strom-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 400.000 Haushalte ohne Strom",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T18:49:13.000Z",
+      "summary": "In Frankreich sind wegen des Sturmtiefs \"Eric\" 400.000 Haushalte ohne Strom.",
+      "url": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-400-000-haushalte-ohne-strom-100.html",
+      "image": "https://bilder.deutschlandfunk.de/a8/dd/aa/00/a8ddaa00-d558-49c1-990e-7d670c833e26/sturm-in-frankreich-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
+      "topic": "Schlagzeilen",
+      "title": "Jahreswechsel - Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T18:49:13.000Z",
+      "summary": "Nach dem Wegfall des sogenannten Tankrabatts sind die Kraftstoffpreise in Deutschland zu Beginn des neuen Jahres wie erwartet spürbar gestiegen.",
+      "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
+      "image": "https://bilder.deutschlandfunk.de/3f/c3/11/64/3fc31164-87da-414a-8a80-275634871c51/tankstelle-neujahr-hamburg-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T18:49:13.000Z",
+      "summary": "Nach dem US-Angriff auf Havanna hat der kubanische Präsident Díaz-Canel in seiner Neujahrsbotschaft die Bürger zu Geschlossenheit aufgerufen. Díaz-Canel sagte, die Einheit sei die Grundlage für die Unabhängigkeit und Souveränität des Landes. Ähnlich äußerte si",
+      "url": "https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-100.html",
+      "image": "https://bilder.deutschlandfunk.de/d0/c0/09/ab/d0c009ab-af7c-4a1c-86cd-27f46e9efa25/diaz-canel-100-1920x1920.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.welt.de/wirtschaft/article6b37ef9b5a25007e0a374358/tief-lotta-400-000-haushalte-in-frankreich-nach-sturm-ohne-strom-orkanartige-boeen-erreichen-deutschland",
@@ -677,39 +836,6 @@
       "image": "https://images.welt.de/6b37ebcb5a25007e0a37431f/a18cfa98361ceaaad012ac74c6bae8cf/ci23x11-w1200/dpa-com-270101-935-1842613-jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Skispringen: Windchaos beim Neujahrsspringen – Wellinger setzt Hoffnungszeichen",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2027-01-01T18:23:00.000Z",
-      "summary": "Der Wind wirbelt die Vierschanzentournee durcheinander: Favorit Domen Prevc stürzt völlig ab, Andreas Wellinger macht Hoffnung. Und ein umstrittener Norweger führt nun die Gesamtwertung an.",
-      "url": "https://www.spiegel.de/sport/wintersport/skispringen-windchaos-beim-neujahrsspringen-wellinger-setzt-hoffnungszeichen-a-d126dc23-03dc-43b0-be23-abde1c807dc4#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/b3c80a86-5a7f-40a5-8e6c-8376289bc670_w520_r2.08_fpx57.34_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/panorama/brandenburg-dienstleister-des-landtags-offenbar-ziel-von-cyberangriff-a-a666e139-8c78-435c-a2d7-c946de14d663#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Brandenburg: Dienstleister des Landtags offenbar Ziel von Cyberangriff",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2027-01-01T18:21:00.000Z",
-      "summary": "Bei einem Dienstleister des Brandenburger Landtags besteht der Verdacht auf einen Cyberangriff. Die Verwaltung trennte Anwendungen vom Netz. Mehrere Bundesländer könnten betroffen sein.",
-      "url": "https://www.spiegel.de/panorama/brandenburg-dienstleister-des-landtags-offenbar-ziel-von-cyberangriff-a-a666e139-8c78-435c-a2d7-c946de14d663#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/675d7226-32b1-4728-a4fe-221689f5b28e_w520_r2.08_fpx26.03_fpy54.98.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/sport/darts-schindler-wm-weltrangliste-order-of-merrit-top-10-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Darts-Weltrangliste: Schindler erster Deutscher in Top Ten",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2027-01-01T18:17:00.000Z",
-      "summary": "Martin Schindler steht als erster deutscher Dartsspieler in den Top Ten der Weltrangliste. Das Aus des Schotten Gary Anderson besiegelte diesen Meilenstein.",
-      "url": "https://www.zdfheute.de/sport/darts-schindler-wm-weltrangliste-order-of-merrit-top-10-100.html",
-      "image": "https://www.zdfheute.de/assets/martin-schindler-116~384x216?cb=1798828588522"
-    },
-    {
       "id": "Schlagzeilen:https://www.n-tv.de/politik/Scholz-wusste-wohl-genau-ueber-Bidens-Geisteszustand-Bescheid-id31694248.html",
       "topic": "Schlagzeilen",
       "title": "\"Energie für nur 30 Minuten\": Scholz wusste wohl genau über Bidens Geisteszustand Bescheid",
@@ -743,28 +869,6 @@
       "image": "https://www.n-tv.de/img/30270298/1769078465/Img_4_3/250/image.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/kaschmir-indien-lawine-tote-vermisste-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Lawine verschüttet Dorf: Suche nach Vermissten läuft",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2027-01-01T17:59:00.000Z",
-      "summary": "Eine gewaltige Lawine hat in Kaschmir ein ganzes Dorf verschüttet. Zahlreiche Menschen kamen ums Leben, weitere werden vermisst. Indiens Rettungskräfte sind im Großeinsatz.",
-      "url": "https://www.zdfheute.de/panorama/kaschmir-indien-lawine-tote-vermisste-100.html",
-      "image": "https://www.zdfheute.de/assets/indien-kaschmir-lavine-evakuierung-100~384x216?cb=1798803716585"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Wetterdienst warnt vor Orkan: Schwerer Sturm zum Jahresstart",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2027-01-01T17:52:00.000Z",
-      "summary": "Das neue Jahr beginnt stürmisch: In Süddeutschland drohen schwere Sturmböen, im Hochschwarzwald und in hohen Alpenlagen sogar ein Orkan. Auch Schnee und Glätte sind angesagt.",
-      "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html",
-      "image": "https://www.zdfheute.de/assets/wetter-wind-bayern-102~384x216?cb=1798812971340"
-    },
-    {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-china-und-russland-sollen-kuba-drohnen-teile-geliefert-haben.html",
       "topic": "Schlagzeilen",
       "title": "USA-News | China und Russland sollen Kuba Drohnen-Teile geliefert haben",
@@ -774,17 +878,6 @@
       "summary": "US-Geheimdienste äußern sich zum Angriff auf Kuba. Trump bestreitet Angriffspläne gegen Iran. Alle Entwicklungen im Newsblog.",
       "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-china-und-russland-sollen-kuba-drohnen-teile-geliefert-haben.html",
       "image": "https://images.t-online.de/2027/01/26CmPMUwlnG2/0x175:2048x1152/fit-in/1200x0/ein-kubanischer-soldat-fuehrt-reporter-durch-eine-verwuestete-werkshalle.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/sport/fussball/Davie-Selke-kehrt-in-die-Bundesliga-zurueck-id31694242.html",
-      "topic": "Schlagzeilen",
-      "title": "Stürmer soll Krisenklub retten: Davie Selke kehrt in die Bundesliga zurück",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2027-01-01T17:47:58.000Z",
-      "summary": "2025 schießt Davie Selke den Hamburger SV zum ersehnten Bundesliga-Aufstieg, doch danach trennen sich die Wege des Torjägers und des Klubs: Der Stürmer wechselt nach fünf Bundesliga-Stationen in die Türkei. Nun kehrt der Angreifer zurück.",
-      "url": "https://www.n-tv.de/sport/fussball/Davie-Selke-kehrt-in-die-Bundesliga-zurueck-id31694242.html",
-      "image": "https://www.n-tv.de/img/5790935/1752267346/Img_4_3/250/image.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/kunst-und-architektur/ausstellung/das-musee-yves-saint-laurent-in-paris-eroeffnet-wieder-accg-201796720.html",
@@ -809,103 +902,15 @@
       "image": "https://images.tagesschau.de/image/ac02217b-99a3-4e76-b8f7-d55ab6a82c8e/AAABotIcIKk/AAABnSSvrFg/16x9-big/crans-montana-gedenken-106.jpg?width=1920"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/ki-hack-bei-google-koennte-ein-gau-sein-201819718.html",
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/id_101582170/uwe-schneidewind-so-blickt-wuppertals-ex-ob-auf-seine-amtszeit-zurueck.html",
       "topic": "Schlagzeilen",
-      "title": "Hackerangriff: Möglicher KI-GAU bei Google",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2027-01-01T17:45:51.000Z",
-      "summary": "Zu Weihnachten gab es einen Hackerangriff auf zwei KI-Modelle von Google. Was dabei erbeutet wurde, verrät der Konzern nicht wirklich. Und das macht die Sache beunruhigend.",
-      "url": "https://www.faz.net/aktuell/feuilleton/medien-und-film/medienpolitik/ki-hack-bei-google-koennte-ein-gau-sein-201819718.html",
-      "image": "https://media0.faz.net/image/855f4143bab0/w4673h2629x0y241/202609/43601.0.2568780021/eine-saeule-mit-der-abkuerzung.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Debatte über Böllerverbot auch zu Neujahr",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2027-01-01T17:38:20.000Z",
-      "summary": "Buntes Feuerwerk und friedliche Feiern, aber auch Verletzungen durch Böller und Angriffe auf Einsatzkräfte - die Silvester-Bilanz fällt gemischt aus. Und auch zu Neujahr wird weiter über ein Böllerverbot diskutiert, das andere Länder haben.",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-feuerwerk-debatte-100.html",
-      "image": "https://images.tagesschau.de/image/a21cba9c-daea-4c68-b304-4cdf32cab6fb/AAABotJUw9A/AAABnSSvrFg/16x9-big/silvester-502.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Neujahrsansprachen - Ministerpräsidenten werben für Zusammenhalt und Zuversicht",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-01T17:31:18.000Z",
-      "summary": "Mehrere Regierungschefs der Bundesländer haben in ihren Neujahrsansprachen zu Zusammenhalt und Zuversicht aufgerufen. Nordrhein-Westfalens Ministerpräsident Wüst hielt seine Rede in einem Kiosk in Gelsenkirchen. Der CDU-Politiker betonte, besonders wünsche er ",
-      "url": "https://www.deutschlandfunk.de/ministerpraesidenten-werben-fuer-zusammenhalt-und-zuversicht-100.html",
-      "image": "https://bilder.deutschlandfunk.de/c3/c3/d6/36/c3c3d636-1c4c-4153-bec9-054acd142e11/hendrik-wuest-neujahrsansprache-gelsenkirchen-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-400-000-haushalte-ohne-strom-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Unwetter - Sturmtief \"Eric\" in Frankreich: 400.000 Haushalte ohne Strom",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-01T17:31:18.000Z",
-      "summary": "In Frankreich sind wegen des Sturmtiefs \"Eric\" 400.000 Haushalte ohne Strom.",
-      "url": "https://www.deutschlandfunk.de/sturmtief-eric-in-frankreich-400-000-haushalte-ohne-strom-100.html",
-      "image": "https://bilder.deutschlandfunk.de/a8/dd/aa/00/a8ddaa00-d558-49c1-990e-7d670c833e26/sturm-in-frankreich-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
-      "topic": "Schlagzeilen",
-      "title": "Jahreswechsel - Ende des Tankrabatts: Spritpreise steigen am 1. Januar wie erwartet um rund 17 Cent",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-01T17:31:18.000Z",
-      "summary": "Nach dem Wegfall des sogenannten Tankrabatts sind die Kraftstoffpreise in Deutschland zu Beginn des neuen Jahres wie erwartet spürbar gestiegen.",
-      "url": "https://www.deutschlandfunk.de/ende-des-tankrabatts-spritpreise-steigen-am-1-januar-wie-erwartet-um-rund-17-cent-104.html",
-      "image": "https://bilder.deutschlandfunk.de/3f/c3/11/64/3fc31164-87da-414a-8a80-275634871c51/tankstelle-neujahr-hamburg-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Kuba - Präsident Diaz-Canel ruft nach US-Angriff zu Geschlossenheit auf",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-01T17:31:18.000Z",
-      "summary": "Nach dem US-Angriff auf Havanna hat der kubanische Präsident Díaz-Canel in seiner Neujahrsbotschaft die Bürger zu Geschlossenheit aufgerufen. Díaz-Canel sagte, die Einheit sei die Grundlage für die Unabhängigkeit und Souveränität des Landes. Ähnlich äußerte si",
-      "url": "https://www.deutschlandfunk.de/praesident-diaz-canel-ruft-nach-us-angriff-zu-geschlossenheit-auf-100.html",
-      "image": "https://bilder.deutschlandfunk.de/d0/c0/09/ab/d0c009ab-af7c-4a1c-86cd-27f46e9efa25/diaz-canel-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/sport/fussball/article6b37d83ea11b8fcd31851b44/arthur-sales-nach-zusammenprall-im-training-profi-stirbt-im-alter-von-24-jahren.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach Zusammenprall im Training – Fußballprofi stirbt im Alter von 24 Jahren",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2027-01-01T17:24:50.000Z",
-      "summary": "Arthur Sales zog sich vor knapp zwei Wochen im Training eine schwere Kopfverletzung zu. Nun hat sein Klub Mamelodi Sundowns den Tod des Stürmers bekannt gegeben.",
-      "url": "https://www.welt.de/sport/fussball/article6b37d83ea11b8fcd31851b44/arthur-sales-nach-zusammenprall-im-training-profi-stirbt-im-alter-von-24-jahren.html",
-      "image": "https://images.welt.de/6b37d83ea11b8fcd31851b44/306d5c94c31c054d817275392377fb39-master/ci23x11-w1200/gettyimages-2309864447-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/ungluecke/scandlines-faehre-laeuft-vor-gedser-auf-grund-rund-290-passagiere-an-bord-accg-201820153.html",
-      "topic": "Schlagzeilen",
-      "title": "Dänemark: Fähre läuft auf dem Weg nach Rostock auf Grund",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2027-01-01T17:22:56.000Z",
-      "summary": "Eine Fahrt über die Ostsee vom dänischen Hafen Gedser nach Rostock endet abrupt, als die Fähre auf Grund läuft. Die Passagiere sitzen eine ganze Weile fest, bevor es weitergeht.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/ungluecke/scandlines-faehre-laeuft-vor-gedser-auf-grund-rund-290-passagiere-an-bord-accg-201820153.html",
-      "image": "https://media0.faz.net/image/3e71fb4c058e/w6000h3375x0y227/202701/c41e606b-554c-430c-9f0a-c55a0d301962/das-faehrschiff-berlin-der.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner",
-      "topic": "Schlagzeilen",
-      "title": "Vierschanzentournee: Hoffnungsschimmer der DSV-Adler beim Windlotto in Garmisch",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2027-01-01T16:54:03.000Z",
-      "summary": "Die bisher so gebeutelten DSV-Adler sind beim Neujahrsspringen in Garmisch-Partenkirchen bei schwierigsten Windbedingungen zurück in die erweiterte Weltspitze geflogen.",
-      "url": "https://www.sportschau.de/wintersport/skispringen/hoffnungsschimmer-der-dsv-adler-beim-windlotto-in-garmisch,vierschanzentournee-weltcup-garmisch-partenkirchen-maenner-100.html",
-      "image": "https://images.sportschau.de/image/eeb5508b-9229-4a05-bfd0-790673846495/AAABotGtml8/AAABnSSvrFg/16x9-big/wellinger-284.jpg?width=1920"
+      "title": "Uwe Schneidewind: So blickt Wuppertals Ex-OB auf seine Amtszeit zurück",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2027-01-01T16:38:26.000Z",
+      "summary": "Ein Wissenschaftler wird ohne politische Vorerfahrung Oberbürgermeister, doch das Machtstreben in der Politik desillusioniert ihn. Uwe Schneidewind berichtet, wie es ihm ergangen ist.",
+      "url": "https://www.t-online.de/nachrichten/deutschland/id_101582170/uwe-schneidewind-so-blickt-wuppertals-ex-ob-auf-seine-amtszeit-zurueck.html",
+      "image": "https://images.t-online.de/2026/12/cHzaMiReS9Vp/0x218:6000x3375/fit-in/1200x0/12-012026-duesseldorf-20-jahre-nach-seinem-tod-wuerdigen-die-johannes-rau-forschungsgemeinschaft-die-nordrhein-westfaelische-akademie-der-wissenschaften-und-der-kuenste-und-die-johannes-rau-gesellschaft-das-wirken-johannes-raus-mit-der-veranstaltung-nordrhein-westfalen-im-wandel-wissenschaft-als-motor-damals-und-heute-strukturwandel-forschung-und-das-erbe-johannes-raus-hier-prof-dr-uwe-schneidewind-wuppertaler-oberbuergermeister-a-d-duesseldorf-nordrhein-westfaelische-akademie-der-wissenschaften-und.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-isw-kiew-zwingt-putin-zu-anpassung-seiner-kriegsziele.html",
@@ -917,17 +922,6 @@
       "summary": "Russlands Geländegewinne im Jahr 2026 sind gering. Muss Putin im Frühjahr Zugeständnisse an Kiew machen? Alle Nachrichten im Newsblog.",
       "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-isw-kiew-zwingt-putin-zu-anpassung-seiner-kriegsziele.html",
       "image": "https://images.t-online.de/2026/12/b4YXu32mC5tI/0x126:1626x915/fit-in/1200x0/image.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599474/briefe-von-konrad-adenauer-kanzler-liebte-fast-50-jahre-juengere-frau.html",
-      "topic": "Schlagzeilen",
-      "title": "Briefe von Konrad Adenauer: Kanzler liebte fast 50 Jahre jüngere Frau",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2027-01-01T14:15:55.000Z",
-      "summary": "Konrad Adenauer kennen die Deutschen vor allem als großen Staatsmann der Nachkriegszeit. Briefe an eine Frau zeigen nun eine andere Seite des Politikers.",
-      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599474/briefe-von-konrad-adenauer-kanzler-liebte-fast-50-jahre-juengere-frau.html",
-      "image": "https://images.t-online.de/2027/01/y8ZWTctjgZTM/0x354:4332x2437/fit-in/1200x0/konrad-adenauer.jpg"
     },
     {
       "id": "Lokales:https://www.merkurist.de/wiesbaden/blaulicht/wiesbadener-verkauft-illegale-boeller-polizei-stoppt-gewerbe-art-29948",
@@ -1117,17 +1111,6 @@
       "image": "https://wiesbadenaktuell.de/wp-content/uploads/2027/01/Feuerwerks-Batterie_Nachbrennen_Wiesbaden_Nacht_01-300x200.jpg"
     },
     {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPbzFycWtlMHN0WWtlOXpBbG1lblk4Qi01S0ZXSWZlcTh5UVFHTXd3Vkd6cGxJRnliYUJMZWVwTlZ1X0g1dHdDWHR3N0p3YTVTUWFZNldLRjhHYUVFWVpmZnR",
-      "topic": "Lokales",
-      "title": "Der Gebrochene Freitag am 26.11.2027 in Wiesbaden",
-      "source": "Rausgegangen",
-      "feed": "Wiesbaden",
-      "date": "2026-12-31T21:52:51.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPbzFycWtlMHN0WWtlOXpBbG1lblk4Qi01S0ZXSWZlcTh5UVFHTXd3Vkd6cGxJRnliYUJMZWVwTlZ1X0g1dHdDWHR3N0p3YTVTUWFZNldLRjhHYUVFWVpmZnRkdW1ncm9o?oc=5",
-      "image": ""
-    },
-    {
       "id": "Lokales:https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmdkWFN6N1hVVFhwZG54eXB0VlNOZWYxQnNvS19JTWtrNjlWeHNPUUp0bl9ySkZLVlpRYTNiODFNN2VDTUNvOGRBOGFGNGFjVHg1TnVpbzd2MlFmT1pIWU5",
       "topic": "Lokales",
       "title": "Wiesbaden: Fahrer streamt mutmaßliches illegales Autorennen",
@@ -1260,9 +1243,31 @@
       "image": ""
     },
     {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdTd2Zm1JMVV5dGRQZUxiaEM2QkNnSnZ5SzkwZjg0LU1NTEVGOEtLTHVmbVlRMWZ3UXFDVGpFZjM1ekp4ZXFwdnBQNU9IZkNocHJQblMyZ2RpZmFWS1FCdXd",
+      "topic": "Lokales",
+      "title": "Uwe Stöver verlässt Wehen Wiesbaden – die Suche nach seiner Nachfolge beginnt",
+      "source": "Liga 3 News",
+      "feed": "Wiesbaden",
+      "date": "2026-12-30T17:54:22.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdTd2Zm1JMVV5dGRQZUxiaEM2QkNnSnZ5SzkwZjg0LU1NTEVGOEtLTHVmbVlRMWZ3UXFDVGpFZjM1ekp4ZXFwdnBQNU9IZkNocHJQblMyZ2RpZmFWS1FCdXdlSEpYaUZlcmtBTnhwRTZTemU1Rm9pQ1V6WEdINFpfNC1tUFlwd1hY0gGOAUFVX3lxTE9DeHcxcWZDQTh0MGloYVJISU5OQnZCQ3NERzBneGtHLTc4ZjJkdnFFUU0zVzZJSkxESE1lakFKQ1I3S01XUFRQQkpDTmQ2ZTZZUUVqRkRKQXFHTkZZWENZNGstSXRuVkdodndqX3dsQlo5UDBHa25fSG1NSmJOeFhrX1RRdl9GbjdGd3k5OXc?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Politik:https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+      "topic": "Politik",
+      "title": "Sturmtief: Stromausfälle in Frankreich - Unwetterwarnungen für Deutschland",
+      "source": "Tagesschau Politik",
+      "feed": "Tagesschau Politik",
+      "date": "2027-01-01T19:00:49.000Z",
+      "summary": "Ein schwerer Sturm hat Frankreich getroffen, 400.000 Haushalte waren zeitweise ohne Strom. Das Sturmtief zog weiter Richtung Süddeutschland. In den Alpen mussten Seilbahnen den Betrieb einstellen, auch die Vierschanzentournee war betroffen.",
+      "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html",
+      "image": "https://images.tagesschau.de/image/5c1ff9f9-5840-4cd3-95f3-c107e1bd5da2/AAABotJc4mY/AAABnSSvrFg/16x9-big/sturm-564.jpg?width=1920"
+    },
+    {
       "id": "Politik:https://nius.de/medien/neujahrsansprache-siegmund-mdr-sendet-einordnung",
       "topic": "Politik",
-      "title": "Betreutes Fernsehen: Neujahrsansprache von AfD-Ministerpräsident wird vom MDR gleich zweimal „eingeordnet“",
+      "title": "Neujahrsansprache von AfD-Ministerpräsident Siegmund wird vom MDR gleich zweimal „eingeordnet“",
       "source": "NIUS",
       "feed": "NIUS",
       "date": "2027-01-01T18:25:36.000Z",
@@ -1566,17 +1571,6 @@
       "summary": "Jeder dritte Erwachsene in Deutschland trinkt so viel Alkohol, dass er oder sie mit gesundheitlichen Folgen rechnen muss. Das Gesundheitsministerium will riskantes Trinkverhalten verringern. Aber wie? Von Nicolas Ecker.",
       "url": "https://www.tagesschau.de/inland/innenpolitik/bundesregierung-alkohol-praevention-100.html",
       "image": "https://images.tagesschau.de/image/496101fa-9a16-4544-a4a1-1a2bfe8aee1d/AAABokrn8zA/AAABnSSvrFg/16x9-big/jugend-alkohol-101.jpg?width=1920"
-    },
-    {
-      "id": "Politik:https://www.compact-online.de/siegmund-effekt-spd-landrat-verlaesst-partei/",
-      "topic": "Politik",
-      "title": "Siegmund-Effekt? SPD-Landrat verlässt Partei",
-      "source": "COMPACT",
-      "feed": "COMPACT",
-      "date": "2026-12-31T08:20:59.000Z",
-      "summary": "Jetzt geht es Schlag auf Schlag: Seitdem Ministerpräsident Ulrich Siegmund sein Amt in Sachsen-Anhalt angetreten hat, kommen die Dinge in Bewegung. Nun ist ein SPD-Landrat aus seiner bisherigen Partei ausgetreten. Aus Protest gegen die Brandmauer. Passend dazu",
-      "url": "https://www.compact-online.de/siegmund-effekt-spd-landrat-verlaesst-partei/",
-      "image": "https://www.compact-online.de/wp-content/uploads/2019/12/SPD_B%C3%BChne-min.jpg"
     },
     {
       "id": "Politik:https://www.n-tv.de/politik/Anwaeltin-soll-US-Diplomaten-in-Peking-umgarnt-haben-id31691422.html",
@@ -1920,6 +1914,17 @@
       "image": "https://www.n-tv.de/img/31691618/1798711504/Img_4_3/250/2026-09-29T212657Z_1932514453_RC28TNAYHWN3_RTRMADP_3_USA-AI-WHITEHOUSE.jpg"
     },
     {
+      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mZ0RxMVJ0VGdkQm1qM2VWaUstSVFPX0ZHMTJnSDZ3Q1VHVXQ3LUNralQ2eXhFLU45cjVGa0E2YlU0U1ZHeGJVTWwwa1hqbFdaZW9XVjgtWWEtQW",
+      "topic": "Rente & Soziales",
+      "title": "Neue private Altersvorsorge: Eine Rente, die stresst",
+      "source": "taz.de",
+      "feed": "Google News Rente",
+      "date": "2027-01-01T18:40:43.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mZ0RxMVJ0VGdkQm1qM2VWaUstSVFPX0ZHMTJnSDZ3Q1VHVXQ3LUNralQ2eXhFLU45cjVGa0E2YlU0U1ZHeGJVTWwwa1hqbFdaZW9XVjgtWWEtQWFzalFsZXVB?oc=5",
+      "image": ""
+    },
+    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xxMWFoU0pILVNmcEZHUGFaMGNUSEI5S1JUUVptQXRwc1pDTGRyWS1EZWlnVlFiVF9EMjRYaHhYVDRiV0RpQS1LbGJVM3d4bXo5NDBRMndrNW",
       "topic": "Rente & Soziales",
       "title": "Mindestlohn und Rente: Wie Arbeitsminister Schweitzer den Jobabbau forciert",
@@ -1931,17 +1936,6 @@
       "image": ""
     },
     {
-      "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mZ0RxMVJ0VGdkQm1qM2VWaUstSVFPX0ZHMTJnSDZ3Q1VHVXQ3LUNralQ2eXhFLU45cjVGa0E2YlU0U1ZHeGJVTWwwa1hqbFdaZW9XVjgtWWEtQW",
-      "topic": "Rente & Soziales",
-      "title": "Neue private Altersvorsorge: Eine Rente, die stresst",
-      "source": "taz.de",
-      "feed": "Google News Rente",
-      "date": "2027-01-01T18:36:17.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9mZ0RxMVJ0VGdkQm1qM2VWaUstSVFPX0ZHMTJnSDZ3Q1VHVXQ3LUNralQ2eXhFLU45cjVGa0E2YlU0U1ZHeGJVTWwwa1hqbFdaZW9XVjgtWWEtQWFzalFsZXVB?oc=5",
-      "image": ""
-    },
-    {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/arbeitslosengeld-vor-der-rente-zwei-jahre-koennen-die-abschlagsfreie-rente-verhindern",
       "topic": "Rente & Soziales",
       "title": "Arbeitslosengeld vor der Rente: Zwei Jahre können die abschlagsfreie Rente verhindern",
@@ -1950,7 +1944,8 @@
       "date": "2027-01-01T18:32:03.000Z",
       "summary": "539 Monate hat die Rentenversicherung bereits für die abschlagsfreie Altersrente anerkannt. Ein einziger Monat fehlt noch, … „Arbeitslosengeld vor der Rente: Zwei Jahre können die abschlagsfreie Rente verhindern“ weiterlesen Der Beitrag Arbeitslosengeld vor de",
       "url": "https://www.gegen-hartz.de/news/arbeitslosengeld-vor-der-rente-zwei-jahre-koennen-die-abschlagsfreie-rente-verhindern",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2027/01/arbeitslosengeld-vor-rente.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2027/01/arbeitslosengeld-vor-rente.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/grundrente-steht-rentner-zu-dennoch-bekommt-er-keinen-cent",
@@ -1961,7 +1956,8 @@
       "date": "2027-01-01T18:21:23.000Z",
       "summary": "Ein ganzes Jahr lang erhielt ein Altersrentner keinen einzigen Cent Grundrentenzuschlag, obwohl ihm dieser nach Auffassung … „Grundrente steht Rentner zu – dennoch bekommt er keinen Cent“ weiterlesen Der Beitrag Grundrente steht Rentner zu – dennoch bekommt er",
       "url": "https://www.gegen-hartz.de/urteile/grundrente-steht-rentner-zu-dennoch-bekommt-er-keinen-cent",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rente-pflegende-angehoerige.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rente-pflegende-angehoerige.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0V6ZzVjVTNheFFGaFJRRFQxbkVjQW03bGRRSFJiQWs2YlNUQldZeXdoZjNWaS03cWRlTHE1M0VIYnhILUhBRGE0Nk5rY1ZHSnNLSUVBcnZOVE",
@@ -1983,7 +1979,8 @@
       "date": "2027-01-01T16:57:28.000Z",
       "summary": "Der erste Rentenzahltag des neuen Jahres wird für manche Rentnerinnen und Rentner eine unangenehme Überraschung bringen: … „Weniger Rente ab Januar 2027: Diese Rentner sind am 29. Januar 2027 betroffen“ weiterlesen Der Beitrag Weniger Rente ab Januar 2027: Die",
       "url": "https://www.gegen-hartz.de/news/weniger-rente-ab-januar-2027-diese-rentner-sind-am-29-januar-2027-betroffen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/steuererklaerung-rentner-digital.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/steuererklaerung-rentner-digital.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMimgFBVV95cUxPZjNTazVvbExLcjdIdVNrajNKbzVaUGR1TWx2NzN1TnVFbnpqWWI0TkJsaWMxVXYwT3dkeWpJR2l6RWU5RjRiNXBhQjM4NGpKazhxVElqZVBick",
@@ -2016,7 +2013,8 @@
       "date": "2027-01-01T15:56:11.000Z",
       "summary": "Die 64-jährige Monika will bis Ende Mai 2027 arbeiten und ab Juni ohne Abschläge in Rente … „Schwerbehinderung verloren: Drei Monate können die frühere Rente retten“ weiterlesen Der Beitrag Schwerbehinderung verloren: Drei Monate können die frühere Rente rette",
       "url": "https://www.gegen-hartz.de/news/schwerbehinderung-verloren-drei-monate-koennen-die-fruehere-rente-retten",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2027/01/schwerbehinderung-verloren-rente.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2027/01/schwerbehinderung-verloren-rente.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUZuTlJMZThhaEtTRV9UYWdxNlZtbTRCTTI2RER2cmlHek9KNjhqOUpkbmVROHVVUlFtRW5rRHNnV2NDcUhCOHdyMmlsNHF2enYzVHNtTmpXV1",
@@ -2035,7 +2033,7 @@
       "title": "Neue Altersvorsorgedepots ab Januar: Kapitalismus bis zur Rente",
       "source": "taz.de",
       "feed": "Google News Rente",
-      "date": "2027-01-01T15:33:45.000Z",
+      "date": "2027-01-01T15:35:33.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YcEd3MUI0MFl1eXhKc3IySFg2X3ZwOUNoZzZnRFNoX0QwUnZ5ZXMzV2FqZ1BFdEotNktxeWpINWI5YlBnbEJ5VFN4TTZFY3lTb0ZwZEtZR1VfTlQyanVhYVE1bmZWdGljaUsxRQ?oc=5",
       "image": ""
@@ -2060,7 +2058,8 @@
       "date": "2027-01-01T14:41:08.000Z",
       "summary": "19,42 Euro zahlte das Jobcenter dem Studenten im Monat. Dann zog er bei seinen Eltern aus … „Bürgergeld: Wegen 19 Euro pro Monat gewinnt Student vor dem Bundessozialgericht“ weiterlesen Der Beitrag Bürgergeld: Wegen 19 Euro pro Monat gewinnt Student vor dem Bu",
       "url": "https://www.gegen-hartz.de/urteile/buergergeld-wegen-19-euro-pro-monat-gewinnt-student-vor-dem-bundessozialgericht",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/student-buergergeld.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/student-buergergeld.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVHRsVlJxYkJqQ1VXS0pZSzhsUFZnUUVUdVlZSFFhN2VVdkUycDY3NVEtQjNSVXhCM2JHOEl3V3ltaFFBLWN0ckdEbDMtTHR5eFZXZ2hlOExJbT",
@@ -2104,7 +2103,8 @@
       "date": "2027-01-01T12:55:22.000Z",
       "summary": "Auf ihre Rente zahlt Helga keine Einkommensteuer. Trotzdem bekommt sie in unserem Rechenbeispiel 100 Euro vom … „GdB 20: Diese Vorteile gibt es schon ohne Schwerbehindertenausweis“ weiterlesen Der Beitrag GdB 20: Diese Vorteile gibt es schon ohne Schwerbehinde",
       "url": "https://www.gegen-hartz.de/news/gdb-20-diese-vorteile-gibt-es-schon-ohne-schwerbehindertenausweis",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2027/01/gdb-20-vorteile-schwerbehindertenausweis.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2027/01/gdb-20-vorteile-schwerbehindertenausweis.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/riester-rente-ab-januar-eine-unterschrift-kann-dauerhaft-foerderung-veraendern",
@@ -2115,7 +2115,8 @@
       "date": "2027-01-01T12:45:50.000Z",
       "summary": "Wer einen bestehenden Riester-Vertrag besitzt, muss ab Januar 2027 besonders genau aufpassen, bevor er ein neues … „Riester-Rente ab Januar: Eine Unterschrift kann dauerhaft Förderung verändern“ weiterlesen Der Beitrag Riester-Rente ab Januar: Eine Unterschrif",
       "url": "https://www.gegen-hartz.de/news/riester-rente-ab-januar-eine-unterschrift-kann-dauerhaft-foerderung-veraendern",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/riester-rente-unterschrift.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/riester-rente-unterschrift.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/brgergeld-bezieher-wird-am-eingang-des-jobcenter-abgewiesen-dann-folgte-krzung-durch-die-behrde",
@@ -2126,7 +2127,8 @@
       "date": "2027-01-01T12:43:10.000Z",
       "summary": "Ein Mann kommt zu seinem Jobcenter-Termin. Am Eingang wird er abgewiesen, weil sein Personalausweis abgelaufen ist. … „Bürgergeld-Bezieher wird am Eingang des Jobcenter abgewiesen, dann folgte Kürzung durch die Behörde“ weiterlesen Der Beitrag Bürgergeld-Bezie",
       "url": "https://www.gegen-hartz.de/news/brgergeld-bezieher-wird-am-eingang-des-jobcenter-abgewiesen-dann-folgte-krzung-durch-die-behrde",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/kuerzung-jobcenter-personalausweis-abgelaufen.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/kuerzung-jobcenter-personalausweis-abgelaufen.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/rente-karin-fehlen-zwoelf-monate-trotzdem-geht-sie-im-mai-2027-in-rente",
@@ -2137,7 +2139,8 @@
       "date": "2027-01-01T12:11:58.000Z",
       "summary": "Karin fehlen zwölf Versicherungsmonate, um am 1. Mai 2027 in Rente gehen zu können. Die frühere … „Rente: Karin fehlen zwölf Monate – trotzdem geht sie im Mai 2027 in Rente“ weiterlesen Der Beitrag Rente: Karin fehlen zwölf Monate – trotzdem geht sie im Mai 20",
       "url": "https://www.gegen-hartz.de/news/rente-karin-fehlen-zwoelf-monate-trotzdem-geht-sie-im-mai-2027-in-rente",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rente-zuzahlung-fehlende-tage.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rente-zuzahlung-fehlende-tage.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/volle-erwerbsminderungsrente-trotz-40-stunden-woche",
@@ -2148,7 +2151,8 @@
       "date": "2027-01-01T11:38:30.000Z",
       "summary": "Am Montagmorgen beginnt die erste Schicht in einem neuen Betrieb. Für Menschen, die bislang in einer … „Volle Erwerbsminderungsrente trotz 40-Stunden-Woche“ weiterlesen Der Beitrag Volle Erwerbsminderungsrente trotz 40-Stunden-Woche erschien zuerst auf Gegen-H",
       "url": "https://www.gegen-hartz.de/news/volle-erwerbsminderungsrente-trotz-40-stunden-woche",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2027/01/40-std-woche-em-rente.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2027/01/40-std-woche-em-rente.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/muetterrente-3-gesetz-verhindert-rueckwirkende-kuerzung-der-witwenrente-fuer-2027/",
@@ -2170,7 +2174,8 @@
       "date": "2027-01-01T10:56:51.000Z",
       "summary": "Die letzte Überweisung kam für Februar 2019. Danach wartete eine Rentnerin, die seit einem Schlaganfall halbseitig … „Pflegegrad 2: Rentnerin stehen rund 23.700 Euro von der Pflegekasse zu“ weiterlesen Der Beitrag Pflegegrad 2: Rentnerin stehen rund 23.700 Eur",
       "url": "https://www.gegen-hartz.de/urteile/pflegegrad-2-rentnerin-stehen-rund-23-700-euro-von-der-pflegekasse-zu",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/09/rentnerin-30-jahre-miete.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/09/rentnerin-30-jahre-miete.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/buergergeld-beantragt-ausgerechnet-das-leere-konto-weckt-zweifel",
@@ -2181,7 +2186,8 @@
       "date": "2027-01-01T10:11:06.000Z",
       "summary": "Fünf Euro überwies eine 19-jährige Schülerin ihrer Mutter. Es war der einzige Geldeingang auf den drei … „Bürgergeld beantragt: Ausgerechnet das leere Konto weckt Zweifel“ weiterlesen Der Beitrag Bürgergeld beantragt: Ausgerechnet das leere Konto weckt Zweifel",
       "url": "https://www.gegen-hartz.de/urteile/buergergeld-beantragt-ausgerechnet-das-leere-konto-weckt-zweifel",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/buergergeld-antrag-konto.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/buergergeld-antrag-konto.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/neue-rentenverlierer-diese-jahrgnge-bekommen-die-niedrigste-rente",
@@ -2192,7 +2198,8 @@
       "date": "2027-01-01T09:41:20.000Z",
       "summary": "Die Jahrgänge 1970 bis 1973 erreichen die heutige Regelaltersgrenze in einer Phase, in der das gesetzliche … „Neue Rentenverlierer: Diese Jahrgänge bekommen die niedrigste Rente“ weiterlesen Der Beitrag Neue Rentenverlierer: Diese Jahrgänge bekommen die niedri",
       "url": "https://www.gegen-hartz.de/news/neue-rentenverlierer-diese-jahrgnge-bekommen-die-niedrigste-rente",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/jahrgaenge-niedrigste-rente.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/jahrgaenge-niedrigste-rente.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/em-rente-beantragt-14-jahre-spaeter-weist-das-sozialgericht-seine-klage-ab",
@@ -2203,7 +2210,8 @@
       "date": "2027-01-01T09:20:27.000Z",
       "summary": "Fast 17 Jahre kämpfte ein früherer Schweißer um seine Erwerbsminderungsrente. Er konnte nicht nachweisen, dass er … „EM-Rente beantragt: 14 Jahre später weist das Sozialgericht seine Klage ab“ weiterlesen Der Beitrag EM-Rente beantragt: 14 Jahre später weist d",
       "url": "https://www.gegen-hartz.de/urteile/em-rente-beantragt-14-jahre-spaeter-weist-das-sozialgericht-seine-klage-ab",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/em-rente-klage-abgewiesen.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/em-rente-klage-abgewiesen.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/85-jaehrigen-rentnerin-wird-vom-bgh-zur-wohnungssuche-verpflichtet",
@@ -2214,7 +2222,8 @@
       "date": "2027-01-01T08:56:40.000Z",
       "summary": "Seit 2002 lebt eine inzwischen 85-jährige Rentnerin in ihrer Kölner Mietwohnung. Seit Jahren kämpft sie vor … „85-jährigen Rentnerin wird vom Gericht zur Wohnungssuche verpflichtet“ weiterlesen Der Beitrag 85-jährigen Rentnerin wird vom Gericht zur Wohnungssuc",
       "url": "https://www.gegen-hartz.de/urteile/85-jaehrigen-rentnerin-wird-vom-bgh-zur-wohnungssuche-verpflichtet",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/02/arme-rentnerin.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/02/arme-rentnerin.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/rente-2027-diese-neuen-gesetze-gelten-ab-heute-fuer-rentner/",
@@ -2248,6 +2257,50 @@
       "summary": "Millionen Rentnerinnen und Rentner könnten ab 2032 geringere Rentenerhöhungen erhalten. Grund dafür ist die geplante Änderung des Nachhaltigkeitsfaktors in der gesetzlichen Rentenanpassungsformel. Diese Änderung ist […] Der Beitrag Rente ab 2032: Für Millionen",
       "url": "https://rentenbescheid24.de/rente-ab-2032-fuer-millionen-rentner-koennten-die-erhoehungen-geringer-ausfallen/",
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/rente-beerchnung_formel-1024x576.jpg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/AMD-Support-fuer-AM4-soll-verlaengert-werden.1494035.0.html",
+      "topic": "Digital",
+      "title": "AMD: Support für AM4 soll verlängert werden",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2027-01-01T19:20:00.000Z",
+      "summary": "AMD Japan hat angekündigt, dass AMD den Sockel AM4 auch 2027 und damit mehr als zehn Jahre nach seiner Einführung weiterhin unterstützen wird. AMD will zudem sein Angebot im Einstiegssegment ausbauen, hat bislang aber keine neuen AM4-Prozessoren bestätigt.",
+      "url": "https://www.notebookcheck.com/AMD-Support-fuer-AM4-soll-verlaengert-werden.1494035.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/amd-ryzen-am4-processor-2027-support-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/GTA-6-Fans-hoffen-auf-News-zur-PC-Version-oder-GTA-Online-auf-der-CES-2027.1494032.0.html",
+      "topic": "Digital",
+      "title": "GTA 6: Fans hoffen auf News zur PC-Version oder GTA Online auf der CES 2027",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2027-01-01T19:08:00.000Z",
+      "summary": "Take-Two-CEO Strauss Zelnick wird in einer Keynote auf der CES 2027 über die Zukunft der interaktiven Unterhaltung sprechen. Eine PC-Portierung von GTA 6 würde zum Thema plattformübergreifender Veröffentlichungen passen. Zudem könnte Zelnick erste Hinweise auf",
+      "url": "https://www.notebookcheck.com/GTA-6-Fans-hoffen-auf-News-zur-PC-Version-oder-GTA-Online-auf-der-CES-2027.1494032.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/TakeTwoGTA6Banner-q82-w672-h.webp"
+    },
+    {
+      "id": "Digital:https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=rss.red.ho.ho.atom.beitrag.beit",
+      "topic": "Digital",
+      "title": "Über 100 E-Scooter getestet: Das sind die besten günstigen E-Roller bis 300 €",
+      "source": "heise online",
+      "feed": "heise online",
+      "date": "2027-01-01T19:00:00.000Z",
+      "summary": "Ein guter E-Scooter muss nicht teuer sein. Wir haben über 100 Modelle getestet und zeigen die drei besten günstigen E-Roller bis 300 Euro mit Straßenzulassung.",
+      "url": "https://www.heise.de/bestenlisten/testsieger/ueber-100-e-scooter-getestet-das-sind-die-besten-guenstigen-e-roller-bis-300-euro/wzwnpn9?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag#id-16-15-xiaomi-mi-scooter-pro-2",
+      "image": "https://ocdn.eu/pulscms-transforms/1/Eo1k9kpTURBXy81ZGIzN2U1ZTQ1ODY0OTFmODVmODA4ZDViZDYwYWFjNC5qcGeRlQLNBLDNAnbDw94AAaEwAg"
+    },
+    {
+      "id": "Digital:https://www.notebookcheck.com/iPhone-Air-2-Dummy-zeigt-neue-Kamera-auf-der-Rueckseite.1494023.0.html",
+      "topic": "Digital",
+      "title": "iPhone Air 2: Dummy zeigt neue Kamera auf der Rückseite",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2027-01-01T18:54:00.000Z",
+      "summary": "Ein neuer Leak des Tippgebers Ice Universe auf Weibo zeigt mutmaßliche Attrappen des iPhone Air 2, die auf eine Dual-Kamera auf der Rückseite hindeuten. Zudem soll Apple dem Air 2 einen A20 Pro, einen größeren Akku und eine verbesserte Konnektivität spendieren",
+      "url": "https://www.notebookcheck.com/iPhone-Air-2-Dummy-zeigt-neue-Kamera-auf-der-Rueckseite.1494023.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/iPhone-Air-2-leaked-images-q82-w672-h.webp"
     },
     {
       "id": "Digital:https://stadt-bremerhaven.de/d-you-diese-smartphones-bleiben-zum-start-aussen-vor/",
@@ -2536,59 +2589,15 @@
       "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/oppo-pad-air6c-12-6-inch-tablet-q82-w672-h.webp"
     },
     {
-      "id": "Digital:https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "topic": "Digital",
-      "title": "Mutmaßlicher Cyberangriff: Landtage in Deutschland betroffen",
-      "source": "heise online",
-      "feed": "heise online",
-      "date": "2027-01-01T14:46:00.000Z",
-      "summary": "Mehrere Landtage sind möglicherweise indirekt von einem Hackerangriff betroffen. Brandenburg nahm einen Teil seiner Internetangebote vorsorglich vom Netz.",
-      "url": "https://www.heise.de/news/Mutmasslicher-Cyberangriff-Landtage-in-Deutschland-betroffen-11574201.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-      "image": "https://www.heise.de/scale/geometry/450/q80//imgs/18/5/2/2/6/3/8/9/plenarsaal-landtag-brandenburg-68ea79f6d216c177.jpeg"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Fnirsi-Neuer-USB-Kabeltester-mit-Display-hat-eigenen-Akku.1321239.0.html",
-      "topic": "Digital",
-      "title": "Fnirsi: Neuer USB-Kabeltester mit Display hat eigenen Akku",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2027-01-01T14:28:00.000Z",
-      "summary": "Mit dem CT1 hat Fnirsi einen neuen Kabeltester auf den Markt gebracht, mit dem sich zahlreiche Kabel testen lassen. Neben diversen USB-Steckern wird auch Lightning unterstützt. Außerdem hat das Gerät einen eigenen integrierten Akku, damit das Display und die T",
-      "url": "https://www.notebookcheck.com/Fnirsi-Neuer-USB-Kabeltester-mit-Display-hat-eigenen-Akku.1321239.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/fnirsi-usb-ct1-usb-cable-tester-white-bg-webp-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://www.notebookcheck.com/Bis-zu-46-Batterien-Aukey-startet-Kickstarter-Kampagne-fuer-AU-M1-und-AU-B1.1493742.0.html",
-      "topic": "Digital",
-      "title": "Bis zu 46 Batterien: Aukey startet Kickstarter-Kampagne für AU-M1 und AU-B1",
-      "source": "Notebookcheck",
-      "feed": "Notebookcheck",
-      "date": "2027-01-01T14:20:00.000Z",
-      "summary": "Aukey hat ein Kickstarter-Projekt für seine neue Smart Battery Charger Station gestartet, die bis zu 46 Batterien im AA- oder AAA-Format aufnehmen kann, aber jeweils vier gleichzeitig lädt. Wie Olights Ostation-2-Pro-Ladegerät unterstützt sie ebenfalls Lithium",
-      "url": "https://www.notebookcheck.com/Bis-zu-46-Batterien-Aukey-startet-Kickstarter-Kampagne-fuer-AU-M1-und-AU-B1.1493742.0.html",
-      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Aukey_Smart_Charger_AU-M1-png-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/lidl-connect-marke-ist-geschichte-kunden-laufen-bei-vodafone-weiter/",
-      "topic": "Digital",
-      "title": "Lidl Connect: Marke ist Geschichte, Kunden laufen bei Vodafone weiter",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2027-01-01T14:15:21.000Z",
-      "summary": "Lidl Connect gibt es nicht mehr. Die Partnerschaft zwischen Lidl und Vodafone für die Mobilfunkmarke endete am 31. Dezember 2026. Die Verträge laufen nun unter neuem... Originalartikel: Lidl Connect: Marke ist Geschichte, Kunden laufen bei Vodafone weiter Blog",
-      "url": "https://stadt-bremerhaven.de/lidl-connect-marke-ist-geschichte-kunden-laufen-bei-vodafone-weiter/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2023/01/lidl_-720x378.jpg"
-    },
-    {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-pura-80-ultra-18-fotos-die-du-einem-handy-nicht-zutraust/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVI0c3Q5Umw4SURSV2h4TFBHdkxrVVlpcEJHeTBJRkdtMVVsWHBQQWltQXJDcWlNTmZyVGR3MGE4Mm9YZ2xPazNnNnVuVjB2aVR1SnNXWGJKZHg3NH",
       "topic": "Honor Huawei",
       "title": "HUAWEI Pura 80 Ultra: 18 Fotos, die du einem Handy nicht zutraust",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2027-01-01T10:00:00.000Z",
-      "summary": "Frohes neues Jahr, ihr Lieben! 🎆 Ich hoffe, ihr seid gut reingerutscht. Wir starten 2027 mit etwas fürs Auge. Shanghai, Istanbul, Venedig, New York, Los Angeles: Das HUAWEI Pura 80 Ultra war in den letzten Monaten ganz schön viel mit mir unterwegs. 📸 Die bes",
-      "url": "https://www.huaweiblog.de/news/huawei-pura-80-ultra-18-fotos-die-du-einem-handy-nicht-zutraust/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2025/11/HUAWEI-Pura-80-Ultra-vs.-iPhone-17-Pro-Foto-Vergleich46-768x1024.jpeg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVI0c3Q5Umw4SURSV2h4TFBHdkxrVVlpcEJHeTBJRkdtMVVsWHBQQWltQXJDcWlNTmZyVGR3MGE4Mm9YZ2xPazNnNnVuVjB2aVR1SnNXWGJKZHg3NHdIV25qRXZHcGVoMXM5ZVdIY1JXUTNsY3Q5ZFlDLXRVZHBtX25jcHptT3NhQzVGSjlHSnNBMHl0X1JjWDVtWQ?oc=5",
+      "image": ""
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiugFBVV95cUxPUHViX3g1eEZVVGxNSU1oWlUwTktFbzR5b2cxVElVNnk5cTlFd2JwWXNDNE82OWY3X25nai1GM3BSVzFZSjFCRGlZMVFvc25qaFY1TDRtcVBRUjd3N3",
@@ -2624,26 +2633,26 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-watch-gt-7-pro-neue-firmware-7-0-0-138/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMigwFBVV95cUxQSF9TMzNHQjhNNVgzd19kajUwWDdubXZmLWNJdE1wcDBvWWwtbHVLbUR1OFp6UXZiSkdrRzNyV2ZfbXlhZFhOQkdsYS1faHdwQWVkX0VpLWpRdjQ0cm",
       "topic": "Honor Huawei",
       "title": "HUAWEI WATCH GT 7 Pro: Neue Firmware 7.0.0.138",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2026-12-31T13:00:00.000Z",
-      "summary": "Kurz vor dem Jahreswechsel legt HUAWEI noch einmal nach: In der Huawei Health-App wartet die nächste Firmware für die HUAWEI WATCH GT 7 Pro auf euch. Nach der Version 7.0.0.123 von Anfang Dezember ist jetzt die 7.0.0.138 an der Reihe. Im Mittelpunkt steht dies",
-      "url": "https://www.huaweiblog.de/news/huawei-watch-gt-7-pro-neue-firmware-7-0-0-138/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/watch-gt-7-pro-firmware-changelog-400x1000-1.jpg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSF9TMzNHQjhNNVgzd19kajUwWDdubXZmLWNJdE1wcDBvWWwtbHVLbUR1OFp6UXZiSkdrRzNyV2ZfbXlhZFhOQkdsYS1faHdwQWVkX0VpLWpRdjQ0cmVxMk82ZnBGZUkyVUhMcTBoOWRkbjk2NEhBa082ejZXRVZYaE41QQ?oc=5",
+      "image": ""
     },
     {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-nova-13-pro-sicherheitspatch-dez-2026-incoming/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmhjcTJrWDl0amtOYzVnSWtHN19fcVZsVjdmeDlLekNWRnFwUkdHT19YdVNzZ1FwRlRJM1c3S1hJbzFUd2I4TXoyRU1zbVdBWHZXdFp5NXp5QTVHRX",
       "topic": "Honor Huawei",
       "title": "HUAWEI nova 13 Pro – Sicherheitspatch Dez. 2026 Incoming",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2026-12-30T11:00:00.000Z",
-      "summary": "Kurz vor dem Jahreswechsel gibt’s noch Post von HUAWEI: Das nova 13 Pro bekommt die Firmware EMUI 14.2.0.183 und damit den Sicherheitspatch vom Dezember 2026. Unser Leser Siegfried hat uns den Screenshot geschickt. Danke dir, Siegfried! 🙌 Gerät HUAWEI nova 13",
-      "url": "https://www.huaweiblog.de/news/huawei-nova-13-pro-sicherheitspatch-dez-2026-incoming/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/huawei-nova-13-pro-emui-14-2-0-183-sicherheitspatch-dezember-2026.webp"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNmhjcTJrWDl0amtOYzVnSWtHN19fcVZsVjdmeDlLekNWRnFwUkdHT19YdVNzZ1FwRlRJM1c3S1hJbzFUd2I4TXoyRU1zbVdBWHZXdFp5NXp5QTVHRXJ1U1BqZFhtOXJmdGJzRUtjV1Z3dHJUSjYwMlVWSDdxa2ZsTl9rQ0o1cEwzM1U1eXJ3?oc=5",
+      "image": ""
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3lrTmZwWkw4Z2lDcG1URkpYeWkyN1JYekN1Z1FILW90bFRLN1FEOGpId2NXZG5XWHJaYXJ3NTREMTI5UTRHRGQ5Y2xVUUR3Z0tQVnZMZ3pTSzlCRU",
@@ -2668,15 +2677,15 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/huawei-matepad-pro-12-2-papermatte-edition-2025-firmware-patch-dezember-2026/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVVxdzlZdWp5alJ2WHAwWVo5eEYySkx6TE5PR1dFa0FwMHNrQS1DSmg2aFhCTzhnX2ZfY3ZGOUNvOHFxaTlCbVhWR1k1NFpVdlp2dGt5ZmZWX01HRU",
       "topic": "Honor Huawei",
       "title": "Huawei MatePad Pro 12.2 PaperMatte Edition 2025 – Firmware Patch Dezember 2026",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2026-12-29T19:38:03.000Z",
-      "summary": "Nicht nur die Smartphones bekommen zum Jahresende noch Post von HUAWEI: Auch für das MatePad Pro 12.2 PaperMatte Edition (2025) steht jetzt der Sicherheitspatch für Dezember 2026 bereit. 🎉 Den Tipp haben wir von Roman aus der Community bekommen, der uns auch ",
-      "url": "https://www.huaweiblog.de/news/huawei-matepad-pro-12-2-papermatte-edition-2025-firmware-patch-dezember-2026/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/matepad-pro-12-2-2025-harmonyos-4-3-0-146-download.jpg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVVxdzlZdWp5alJ2WHAwWVo5eEYySkx6TE5PR1dFa0FwMHNrQS1DSmg2aFhCTzhnX2ZfY3ZGOUNvOHFxaTlCbVhWR1k1NFpVdlp2dGt5ZmZWX01HRUhWSmZlX1JGcVBUTnBIbF9meS03eTdxVkVSNXhodTJaNVJmS0pFYU1SMmMxSy11REUweTMxX0g0STRGbFZ4R1lLNTljdDBQZXc5TXlNdHgt?oc=5",
+      "image": ""
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiyAFBVV95cUxOM05VWFQ1YTR5b0tfX3g3SFZsTVJwNjl4dl9qeUFmeDAwZm5FMnpqaTNCa0dwWUR6T180WEdiS2VnUFl2ZDhsX2hweUlnb0VyejRjNFZmUXhfZ2tmLU",
@@ -2723,15 +2732,15 @@
       "image": ""
     },
     {
-      "id": "Honor Huawei:https://www.huaweiblog.de/news/dezember-update-fuer-huawei-pura-80-pro-ultra-emui-15-0-0-195-ist-da/",
+      "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiogFBVV95cUxQcm1SS1h5RWJjbmN1bGRWMVdoWUg1MV9GdEZPU2FINXdGcml1bXE0ZnZMeWdYVjNMa3JpajdJQ2lUQnZhcGwyRGthUFMxNU5JYWR1VGlHR3dhOUY2Wk",
       "topic": "Honor Huawei",
       "title": "Dezember-Update für HUAWEI Pura 80 Pro & Ultra: EMUI 15.0.0.195 ist da",
-      "source": "Huawei Blog",
-      "feed": "Huawei Blog",
+      "source": "HUAWEI.blog",
+      "feed": "Huawei",
       "date": "2026-12-28T14:13:28.000Z",
-      "summary": "Kurz vor dem Jahreswechsel gibt es noch einmal Post von HUAWEI: Das Pura 80 Pro und das Pura 80 Ultra bekommen mit EMUI 15.0.0.195 den Sicherheitspatch für Dezember 2026. Den Hinweis haben wir gleich doppelt aus der Community bekommen: Valentin hat uns das Upd",
-      "url": "https://www.huaweiblog.de/news/dezember-update-fuer-huawei-pura-80-pro-ultra-emui-15-0-0-195-ist-da/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/pura-80-ultra-emui-15-0-0-195-update.jpg"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcm1SS1h5RWJjbmN1bGRWMVdoWUg1MV9GdEZPU2FINXdGcml1bXE0ZnZMeWdYVjNMa3JpajdJQ2lUQnZhcGwyRGthUFMxNU5JYWR1VGlHR3dhOUY2Wk1DaXg5MWdHdE1ZVS1fWjlQUlRMOVZzU2JIX0ZGT2U3REtPNk1jdUdMUl9pRFJSMU9tVGViczlBbVpIZVFGVjVFZkxnQUE?oc=5",
+      "image": ""
     },
     {
       "id": "Honor Huawei:https://www.huaweiblog.de/news/duckdik-sense-test-das-etwas-andere-smartband-fuer-die-guten-vorsaetze-2027/",
@@ -2742,7 +2751,8 @@
       "date": "2026-12-28T11:33:16.000Z",
       "summary": "Ein Vergleich mit HUAWEI WATCH 6 und Garmin Forerunner 970 – Blick über den Tellerrand Einleitung Dies ist das erste Mal, dass ich ein Smartband ohne Display teste – ein Konzept, das mich vor allem deshalb gereizt hat, weil es sich unauffällig in den Alltag in",
       "url": "https://www.huaweiblog.de/news/duckdik-sense-test-das-etwas-andere-smartband-fuer-die-guten-vorsaetze-2027/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/10-laufstrecke-messe-muenchen-riem.jpg"
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/10-laufstrecke-messe-muenchen-riem.jpg",
+      "cached": true
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiekFVX3lxTFBGNXZCdG5CWmlhbVVzY204NTJhTDd1TWpKZU42OC0xRC1hTUZ2SUYtRWpqdng5ZDlzQmZFRW1La0FlXzF6cXVNN3B6OWg1MjFBVHlPNFhBWlRTQ3dwS0",
@@ -2819,7 +2829,8 @@
       "date": "2026-12-22T16:56:00.000Z",
       "summary": "Das Warten hat ein Ende: Seit heute, dem 22. Dezember 2026, steht die erste Beta von EMUI 16 zum Download bereit. Wer mit einem HUAWEI Pura 80 Pro oder Pura 80 Ultra am deutschen Betatest teilnimmt, kann jetzt nachsehen, ob das Update schon da ist. Die Anmelde",
       "url": "https://www.huaweiblog.de/news/emui-16-beta-startet-in-deutschland-huawei-pura-80-pro-und-pura-80-ultra-sind-dabei/",
-      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/Pura-80-Pro-Android-16-Geraeteinfo.jpg"
+      "image": "https://www.huaweiblog.de/wp-content/uploads/2026/12/Pura-80-Pro-Android-16-Geraeteinfo.jpg",
+      "cached": true
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSHdMX3lodllYek5GWmhTRUQwNzUwU3ZXVFRFOTlITVFfbThlLUlWQTJKWFNWMTI3X0RDdFBkV2NkY3RTZWFwZnVjNk90Y0FjbFV5Z1YyZjJ5QXpYXz",
@@ -2995,7 +3006,8 @@
       "date": "2026-12-30T17:00:02.000Z",
       "summary": "Amflow TL Carbon im Test: 3.499 Euro, 800er-Akku & Avinox M2: Amflow packt viel Technik ins TL Carbon. Spannend, wie trailtauglich es ist.",
       "url": "https://www.emtb-news.de/news/amflow-tl-carbon-test/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/amflow-tl-carbon-im-test-titelbild-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/amflow-tl-carbon-im-test-titelbild-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbzNiQ0RVQUtyMFpqQzlidkJMbmdFcUhkOEtOSTdZVFR4ZF9kNF9qOUNoVnFBRzZFOXdoREVpaTVNRnowV283ZGJZRHdfLURxTWVyeU90MW1xMEtIaldlZW54",
@@ -3039,7 +3051,8 @@
       "date": "2026-12-29T06:00:17.000Z",
       "summary": "Welche drei Vergleichstests und 15 Modelle haben uns am meisten beschäftigt? Der Rückblick nennt auch die wildeste Testphase.",
       "url": "https://www.emtb-news.de/news/best-of-test-2026-e-bike/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/best-of-test-2026-titelbild-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/best-of-test-2026-titelbild-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/autofahren-2027-was-die-neuen-regeln-fuers-rad-bedeuten/",
@@ -3061,7 +3074,8 @@
       "date": "2026-12-28T10:00:56.000Z",
       "summary": "10,4 Mio. Räder aus der EU: Rumänien führt, und „produziert“ heißt meist nur montiert.",
       "url": "https://www.emtb-news.de/news/fahrradproduktion-europa-2025-statistik/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/fahrradproduktion-europa-2025-statistik/",
@@ -3094,7 +3108,8 @@
       "date": "2026-12-27T09:00:50.000Z",
       "summary": "Mit Pivot-E-MTBs und ortskundigen Guides geht’s für Bernard Kerr und seine Freunde auf die Trails von Finale Ligure.",
       "url": "https://www.emtb-news.de/news/bernard-kerr-finale-ligure-e-mtb/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
@@ -3105,7 +3120,8 @@
       "date": "2026-12-26T09:00:03.000Z",
       "summary": "Bergauf zieht Hayden Cavanah ein zweites Bike, bergab wartet im Bikepark Kanuga ein rund 15 Meter weiter Sprung.",
       "url": "https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
@@ -3116,7 +3132,8 @@
       "date": "2026-12-25T09:00:24.000Z",
       "summary": "Matt und Jono Jones stellen sich fünf Aufgaben auf Brendan Faircloughs Hometrails. Schon die erste Kurve hat es in sich.",
       "url": "https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
@@ -3127,7 +3144,8 @@
       "date": "2026-12-24T09:00:59.000Z",
       "summary": "Am Klínovec fahren Lukas Knopf und Danny zwei unpräparierte Skipisten hinunter. Der Schnee reicht bis zur Bremsscheibe.",
       "url": "https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
@@ -3138,7 +3156,8 @@
       "date": "2026-12-23T10:25:28.000Z",
       "summary": "Die Forx Nox wiegt rund 90 g mehr als die gleich lange Hex 2. Was bringen die geschlossenen Kurbelarme?",
       "url": "https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
@@ -3149,7 +3168,8 @@
       "date": "2026-12-23T07:47:00.000Z",
       "summary": "In der neuen TQ-App vergleicht ihr die drei Fahrmodi direkt. Der Ride-Screen zeigt jetzt auch die Tageskilometer.",
       "url": "https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/tq-praesentiert-neue-e-bike-app-2-0-fuer-alle-aktuellen-antriebssysteme/673570/",
@@ -3171,7 +3191,8 @@
       "date": "2026-12-22T09:00:54.000Z",
       "summary": "Nach den Craft Bike Days baut Dedicated die ersten 25 Faster. Das E-Enduro aus Siegen kostet ab 12.899 €.",
       "url": "https://www.emtb-news.de/news/dedicated-faster-serie-infos-preise/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://ebike-mtb.com/neues-dedicated-faster-bike-2027/",
@@ -3204,7 +3225,8 @@
       "date": "2026-12-22T06:00:34.000Z",
       "summary": "Wasserbremse, Linkage-Federgabel, Druckluft-Schaltung & Co.: Diese Bike-Innovationen sind von der Bildfläche verschwunden.",
       "url": "https://www.emtb-news.de/news/14-verrueckte-irrwege-der-bike-industrie/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://ebike-mtb.com/neue-e-mountainbike-ausgabe-045/",
@@ -3337,7 +3359,8 @@
       "summary": "Hüttenfeeling für zu Hause: Dieser fluffige Kaiserschmarrn aus dem Airfryer gelingt ganz ohne Wenden! The post Fluffiger Kaiserschmarrn aus dem Airfryer appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/kaiserschmarn-airfryer/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Airfryer-Kaiserschmarrn-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://emmikochteinfach.de/rosenkohlauflauf-mit-hackfleisch/",
@@ -3349,7 +3372,8 @@
       "summary": "Winterliches Wohlfühlessen aus dem Ofen: cremiger Rosenkohlauflauf mit Hackfleisch, Kartoffeln und goldbrauner Käsekruste! The post Rosenkohlauflauf mit Hackfleisch und Kartoffeln appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/rosenkohlauflauf-mit-hackfleisch/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Rosenkohlauflauf-mit-Hackfleisch-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://emmikochteinfach.de/soljanka/",
@@ -3361,7 +3385,8 @@
       "summary": "Dieser Klassiker aus der DDR-Küche ist ein echtes Wohlfühlgericht, das in vielen Familien seit Generationen geliebt wird. The post Soljanka-Rezept mit Letscho appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/soljanka/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2030/11/Soljanka-Rezept-2.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.madamecuisine.de/sauerkraut-suppe-mit-roten-linsen/",
@@ -3421,7 +3446,8 @@
       "summary": "------- Der Beitrag 20 einfache Rezepte für deinen perfekten Silvester-Abend stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/20-einfache-rezepte-fur-silvester/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2023/09/Laugenstangen-ueberbacken_0077.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.s-kueche.com/2026/12/lachsroellchen-mit-frischkaese/",
@@ -3469,7 +3495,8 @@
       "summary": "Mein Sonntagsbrötchen-Rezept sorgt für herrlichen Brötchenduft und ein leckeres Frühstück – ganz gemütlich zu Hause. The post Sonntagsbrötchen selber backen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/sonntagsbroetchen/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.gaumenfreundin.de/mini-thunfisch-sandwiches/",
@@ -3505,7 +3532,8 @@
       "summary": "Meine Zwiebelmarmelade aus roten Zwiebeln überzeugt mit karamelliger Süße, fruchtiger Säure und einem wunderbar feinen Aroma. The post Zwiebelmarmelade selber machen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/zwiebelmarmelade/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Zwiebelmarmelade-Rezept-2.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.gaumenfreundin.de/blaetterteig-haeppchen/",
@@ -3553,7 +3581,8 @@
       "summary": "------- Der Beitrag Nachtisch für Weihnachten: 12 einfache Desserts zum Vorbereiten stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/nachtisch-weihnachten/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2023/10/Lotus-Cheesecake-16.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.s-kueche.com/2026/12/festliche-sossen/",
@@ -3577,7 +3606,8 @@
       "summary": "Bratapfel mit Marzipan aus der Heißluftfritteuse: kleine Äpfel mit einer Füllung aus Marzipan, Mandeln und Zimt, bei 160 °C in 20 bis 25 Minuten gegart. Dazu selbstgemachte Vanillesoße. ------- Der Beitrag Bratapfel aus dem Airfryer – mit Marzipan-Mandel-Füllu",
       "url": "https://www.einfachmalene.de/bratapfel-airfryer-marzipan/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Bratapfel-mit-Marzipan-13-683x1024.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.malteskitchen.de/eierpunsch-weihnachtsmarkt/",
@@ -4224,6 +4254,17 @@
       "image": ""
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMirgFBVV95cUxPLV9tdmYtazV0cGlLNGNpWjJMZWxsa2pTOGo4SE9WZ3lYZTc5cGNKMnRaa0pGbGtlMVhQUThCNVd2T1lwMkZFQUdtTktMYXMtNlFlZ1hXaVI2VFh1dDI",
+      "topic": "Gastro/Kita",
+      "title": "Silvester ohne Alkohol im JW Marriott Hotel Berlin",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-18T10:38:06.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLV9tdmYtazV0cGlLNGNpWjJMZWxsa2pTOGo4SE9WZ3lYZTc5cGNKMnRaa0pGbGtlMVhQUThCNVd2T1lwMkZFQUdtTktMYXMtNlFlZ1hXaVI2VFh1dDI1RlhfRTJ0aHlUTFdKWkZPd25MbS1iYUtlUzJzVWlaR0NIb0JUZ3g4ZlZhOUpFZkJ6aXAyck5zNXBTQjItcEdyek5NekJ1TDllUVA2Z0dpMEE?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUR",
       "topic": "Gastro/Kita",
       "title": "„The 50 Best Restaurants“ werden 2027 in Montréal gekürt",
@@ -4232,6 +4273,28 @@
       "date": "2026-12-18T10:28:51.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUROMTdiN3RUOU54Tm5MRldsM2VGMFNOb20xS25CenM0R2pZZ1RHTUJrS0toZ2R3bUpBUHRNWWpmUjRya2ViQzFPSzBqTExCOUR3NEZ1MDkzTWRWY2JCX01nOXFPdVVoc21laHRsUQ?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDN",
+      "topic": "Gastro/Kita",
+      "title": "B&B Hotels wird offizieller Hotelpartner der Handball-WM 2027",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-18T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDNlVkUwZldUU0tzLTNMR3hkZkI4WEoyZVk3SFpnRHQwSHFYcC1vb0xqOUhvX0QwZkZlSG1DR1RIWjlIeFZILVFaS3dZenBNdmtZOFF3WXJlTG5aVzlFRVk3bnIyTmhr?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMia0FVX3lxTE5fTjMtM2VXQzNMLTNrSFFJMTQyTkp1YldIUlZKaVVLSTF2aVd6dTlFNnRpRVJBdnd4NVJwdmNOblB5ZEtneWhSTy10TzN1YzN5MEVnRFN6YTdXQjdyQmx",
+      "topic": "Gastro/Kita",
+      "title": "Koch (w/m/d)",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-17T23:30:57.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fTjMtM2VXQzNMLTNrSFFJMTQyTkp1YldIUlZKaVVLSTF2aVd6dTlFNnRpRVJBdnd4NVJwdmNOblB5ZEtneWhSTy10TzN1YzN5MEVnRFN6YTdXQjdyQmxKMnJtTlk5VnFpY3BV?oc=5",
       "image": ""
     },
     {
@@ -4276,39 +4339,6 @@
       "date": "2026-12-17T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmN6bFVuSWtnc19hbnBsb1lqOG94NGp5cUtOb1E1NGVfYVlaTXFsVWZNbXlDQ0M5NW9zTEk0UnVVU191bzd5UFJWX3lMbk9qZ1Rwczc0YlhMUkx6ZGN1b3E3NE5EVUlsclRPejJUZ3JrQ0dFcEI3dlVhWDgyZmNrS3hVY2VWVGJVM3dOekZmXzJXRFBydUpHMEtrWHhRaHh2RTA4R3dtcnNYR09TU2pUMWktTEJUczJPUV9hME9fNDA?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnlZZXNESGFBV3ZnREdWbnNZby1JM0kyM3JlMF9GQ0FfVVhzWVY2Smo2QW5lOG5JQ2FIaHRYcFJ3dThaVllmQmxqeGU3c2dKQjc0Q19ncUhwOVh2UXh",
-      "topic": "Gastro/Kita",
-      "title": "Kita-Mittagessen in Harsewinkel: Grüne fordern Zuschüsse für Familien mit U3-Kindern",
-      "source": "Neue Westfälische",
-      "feed": "Kita Verpflegung",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnlZZXNESGFBV3ZnREdWbnNZby1JM0kyM3JlMF9GQ0FfVVhzWVY2Smo2QW5lOG5JQ2FIaHRYcFJ3dThaVllmQmxqeGU3c2dKQjc0Q19ncUhwOVh2UXhYUHlXZFNMR3RyQlJQTHpvRVF2YU0tWll0WklzbnpJcFJiS2lNb193OWJuUnlFazRRRUc4VW8tZmRSQWVSR0lOaUZYMFlPT182TkNha3JOR1hUcWtBNlZDeUVDWG9RY3BzbWhHdVZVLXRKa3hSOU1feVhmRGJXbEk1aXNPQ3N4VkM0T05uY3dMTjlt?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnZpMXJocUwxNlUyYm5vSnIwTERISkFCVGFOdjNMUGxwSDA5aEp5SmFiTHR5RnBwZTdfQkY5ekpSUkVVNi1Qam10YkN0Z0F3cmRtNTVXRDJYR1Nhd2Z",
-      "topic": "Gastro/Kita",
-      "title": "Mit 37 Jahren wieder Azubi: Essener Manuel Peplow auf dem Weg zu seinem Traumjob",
-      "source": "WAZ",
-      "feed": "Kita Verpflegung",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnZpMXJocUwxNlUyYm5vSnIwTERISkFCVGFOdjNMUGxwSDA5aEp5SmFiTHR5RnBwZTdfQkY5ekpSUkVVNi1Qam10YkN0Z0F3cmRtNTVXRDJYR1Nhd2ZtVGdIdjA1N0hOdGNUMzFDWWkyUDlyMC1GZGNEb2ZWVzZlak42Y1p6WkpGaWozQWZUVWh0Mm9ZM2NZX2VSZ2tISDc4amp6RUQ3YzA5R19YNTBsNnFRQ0FLRnc0ZkhvR1pvak9WQjlNZk9GSUFrdXFLbzg?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1o1S0pKNThkamVwZmhuNWZCSzhxZ0hkRVd4dXNDSTU4dlZPM0FfdUVzZUdONHRJS1dIc3d5ZTc3ZzdwNEdkMWc0enRzQ21WTGt5MUVpNEhlWmVhQXJ",
-      "topic": "Gastro/Kita",
-      "title": "Kritik eines Kreuznacher Stadtrats an Kitaessen: Caterer weist Vorwürfe zurück",
-      "source": "Allgemeine Zeitung",
-      "feed": "Kita Verpflegung",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1o1S0pKNThkamVwZmhuNWZCSzhxZ0hkRVd4dXNDSTU4dlZPM0FfdUVzZUdONHRJS1dIc3d5ZTc3ZzdwNEdkMWc0enRzQ21WTGt5MUVpNEhlWmVhQXJ6bFhBSkl3SW04Tld2SE5GaVQzT25WMUxWZHhRbVlFYUxJa2RmbFJxQnhWMTlOaEZrbjdUS2I1X0paMVRuYzdLbk5NcmxtajNidkotbm92aS1KbTdFQkFTekc0M2ZR?oc=5",
       "image": ""
     },
     {
@@ -4829,17 +4859,6 @@
       "image": ""
     },
     {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMiugFBVV95cUxQbENGVTZuMkhZbFF0TWdaYnFKV3RTakZtSUpQNUZ6MUxjRFgxZkhPRENiNVhENENyc3RkQ293QnFyQjJzT0o1SnlxaE9xU1kzVzBmZEZFYkV6ZnJ5VE",
-      "topic": "Android Auto",
-      "title": "YouTube auf Android Auto: kompatible Autos und Voraussetzungen",
-      "source": "KarloBag.eu",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-22T08:11:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbENGVTZuMkhZbFF0TWdaYnFKV3RTakZtSUpQNUZ6MUxjRFgxZkhPRENiNVhENENyc3RkQ293QnFyQjJzT0o1SnlxaE9xU1kzVzBmZEZFYkV6ZnJ5VE55a0ZyYXJBNzNLT0g0SGVoNjgzLXgxSlZhWmplcnM2cFJMRTVIbmw5d3ZrUnA2WW1JakVJS0ZneEQwNkhieW5ZYUVDR1FwYl83R3dYX0I1UC1jb2o2b0xQeGV0OEE?oc=5",
-      "image": ""
-    },
-    {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMijAFBVV95cUxOMkhKLW1nMWpSNGJmVWZZMDlsRllzMHZjSWZZUGZyeTQ4TXFnZnVtUmZJMHZJWGxsb2dWSHRkQmhQWVJ6a1N1aDlNc1ZVWGYwREtVMkY3b0QtcFVLU2",
       "topic": "Android Auto",
       "title": "YouTube für Android Auto: Die 7 Automarken sind bereits dabei",
@@ -4906,17 +4925,6 @@
       "image": ""
     },
     {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMiakFVX3lxTE5OaTh3cnlPemk3cE9vQzNXX1hsTjhkRmVLbTdTb1d3Vm5ETzdMN3VnWFpScGppMmQ0LWk0LThuc2szSlpfbkxnNnZOUGd0V3lEb3FoX291SVVBZk1XUC",
-      "topic": "Android Auto",
-      "title": "Immer dieselben Spotify-Playlists? Eine unscheinbare App eröffnet mir in Android Auto eine neue Welt",
-      "source": "Samsung Magazine",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-20T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5OaTh3cnlPemk3cE9vQzNXX1hsTjhkRmVLbTdTb1d3Vm5ETzdMN3VnWFpScGppMmQ0LWk0LThuc2szSlpfbkxnNnZOUGd0V3lEb3FoX291SVVBZk1XUC1XYTFfelQybTBKQkE?oc=5",
-      "image": ""
-    },
-    {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMif0FVX3lxTE1UckwxS01rVnBEWTlMejBEZDFZLVUzb1BuNmI3bFBCaXBYX2xtdTJMWkR4MWlzRFI5a3JENzZNVE15T0w3cURRTWxjOUpmRWxKZXllbk5TcHpJSEFfSF",
       "topic": "Android Auto",
       "title": "AAWireless Nano und Nexus im Test: Kabelloses Apple CarPlay & Android Auto nachrüsten",
@@ -4961,15 +4969,15 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/",
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmxKWkRiQWhyamgtQXlZQzNuNjhzSnFtWkJLM0NJdS1NWkxNc2RWSHRsWk1iLWJXSHktbzI4ajM1eDIwTmNPUFVoRkRvd0lXajJxWkFXeHRDZldQRE5BMHJ",
       "topic": "ChatGPT",
       "title": "Grok 5 startet in die Beta: Großer Leistungssprung, doch OpenAI und Anthropic bleiben vorn",
       "source": "The Decoder",
-      "feed": "The Decoder",
+      "feed": "Google News ChatGPT",
       "date": "2027-01-01T12:43:51.000Z",
-      "summary": "Grok 5 startet in die Beta und legt laut Artificial Analysis im Intelligence Index um 25 Punkte zu. Bei Büroarbeit übernimmt das Modell die Führung, beim Coding springt es auf 68 Prozent und arbeitet deutlich günstiger. Für die Spitze reicht es trotzdem nicht:",
-      "url": "https://the-decoder.de/grok-5-startet-in-die-beta-grosser-leistungssprung-doch-openai-und-anthropic-bleiben-vorn/",
-      "image": "https://the-decoder.de/wp-content/uploads/2026/05/grok_xai_logo.png"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcmxKWkRiQWhyamgtQXlZQzNuNjhzSnFtWkJLM0NJdS1NWkxNc2RWSHRsWk1iLWJXSHktbzI4ajM1eDIwTmNPUFVoRkRvd0lXajJxWkFXeHRDZldQRE5BMHJYUkFYSGl5R3lONk0wakFERjkxOTJPRnFVc3UwRUNGU1NRSC1EVVEzOEtjOXloTXhIeWk2SjdHckswV0JKcE0zcEpLMHp6akpKWlpRcEh5S0pROA?oc=5",
+      "image": ""
     },
     {
       "id": "ChatGPT:https://www.mobiflip.de/chatgpt-openai-raeumt-unerwuenschte-code-uploads-ein/",
@@ -5060,15 +5068,15 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMivgFBVV95cUxQZk14dTROczJrY0RyQVJ6X1hHdlA5T1g4d0puQWt0d3RMLW54SkRWM1JubmxTallaMklKTzkzM0thcUN0Qk03S2hYelZWamNYd19BY01kVUFOTU1ZT2pDQ0J",
       "topic": "ChatGPT",
       "title": "Datenschutz-Schalter ohne Wirkung: OpenAIs Desktop-App lud lokale Code-Dateien im Hintergrund hoch",
       "source": "The Decoder",
-      "feed": "The Decoder",
+      "feed": "Google News ChatGPT",
       "date": "2027-01-01T08:20:47.000Z",
-      "summary": "OpenAIs Desktop-App für ChatGPT und Codex übertrug lokale Code-Änderungen und Projektdateien im Klartext an einen Analytik-Server, auch wenn man diese Funktion explizit deaktiviert hatte. Pro Chat-Durchgang sendete die App rund ein Megabyte ungeschwärzte Inhal",
-      "url": "https://the-decoder.de/datenschutz-schalter-ohne-wirkung-openais-desktop-app-lud-lokale-code-dateien-im-hintergrund-hoch/",
-      "image": "https://the-decoder.de/wp-content/uploads/2026/12/openai_logo_code.png"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZk14dTROczJrY0RyQVJ6X1hHdlA5T1g4d0puQWt0d3RMLW54SkRWM1JubmxTallaMklKTzkzM0thcUN0Qk03S2hYelZWamNYd19BY01kVUFOTU1ZT2pDQ0J2aGRscUV1bHA5dERyUERsc0xyZjd4ekQtYnJXalNQeGZVRFdVbTRJRW1JN3N1NGozZVFRcnY2bTlIdFNJTkZma0U3T3dnc3Mzd05FYmp2R2d6THNqSXFzbDZzTDJn?oc=5",
+      "image": ""
     },
     {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnhIb1BMVGJOQ3A2NjZ1WHMxN3pXLVBidjBnek5XY0J5SFlJd2pQemQwTjNPOHkxYlhacEdhR1J4RjZyZU5CQzkyTjNqQm1wVWg3ZERsakd6YnM5S3BWZjh",
@@ -5112,17 +5120,6 @@
       "date": "2027-01-01T00:38:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IZHZNVjFmZVJQQ25JYU5BYTdXN3BTTE84WkstemkwWFg2aWZlODBjZE1kLVZsS3BSMmd6S1ZobmlIcEpXVWlJVkJMdk1Eb1BjOUpN?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZE9GYV96ckZQNTNpNS1BS1Q0cE5MX01aUXVXNWJLLVZ2TFBBUGhxQlp4b3hZbWdHTVJ1ZEZFLWNmWGg5RUh3SnplRTF2R2hXVmZKR254SXQ1NjVManRGRjU",
-      "topic": "ChatGPT",
-      "title": "OpenAI Acknowledges Codex Uploaded Local Code Despite Analytics Being Disabled",
-      "source": "TradingView",
-      "feed": "Google News ChatGPT",
-      "date": "2027-01-01T00:20:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPZE9GYV96ckZQNTNpNS1BS1Q0cE5MX01aUXVXNWJLLVZ2TFBBUGhxQlp4b3hZbWdHTVJ1ZEZFLWNmWGg5RUh3SnplRTF2R2hXVmZKR254SXQ1NjVManRGRjU1MjFRNUh6NzZhZzRtbzNCRF9BR3lXUzhqRS1sa1RWeFNuYVJGUlFBS1RKS2lnMlR3b3JMRGZJZGNNcnhQbERsZkFqNnhQMTJiWEhnU3E3S3FDZnVKR2VTS25fVldjZWQyUmFnemFDM0lCbFd2UWVRMEEtZV8tYw?oc=5",
       "image": ""
     },
     {
@@ -5277,6 +5274,17 @@
       "date": "2026-12-30T14:45:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eXpVM05qeGl6Sks2aG55Z1hfVzBTc0tEbXNXWENTcTgwODIzS3hMXzlMb1VXRGlXWDhyT2plSUd1T1dieTFvVGhkeFBwVkVncjJJ?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMifkFVX3lxTE1PRVQ5RDVoak1fX3AxcWZnT3lfQ3YwTnZXa0RIR2xHOVZwb1BjLWZtSGFxSzRtM2NKTTBtck9NRkV5eVRwbkFyNy1wM0FqWk82b19PV2hQb2R5QnpMeUdNX2N",
+      "topic": "ChatGPT",
+      "title": "Oracle leiht sich bis zu 16 Milliarden Dollar von Broadcom für OpenAI-Chips",
+      "source": "Cryptopolitan",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T14:00:53.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PRVQ5RDVoak1fX3AxcWZnT3lfQ3YwTnZXa0RIR2xHOVZwb1BjLWZtSGFxSzRtM2NKTTBtck9NRkV5eVRwbkFyNy1wM0FqWk82b19PV2hQb2R5QnpMeUdNX2N6aDJ2OHdMd2xfa011cGZqMEVsVnExY0lZUWI4QQ?oc=5",
       "image": ""
     }
   ]
