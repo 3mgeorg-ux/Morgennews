@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2027-01-01T01:54:07.420Z",
-  "checkedAt": "2027-01-01T01:54:07.420Z",
+  "generatedAt": "2027-01-01T02:41:12.787Z",
+  "checkedAt": "2027-01-01T02:41:12.787Z",
   "maxPerTopic": 30,
   "totalArticles": 425,
   "topics": [
@@ -53,14 +53,14 @@
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 167,
-          "accepted": 167
+          "entries": 166,
+          "accepted": 166
         },
         {
           "name": "DER SPIEGEL",
           "ok": true,
-          "entries": 34,
-          "accepted": 34
+          "entries": 36,
+          "accepted": 36
         },
         {
           "name": "WELT",
@@ -115,13 +115,13 @@
           "name": "Rheingau und Walluf",
           "ok": true,
           "entries": 71,
-          "accepted": 34
+          "accepted": 35
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 87
+          "accepted": 86
         }
       ]
     },
@@ -351,7 +351,7 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 50
+          "accepted": 48
         }
       ]
     },
@@ -405,8 +405,8 @@
         {
           "name": "Google News Kochen",
           "ok": true,
-          "entries": 86,
-          "accepted": 65
+          "entries": 85,
+          "accepted": 63
         }
       ]
     },
@@ -487,12 +487,12 @@
           "name": "Gastro Fachmedien",
           "ok": true,
           "entries": 100,
-          "accepted": 7
+          "accepted": 9
         },
         {
           "name": "Kita Verpflegung",
           "ok": true,
-          "entries": 46,
+          "entries": 47,
           "accepted": 32
         },
         {
@@ -600,6 +600,138 @@
   "sourceBackoffUntil": {},
   "articles": [
     {
+      "id": "Schlagzeilen:https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2027-01-01T02:38:49.000Z",
+      "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "image": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b370eb55a25007e0a3733ab/silvesternacht-die-ganze-schweiz-haelt-inne-trauer-in-crans-montana-ein-jahr-nach-der-brandtragoedie.ht",
+      "topic": "Schlagzeilen",
+      "title": "„Die ganze Schweiz hält inne“ – Trauer in Crans-Montana ein Jahr nach der Brandtragödie",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2027-01-01T02:36:59.000Z",
+      "summary": "41 Menschen starben bei einem Brand in einer Bar vor einem Jahr. Sie feierten die Silvesternacht im Ferienort Crans-Montana. Ein Jahr danach trauern ihre Angehörigen am Ort des Schreckens.",
+      "url": "https://www.welt.de/vermischtes/article6b370eb55a25007e0a3733ab/silvesternacht-die-ganze-schweiz-haelt-inne-trauer-in-crans-montana-ein-jahr-nach-der-brandtragoedie.html",
+      "image": "https://images.welt.de/6b370eb55a25007e0a3733ab/ba0870cb1dc110d42fe461020c7d4959-master/ci23x11-w1200/gyi-2312446876-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Silvester in Deutschland: Feuerwerk und Zwischenfälle zum Jahreswechsel 2027",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2027-01-01T02:26:00.000Z",
+      "summary": "Von Hamburg bis Stuttgart: Die Silvesternacht war Volksfest und Ausnahmezustand zugleich. Die erste Bilanz fällt je nach Stadt unterschiedlich aus. In Berlin flogen Kugelbomben vom Dach, im Norden blieb es ruhig.",
+      "url": "https://www.spiegel.de/panorama/silvester-in-deutschland-feuerwerk-und-zwischenfaelle-zum-jahreswechsel-2027-a-8b71d427-0d95-44fe-9f15-647de8d59f10#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/8c02e524-809c-4465-b665-7af107e12233_w520_r2.08_fpx37.33_fpy49.99.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss",
+      "topic": "Schlagzeilen",
+      "title": "Silvester: Trotz Böllerverbot knallt es in den Niederlanden – ein Toter",
+      "source": "DER SPIEGEL",
+      "feed": "DER SPIEGEL",
+      "date": "2027-01-01T02:25:00.000Z",
+      "summary": "Erstmals sollten die Niederländer den Jahreswechsel ohne Feuerwerkskörper feiern. Doch viele scherten sich nicht um das Verbot. Ein Mensch bezahlte das mit dem Leben.",
+      "url": "https://www.spiegel.de/ausland/silvester-trotz-boellerverbot-knallt-es-in-den-niederlanden-ein-toter-a-3f680b00-55a3-49ca-998e-7c9d0838ef33#ref=rss",
+      "image": "https://cdn.prod.www.spiegel.de/images/bedb7eb9-08fc-47f7-b569-557ede75f966_w520_r2.08_fpx64.03_fpy50.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester in Deutschland: Mann stirbt durch Feuerwerksunfall",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2027-01-01T02:17:00.000Z",
+      "summary": "In ganz Deutschland haben Menschen das neue Jahr begrüßt. Polizei und Feuerwehr waren vielerorts im Einsatz, in Niedersachsen erlitt ein Mann tödliche Verletzungen.",
+      "url": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
+      "image": "https://www.zdfheute.de/assets/silvester-berlin-brandenburger-tor-102~384x216?cb=1798759727504"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvesternacht: Deutschland feiert weitgehend friedlich ins neue Jahr – Dutzende Festnahmen in Berlin",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2027-01-01T02:08:20.000Z",
+      "summary": "Millionen Menschen begrüßen in Deutschland feierlich und friedlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Noch vor Mitternacht nimmt die Polizei in Berlin mehr als 200 Menschen fest.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
+      "image": "https://media0.faz.net/image/154b2a19254c/w5176h2912x0y435/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/regionales/hamburg/article6b37093ba11b8fcd31850d12/feuerwehr-und-polizei-verletzte-polizisten-boellerwuerfe-braende-so-verlief-die-silvesternacht-i",
+      "topic": "Schlagzeilen",
+      "title": "Verletzte Polizisten, Böllerwürfe, Brände – so verlief die Silvesternacht in Hamburg",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2027-01-01T02:07:48.000Z",
+      "summary": "Zehntausende Menschen feiern auf St. Pauli und an den Landungsbrücken ins neue Jahr. Die Polizei spricht von einem „silvestertypischen“ Verlauf. Sechs Beamte werden verletzt, ein 20-Jähriger erleidet eine Stichverletzung. Und eine Panne gab es auch.",
+      "url": "https://www.welt.de/regionales/hamburg/article6b37093ba11b8fcd31850d12/feuerwehr-und-polizei-verletzte-polizisten-boellerwuerfe-braende-so-verlief-die-silvesternacht-in-hamburg.html",
+      "image": "https://images.welt.de/6b37093ba11b8fcd31850d12/dc79938b5a5af6f9d443983739f59867-master/ci23x11-w1200/dpa-com-270101-936-185022-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T02:03:10.000Z",
+      "summary": "Mit einem großen Feuerwerk am Brandenburger Tor hat Berlin ins neue Jahr gefeiert. Tausende Menschen begrüßten dort den Start des Jahres 2027.",
+      "url": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
+      "image": "https://bilder.deutschlandfunk.de/70/7c/e5/f5/707ce5f5-6b99-493f-b4cc-e4a3a281a852/berlin-134-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester-Demos - Gen Z-Proteste in mehreren Städten",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T02:03:10.000Z",
+      "summary": "Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben.",
+      "url": "https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
+      "image": "https://bilder.deutschlandfunk.de/6b/83/72/15/6b837215-42e6-4845-abfb-2dac8a03f2fd/genz-102-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T02:03:10.000Z",
+      "summary": "Nach drei Monaten fällt der Tankrabatt in Deutschland heute wieder weg.",
+      "url": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
+      "image": "https://bilder.deutschlandfunk.de/dd/a9/a8/e5/dda9a8e5-904b-416c-828a-73ec3c93d7fb/zapfsaeule-102-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
+      "topic": "Schlagzeilen",
+      "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T02:03:10.000Z",
+      "summary": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
+      "url": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
+      "image": "https://bilder.deutschlandfunk.de/63/f3/de/93/63f3de93-ac8c-4f21-bf2d-91c4b647882a/lee-zeldin-usa-republikaner-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/Benzinpreise-klettern-zum-Jahreswechsel-in-die-Hoehe-id31692776.html",
+      "topic": "Schlagzeilen",
+      "title": "12-Uhr-Regel ist Geschichte: Benzinpreise klettern zum Jahreswechsel in die Höhe",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2027-01-01T02:01:01.000Z",
+      "summary": "Seit dieser Nacht dürfen Tankstellen wieder beliebig oft an der Preisschraube drehen. Viele nutzen das direkt um Mitternacht. Diesel, Benzin und Co. sind sprunghaft teurer als am Silvestertag.",
+      "url": "https://www.n-tv.de/wirtschaft/Benzinpreise-klettern-zum-Jahreswechsel-in-die-Hoehe-id31692776.html",
+      "image": "https://www.n-tv.de/img/31692804/1798770413/Img_4_3/250/641852422.jpg"
+    },
+    {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html",
       "topic": "Schlagzeilen",
       "title": "Bilder der Feierlichkeiten: Die Welt begrüßt das Jahr 2027",
@@ -609,17 +741,6 @@
       "summary": "Mit Feuerwerk und Hoffnung auf Frieden wird das neue Jahr begrüßt. Besonders in der Ukraine, im Gazastreifen und auf Kuba schauen die Menschen jedoch mit Sorge in die Zukunft. Die Bilder zum Jahreswechsel.",
       "url": "https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html",
       "image": "https://media0.faz.net/image/71e7a961203d/w9428h5303x0y491/202612/5b2f30cc-ebce-4cde-9030-18e916baf863/sydney-war-eine-der-ersten.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvesternacht: Deutschland feiert weitgehend friedlich ins neue Jahr – Dutzende Festnahmen in Berlin",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2027-01-01T01:37:08.000Z",
-      "summary": "Millionen Menschen begrüßen in Deutschland feierlich und friedlich das neue Jahr. Doch in einigen Städten sind die Einsatzkräfte gefordert. Noch vor Mitternacht nimmt die Polizei in Berlin mehr als 200 Menschen fest.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
-      "image": "https://media0.faz.net/image/154b2a19254c/w5176h2912x0y435/202612/00ec9536-b8d0-4980-82a3-c967083d92fc/feuerwerk-zuendet-bei-der.webp"
     },
     {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-illegale-boellerei-und-festnahmen-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
@@ -653,17 +774,6 @@
       "summary": "Die ukrainische Armee zieht eine blutige Jahresbilanz. Russlands Geländegewinne im Jahr 2026 sind erstaunlich niedrig. Alle Nachrichten im Newsblog.",
       "url": "https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-russlands-gelaendegewinne-in-2026-sind-erstaunlich-niedrig.html",
       "image": "https://images.t-online.de/2026/12/uDNL55Znoy8t/0x260:4986x2805/fit-in/1200x0/russischer-soldat-in-der-besetzten-region-donezk.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2027-01-01T01:15:51.000Z",
-      "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht überall mitspielt.",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-      "image": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1920"
     },
     {
       "id": "Schlagzeilen:https://www.n-tv.de/panorama/Unfaelle-Boeller-Verletzungen-und-Festnahmen-Einsatzreiche-Silvesternacht-in-Deutschland-id31692740.html",
@@ -710,17 +820,6 @@
       "image": "https://images.welt.de/6b36f7495a25007e0a3732eb/6ebd08a6f2d58631c930b2a95c3b8d4b-master/ci23x11-w1200/dpa-com-261231-936-184893-jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Frohes neues Jahr: Deutschland begrüßt das neue Jahr 2027",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2027-01-01T00:44:00.000Z",
-      "summary": "Deutschland begrüßt das neue Jahr 2027. In vielen Städten wurde pünktlich um Mitternacht mit buntem Feuerwerk und guten Wünschen gefeiert.",
-      "url": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
-      "image": "https://www.zdfheute.de/assets/silvester-berlin-brandenburger-tor-102~384x216?cb=1798759727504"
-    },
-    {
       "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b36f3e35a25007e0a3732cf/donald-trump-handelsstreit-spitzt-sich-zu-usa-erhoehen-zoelle-auf-kanadische-autos.html",
       "topic": "Schlagzeilen",
       "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
@@ -730,50 +829,6 @@
       "summary": "Von 25 auf 35 Prozent: Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada. Der Nachbarstaat hält das für „ungerechtfertigt“ und kündigt Gegenmaßnahmen an.",
       "url": "https://www.welt.de/politik/ausland/article6b36f3e35a25007e0a3732cf/donald-trump-handelsstreit-spitzt-sich-zu-usa-erhoehen-zoelle-auf-kanadische-autos.html",
       "image": "https://images.welt.de/6b36f3e35a25007e0a3732cf/e5e72340f7b57b78b3445114e93136a4-master/ci23x11-w1200/1798471568645-2312014534-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-01T00:12:42.000Z",
-      "summary": "Mit einem großen Feuerwerk am Brandenburger Tor hat Berlin ins neue Jahr gefeiert. Tausende Menschen begrüßten dort den Start des Jahres 2027.",
-      "url": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
-      "image": "https://bilder.deutschlandfunk.de/70/7c/e5/f5/707ce5f5-6b99-493f-b4cc-e4a3a281a852/berlin-134-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvester-Demos - Gen Z-Proteste in mehreren Städten",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-01T00:12:42.000Z",
-      "summary": "Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben.",
-      "url": "https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
-      "image": "https://bilder.deutschlandfunk.de/6b/83/72/15/6b837215-42e6-4845-abfb-2dac8a03f2fd/genz-102-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-01T00:12:42.000Z",
-      "summary": "Nach drei Monaten fällt der Tankrabatt in Deutschland heute wieder weg.",
-      "url": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
-      "image": "https://bilder.deutschlandfunk.de/dd/a9/a8/e5/dda9a8e5-904b-416c-828a-73ec3c93d7fb/zapfsaeule-102-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
-      "topic": "Schlagzeilen",
-      "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-01T00:12:42.000Z",
-      "summary": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
-      "url": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
-      "image": "https://bilder.deutschlandfunk.de/63/f3/de/93/63f3de93-ac8c-4f21-bf2d-91c4b647882a/lee-zeldin-usa-republikaner-100-1920x1920.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.n-tv.de/panorama/Toedlicher-Silvester-Unfall-trotz-Boellerverbots-in-den-Niederlanden-id31692627.html",
@@ -831,17 +886,6 @@
       "image": "https://www.zdfheute.de/assets/lee-zeldin-usa-100~384x216?cb=1798759087899"
     },
     {
-      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.h",
-      "topic": "Schlagzeilen",
-      "title": "Trotz Böllerverbot viel Feuerwerk in den Niederlanden – ein Toter nahe deutscher Grenze",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T23:13:42.000Z",
-      "summary": "Brände und Angriffe auf Polizisten. In den Niederlanden ist es in der Silvesternacht zu Krawallen gekommen. Ein 40-Jähriger verlor sein Leben. Dabei waren erstmals nur noch Knallerbsen und Wunderkerzen erlaubt.",
-      "url": "https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.html",
-      "image": "https://images.welt.de/6b36de965a25007e0a3731e8/babb883c0c2946a3c938c29b1220904a-master/ci23x11-w1200/dpa-com-261231-99-706781-jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.zdfheute.de/video/panorama-feuerwerk-neujahr-video-100.html",
       "topic": "Schlagzeilen",
       "title": "Wie klingt ein Feuerwerk?",
@@ -864,17 +908,6 @@
       "image": "https://cdn.prod.www.spiegel.de/images/7e3172ec-5f1b-4223-b786-3300d4f1a40a_w520_r2.08_fpx49.34_fpy49.99.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Deutschland-begruesst-2027-id31692530.html",
-      "topic": "Schlagzeilen",
-      "title": "ntv wünscht frohes neues Jahr: Deutschland begrüßt 2027",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-31T23:01:00.000Z",
-      "summary": "2026 liegt hinter uns, wir begrüßen das neue Jahr 2027! Geknallt wird den ganzen Silvestertag schon viel, ein Vorfall sorgt für Erschrecken und Entsetzen. In Deutschland wird zudem viel protestiert, während in der Schweiz eine große Feier abgesagt wird.",
-      "url": "https://www.n-tv.de/panorama/Deutschland-begruesst-2027-id31692530.html",
-      "image": "https://www.n-tv.de/img/31692531/1798754871/Img_4_3/250/641844673.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#re",
       "topic": "Schlagzeilen",
       "title": "Oberglatt bei Zürich: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben",
@@ -884,39 +917,6 @@
       "summary": "Ein Mann ist an einem Bahnhof im Schweizer Kanton Zürich erst geschlagen und getreten und schließlich auf die Schienen geworfen worden. Unter Verdacht stehen zwei deutsche Brüder.",
       "url": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss",
       "image": "https://cdn.prod.www.spiegel.de/images/a3361046-d028-4705-8bca-053c9391d137_w520_r2.08_fpx68.65_fpy48.96.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "»GTA 6«: Schauspieler verklagt Rockstar Games wegen Ähnlichkeit zu Boobie Ike",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-31T22:45:00.000Z",
-      "summary": "Die Macher von »GTA 6« sollen entgegen allen Absprachen Gesüchtszüge des US-Schauspielers George Anthony Richardson für die Figur »Boobie Ike« verwendet haben – ohne seine Zustimmung, behauptet er. Und will das nicht hinnehmen.",
-      "url": "https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/9e87f5c3-2ae8-4950-9c1c-35a5d550e464_w520_r2.08_fpx50.62_fpy49.99.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
-      "topic": "Schlagzeilen",
-      "title": "Über 200 Festnahmen in Berlin – Brennende Barrikaden in Leipzig – Lotto-Millionär in Niedersachsen",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T22:12:00.000Z",
-      "summary": "Das neue Jahr beginnt für einen Unbekannten mit einem Millionen-Gewinn. In Berlin wurden Menschen aus einem fahrenden Auto mit Feuerwerk beschossen – der Fahrer stand unter Drogen. Mehr zu Silvester im Live-Ticker.",
-      "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
-      "image": "https://images.welt.de/6b351b735a25007e0a371a4c/fd24e0c55e36918f436bd79fca4b1be1/ci23x11-w1200/dpa-com-270101-936-185002-jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Krise am Golf: Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2026-12-31T21:58:00.000Z",
-      "summary": "Werden die USA neue Militärschläge gegen Iran ausführen? Medienberichte über entsprechende Beratungen des US-Präsidenten mit Regierungsmitgliedern treiben den Ölpreis. Irans Außenminister verkündet derweil, die Armee seines Landes stehe »Gewehr bei Fuß«.",
-      "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/b1f64c31-08ee-4b27-acc5-fa5391275766_w520_r2.08_fpx47.33_fpy45.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-angriff-auf-kuba-cia-widerspricht-trump.html",
@@ -1595,10 +1595,21 @@
       "title": "Das wird im neuen Jahr teurer",
       "source": "t-online Wirtschaft",
       "feed": "t-online Wirtschaft",
-      "date": "2027-01-01T00:10:24.000Z",
+      "date": "2027-01-01T02:01:53.000Z",
       "summary": "Kraftstoffe, Briefporto, Medikamente, Nahverkehr: Ab Januar greifen zahlreiche Preiserhöhungen. Doch es gibt auch Entlastungen.",
       "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598866/das-wird-im-neuen-jahr-teurer.html",
       "image": "https://images.t-online.de/2027/01/QBs2uxl2Jz3t/0x213:4138x2328/fit-in/1200x0/andrang-an-der-tankstelle-kurz-vor-zwoelf-an-silvester-oldenburg-deutschland-31-122026-kurz-vor-12-uhr-stehen-an-silvester-mehrere-autos-dicht-beieinander-vor-dem-shop-einer-aral-tankstelle-zwei-fussgaenger-sind-zwischen-den-fahrzeugen-zu-sehen-links-im-bild-stehen-das-aral-logo-und-die-kraftstoffpreistafel-zum-jahreswechsel-endet-der-tankrabatt-und-tankstellen-duerfen-ihre-kraftstoffpreise-wieder-zu-jeder-tageszeit-erhoehen-crowds-at-the-gas-station-shortly-before-midnight-on-new-year-s-eve-in-olden.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Benzinpreise-klettern-zum-Jahreswechsel-in-die-Hoehe-id31692776.html",
+      "topic": "Wirtschaft",
+      "title": "12-Uhr-Regel ist Geschichte: Benzinpreise klettern zum Jahreswechsel in die Höhe",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2027-01-01T02:01:01.000Z",
+      "summary": "Seit dieser Nacht dürfen Tankstellen wieder beliebig oft an der Preisschraube drehen. Viele nutzen das direkt um Mitternacht. Diesel, Benzin und Co. sind sprunghaft teurer als am Silvestertag.",
+      "url": "https://www.n-tv.de/wirtschaft/Benzinpreise-klettern-zum-Jahreswechsel-in-die-Hoehe-id31692776.html",
+      "image": "https://www.n-tv.de/img/31692804/1798770413/Img_4_3/250/641852422.jpg"
     },
     {
       "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
@@ -1907,17 +1918,6 @@
       "summary": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der App geben.",
       "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
       "image": "https://images.tagesschau.de/image/f07eb997-530d-4bbd-9b54-23733988e395/AAABosg8yOM/AAABnSSvrFg/16x9-big/snapchat-118.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.tagesschau.de/video/video-1708848.html",
-      "topic": "Wirtschaft",
-      "title": "Wirtschaft vor acht vom 29.12.2026",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-30T18:22:01.000Z",
-      "summary": "Wirtschaft vor acht vom 29.12.2026",
-      "url": "https://www.tagesschau.de/video/video-1708848.html",
-      "image": "https://images.tagesschau.de/image/ac77026a-e52b-4d3b-8e07-98b88e4a1d93/AAABosgv3d0/AAABnSSvrFg/16x9-big/sendungsbild-1850190.jpg?width=1920"
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xxMWFoU0pILVNmcEZHUGFaMGNUSEI5S1JUUVptQXRwc1pDTGRyWS1EZWlnVlFiVF9EMjRYaHhYVDRiV0RpQS1LbGJVM3d4bXo5NDBRMndrNW",
@@ -2250,6 +2250,17 @@
       "image": "https://rentenbescheid24.de/wp-content/uploads/2026/12/urteil_rente_unfall_absicherung-1024x576.jpg"
     },
     {
+      "id": "Digital:https://www.notebookcheck.com/Epic-Games-Store-enthuellt-Koop-Shooter-als-letztes-Gratis-Spiel-zu-Weihnachten-2026.1493349.0.html",
+      "topic": "Digital",
+      "title": "Epic Games Store enthüllt Koop-Shooter als letztes Gratis-Spiel zu Weihnachten 2026",
+      "source": "Notebookcheck",
+      "feed": "Notebookcheck",
+      "date": "2027-01-01T02:00:00.000Z",
+      "summary": "Der Epic Games Store hat Payday 3 als letztes geheimes Gratis-Spiel der Weihnachtsaktion enthüllt. Der Ego-Shooter lässt sich bis zum 7. Januar kostenlos zur Bibliothek hinzufügen, danach wird er von einem anderen Gratis-Spiel abgelöst.",
+      "url": "https://www.notebookcheck.com/Epic-Games-Store-enthuellt-Koop-Shooter-als-letztes-Gratis-Spiel-zu-Weihnachten-2026.1493349.0.html",
+      "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/Epic-Games-Store-final-mystery-game-revealed-q82-w672-h.webp"
+    },
+    {
       "id": "Digital:https://www.teltarif.de/nr0/fasssauna-lidl-outdoor-sauna/news/109001.html",
       "topic": "Digital",
       "title": "Entspannt ins neue Jahr: Lidl bringt Wellness in den eigenen Garten",
@@ -2567,17 +2578,6 @@
       "summary": "Der EVO-X2 Plus mit dem AMD Ryzen AI Max+ 495 kostet in Deutschland, Italien und Spanien 5.129,96 Euro – und das in einer Version mit nur 1 TB SSD. In Japan verlangt GMKtec für die 2-TB-Variante umgerechnet deutlich weniger (etwa 3.650 Euro). Die Verbesserunge",
       "url": "https://www.notebookcheck.com/Weniger-SSD-1-400-Euro-mehr-So-teuer-ist-der-neue-128-GB-Mini-PC-von-GMKtec-in-Deutschland.1493120.0.html",
       "image": "https://www.notebookcheck.com/fileadmin/_processed_/webp/Notebooks/News/_nc5/gmktec-evo-x2-plus-mini-pc-ports-q82-w672-h.webp"
-    },
-    {
-      "id": "Digital:https://stadt-bremerhaven.de/mikar-datenleck-beim-carsharing-ausweis-und-fuehrerscheinnummern-betroffen/",
-      "topic": "Digital",
-      "title": "mikar: Datenleck beim Carsharing, Ausweis- und Führerscheinnummern betroffen",
-      "source": "Caschys Blog",
-      "feed": "Caschys Blog",
-      "date": "2026-12-31T15:30:51.000Z",
-      "summary": "Kurz vor Jahresende gibt es noch ein Datenleck, und zwar eines von der unschönen Sorte. Beim Carsharing-Anbieter mikar aus Plattling haben Unbefugte zwischen dem 23. und... Originalartikel: mikar: Datenleck beim Carsharing, Ausweis- und Führerscheinnummern bet",
-      "url": "https://stadt-bremerhaven.de/mikar-datenleck-beim-carsharing-ausweis-und-fuehrerscheinnummern-betroffen/",
-      "image": "https://stadt-bremerhaven.de/wp-content/uploads/2026/07/Autobahn-720x383.jpg"
     },
     {
       "id": "Honor Huawei:https://news.google.com/rss/articles/CBMiygFBVV95cUxNaUdFektmaHZYSzRXWXpkQ3FoU09tOGFuTERxQl9rOGhJZmpzeWk3aTFzOGtIbHpNdmtFVDQ1Z0k4bVNQS203VWtrZ2xOMnRzak4zRm9hYTJSTFRuOE",
@@ -2915,7 +2915,7 @@
       "title": "Oberbergische Kreispolizeibehörde: Neue Termine für Pedelec-Trainings stehen fest",
       "source": "RP Online",
       "feed": "Google News E-Bike",
-      "date": "2027-01-01T00:38:18.000Z",
+      "date": "2027-01-01T02:08:18.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVl9jX0NZenExdVJqLUpiWURBd1RleTVERjMwaWJZUldqRXFzTU1BQVlid3NfLXZVekJRWFFWMXprN0ltNGRJM3FwLVByTnRrd0RMT1RNRnBtQjctTVlaYk42ZThpdFBpYl9iaUpnRXd5ZzJRd0hTdmdZN3VReDk1VHJWTEdoT2U2RzhLelpGTW5FZ0poM0Z5NzZ1ekNfS1dfUnhpcV9YWWRrWmc?oc=5",
       "image": ""
@@ -3995,6 +3995,28 @@
       "image": ""
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMihAFBVV95cUxQUnZielZENTNraEY4UjZfS293U3FreU1nNVNGMmVtYmNRN2RmY1B2Q2ttdlVJbDd1Y3VpT1lJbHdPR3A1a0ppRllVRHhXU0I0SzlUSjBXLUNhNjMwNHd",
+      "topic": "Gastro/Kita",
+      "title": "Mitarbeiter (d/m/w) für die Küche/ Koch",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2027-01-01T00:00:21.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUnZielZENTNraEY4UjZfS293U3FreU1nNVNGMmVtYmNRN2RmY1B2Q2ttdlVJbDd1Y3VpT1lJbHdPR3A1a0ppRllVRHhXU0I0SzlUSjBXLUNhNjMwNHdBai1tVkw0MWJnUHA4Wl9wU2VnNjVobDVJeXNRQmVrLUhtSTFmVGY?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMie0FVX3lxTE9JZU1tQlk2UURQQ1FMLVNsWlR0ckJFZEtDckxhZ2tqR3RQaHh3V2xvTUhzQXBQcmVTSmF1eVhUSGNPVDZlWWZTem05UWktdllteDc3cGhrSUcyME9kM2d",
+      "topic": "Gastro/Kita",
+      "title": "Gastronomischer Allrounder (*) mit freien Wochenenden und Feiertagen",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-31T23:31:47.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9JZU1tQlk2UURQQ1FMLVNsWlR0ckJFZEtDckxhZ2tqR3RQaHh3V2xvTUhzQXBQcmVTSmF1eVhUSGNPVDZlWWZTem05UWktdllteDc3cGhrSUcyME9kM2dodzd4eE1kV2FZUzR0bzE3WktWdGV3T0NpSk5NZw?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/422392/preise-im-sternerestaurant-ab-25-e-menue-geht-es-los/",
       "topic": "Gastro/Kita",
       "title": "Preise im Sternerestaurant – ab 25 €/Menü geht es los",
@@ -4226,17 +4248,6 @@
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDN",
-      "topic": "Gastro/Kita",
-      "title": "B&B Hotels wird offizieller Hotelpartner der Handball-WM 2027",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-18T10:31:03.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0x0bEZWdnhXQWdQbGtOa0N3b18xd0YzNnJjM1BpTldZcGE1MzI0UmM1dkEybkFQaGNGR2NJSnpzcVFwWG5pZkF5dzRtS05qZ295ZmNvbl9oQ241UDNlVkUwZldUU0tzLTNMR3hkZkI4WEoyZVk3SFpnRHQwSHFYcC1vb0xqOUhvX0QwZkZlSG1DR1RIWjlIeFZILVFaS3dZenBNdmtZOFF3WXJlTG5aVzlFRVk3bnIyTmhr?oc=5",
-      "image": ""
-    },
-    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUR",
       "topic": "Gastro/Kita",
       "title": "„The 50 Best Restaurants“ werden 2027 in Montréal gekürt",
@@ -4311,17 +4322,6 @@
       "date": "2026-12-17T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmN6bFVuSWtnc19hbnBsb1lqOG94NGp5cUtOb1E1NGVfYVlaTXFsVWZNbXlDQ0M5NW9zTEk0UnVVU191bzd5UFJWX3lMbk9qZ1Rwczc0YlhMUkx6ZGN1b3E3NE5EVUlsclRPejJUZ3JrQ0dFcEI3dlVhWDgyZmNrS3hVY2VWVGJVM3dOekZmXzJXRFBydUpHMEtrWHhRaHh2RTA4R3dtcnNYR09TU2pUMWktTEJUczJPUV9hME9fNDA?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnZpMXJocUwxNlUyYm5vSnIwTERISkFCVGFOdjNMUGxwSDA5aEp5SmFiTHR5RnBwZTdfQkY5ekpSUkVVNi1Qam10YkN0Z0F3cmRtNTVXRDJYR1Nhd2Z",
-      "topic": "Gastro/Kita",
-      "title": "Mit 37 Jahren wieder Azubi: Essener Manuel Peplow auf dem Weg zu seinem Traumjob",
-      "source": "WAZ",
-      "feed": "Kita Verpflegung",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnZpMXJocUwxNlUyYm5vSnIwTERISkFCVGFOdjNMUGxwSDA5aEp5SmFiTHR5RnBwZTdfQkY5ekpSUkVVNi1Qam10YkN0Z0F3cmRtNTVXRDJYR1Nhd2ZtVGdIdjA1N0hOdGNUMzFDWWkyUDlyMC1GZGNEb2ZWVzZlak42Y1p6WkpGaWozQWZUVWh0Mm9ZM2NZX2VSZ2tISDc4amp6RUQ3YzA5R19YNTBsNnFRQ0FLRnc0ZkhvR1pvak9WQjlNZk9GSUFrdXFLbzg?oc=5",
       "image": ""
     },
     {
