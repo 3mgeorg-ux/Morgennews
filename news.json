@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-31T23:54:03.602Z",
-  "checkedAt": "2026-12-31T23:54:03.602Z",
+  "generatedAt": "2027-01-01T00:54:32.041Z",
+  "checkedAt": "2027-01-01T00:54:32.041Z",
   "maxPerTopic": 30,
   "totalArticles": 424,
   "topics": [
@@ -35,8 +35,8 @@
         {
           "name": "Deutschlandfunk",
           "ok": true,
-          "entries": 21,
-          "accepted": 21
+          "entries": 22,
+          "accepted": 22
         },
         {
           "name": "ZDFheute",
@@ -114,14 +114,14 @@
         {
           "name": "Rheingau und Walluf",
           "ok": true,
-          "entries": 73,
-          "accepted": 36
+          "entries": 72,
+          "accepted": 35
         },
         {
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 87
+          "accepted": 86
         }
       ]
     },
@@ -210,7 +210,7 @@
     {
       "topic": "Rente & Soziales",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Rentenbescheid24",
@@ -220,9 +220,8 @@
         },
         {
           "name": "Gegen Hartz",
-          "ok": true,
-          "entries": 24,
-          "accepted": 10
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Google News Rente",
@@ -315,7 +314,7 @@
     {
       "topic": "E-Bike",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "wattmoves",
@@ -331,9 +330,8 @@
         },
         {
           "name": "eMTB-News",
-          "ok": true,
-          "entries": 20,
-          "accepted": 11
+          "ok": false,
+          "error": "HTTP 403"
         },
         {
           "name": "Nimms Rad",
@@ -351,14 +349,14 @@
           "name": "Google News E-Bike",
           "ok": true,
           "entries": 100,
-          "accepted": 49
+          "accepted": 50
         }
       ]
     },
     {
       "topic": "Kochen",
       "count": 30,
-      "failed": 0,
+      "failed": 2,
       "feeds": [
         {
           "name": "Gaumenfreundin",
@@ -368,15 +366,13 @@
         },
         {
           "name": "Einfach Malene",
-          "ok": true,
-          "entries": 10,
-          "accepted": 10
+          "ok": false,
+          "error": "HTTP 415"
         },
         {
           "name": "Emmi kocht einfach",
-          "ok": true,
-          "entries": 10,
-          "accepted": 10
+          "ok": false,
+          "error": "HTTP 415"
         },
         {
           "name": "S-Küche",
@@ -449,7 +445,7 @@
         {
           "name": "Ninja CREAMi",
           "ok": true,
-          "entries": 28,
+          "entries": 29,
           "accepted": 0
         },
         {
@@ -469,13 +465,12 @@
     {
       "topic": "Gastro/Kita",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "Gourmet Report",
-          "ok": true,
-          "entries": 10,
-          "accepted": 6
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Gastro.de",
@@ -487,13 +482,13 @@
           "name": "Gastro Fachmedien",
           "ok": true,
           "entries": 100,
-          "accepted": 15
+          "accepted": 6
         },
         {
           "name": "Kita Verpflegung",
           "ok": true,
-          "entries": 45,
-          "accepted": 33
+          "entries": 46,
+          "accepted": 32
         },
         {
           "name": "Kita Fachquellen",
@@ -600,6 +595,127 @@
   "sourceBackoffUntil": {},
   "articles": [
     {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html",
+      "topic": "Schlagzeilen",
+      "title": "NEujahr: Die Welt begrüßt das Jahr 2027",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2027-01-01T00:50:29.000Z",
+      "summary": "Mit Feuerwerk und Hoffnung auf Frieden haben die Länder in Asien als erste das Jahr 2027 begrüßt. Besonders in der Ukraine, im Gazastreifen und auf Kuba schauen die Menschen dem neuen Jahr mit Sorge entgegen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/die-welt-begruesst-das-jahr-2027-accg-201818308.html",
+      "image": "https://media0.faz.net/image/71e7a961203d/w9428h5303x0y491/202612/5b2f30cc-ebce-4cde-9030-18e916baf863/sydney-war-eine-der-ersten.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2027-01-01T00:45:44.000Z",
+      "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht überall mitspielt.",
+      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
+      "image": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Frohes neues Jahr: Deutschland begrüßt das neue Jahr 2027",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2027-01-01T00:44:00.000Z",
+      "summary": "Deutschland begrüßt das neue Jahr 2027. In vielen Städten wurde pünktlich um Mitternacht mit buntem Feuerwerk und guten Wünschen gefeiert.",
+      "url": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
+      "image": "https://www.zdfheute.de/assets/silvester-berlin-brandenburger-tor-102~384x216?cb=1798759727504"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b36f3e35a25007e0a3732cf/donald-trump-handelsstreit-spitzt-sich-zu-usa-erhoehen-zoelle-auf-kanadische-autos.html",
+      "topic": "Schlagzeilen",
+      "title": "Handelsstreit spitzt sich zu – USA erhöhen Zölle auf kanadische Autos",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2027-01-01T00:39:24.000Z",
+      "summary": "Von 25 auf 35 Prozent: Die USA erhöhen die Zölle auf Autos und Autoteile aus Kanada. Der Nachbarstaat hält das für „ungerechtfertigt“ und kündigt Gegenmaßnahmen an.",
+      "url": "https://www.welt.de/politik/ausland/article6b36f3e35a25007e0a3732cf/donald-trump-handelsstreit-spitzt-sich-zu-usa-erhoehen-zoelle-auf-kanadische-autos.html",
+      "image": "https://images.welt.de/6b36f3e35a25007e0a3732cf/e5e72340f7b57b78b3445114e93136a4-master/ci23x11-w1200/1798471568645-2312014534-jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2027-01-01T00:19:32.000Z",
+      "summary": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Auf der Sonnenallee in Berlin-Neukölln kommt es noch vor Mitternacht zu Festnahmen. Zu einem ungewöhnlichen Vorfall kommt es in Gelsenkirchen.",
+      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
+      "image": "https://media0.faz.net/image/a2074ca97ac1/w4453h2505x0y0/202612/d94ef049-611a-47cf-a00f-92cea71b4c94/feuerwerk-wird-in-der.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-in-brand-faz-200583539.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog Nahost: Zusammenstöße in Libanon – mehrere verletzte Soldaten",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2027-01-01T00:13:16.000Z",
+      "summary": "Iran: Sieben Tanker in Straße von Hormus in Brand +++ Irans Außenminister vermisst Ernsthaftigkeit in Gesprächen mit Washington +++ Trump erwägt laut US-Medien neue Angriffe gegen Iran +++ alle Entwicklungen im Liveblog",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveblog-nahost-iran-sieben-tanker-in-strasse-von-hormus-in-brand-faz-200583539.html",
+      "image": "https://media0.faz.net/image/620af9c86ca1/w5838h3284x0y304/202701/54eb902d-c4f9-49da-9ae8-7c33f07ffc7b/soldaten-der-libanesischen.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T00:12:42.000Z",
+      "summary": "Mit einem großen Feuerwerk am Brandenburger Tor hat Berlin ins neue Jahr gefeiert. Tausende Menschen begrüßten dort den Start des Jahres 2027.",
+      "url": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
+      "image": "https://bilder.deutschlandfunk.de/70/7c/e5/f5/707ce5f5-6b99-493f-b4cc-e4a3a281a852/berlin-134-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
+      "topic": "Schlagzeilen",
+      "title": "Silvester-Demos - Gen Z-Proteste in mehreren Städten",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T00:12:42.000Z",
+      "summary": "Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben.",
+      "url": "https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
+      "image": "https://bilder.deutschlandfunk.de/6b/83/72/15/6b837215-42e6-4845-abfb-2dac8a03f2fd/genz-102-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T00:12:42.000Z",
+      "summary": "Nach drei Monaten fällt der Tankrabatt in Deutschland heute wieder weg.",
+      "url": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
+      "image": "https://bilder.deutschlandfunk.de/dd/a9/a8/e5/dda9a8e5-904b-416c-828a-73ec3c93d7fb/zapfsaeule-102-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
+      "topic": "Schlagzeilen",
+      "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-01T00:12:42.000Z",
+      "summary": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
+      "url": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
+      "image": "https://bilder.deutschlandfunk.de/63/f3/de/93/63f3de93-ac8c-4f21-bf2d-91c4b647882a/lee-zeldin-usa-republikaner-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Toedlicher-Silvester-Unfall-trotz-Boellerverbots-in-den-Niederlanden-id31692627.html",
+      "topic": "Schlagzeilen",
+      "title": "Feuerwerkskörper aus Deutschland: Tödlicher Silvester-Unfall trotz Böllerverbots in den Niederlanden",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2026-12-31T23:59:40.000Z",
+      "summary": "In den Niederlanden greift zum Jahreswechsel 2026/27 erstmals ein Pyrotechnik-Verbot. Viele Böllerfans decken sich jedoch im Ausland ein, vor allem in grenznahen Orten in Deutschland. Es kommt zu einem tödlichen Zwischenfall.",
+      "url": "https://www.n-tv.de/panorama/Toedlicher-Silvester-Unfall-trotz-Boellerverbots-in-den-Niederlanden-id31692627.html",
+      "image": "https://www.n-tv.de/img/31692640/1798764038/Img_4_3/250/641847670.jpg"
+    },
+    {
       "id": "Schlagzeilen:https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
       "topic": "Schlagzeilen",
       "title": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
@@ -611,26 +727,15 @@
       "image": "https://www.n-tv.de/img/31692625/1798763126/Img_4_3/250/epi_1127721380_REUTERSFOTO_2026-12-30T004947Z%20760780938%20RC20IPAY8KT1%20RTRMADP%203%20CUBA-CRISIS-TRUMP-SECURITY.JPG_US%20President%20Donald%20.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101598814/ex-trump-mitarbeiter-scaramucci-meine-frau-hasst-den-kerl-.html",
       "topic": "Schlagzeilen",
-      "title": "Frohes neues Jahr: Deutschland begrüßt das neue Jahr 2027",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2026-12-31T23:47:00.000Z",
-      "summary": "Deutschland begrüßt das neue Jahr 2027. In vielen Städten wurde pünktlich um Mitternacht mit buntem Feuerwerk und guten Wünschen gefeiert.",
-      "url": "https://www.zdfheute.de/panorama/silvester-neujahr-2027-deutschland-100.html",
-      "image": "https://www.zdfheute.de/assets/silvester-berlin-brandenburger-tor-102~384x216?cb=1798759727504"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvesterfeiern: Deutschland begrüßt das neue Jahr",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2026-12-31T23:40:29.000Z",
-      "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel finden in Berlin, München und Hamburg statt - auch wenn das Wetter nicht überall mitspielt.",
-      "url": "https://www.tagesschau.de/inland/gesellschaft/neues-jahr-deutschland-2027-berlin-100.html",
-      "image": "https://images.tagesschau.de/image/f32ed5ab-6b7b-432d-8da2-ff513e04524a/AAABos55-PY/AAABnSSvrFg/16x9-big/berlin-silvester-128.jpg?width=1920"
+      "title": "Ex-Trump-Mitarbeiter Scaramucci: \"Meine Frau hasst den Kerl\"",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2026-12-31T23:35:15.000Z",
+      "summary": "Anthony Scaramucci war nur zehn Tage Kommunikationsdirektor im Weißen Haus durch. Nun plaudert er Details über seine Zeit bei Trump aus.",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101598814/ex-trump-mitarbeiter-scaramucci-meine-frau-hasst-den-kerl-.html",
+      "image": "https://images.t-online.de/2026/12/vDbJuRuOBimt/0x0:1776x999/fit-in/1200x0/october-21-2026-washington-district-of-columbia-usa-president-donald-trump-walks-from-the-oval-office-before-departing-the-white-house-for-south-carolina-washington-usa-zumak206-20261021-znp-k206-015-copyright-xmattxkaminskyx.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.zdfheute.de/panorama/silvester-neujahr-2027-welt-feuerwerk-bilder-100.html",
@@ -653,17 +758,6 @@
       "summary": "Donald Trump hat den Chef der Umweltschutzbehörde, Lee Zeldin, zum kommissarischen UN-Botschafter der USA ernannt. Er folgt auf Mike Waltz, nun Pressesprecher des Weißen Hauses.",
       "url": "https://www.zdfheute.de/politik/ausland/usa-trump-zeldin-un-botschafter-100.html",
       "image": "https://www.zdfheute.de/assets/lee-zeldin-usa-100~384x216?cb=1798759087899"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvesternacht: Feiernde in Berlin mit Böllern beschossen – Sprit-Probleme bei der Feuerwehr",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T23:20:54.000Z",
-      "summary": "Millionen Menschen begrüßen in Deutschland feierlich das neue Jahr. Auf der Sonnenallee in Berlin-Neukölln kommt es noch vor Mitternacht zu Festnahmen. Zu einem ungewöhnlichen Vorfall kommt es in Gelsenkirchen.",
-      "url": "https://www.faz.net/aktuell/gesellschaft/silvester-2026-feiernde-in-berlin-mit-boellern-beschossen-rakete-explodiert-in-gelsenkirchen-in-kirche-201818228.html",
-      "image": "https://media0.faz.net/image/a2074ca97ac1/w4453h2505x0y0/202612/d94ef049-611a-47cf-a00f-92cea71b4c94/feuerwerk-wird-in-der.webp"
     },
     {
       "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b36de965a25007e0a3731e8/silvesternacht-trotz-boellerverbot-viel-feuerwerk-in-den-niederlanden-ein-toter-nahe-deutscher-grenze.h",
@@ -721,17 +815,6 @@
       "image": "https://www.n-tv.de/img/31692583/1798760398/Img_4_3/250/638893444.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.n-tv.de/panorama/Mehrere-toedliche-Unfaelle-am-Silvestertag-id31692576.html",
-      "topic": "Schlagzeilen",
-      "title": "Glatte Autobahnen: Mehrere tödliche Unfälle am Silvestertag",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2026-12-31T22:52:32.000Z",
-      "summary": "Der Silvestertag ist verregnet. Viele Straßen in verschiedenen Regionen Deutschlands sind glatt, die Menschen offenbar in Eile. Es kommt zu Unfällen, die mehrfach kein gutes Ende nehmen.",
-      "url": "https://www.n-tv.de/panorama/Mehrere-toedliche-Unfaelle-am-Silvestertag-id31692576.html",
-      "image": "https://www.n-tv.de/img/31692585/1798760715/Img_4_3/250/epi_1128463950_DPA%20BF_3xwp7kdpnc-v1-ax-ms6144.jpeg_Verkehrsunfall%20auf%20d.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#re",
       "topic": "Schlagzeilen",
       "title": "Oberglatt bei Zürich: Zwei Deutsche sollen Mann an Schweizer Bahnhof auf Gleise geworfen haben",
@@ -741,50 +824,6 @@
       "summary": "Ein Mann ist an einem Bahnhof im Schweizer Kanton Zürich erst geschlagen und getreten und schließlich auf die Schienen geworfen worden. Unter Verdacht stehen zwei deutsche Brüder.",
       "url": "https://www.spiegel.de/ausland/oberglatt-bei-zuerich-zwei-deutsche-sollen-mann-an-schweizer-bahnhof-auf-gleise-geworfen-haben-a-70acab92-261f-42be-a279-d3be9dfc0b43#ref=rss",
       "image": "https://cdn.prod.www.spiegel.de/images/a3361046-d028-4705-8bca-053c9391d137_w520_r2.08_fpx68.65_fpy48.96.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvester - Große Feier am Brandenburger Tor - viele Länder begrüßten bereits 2027",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T22:47:33.000Z",
-      "summary": "Am Brandenburger Tor in Berlin hat die große Silvesterparty begonnen. Die Veranstalter rechneten mit rund 25.000 Besuchern. Gefeiert wird unter dem Motto \"Yeah 2027\", unter anderem mit Loveparade-Gründer Dr. Motte.",
-      "url": "https://www.deutschlandfunk.de/grosse-feier-am-brandenburger-tor-viele-laender-begruessten-bereits-106.html",
-      "image": "https://bilder.deutschlandfunk.de/70/7c/e5/f5/707ce5f5-6b99-493f-b4cc-e4a3a281a852/berlin-134-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
-      "topic": "Schlagzeilen",
-      "title": "Silvester-Demos - Gen Z-Proteste in mehreren Städten",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T22:47:33.000Z",
-      "summary": "Bundesweit hat es am Silvester-Abend in mehreren Städten Jugend-Proteste gegeben.",
-      "url": "https://www.deutschlandfunk.de/gen-z-proteste-in-mehreren-staedten-104.html",
-      "image": "https://bilder.deutschlandfunk.de/6b/83/72/15/6b837215-42e6-4845-abfb-2dac8a03f2fd/genz-102-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Ende des Tankrabatts - Spritpreise dürften deutlich steigen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T22:47:33.000Z",
-      "summary": "Nach drei Monaten fällt der Tankrabatt in Deutschland heute wieder weg.",
-      "url": "https://www.deutschlandfunk.de/spritpreise-duerften-deutlich-steigen-102.html",
-      "image": "https://bilder.deutschlandfunk.de/dd/a9/a8/e5/dda9a8e5-904b-416c-828a-73ec3c93d7fb/zapfsaeule-102-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
-      "topic": "Schlagzeilen",
-      "title": "USA - Präsident Trump ernennt Lee Zeldin zum neuen US-Botschafter bei den Vereinten Nationen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2026-12-31T22:47:33.000Z",
-      "summary": "US-Präsident Trump hat den Leiter der Umweltschutzbehörde, Zeldin, zum US-Botschafter bei den Vereinten Nationen ernannt.",
-      "url": "https://www.deutschlandfunk.de/praesident-trump-ernennt-lee-zeldin-zum-neuen-us-botschafter-bei-den-vereinten-nationen-104.html",
-      "image": "https://bilder.deutschlandfunk.de/63/f3/de/93/63f3de93-ac8c-4f21-bf2d-91c4b647882a/lee-zeldin-usa-republikaner-100-1920x1920.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.spiegel.de/panorama/leute/gta-6-schauspieler-verklagt-rockstar-games-wegen-aehnlichkeit-zu-boobie-ike-a-0cdf9735-0c53-4b8f-9e65-508df128d96a#ref=rss",
@@ -811,11 +850,11 @@
     {
       "id": "Schlagzeilen:https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
       "topic": "Schlagzeilen",
-      "title": "Feiernde auf der Sonnenallee mit Böllern beworfen – acht Festnahmen in Berlin",
+      "title": "Gewalt und Krawalle in mehreren Städten – erster Lotto-Millionär in Niedersachsen",
       "source": "WELT",
       "feed": "WELT",
       "date": "2026-12-31T22:12:00.000Z",
-      "summary": "Das neue Jahr beginnt für einen Unbekannten mit einem Millionen-Gewinn im Lotto. In Berlin werden acht Männer nach Böller-Angriffen in Neukölln festgenommen. Mehr zu Silvester im Live-Ticker.",
+      "summary": "Das neue Jahr beginnt für einen Unbekannten mit einem Millionen-Gewinn. In Berlin werden acht Männer nach Böller-Angriffen in Neukölln festgenommen. Mehr zu Silvester im Live-Ticker.",
       "url": "https://www.welt.de/vermischtes/article6b351b735a25007e0a371a4c/silvester-feiernde-auf-der-sonnenallee-mit-boellern-beworfen-acht-festnahmen-in-berlin.html",
       "image": "https://images.welt.de/6b351b735a25007e0a371a4c/5e16019f32c0d067dc236e0275e1f610/ci23x11-w1200/dpa-com-261231-936-184805-jpg"
     },
@@ -842,17 +881,6 @@
       "image": "https://media0.faz.net/image/85bb13cf34c8/w2610h1468x0y136/202612/96c59f77-b892-455b-a84d-8304c6d2387e/us-praesident-donald-trump.webp"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/rhein-main/region-und-hessen/westerwald-37-jaehrige-hessin-stirbt-bei-autounfall-an-silvester-201818232.html",
-      "topic": "Schlagzeilen",
-      "title": "Westerwald: Hessin stirbt an Silvester bei Autounfall",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T22:02:35.000Z",
-      "summary": "Auf einer Bundesstraße stoßen zwei Autos zusammen. Ein Wagen überschlägt sich, eine 37 Jahre alte Frau kommt ums Leben. In ihrem Fahrzeug sitzen auch zwei Kinder.",
-      "url": "https://www.faz.net/aktuell/rhein-main/region-und-hessen/westerwald-37-jaehrige-hessin-stirbt-bei-autounfall-an-silvester-201818232.html",
-      "image": "https://media0.faz.net/image/041d4ea41398/w5353h3011x0y279/202612/c1891328-01b0-4ae9-926e-ebddd2b4af79/die-beiden-kinder-wurden-mit.webp"
-    },
-    {
       "id": "Schlagzeilen:https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
       "topic": "Schlagzeilen",
       "title": "Krise am Golf: Ölpreise legen kräftig zu - Sorge um erneute Iran-Eskalation",
@@ -862,28 +890,6 @@
       "summary": "Werden die USA neue Militärschläge gegen Iran ausführen? Medienberichte über entsprechende Beratungen des US-Präsidenten mit Regierungsmitgliedern treiben den Ölpreis. Irans Außenminister verkündet derweil, die Armee seines Landes stehe »Gewehr bei Fuß«.",
       "url": "https://www.spiegel.de/ausland/krise-am-golf-oelpreise-legen-kraeftig-zu-sorge-um-erneute-iran-eskalation-a-7e058637-c4c0-4604-8a14-64fb941755e2#ref=rss",
       "image": "https://cdn.prod.www.spiegel.de/images/b1f64c31-08ee-4b27-acc5-fa5391275766_w520_r2.08_fpx47.33_fpy45.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-polizei-mit-1500-beamten-im-einsatz-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-      "topic": "Schlagzeilen",
-      "title": "Rhein-Main-Liveblog: Silvester in Frankfurt: Polizei mit 1500 Beamten im Einsatz",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2026-12-31T21:52:27.000Z",
-      "summary": "Was ist los in Frankfurt & Hessen? Lesen Sie aktuelle News & Nachrichten im News-Ticker von heute ► Was heute wichtig ist, erfahren Sie bei der F.A.Z.",
-      "url": "https://www.faz.net/aktuell/rhein-main/silvester-in-frankfurt-polizei-mit-1500-beamten-im-einsatz-aktuelle-nachrichten-aus-frankfurt-hessen-faz-19735361.html",
-      "image": "https://media0.faz.net/image/9b5998c5ceb5/w8101h4557x0y422/69758620-c21c-44d6-b4be-df0e8594f294-_1VL8326.jpg/polizeibeamte-sichern-eine.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b36c5cf5a25007e0a373114/gaza-streifen-israel-setzt-trumps-friedensrat-frist-um-hamas-zu-entwaffnen-und-beansprucht-danach-f",
-      "topic": "Schlagzeilen",
-      "title": "Israel setzt Trumps Friedensrat Frist, um Hamas zu entwaffnen – und beansprucht danach „freie Hand“",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2026-12-31T21:29:12.000Z",
-      "summary": "Israels neuer Verteidigungsminister Avigdor Liberman fordert das Gremium von US-Präsident Donald Trump auf, die Hamas im Gaza-Streifen zu entwaffnen. Ab Mitte April habe Israel „das Recht, auf jede Art zu handeln, die es für notwendig hält“.",
-      "url": "https://www.welt.de/politik/ausland/article6b36c5cf5a25007e0a373114/gaza-streifen-israel-setzt-trumps-friedensrat-frist-um-hamas-zu-entwaffnen-und-beansprucht-danach-freie-hand.html",
-      "image": "https://images.welt.de/6b36c5cf5a25007e0a373114/25bd503b056ea0e3b3a8303f0fbab63b-master/ci23x11-w1200/dpa-com-20090101-251203-935-997143-jpg"
     },
     {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ukraine/id_101595404/ukraine-krieg-kiew-russland-verlor-fast-100000-soldaten-mehr-als-2025.html",
@@ -917,17 +923,6 @@
       "summary": "Die CIA schätzt Kubas Drohnen nicht als Bedrohung ein. Ein neuer US-Zoll lässt den Preis für ein Metall in die Höhe schießen. Alle Entwicklungen im Newsblog.",
       "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-angriff-auf-kuba-cia-widerspricht-trump.html",
       "image": "https://images.t-online.de/2026/12/d2w6eKTPhtQa/0x30:1557x876/fit-in/1200x0/image.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/id_101598734/panamas-ex-praesident-martinelli-zu-zehn-jahren-haft-verurteilt.html",
-      "topic": "Schlagzeilen",
-      "title": "Panamas Ex-Präsident Martinelli zu zehn Jahren Haft verurteilt",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2026-12-31T17:51:49.000Z",
-      "summary": "Der Korruptionsskandal um den brasilianischen Baukonzern Odebrecht erschütterte viele Länder in Lateinamerika. Nun ist ein weiteres Urteil gefällt worden.",
-      "url": "https://www.t-online.de/nachrichten/ausland/id_101598734/panamas-ex-praesident-martinelli-zu-zehn-jahren-haft-verurteilt.html",
-      "image": "https://images.t-online.de/2026/12/MO70mFX4Y9EL/501x72:1395x785/fit-in/1200x0/ricardo-martinelli-ex-praesident-von-panama-spricht-mit-reportern-in-der-naehe-seines-hauses-zu-dpa-panamas-ex-praesident-martinelli-zu-haft-verurteilt.jpg"
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMiywFBVV95cUxPcmdkWFN6N1hVVFhwZG54eXB0VlNOZWYxQnNvS19JTWtrNjlWeHNPUUp0bl9ySkZLVlpRYTNiODFNN2VDTUNvOGRBOGFGNGFjVHg1TnVpbzd2MlFmT1pIWU5",
@@ -1049,6 +1044,17 @@
       "summary": "Großbrände, schwere Unfälle und eine Geburt im Rettungswagen: Die Wiesbadener Feuerwehr und der Rettungsdienst waren 2026 bei zahlreichen außergewöhnlichen Einsätzen gefordert.",
       "url": "https://www.merkurist.de/wiesbaden/blaulicht/spektakulaere-rettungsaktion-und-eine-geburt-das-feuerwehr-jahr-2026-in-wiesbaden-art-29925",
       "image": "https://www.merkurist.de/storage/image/2/7/9/1/61972_feuerwehr-symbolbild_teaser-zweier_1GTSpM_rEfmNY.jpg"
+    },
+    {
+      "id": "Lokales:https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQnpHa0FQWDRWU0ZOb0tsbEJydHltUU9od29lWTNMaUNXcDdfWHZWUTVYUXRWY0ZGZjJVQ1dWM3ExX19XRzQtTDA1dGdpMUpza1RYN2c0WEVTS3pKTWQ5VWx",
+      "topic": "Lokales",
+      "title": "Wetter Rüdesheim 7 Tage: Vorhersage für die Woche",
+      "source": "wetter.net",
+      "feed": "Rheingau und Walluf",
+      "date": "2026-12-31T06:38:22.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xQnpHa0FQWDRWU0ZOb0tsbEJydHltUU9od29lWTNMaUNXcDdfWHZWUTVYUXRWY0ZGZjJVQ1dWM3ExX19XRzQtTDA1dGdpMUpza1RYN2c0WEVTS3pKTWQ5VWxWb1Z0ZkFnMENV?oc=5",
+      "image": ""
     },
     {
       "id": "Lokales:https://news.google.com/rss/articles/CBMiiwJBVV95cUxPV0hQU2o1dTBfdkkxZGcwWVlOWHFPOUljaFdBZ0hSX0NpRV9zUnZ3T0U3QWhRZzhBVUlOWkl4TDF6eVJEMHBKOXpYMFZaVVhDUUZUNHpqNG9ELVFZZ2o0ZUc",
@@ -1246,17 +1252,6 @@
       "date": "2026-12-30T10:03:00.000Z",
       "summary": "Aufgrund von Kranarbeiten in der Vorderstraße in Kloppenheim kann die Linie 24 ab Dienstag, 5. Januar, die Haltestelle „Stiegelstraße“ nicht regulär anfahren.",
       "url": "https://www.wiesbaden.de/pressemitteilungen/pressereferat/2026/dezember/umleitung-linie-24-wegen-sperrung-der-vorderstrasse-in-kloppenheim",
-      "image": ""
-    },
-    {
-      "id": "Lokales:https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OdkhfLXBzN2hybXQzMTdBMzFKNGl4MGV1dk1LelNLNFlKSFpkMXZoUHo4WDJnTGJOdVNMSFZHSk05blVyTFdWVXJzUHlhdUEwN0NrdFNLSmVZcHVyYlRLRHp",
-      "topic": "Lokales",
-      "title": "POL-WI: 15-Jährige aus Wiesbaden vermisst",
-      "source": "Presseportal",
-      "feed": "Wiesbaden",
-      "date": "2026-12-30T09:43:18.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1OdkhfLXBzN2hybXQzMTdBMzFKNGl4MGV1dk1LelNLNFlKSFpkMXZoUHo4WDJnTGJOdVNMSFZHSk05blVyTFdWVXJzUHlhdUEwN0NrdFNLSmVZcHVyYlRLRHpMUUQ?oc=5",
       "image": ""
     },
     {
@@ -1590,6 +1585,28 @@
       "image": "https://images.tagesschau.de/image/e481a203-20f4-426c-96ea-ae4ff442161e/AAABopkD3U0/AAABnSSvrFg/16x9-big/traktor-acker-104.jpg?width=1920"
     },
     {
+      "id": "Wirtschaft:https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598866/das-wird-im-neuen-jahr-teurer.html",
+      "topic": "Wirtschaft",
+      "title": "Das wird im neuen Jahr teurer",
+      "source": "t-online Wirtschaft",
+      "feed": "t-online Wirtschaft",
+      "date": "2027-01-01T00:10:24.000Z",
+      "summary": "Kraftstoffe, Briefporto, Medikamente, Nahverkehr: Ab Januar greifen zahlreiche Preiserhöhungen. Doch es gibt auch Entlastungen.",
+      "url": "https://www.t-online.de/finanzen/aktuelles/wirtschaft/id_101598866/das-wird-im-neuen-jahr-teurer.html",
+      "image": "https://images.t-online.de/2027/01/QBs2uxl2Jz3t/0x213:4138x2328/fit-in/1200x0/andrang-an-der-tankstelle-kurz-vor-zwoelf-an-silvester-oldenburg-deutschland-31-122026-kurz-vor-12-uhr-stehen-an-silvester-mehrere-autos-dicht-beieinander-vor-dem-shop-einer-aral-tankstelle-zwei-fussgaenger-sind-zwischen-den-fahrzeugen-zu-sehen-links-im-bild-stehen-das-aral-logo-und-die-kraftstoffpreistafel-zum-jahreswechsel-endet-der-tankrabatt-und-tankstellen-duerfen-ihre-kraftstoffpreise-wieder-zu-jeder-tageszeit-erhoehen-crowds-at-the-gas-station-shortly-before-midnight-on-new-year-s-eve-in-olden.jpg"
+    },
+    {
+      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
+      "topic": "Wirtschaft",
+      "title": "\"Zugesicherte Zerstörung\": US-Präsident Trump erhöht Autozölle gegen Kanada",
+      "source": "n-tv Wirtschaft",
+      "feed": "n-tv Wirtschaft",
+      "date": "2026-12-31T23:50:51.000Z",
+      "summary": "25 Prozent Zoll gelten auf Autos und Teilen, die aus Kanada in die USA kommen. Trump kündigt an, diesen Satz verdoppeln zu wollen. Jetzt macht er Ernst, aber nicht ganz so wie geplant.",
+      "url": "https://www.n-tv.de/wirtschaft/US-Praesident-Trump-erhoeht-Autozoelle-gegen-Kanada-id31692621.html",
+      "image": "https://www.n-tv.de/img/31692625/1798763126/Img_4_3/250/epi_1127721380_REUTERSFOTO_2026-12-30T004947Z%20760780938%20RC20IPAY8KT1%20RTRMADP%203%20CUBA-CRISIS-TRUMP-SECURITY.JPG_US%20President%20Donald%20.jpg"
+    },
+    {
       "id": "Wirtschaft:https://www.t-online.de/finanzen/ratgeber/versicherungen/id_101062544/feuerwerk-schaeden-welche-versicherungen-jetzt-wirklich-zahlen.html",
       "topic": "Wirtschaft",
       "title": "Feuerwerk-Schäden: Welche Versicherungen jetzt wirklich zahlen",
@@ -1898,34 +1915,12 @@
       "image": "https://images.tagesschau.de/image/ac77026a-e52b-4d3b-8e07-98b88e4a1d93/AAABosgv3d0/AAABnSSvrFg/16x9-big/sendungsbild-1850190.jpg?width=1920"
     },
     {
-      "id": "Wirtschaft:https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
-      "topic": "Wirtschaft",
-      "title": "Gucci-Chefs sprechen abfällig über Kundschaft",
-      "source": "Tagesschau Wirtschaft",
-      "feed": "Tagesschau Wirtschaft",
-      "date": "2026-12-30T18:21:58.000Z",
-      "summary": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
-      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
-      "image": "https://images.tagesschau.de/image/965126d1-82a6-42ae-91bf-5fedcee70df6/AAABosf86kY/AAABnSSvrFg/16x9-big/gucci-122.jpg?width=1920"
-    },
-    {
-      "id": "Wirtschaft:https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html",
-      "topic": "Wirtschaft",
-      "title": "Zum Melken bitte in die Boutique: Chef von Gucci-Konzern vergleicht Kunden mit Milchkühen",
-      "source": "n-tv Wirtschaft",
-      "feed": "n-tv Wirtschaft",
-      "date": "2026-12-30T17:53:13.000Z",
-      "summary": "Gucci ist der wichtigste Gewinnbringer des französischen Luxusgüterkonzerns Kering. Doch das bekannte Modehaus schwächelt seit Langem. Auf der Mitarbeiterversammlung versucht der Konzernboss, die Belegschaft zu besänftigen - und schießt dabei gegen die eigene ",
-      "url": "https://www.n-tv.de/wirtschaft/Chef-von-Gucci-Konzern-vergleicht-Kunden-mit-Milchkuehen-id31690598.html",
-      "image": "https://www.n-tv.de/img/31690620/1798653694/Img_4_3/250/2026-12-03T171225Z_1556700621_RC2DILANA413_RTRMADP_3_KERING-CEO.jpg"
-    },
-    {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xxMWFoU0pILVNmcEZHUGFaMGNUSEI5S1JUUVptQXRwc1pDTGRyWS1EZWlnVlFiVF9EMjRYaHhYVDRiV0RpQS1LbGJVM3d4bXo5NDBRMndrNW",
       "topic": "Rente & Soziales",
       "title": "Mindestlohn und Rente: Wie Arbeitsminister Schweitzer den Jobabbau forciert",
       "source": "WELT",
       "feed": "Google News Rente",
-      "date": "2026-12-31T21:31:15.000Z",
+      "date": "2027-01-01T00:31:46.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZ0xxMWFoU0pILVNmcEZHUGFaMGNUSEI5S1JUUVptQXRwc1pDTGRyWS1EZWlnVlFiVF9EMjRYaHhYVDRiV0RpQS1LbGJVM3d4bXo5NDBRMndrNWI3U0tjRk5lQ1hXWGpFemVUS2c2VGo1SXhWSUlEdnNLaXM2OFJxS2JmNmVXLVZUVnRaNzNXR2Q3STdIdFdmYkZSUmRicmhNbHZXOVJsbndpUmFxVXBkMmVNYmE1c2dhdXF2Sk1BN0MxanVILVNrcFhXbnF1dHdGX2c?oc=5",
       "image": ""
@@ -1961,7 +1956,8 @@
       "date": "2026-12-31T16:40:57.000Z",
       "summary": "Wer neben einer Altersrente von 1.500 Euro weiter als Angestellter arbeitete, konnte sich bislang für 15 … „10 Fehler, die man als Rentner ab 2027 nicht tun sollte“ weiterlesen Der Beitrag 10 Fehler, die man als Rentner ab 2027 nicht tun sollte erschien zuerst",
       "url": "https://www.gegen-hartz.de/news/10-fehler-die-man-als-rentner-ab-2027-nicht-tun-sollte",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/10-fehler-rente-2027.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/10-fehler-rente-2027.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGFHek5QUTVTZ1IwNG5qcHNUS2NTQXBiMTNnTjJtd1c0SEhCeGw2Nmw3bS0xc29PbUE3cUVzNUY1XzlJQ1k4dktNWXhfdjF3OU1NV1JIZkVHbH",
@@ -1983,7 +1979,8 @@
       "date": "2026-12-31T14:52:54.000Z",
       "summary": "Wie viel von einem Minijob neben der Grundsicherung bleibt, hängt bei Paaren auch davon ab, wer … „Grundsicherung: Zwei Paare verdienen gleich viel – das Jobcenter zahlt einem 840 Euro mehr im Jahr“ weiterlesen Der Beitrag Grundsicherung: Zwei Paare verdienen ",
       "url": "https://www.gegen-hartz.de/news/grundsicherung-zwei-paare-verdienen-gleich-viel-das-jobcenter-zahlt-einem-840-euro-mehr-im-jahr",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/jobcenter-paare-auszahlung.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/jobcenter-paare-auszahlung.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTTdoMFJZdTExc0dSRFJoOTdYTHl0UXl0dXctc01uSmxmX2M0ektDN1NOMl9rYlRicXg3bWVubDU5U3FTb3dyQjlWRndndUU1Rm5iT3lXekY1c2",
@@ -2016,7 +2013,8 @@
       "date": "2026-12-31T14:20:51.000Z",
       "summary": "Seit Jahrzehnten zahlt ein Rechtsanwalt für sein Alter ein, und seit Dezember 2019 ist bei ihm … „Schwerbehinderung: Trotz jahrzehntelanger Beitragszahlung keine vorzeitige Altersrente“ weiterlesen Der Beitrag Schwerbehinderung: Trotz jahrzehntelanger Beitrags",
       "url": "https://www.gegen-hartz.de/urteile/schwerbehinderung-trotz-jahrzehntelanger-beitragszahlung-keine-vorzeitige-altersrente",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/schwerbehinderung-altersrente-beitrag.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/schwerbehinderung-altersrente-beitrag.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/urteile/buergergeld-jobcenter-muss-500-liter-heizoel-zahlen",
@@ -2027,7 +2025,8 @@
       "date": "2026-12-31T13:42:57.000Z",
       "summary": "Eine Familie holte Heizöl in geliehenen Kanistern. Das Sozialgericht Kassel verpflichtete das Jobcenter, den Eltern und … „Bürgergeld: Jobcenter muss 500 Liter Heizöl zahlen“ weiterlesen Der Beitrag Bürgergeld: Jobcenter muss 500 Liter Heizöl zahlen erschien z",
       "url": "https://www.gegen-hartz.de/urteile/buergergeld-jobcenter-muss-500-liter-heizoel-zahlen",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2025/03/jobcenter-muss-zahlen.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2025/03/jobcenter-muss-zahlen.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://rentenbescheid24.de/volle-em-rente-trotz-vollzeitjob-wann-das-bei-behinderung-moeglich-ist/",
@@ -2049,7 +2048,8 @@
       "date": "2026-12-31T10:38:20.000Z",
       "summary": "Wer als Beschäftigter eine Teilrente von mehr als zwei Dritteln der vollen Altersrente bezieht, verliert ab … „Rentenversicherung bis 4. Januar offline: 33 Stunden vor wichtiger Rentenfrist“ weiterlesen Der Beitrag Rentenversicherung bis 4. Januar offline: 33 ",
       "url": "https://www.gegen-hartz.de/news/rentenversicherung-bis-4-januar-offline-33-stunden-vor-wichtiger-rentenfrist",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentenversicherung-rentenfrist-januar.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rentenversicherung-rentenfrist-januar.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMimgFBVV95cUxOZUc1UG9GRWFjSGVvQW1MMzJqY1plS3ZQdFZWU1ctMTJ0ckc5N3RDZ1hRSk5GSjNzN3RaUmZiNko3S25ZejZEd1JJMFZXenpybUNsRThudm1QY1",
@@ -2071,7 +2071,8 @@
       "date": "2026-12-31T10:23:33.000Z",
       "summary": "Als sich die 63-jährige Sabine M. auf ihren Ruhestand vorbereitet, fällt ihr beim Durchsehen ihrer Rentenunterlagen … „383 Euro mehr Rente im Monat aber nur wer den Antrag V0800 ausgefüllt hat“ weiterlesen Der Beitrag 383 Euro mehr Rente im Monat aber nur wer ",
       "url": "https://www.gegen-hartz.de/news/383-euro-mehr-rente-im-monat-aber-nur-wer-den-antrag-v0800-ausgefllt-hat",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/v-80-antrag-rente.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/v-80-antrag-rente.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://www.gegen-hartz.de/news/buergergeld-wird-gekuerzt-es-heisst-nur-anders",
@@ -2082,7 +2083,8 @@
       "date": "2026-12-31T09:45:05.000Z",
       "summary": "Wer für 50 Euro in der Woche Lebensmittel einkauft, müsste für denselben Einkauf im kommenden Jahr … „Bürgergeld wird gekürzt, es heisst nur anders“ weiterlesen Der Beitrag Bürgergeld wird gekürzt, es heisst nur anders erschien zuerst auf Gegen-Hartz – Nachric",
       "url": "https://www.gegen-hartz.de/news/buergergeld-wird-gekuerzt-es-heisst-nur-anders",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/10/buergergeld-kuerzungen-ampel.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2024/10/buergergeld-kuerzungen-ampel.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi9wFBVV95cUxQT2VZRnN4SXhLTU5MTktfZnpoaEdEVUdCejd1VDB1RFJZcWEzZkhlaW9iSkZPMXpjUWMxYUhGR2ViMW9JQlJuUkxueTdJV0gzaWNfelItYllKcm",
@@ -2104,7 +2106,8 @@
       "date": "2026-12-31T08:17:04.000Z",
       "summary": "Eine Doktorandin wollte in die deutsche Rentenversicherung einzahlen, um sich für ihr späteres Leben abzusichern. Zunächst … „Rentenversicherung verweigert Rentenbeiträge – Chinesische Forscherin gewinnt vor deutschem Gericht“ weiterlesen Der Beitrag Rentenver",
       "url": "https://www.gegen-hartz.de/urteile/rentenversicherung-verweigert-rentenbeitraege-chinesische-forscherin-gewinnt-vor-deutschem-gericht",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/11/bundessozialgericht-urteilsspruch.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/11/bundessozialgericht-urteilsspruch.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHNXNy1QT29WLTVaODVaYlBUZVdRLXpnZU9hN294dVgtdWpwWEtzaU4wRFBOWlp4SWQtT2wtVGEtMkNoQ1dENzNvVFhHajZ1NVNYWnp6Y0I0ek",
@@ -2137,7 +2140,8 @@
       "date": "2026-12-31T07:55:39.000Z",
       "summary": "Ein 56-jähriger Beschäftigter verdient in Altersteilzeit einschließlich Aufstockungsbetrag 791 Euro netto und benötigt ergänzende Leistungen vom … „Bürgergeld: Bundesagentur für Arbeit verrechnet sich um 45 Euro“ weiterlesen Der Beitrag Bürgergeld: Bundesagent",
       "url": "https://www.gegen-hartz.de/news/buergergeld-bundesagentur-fuer-arbeit-verrechnet-sich-um-45-euro",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rechenfehler-ba.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/12/rechenfehler-ba.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMixgFBVV95cUxPU0V6ZzVjVTNheFFGaFJRRFQxbkVjQW03bGRRSFJiQWs2YlNUQldZeXdoZjNWaS03cWRlTHE1M0VIYnhILUhBRGE0Nk5rY1ZHSnNLSUVBcnZOVE",
@@ -2181,7 +2185,8 @@
       "date": "2026-12-31T06:41:09.000Z",
       "summary": "Am Silvestertag stehen viele pflegende Rentnerinnen und Rentner vor einem ungewöhnlichen Problem: Sie sollen ihren Wunsch … „Gesetz gestern verkündet: Ab 1. Januar endet Vorteil für Rentner“ weiterlesen Der Beitrag Gesetz gestern verkündet: Ab 1. Januar endet ",
       "url": "https://www.gegen-hartz.de/news/gesetz-gestern-verkuendet-ab-1-januar-endet-vorteil-fuer-rentner",
-      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/09/rentenerhoehung-2027-rentner-leer-ausgehen.jpeg"
+      "image": "https://www.gegen-hartz.de/wp-content/uploads/2026/09/rentenerhoehung-2027-rentner-leer-ausgehen.jpeg",
+      "cached": true
     },
     {
       "id": "Rente & Soziales:https://news.google.com/rss/articles/CBMi0AFBVV95cUxONlM2YkdBOHpHYlVPSjJzVlJQVGhmZnhhT3lHUTZUREFXSDdibzNzS01lVUFNeEs1MjNEb19oUFlNeWVobGZDQU9pVENJY21ORGMyXzJURGVjMW",
@@ -2973,7 +2978,8 @@
       "date": "2026-12-30T17:00:02.000Z",
       "summary": "Amflow TL Carbon im Test: 3.499 Euro, 800er-Akku & Avinox M2: Amflow packt viel Technik ins TL Carbon. Spannend, wie trailtauglich es ist.",
       "url": "https://www.emtb-news.de/news/amflow-tl-carbon-test/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/amflow-tl-carbon-im-test-titelbild-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/11/amflow-tl-carbon-im-test-titelbild-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbzNiQ0RVQUtyMFpqQzlidkJMbmdFcUhkOEtOSTdZVFR4ZF9kNF9qOUNoVnFBRzZFOXdoREVpaTVNRnowV283ZGJZRHdfLURxTWVyeU90MW1xMEtIaldlZW54",
@@ -3028,7 +3034,8 @@
       "date": "2026-12-29T06:00:17.000Z",
       "summary": "Welche drei Vergleichstests und 15 Modelle haben uns am meisten beschäftigt? Der Rückblick nennt auch die wildeste Testphase.",
       "url": "https://www.emtb-news.de/news/best-of-test-2026-e-bike/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/best-of-test-2026-titelbild-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/best-of-test-2026-titelbild-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/autofahren-2027-was-die-neuen-regeln-fuers-rad-bedeuten/",
@@ -3050,7 +3057,8 @@
       "date": "2026-12-28T10:00:56.000Z",
       "summary": "10,4 Mio. Räder aus der EU: Rumänien führt, und „produziert“ heißt meist nur montiert.",
       "url": "https://www.emtb-news.de/news/fahrradproduktion-europa-2025-statistik/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/ktm-hausbesuch-ohne-wasserzeichen-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.nimms-rad.de/news/fahrradproduktion-europa-2025-statistik/",
@@ -3083,7 +3091,8 @@
       "date": "2026-12-27T09:00:50.000Z",
       "summary": "Mit Pivot-E-MTBs und ortskundigen Guides geht’s für Bernard Kerr und seine Freunde auf die Trails von Finale Ligure.",
       "url": "https://www.emtb-news.de/news/bernard-kerr-finale-ligure-e-mtb/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/51f8e0c6bc828b09314f660cf81f1cdcddb82e9f-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
@@ -3094,7 +3103,8 @@
       "date": "2026-12-26T09:00:03.000Z",
       "summary": "Bergauf zieht Hayden Cavanah ein zweites Bike, bergab wartet im Bikepark Kanuga ein rund 15 Meter weiter Sprung.",
       "url": "https://www.emtb-news.de/news/bikepark-kanuga-hayden-cavanah-aventon-current/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-26-hayden-cavanah-kanuga-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
@@ -3105,7 +3115,8 @@
       "date": "2026-12-25T09:00:24.000Z",
       "summary": "Matt und Jono Jones stellen sich fünf Aufgaben auf Brendan Faircloughs Hometrails. Schon die erste Kurve hat es in sich.",
       "url": "https://www.emtb-news.de/news/matt-jones-e-mtb-challenge-brendan-fairclough/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-25-matt-jones-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
@@ -3116,7 +3127,8 @@
       "date": "2026-12-24T09:00:59.000Z",
       "summary": "Am Klínovec fahren Lukas Knopf und Danny zwei unpräparierte Skipisten hinunter. Der Schnee reicht bis zur Bremsscheibe.",
       "url": "https://www.emtb-news.de/news/lukas-knopf-e-mtb-schwarze-skipiste/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/emtb-2026-12-24-lukas-knopf-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
@@ -3127,7 +3139,8 @@
       "date": "2026-12-23T10:25:28.000Z",
       "summary": "Die Forx Nox wiegt rund 90 g mehr als die gleich lange Hex 2. Was bringen die geschlossenen Kurbelarme?",
       "url": "https://www.emtb-news.de/news/forx-nox-155-mm-e-mtb-kurbel/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/1-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
@@ -3138,7 +3151,8 @@
       "date": "2026-12-23T07:47:00.000Z",
       "summary": "In der neuen TQ-App vergleicht ihr die drei Fahrmodi direkt. Der Ride-Screen zeigt jetzt auch die Tageskilometer.",
       "url": "https://www.emtb-news.de/news/tq-e-bike-app-2-0/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/tq-app-2-0-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://pedelec-elektro-fahrrad.de/news/tq-praesentiert-neue-e-bike-app-2-0-fuer-alle-aktuellen-antriebssysteme/673570/",
@@ -3160,7 +3174,8 @@
       "date": "2026-12-22T09:00:54.000Z",
       "summary": "Nach den Craft Bike Days baut Dedicated die ersten 25 Faster. Das E-Enduro aus Siegen kostet ab 12.899 €.",
       "url": "https://www.emtb-news.de/news/dedicated-faster-serie-infos-preise/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/faster-01-hero-black-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://ebike-mtb.com/neues-dedicated-faster-bike-2027/",
@@ -3193,7 +3208,8 @@
       "date": "2026-12-22T06:00:34.000Z",
       "summary": "Wasserbremse, Linkage-Federgabel, Druckluft-Schaltung & Co.: Diese Bike-Innovationen sind von der Bildfläche verschwunden.",
       "url": "https://www.emtb-news.de/news/14-verrueckte-irrwege-der-bike-industrie/",
-      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg"
+      "image": "https://www.emtb-news.de/news/wp-content/uploads/2026/12/titelbild-collage-a-1200x800.jpg",
+      "cached": true
     },
     {
       "id": "E-Bike:https://ebike-mtb.com/neue-e-mountainbike-ausgabe-045/",
@@ -3315,7 +3331,8 @@
       "summary": "Hüttenfeeling für zu Hause: Dieser fluffige Kaiserschmarrn aus dem Airfryer gelingt ganz ohne Wenden! The post Fluffiger Kaiserschmarrn aus dem Airfryer appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/kaiserschmarn-airfryer/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Airfryer-Kaiserschmarrn-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://emmikochteinfach.de/rosenkohlauflauf-mit-hackfleisch/",
@@ -3327,7 +3344,8 @@
       "summary": "Winterliches Wohlfühlessen aus dem Ofen: cremiger Rosenkohlauflauf mit Hackfleisch, Kartoffeln und goldbrauner Käsekruste! The post Rosenkohlauflauf mit Hackfleisch und Kartoffeln appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/rosenkohlauflauf-mit-hackfleisch/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Rosenkohlauflauf-mit-Hackfleisch-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://emmikochteinfach.de/soljanka/",
@@ -3339,7 +3357,8 @@
       "summary": "Dieser Klassiker aus der DDR-Küche ist ein echtes Wohlfühlgericht, das in vielen Familien seit Generationen geliebt wird. The post Soljanka-Rezept mit Letscho appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/soljanka/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2030/11/Soljanka-Rezept-2.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.madamecuisine.de/sauerkraut-suppe-mit-roten-linsen/",
@@ -3399,7 +3418,8 @@
       "summary": "------- Der Beitrag 20 einfache Rezepte für deinen perfekten Silvester-Abend stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/20-einfache-rezepte-fur-silvester/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2023/09/Laugenstangen-ueberbacken_0077.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.s-kueche.com/2026/12/lachsroellchen-mit-frischkaese/",
@@ -3447,7 +3467,8 @@
       "summary": "Mein Sonntagsbrötchen-Rezept sorgt für herrlichen Brötchenduft und ein leckeres Frühstück – ganz gemütlich zu Hause. The post Sonntagsbrötchen selber backen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/sonntagsbroetchen/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Sonntagsbroetchen-Rezept-1.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.gaumenfreundin.de/mini-thunfisch-sandwiches/",
@@ -3483,7 +3504,8 @@
       "summary": "Meine Zwiebelmarmelade aus roten Zwiebeln überzeugt mit karamelliger Süße, fruchtiger Säure und einem wunderbar feinen Aroma. The post Zwiebelmarmelade selber machen appeared first on emmikochteinfach .",
       "url": "https://emmikochteinfach.de/zwiebelmarmelade/",
       "image": "https://emmikochteinfach.de/wp-content/uploads/2026/12/Zwiebelmarmelade-Rezept-2.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.gaumenfreundin.de/blaetterteig-haeppchen/",
@@ -3531,7 +3553,8 @@
       "summary": "------- Der Beitrag Nachtisch für Weihnachten: 12 einfache Desserts zum Vorbereiten stammt vom Blog Einfach Malene .",
       "url": "https://www.einfachmalene.de/nachtisch-weihnachten/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2023/10/Lotus-Cheesecake-16.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.s-kueche.com/2026/12/festliche-sossen/",
@@ -3555,7 +3578,8 @@
       "summary": "Bratapfel mit Marzipan aus der Heißluftfritteuse: kleine Äpfel mit einer Füllung aus Marzipan, Mandeln und Zimt, bei 160 °C in 20 bis 25 Minuten gegart. Dazu selbstgemachte Vanillesoße. ------- Der Beitrag Bratapfel aus dem Airfryer – mit Marzipan-Mandel-Füllu",
       "url": "https://www.einfachmalene.de/bratapfel-airfryer-marzipan/",
       "image": "https://www.einfachmalene.de/wp-content/uploads/2026/12/Bratapfel-mit-Marzipan-13-683x1024.jpg",
-      "recipeCategory": true
+      "recipeCategory": true,
+      "cached": true
     },
     {
       "id": "Kochen:https://www.malteskitchen.de/eierpunsch-weihnachtsmarkt/",
@@ -3992,7 +4016,8 @@
       "date": "2026-12-31T08:27:00.000Z",
       "summary": "Was ein-, zwei- und drei-Sterne-Menüs kosten, mit Städte- und Länderranking, günstigsten Angeboten und Methodik des Starred Bill Price Index Q4 2026. Der Beitrag Preise im Sternerestaurant – ab 25 €/Menü geht es los erschien zuerst auf Gourmet Report - Branche",
       "url": "https://www.gourmet-report.de/artikel/422392/preise-im-sternerestaurant-ab-25-e-menue-geht-es-los/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2025/10/Reh-scaled.avif"
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2025/10/Reh-scaled.avif",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMie0FVX3lxTE14bk5MMTFmeGJGZlIwYWZmMW82R2ZvbEtLNU9Relg4NHRRb0FSRVVRWG1WUUpBdHhhMWV2NGFFOFlPdUhNbVc2Wkg1T1hQcnBtXy1ISmdNUE9CeHQ2Z0F",
@@ -4017,39 +4042,6 @@
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMid0FVX3lxTFBkLS1jbFZ6T2xYMlZPc0ZMSExlV3JTaTZ1b3diM3ZHZ3BGV1BEN3JKUjE5X0UzR1FBaXdQOGF6bzZYRkE4TUZGM01VRzJORlRIWm1wakFLVG1LUzRORlQ",
-      "topic": "Gastro/Kita",
-      "title": "Erfahrene Küchenkraft – (w/m/d) - Kantine - Industrieunternehmen",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-30T23:31:40.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBkLS1jbFZ6T2xYMlZPc0ZMSExlV3JTaTZ1b3diM3ZHZ3BGV1BEN3JKUjE5X0UzR1FBaXdQOGF6bzZYRkE4TUZGM01VRzJORlRIWm1wakFLVG1LUzRORlQwNjN2SzEzWmE1M0l5cGhZRnRNelVNdnRN?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMieEFVX3lxTE1qVFpzUi04TTl5SllFNTAtRGkwU0o2MU5SWTY1ZW9POXZNcXROUno3eXNPbGViRVd5cVh0aFZqd3BERkdOaHJYUjE5dUZxaW1DMUZMZWd1NnJ3SUpqQ0l",
-      "topic": "Gastro/Kita",
-      "title": "Cateringhilfe – (w/m/d) – Stadion – Millerntor – VIP-Bereich",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-30T23:31:23.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qVFpzUi04TTl5SllFNTAtRGkwU0o2MU5SWTY1ZW9POXZNcXROUno3eXNPbGViRVd5cVh0aFZqd3BERkdOaHJYUjE5dUZxaW1DMUZMZWd1NnJ3SUpqQ0lTTnJDeE00X01Fc2Yxc29nTVFMa01WblBnXw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOEdKdDhvYlFWd3FrOWNWYXpicnFzbGRIVWI5cHVMRVEycktNR2JFYWdyaExDZHhsVnY2SEI3WDhhUG5MOExIYWh2VUNscExFSUdUeXBGXzBJU3JRak5",
-      "topic": "Gastro/Kita",
-      "title": "Küchenassistent – (w/m/d) – Patienten-Service - Klinik",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-30T23:20:34.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9uOEdKdDhvYlFWd3FrOWNWYXpicnFzbGRIVWI5cHVMRVEycktNR2JFYWdyaExDZHhsVnY2SEI3WDhhUG5MOExIYWh2VUNscExFSUdUeXBGXzBJU3JRak5feVlnb3dlbndiQzVsZmt2WndMLW5BbnZpdUdJSGpHMjA?oc=5",
-      "image": ""
-    },
-    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiswFBVV95cUxOTUM4UGJLRlZJOVV4SlIzYk15amZqdVBUT2V1WTIwLU5Ga09sSkN0NV9HMHJsYkU2RHVEQjhDMzZsN1U4aGllYmxVWG0tODl1cjhmY2llaHhNNEV1bm4",
       "topic": "Gastro/Kita",
       "title": "Immer mehr Familien können sich offenbar das Schulessen nicht mehr leisten",
@@ -4061,14 +4053,14 @@
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiekFVX3lxTE9lRlR1d3d5M3VJWnIzTWtYeW45T3hUei1tSDcwZU80d0xoTzgxMk8wd3JwM05IWTAyUFZSRGQ4NHRUMjFJWU55THp1TGlkUnhGWkZFZ19obGdfSll0Ni1",
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFpwclBCZ3hoQlk0M1dKcWt1WWhnMUdQZFphak5Ma1RjY2JpNF95c2R4cGh0WXhEbVVHUEV0eDk5V2JjWkFqWkRNamVuNzFZNDVtRjRzckZRZ0Z0N1B",
       "topic": "Gastro/Kita",
-      "title": "Servicekraft – (w/m/d) - Gastronomie",
+      "title": "Küchenmitarbeiter (*) in Teilzeit (20h)",
       "source": "Hogapage",
       "feed": "Gastro Fachmedien",
-      "date": "2026-12-29T23:06:39.000Z",
+      "date": "2026-12-28T11:55:27.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lRlR1d3d5M3VJWnIzTWtYeW45T3hUei1tSDcwZU80d0xoTzgxMk8wd3JwM05IWTAyUFZSRGQ4NHRUMjFJWU55THp1TGlkUnhGWkZFZ19obGdfSll0Ni1QRE5DczRNd1NOQVJ3c0VxVTFqTWNobTJ5bVZB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMFpwclBCZ3hoQlk0M1dKcWt1WWhnMUdQZFphak5Ma1RjY2JpNF95c2R4cGh0WXhEbVVHUEV0eDk5V2JjWkFqWkRNamVuNzFZNDVtRjRzckZRZ0Z0N1BTa0stN1ZyMGJMdUJ1dWs0UExNMXdIR0FsZVlFY3Q0YlAwTQ?oc=5",
       "image": ""
     },
     {
@@ -4102,7 +4094,8 @@
       "date": "2026-12-28T06:21:00.000Z",
       "summary": "Der Koch Hans-Paul Steiner ist am 15. Dezember 2026 in Sulzburg gestorben. Er führte das Hotel-Restaurant Hirschen, das lange mit Michelin-Sternen ausgezeichnet wurde. Die Trauerfeier findet am 18. Januar 2027 statt Der Beitrag Hans-Paul Steiner verstorben: Tr",
       "url": "https://www.gourmet-report.de/artikel/422780/hans-paul-steiner-verstorben-trauer-um-den-sternekoch-aus-dem-hirschen-in-sulzburg/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hans-Paul-Steiner-Traueranzeige.avif"
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Hans-Paul-Steiner-Traueranzeige.avif",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZWNxRFFfYWttTDg3RmJqSGFUcURzNDMyazVNcG00UmI4Qm9ncDZzSVpuWjJIVnVWOXRvck1paFRMdnN3TjNSb0JRRmhvYVZ0TU5mdDh4UXgxMDJkQWd",
@@ -4124,62 +4117,8 @@
       "date": "2026-12-27T00:43:00.000Z",
       "summary": "Der neue Guide MICHELIN Ungarn 2026 ist veröffentlicht. Die Selektion umfasst 88 Restaurants, darunter ein Zwei-Sterne-Restaurant, acht Ein-Sterne-Restaurants und 17 Bib-Gourmand-Adressen. Der Beitrag MICHELIN Ungarn 2026: 14 neue Restaurants, 5 neue Bib Gourm",
       "url": "https://www.gourmet-report.de/artikel/422468/michelin-ungarn-2026-14-neue-restaurants-5-neue-bib-gourmand-und-vier-sonderpreise/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Stand-Budapest.avif"
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Gckw5ZFJWbU84TmwwUUdrckEzb3pFQ3pCQWxOd2hndjgxOGI1TDRaUmtka2NwaVZwZzg2NVZyOGtnNjFibzkyTmFVODRka0ZNU3RhTEJ4bkUzdXJ0WHE",
-      "topic": "Gastro/Kita",
-      "title": "Koch / Köchin – (w/m/d)",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:35:03.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Gckw5ZFJWbU84TmwwUUdrckEzb3pFQ3pCQWxOd2hndjgxOGI1TDRaUmtka2NwaVZwZzg2NVZyOGtnNjFibzkyTmFVODRka0ZNU3RhTEJ4bkUzdXJ0WHEwN293QkZQTWVl?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMid0FVX3lxTE9NZl96bEc2NXJJY05MS20xU0ZmTHdua0ZSLUNOV2E1NWJMdUloYVUxTHd3NE84bnFxeE1ydmdweEtEY2NGS3d4Rnd1eEI2V2FheVhHSm53MnpxOXE0dlA",
-      "topic": "Gastro/Kita",
-      "title": "Küchenhilfe – (w/m/d) - Kantine - Industrieunternehmen",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:34:59.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9NZl96bEc2NXJJY05MS20xU0ZmTHdua0ZSLUNOV2E1NWJMdUloYVUxTHd3NE84bnFxeE1ydmdweEtEY2NGS3d4Rnd1eEI2V2FheVhHSm53MnpxOXE0dlA4eXpKSlpfck1YNjBxeTROWEhDMHV5YlNz?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMif0FVX3lxTE1kQmR5ZThoOThuWGtURFN4SG5qcmp6VUF1YmZVMU9YQ2dxYUMxM250SmxqRFlWX3A2WjRTYno2ZGs1XzBwUDdvSlU2SDY5WEtUMUhvS2ZSNmxaWW1JR3Z",
-      "topic": "Gastro/Kita",
-      "title": "Studentenjob – (w/m/d) - Gastronomie",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:33:36.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1kQmR5ZThoOThuWGtURFN4SG5qcmp6VUF1YmZVMU9YQ2dxYUMxM250SmxqRFlWX3A2WjRTYno2ZGs1XzBwUDdvSlU2SDY5WEtUMUhvS2ZSNmxaWW1JR3ZpSlJXcHQzT2hHdS1JbEQxd2VrVFNreUpPMnhMSUlPZlk?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1VBSEc4XzdkVW1PbF9VOVR5QVBWbk0xUTdlcVNWdW5BcDVZRE1vWkp3TFhPamYwbVJSYVFLZmpmMUpmQWpVWDQ2RW82UTUxT19RSjA1TUFRYkxCMFh",
-      "topic": "Gastro/Kita",
-      "title": "Restaurantfachmann/-frau – Hotelfachmann/-frau – (w/m/d) - Nebenjob",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:29:20.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ1VBSEc4XzdkVW1PbF9VOVR5QVBWbk0xUTdlcVNWdW5BcDVZRE1vWkp3TFhPamYwbVJSYVFLZmpmMUpmQWpVWDQ2RW82UTUxT19RSjA1TUFRYkxCMFhBVkczYXg1QTNrQUExWjBrMkVvMW8wZ2J3UzFYOF9kS1ZUNm03WTNOaDZQcDl6RWY2Ty1mN2lVWXFKSGU3MS1FOEh5OFFnMkdTSm9SOUo1N3pVbFN2Yw?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMickFVX3lxTE50LWphLXZmcklEVWFSM0s5X01fR0tPMkhQZFFzaFlkVS1zeC1ZWEM0MXFqZHV2MmJ3bGJyVkNQMEVDSDJPQmJNLUdyc21NNEhJSExsMG9LMlpNS2tnOGc",
-      "topic": "Gastro/Kita",
-      "title": "Kantinenkraft – (w/m/d) – GV Küche - Betriebsrestaurants",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-26T23:28:18.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50LWphLXZmcklEVWFSM0s5X01fR0tPMkhQZFFzaFlkVS1zeC1ZWEM0MXFqZHV2MmJ3bGJyVkNQMEVDSDJPQmJNLUdyc21NNEhJSExsMG9LMlpNS2tnOGczd1czY193Y1o2WUJrV2JycWFxUQ?oc=5",
-      "image": ""
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Stand-Budapest.avif",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/421834/cook-inseln-gourmetreise-zu-fisch-taro-und-kokos-im-suedpazifik/",
@@ -4190,7 +4129,8 @@
       "date": "2026-12-26T07:50:00.000Z",
       "summary": "Die Küche der Cook-Inseln: Ika Mata, Rukau, Brotfrucht und der Samstagsmarkt in Rarotonga. Hintergründe, Erlebnisse und beste Reisezeit. Der Beitrag Cook-Inseln: Gourmetreise zu Fisch, Taro und Kokos im Südpazifik erschien zuerst auf Gourmet Report - Branchenn",
       "url": "https://www.gourmet-report.de/artikel/421834/cook-inseln-gourmetreise-zu-fisch-taro-und-kokos-im-suedpazifik/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/11/Rarotonga-Cook-Inseln.avif"
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/11/Rarotonga-Cook-Inseln.avif",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://www.gourmet-report.de/artikel/421479/fuer-die-gen-z-gehoert-essen-zum-reiseerlebnis/",
@@ -4201,7 +4141,8 @@
       "date": "2026-12-25T07:28:00.000Z",
       "summary": "Für die Gen Z gehört Essen zum Reiseerlebnis: Weltweit sind die Buchungen von Food-Erlebnissen auf GetYourGuide im Jahresvergleich um 47 Prozent gestiegen, deutlich stärker als Buchungen von Erlebnissen rund um Kultur und historische Sehenswürdigkeiten (+16 Pr",
       "url": "https://www.gourmet-report.de/artikel/421479/fuer-die-gen-z-gehoert-essen-zum-reiseerlebnis/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2020/03/Mustafas-Vegetable-D%C3%B6ner-scaled.jpg"
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2020/03/Mustafas-Vegetable-D%C3%B6ner-scaled.jpg",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMivwFBVV95cUxQeU14dGU5c0ZLNjVWUURjYW1BbGFySHNjSFhyVEVjTzdXRTNsTzNycl83bHE5VTdrR3ZMNnV4cmo0TDBCbVhUQkFnRzZXeTBYVGloU0NBLTBaVlpsOXp",
@@ -4223,7 +4164,8 @@
       "date": "2026-12-24T01:59:00.000Z",
       "summary": "Bernhard Steinmann im Restaurant Haerlin: Anfang Dezember waren wir noch einmal in Hamburg unterwegs. Fast zwangsläufig fiel unsere Restaurantwahl auf das „Haerlin“. Der Beitrag Bernhard Steinmann im Restaurant Haerlin erschien zuerst auf Gourmet Report - Bran",
       "url": "https://www.gourmet-report.de/artikel/422689/bernhard-steinmann-im-restaurant-haerlin/",
-      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Gaenseleber.gif"
+      "image": "https://www.gourmet-report.de/wp-content/uploads/2026/12/Gaenseleber.gif",
+      "cached": true
     },
     {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHpvVGhfUHk5dUxhOGlLZkJBUXpDTmNZN3FXanRZTF9SRXZnblphbURGNlJGQ1Eydm1ZTlNVV2NaU1pVeU16SkQxN0pFaFVxY1BrWk1Xa0w1MTZUSm5",
@@ -4234,17 +4176,6 @@
       "date": "2026-12-22T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZHpvVGhfUHk5dUxhOGlLZkJBUXpDTmNZN3FXanRZTF9SRXZnblphbURGNlJGQ1Eydm1ZTlNVV2NaU1pVeU16SkQxN0pFaFVxY1BrWk1Xa0w1MTZUSm5SX0NmOV9jM1E0dmY4UXhOdTNkWk5Mek9MazBmNkpsUTZHdDlOWUZxZHJQY1R0S0ZsU3pGQWFJSTlJOVZqWi1wUVBzRUxnUzZqV2d3cVpDUnRVUWxjdWVPUEFReVhnLWtleUs4OHRsRVBF?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHdBbTdmdXJEYzgzcl9yM3djUHdSdC11c3BubVNtXzhvOHhYWkt0YnJnSnBJRU43dkh0c2FxazRyMExwWUNaMmN5MExlYW5rOWVsYXpKQ1ladjNIb2E",
-      "topic": "Gastro/Kita",
-      "title": "Kartenzahlung in der Gastronomie: Große regionale Unterschiede",
-      "source": "Hogapage",
-      "feed": "Gastro Fachmedien",
-      "date": "2026-12-22T06:49:40.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSHdBbTdmdXJEYzgzcl9yM3djUHdSdC11c3BubVNtXzhvOHhYWkt0YnJnSnBJRU43dkh0c2FxazRyMExwWUNaMmN5MExlYW5rOWVsYXpKQ1ladjNIb2EtNXd0cWdwWjV4bFQ2VERzU2lMRU5mT3FxdGthMExYMC1FLWk2LTh3eWl1cWdKMnZ4QTMxTlBtdGg5TmxBa0hWQmZPM2FtTTVZaUVpMzZZcmNuMVowRmRJeFQ1SzNkbg?oc=5",
       "image": ""
     },
     {
@@ -4311,6 +4242,105 @@
       "date": "2026-12-20T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNbkpRd2paVTNnQU1pVTQwOHJ2bzVWempGNjJFenRWUGIxZm5qb3JLWlU5U0dEaUxYSFJIU0xVY3pzbk92bENFaGVveDFRU1N4ekdIaWFBdFBUWmo4MUt0dzY1N2F6ZGlfTWpyUUlzTzZLM1lhY0tlWkwzOXBySkpuUFJfTW4wQm44LWNXVHZpdGRQLTZzbXFrLV9aaUlUZndsM3RXQ1dIQ21KeVFzOG9TYkdFU0UwXzh5VmZ2N0h3MTM?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUR",
+      "topic": "Gastro/Kita",
+      "title": "„The 50 Best Restaurants“ werden 2027 in Montréal gekürt",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-18T10:28:51.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWEVsM1BOUVlFT01XNTFWcGtNMzR6LVVkYzhjeWppOFl3cDM4RlkzSElsNU1tTW1ocEFCSk5Nc3RHcE05S3ZYeC1aWmdDNGNLZWFpNXNrTk9EVGc2dUROMTdiN3RUOU54Tm5MRldsM2VGMFNOb20xS25CenM0R2pZZ1RHTUJrS0toZ2R3bUpBUHRNWWpmUjRya2ViQzFPSzBqTExCOUR3NEZ1MDkzTWRWY2JCX01nOXFPdVVoc21laHRsUQ?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1o1S0pKNThkamVwZmhuNWZCSzhxZ0hkRVd4dXNDSTU4dlZPM0FfdUVzZUdONHRJS1dIc3d5ZTc3ZzdwNEdkMWc0enRzQ21WTGt5MUVpNEhlWmVhQXJ",
+      "topic": "Gastro/Kita",
+      "title": "Kritik eines Kreuznacher Stadtrats an Kitaessen: Caterer weist Vorwürfe zurück",
+      "source": "Allgemeine Zeitung",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-17T17:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPY1o1S0pKNThkamVwZmhuNWZCSzhxZ0hkRVd4dXNDSTU4dlZPM0FfdUVzZUdONHRJS1dIc3d5ZTc3ZzdwNEdkMWc0enRzQ21WTGt5MUVpNEhlWmVhQXJ6bFhBSkl3SW04Tld2SE5GaVQzT25WMUxWZHhRbVlFYUxJa2RmbFJxQnhWMTlOaEZrbjdUS2I1X0paMVRuYzdLbk5NcmxtajNidkotbm92aS1KbTdFQkFTekc0M2ZR?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnlZZXNESGFBV3ZnREdWbnNZby1JM0kyM3JlMF9GQ0FfVVhzWVY2Smo2QW5lOG5JQ2FIaHRYcFJ3dThaVllmQmxqeGU3c2dKQjc0Q19ncUhwOVh2UXh",
+      "topic": "Gastro/Kita",
+      "title": "Kita-Mittagessen in Harsewinkel: Grüne fordern Zuschüsse für Familien mit U3-Kindern",
+      "source": "Neue Westfälische",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-17T12:24:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNnlZZXNESGFBV3ZnREdWbnNZby1JM0kyM3JlMF9GQ0FfVVhzWVY2Smo2QW5lOG5JQ2FIaHRYcFJ3dThaVllmQmxqeGU3c2dKQjc0Q19ncUhwOVh2UXhYUHlXZFNMR3RyQlJQTHpvRVF2YU0tWll0WklzbnpJcFJiS2lNb193OWJuUnlFazRRRUc4VW8tZmRSQWVSR0lOaUZYMFlPT182TkNha3JOR1hUcWtBNlZDeUVDWG9RY3BzbWhHdVZVLXRKa3hSOU1feVhmRGJXbEk1aXNPQ3N4VkM0T05uY3dMTjlt?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnFBbXBqSHZNTUJuam45bkxVWWdCSlJaUlRWYkgtTVh3UmpiQTg1SDlVMkhRcjhyVzIwb3Bxd2U5VmFLeDZBdzBvTG0xdVp0Z092VzNPQTJJdnJ1UUw",
+      "topic": "Gastro/Kita",
+      "title": "Bad Wörishofen: Kita-Essen wird günstiger – Stadt streicht Servicegebühr",
+      "source": "New-Facts.eu",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-17T09:38:16.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZnFBbXBqSHZNTUJuam45bkxVWWdCSlJaUlRWYkgtTVh3UmpiQTg1SDlVMkhRcjhyVzIwb3Bxd2U5VmFLeDZBdzBvTG0xdVp0Z092VzNPQTJJdnJ1UUwtczBTVElnT0xucnVOM2g1MmN4cmJQLVJNdWhnQkVPSU5COVJqdTBXUWFxc0VwbXRpMDZlT1lhLV9LWWZnMmhIVWdEdW9FTFJFWWNZQTEy?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFvaDZtV2J2TmcxUjFGNnhkTjJESnowNDRSb2M3U3lTZ0xDMDhOaHlVOS1JUlNFNGY5eTlRNVpxR1gzTG9TZm5yU01XekhpdFdSTUFiQ09iLTFLcEQ",
+      "topic": "Gastro/Kita",
+      "title": "WhatsApp-Betrug bei Hotelbuchungen",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-17T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOLWFvaDZtV2J2TmcxUjFGNnhkTjJESnowNDRSb2M3U3lTZ0xDMDhOaHlVOS1JUlNFNGY5eTlRNVpxR1gzTG9TZm5yU01XekhpdFdSTUFiQ09iLTFLcEQ4Z1l3TVBNeDlWTS1zTV9RMHo1TTdZVzlSQ09IY3k0cTJfeGZYc2pZLTB6QmtKcE9oVHF4Wk03MHd1MWVnaHZNLUMxZW1yekUzajM0b1FNdWdNMTNVanFxOHFYTTBVSjB3?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGhjR0ItYmtFNkhlM2loRWRlWWVXWGhKVjRnVFhKWVdUTkhnd1lmRHFlczR4U3RTNlpad3pwbFhJTlNaM1FUX2hOWjdtbWRRbzUtUzg4U3pLVktySkh",
+      "topic": "Gastro/Kita",
+      "title": "Bad Wörishofen streicht Servicegebühr fürs Kita-Essen",
+      "source": "Presse Augsburg",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-17T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcGhjR0ItYmtFNkhlM2loRWRlWWVXWGhKVjRnVFhKWVdUTkhnd1lmRHFlczR4U3RTNlpad3pwbFhJTlNaM1FUX2hOWjdtbWRRbzUtUzg4U3pLVktySkhoTXlxV2NXaDdDMHZmUDlhN2V3SGNBamZsaGJOR1hfcDlaYnFsQk1mUE5kZ2x0Rw?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmN6bFVuSWtnc19hbnBsb1lqOG94NGp5cUtOb1E1NGVfYVlaTXFsVWZNbXlDQ0M5NW9zTEk0UnVVU191bzd5UFJWX3lMbk9qZ1Rwczc0YlhMUkx6ZGN",
+      "topic": "Gastro/Kita",
+      "title": "Prävention: DANK fordert verbindliche Regeln für Werbung, Kita-Essen und Kennzeichnung",
+      "source": "food-monitor",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-17T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmN6bFVuSWtnc19hbnBsb1lqOG94NGp5cUtOb1E1NGVfYVlaTXFsVWZNbXlDQ0M5NW9zTEk0UnVVU191bzd5UFJWX3lMbk9qZ1Rwczc0YlhMUkx6ZGN1b3E3NE5EVUlsclRPejJUZ3JrQ0dFcEI3dlVhWDgyZmNrS3hVY2VWVGJVM3dOekZmXzJXRFBydUpHMEtrWHhRaHh2RTA4R3dtcnNYR09TU2pUMWktTEJUczJPUV9hME9fNDA?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnZpMXJocUwxNlUyYm5vSnIwTERISkFCVGFOdjNMUGxwSDA5aEp5SmFiTHR5RnBwZTdfQkY5ekpSUkVVNi1Qam10YkN0Z0F3cmRtNTVXRDJYR1Nhd2Z",
+      "topic": "Gastro/Kita",
+      "title": "Mit 37 Jahren wieder Azubi: Essener Manuel Peplow auf dem Weg zu seinem Traumjob",
+      "source": "WAZ",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-17T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMnZpMXJocUwxNlUyYm5vSnIwTERISkFCVGFOdjNMUGxwSDA5aEp5SmFiTHR5RnBwZTdfQkY5ekpSUkVVNi1Qam10YkN0Z0F3cmRtNTVXRDJYR1Nhd2ZtVGdIdjA1N0hOdGNUMzFDWWkyUDlyMC1GZGNEb2ZWVzZlak42Y1p6WkpGaWozQWZUVWh0Mm9ZM2NZX2VSZ2tISDc4amp6RUQ3YzA5R19YNTBsNnFRQ0FLRnc0ZkhvR1pvak9WQjlNZk9GSUFrdXFLbzg?oc=5",
+      "image": ""
+    },
+    {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVUsteXdOVGppakpEUDBKUUxYeFhhQnFZblo0MDNiWXVBNUlwOVF5U25tcUc5UzNibXJ4YlUzeDd0eG1QQWtiNV9EMnlRM0NUaG1pSWtCTG1aazlYeWR",
+      "topic": "Gastro/Kita",
+      "title": "Essenszuschuss für Kita-Kinder in Harsewinkel endet erst im Sommer",
+      "source": "Die Glocke",
+      "feed": "Kita Verpflegung",
+      "date": "2026-12-15T08:00:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVUsteXdOVGppakpEUDBKUUxYeFhhQnFZblo0MDNiWXVBNUlwOVF5U25tcUc5UzNibXJ4YlUzeDd0eG1QQWtiNV9EMnlRM0NUaG1pSWtCTG1aazlYeWRCWEpCcVV0OVJiZkZIUXBMY3FBR1BZdkkwZDdYVElXbGRiYWRGZExYYlduYjZTQzFUT1laSlBITFNKelBXUmxhdXBJVFlTM2RCSUo0c0JfOTdvS0REM0c4ejBzMWE4OVlmWUJTU2RMVjlDUmdwVGJZNEczQ0JGMkNGNHo?oc=5",
       "image": ""
     },
     {
@@ -4666,6 +4696,17 @@
       "image": ""
     },
     {
+      "id": "Android Auto:https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd09jNTlBQVo5cjJDNmM3U1gxZUdoa1Y0Wi1BTENPVGpXWWxHRXc5aEpjWU51cnFIWTlCWWJfcDJWX05mZnZNTzAxVFg3ck5sVFF5UExScy1JVHdKd3",
+      "topic": "Android Auto",
+      "title": "Android Auto: Neues Update bringt wichtige Verbesserung – das kannst du jetzt tun",
+      "source": "futurezone.de",
+      "feed": "Google News Android Auto",
+      "date": "2026-12-30T15:00:27.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQd09jNTlBQVo5cjJDNmM3U1gxZUdoa1Y0Wi1BTENPVGpXWWxHRXc5aEpjWU51cnFIWTlCWWJfcDJWX05mZnZNTzAxVFg3ck5sVFF5UExScy1JVHdKd3RXOTZBRm55ZEVmNVJyeUJyNzJ1cUMzUE0tRHlVcExQQkFCczNrZktNaVF4WWRTQkk2Y3k5WFlzalpwU0JROUdpdjhxZkhMbXJ0UDh1RmZkcUwtV0k1NGQyOGpYVEVtZUVwTEQ2M2EyWUQtUy1tTXBqb05qSUE?oc=5",
+      "image": ""
+    },
+    {
       "id": "Android Auto:https://news.google.com/rss/articles/CBMiTkFVX3lxTE1RWGo3RHZLa0pTZDFNQXZxS0lPeWJBMS1ydldxeWJCRTgyTWJUV0NKc2NiS2l4dGNac2g3QjVEX0ljS2s0OWhqakg0UnZYUQ?oc=5",
       "topic": "Android Auto",
       "title": "YouTube im Auto freischalten: So geht der Trick für Android Auto",
@@ -4828,17 +4869,6 @@
       "date": "2026-12-23T13:21:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQU29DQ2QzQVNScWVBLW45bVlzMWJ4UDZINEZVSUJZTUpReUg5R2NWd0Jsa0xQWkFZZXBja1JoTk81VlZpcnZjc3I1RmJEbWFUcDgycnp3M1duS1IwaEpfTVRwQjdRNnFGZE5rMG5Wc3BCTkx4WGgtTEhabnVieFRKMWxoSkZoZlF4amEzM3JkSGV4bU10c3VGM1hRMkt4RG1saFVKNGlDd2NndUhIdUtTRHFsYTZWb09IcXVNTmhEeTNydVdONDJHUzJ3YzdnTVlIS1I1dUVLSnhuUDJDNmhRYUtUYVNxU3RxSWlzMQ?oc=5",
-      "image": ""
-    },
-    {
-      "id": "Android Auto:https://news.google.com/rss/articles/CBMiugFBVV95cUxQbENGVTZuMkhZbFF0TWdaYnFKV3RTakZtSUpQNUZ6MUxjRFgxZkhPRENiNVhENENyc3RkQ293QnFyQjJzT0o1SnlxaE9xU1kzVzBmZEZFYkV6ZnJ5VE",
-      "topic": "Android Auto",
-      "title": "YouTube auf Android Auto: kompatible Autos und Voraussetzungen",
-      "source": "KarloBag.eu",
-      "feed": "Google News Android Auto",
-      "date": "2026-12-22T08:11:30.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbENGVTZuMkhZbFF0TWdaYnFKV3RTakZtSUpQNUZ6MUxjRFgxZkhPRENiNVhENENyc3RkQ293QnFyQjJzT0o1SnlxaE9xU1kzVzBmZEZFYkV6ZnJ5VE55a0ZyYXJBNzNLT0g0SGVoNjgzLXgxSlZhWmplcnM2cFJMRTVIbmw5d3ZrUnA2WW1JakVJS0ZneEQwNkhieW5ZYUVDR1FwYl83R3dYX0I1UC1jb2o2b0xQeGV0OEE?oc=5",
       "image": ""
     },
     {
@@ -5084,6 +5114,17 @@
       "image": ""
     },
     {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JaVZkelVKLTFBWDJYdmJLRjlBMXJmNFQ2OU1ac1JMMDVrdjBmSE1qZnhfYzNUNmxwY1BieUpvUEp1Sk1XZ0NBX2h4dlVlSDFSN1FN?oc=5",
+      "topic": "ChatGPT",
+      "title": "Claude-Bestellung im Wert von 100.000 US-Dollar abgelehnt? OpenAI wirbt betroffenen Nutzer 7 Stunden später per Direktnachricht ab",
+      "source": "36Kr",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T15:16:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JaVZkelVKLTFBWDJYdmJLRjlBMXJmNFQ2OU1ac1JMMDVrdjBmSE1qZnhfYzNUNmxwY1BieUpvUEp1Sk1XZ0NBX2h4dlVlSDFSN1FN?oc=5",
+      "image": ""
+    },
+    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eXpVM05qeGl6Sks2aG55Z1hfVzBTc0tEbXNXWENTcTgwODIzS3hMXzlMb1VXRGlXWDhyT2plSUd1T1dieTFvVGhkeFBwVkVncjJJ?oc=5",
       "topic": "ChatGPT",
       "title": "Eigene iPhone-Apps in 5 Minuten erstellen ohne App Store: OpenAI revolutioniert die App-Entwicklung für jedermann",
@@ -5158,17 +5199,6 @@
       "date": "2026-12-30T13:16:24.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORVdmQlBEa1lST2dZejFvbm9uUG9FSHQ3cW5tNFVhRlZfVnJCZmpRU2NpZDhEWUZqRThQWmU4ODcxUWJzU2ptaEFDbWxtTENCRUFJa0I1dzBiSF9QUXhSMVFTUUdVX01saWtJdGFLTEJVaGlVb1U0YjlUSHgzaXAyWC1ERnZJUWtqRXBOZl9ZMEliYTRLSmhSUFM4dGhqYlFrQWZKNGhZS01XVVppcUxZUXlnTVZSNUU3b1BtSUJ6cFhUbFJSbktV?oc=5",
-      "image": ""
-    },
-    {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMioAFBVV95cUxNVklfQmROcGtTUHFoUExUNlhvRlZqYVowZ1ZqZ3pGUm11aWY3bEd4cG1sRENRM2dhcXlkUHVsT1piRGsza1JoZTJhMUhmeWhOMklsYkNhaDhsREdxYmZFMmV",
-      "topic": "ChatGPT",
-      "title": "OpenAI Foundation vergibt mehr als eine Milliarde Dollar früher als geplant",
-      "source": "aktien.news",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-30T13:04:38.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVklfQmROcGtTUHFoUExUNlhvRlZqYVowZ1ZqZ3pGUm11aWY3bEd4cG1sRENRM2dhcXlkUHVsT1piRGsza1JoZTJhMUhmeWhOMklsYkNhaDhsREdxYmZFMmVjX3hiTUc3bk14N0M3Wmdyb3c2WHdMRWp4V0FrUTJIZ19WRUlpc2dBc0xWN3ZtNUNHV1NHNG9PZ3N2LVd0Rldr?oc=5",
       "image": ""
     },
     {
@@ -5282,17 +5312,6 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ01EYi1vWUdPbjRXMFdBQWlRWU95M3d1VFQtXzk5cFJlVkU3ZFFfanF1XzByY1VkYXUzLXhMUVVMTVNpQncxRklEWGJDbk16VVlYSTE3bFVXY0Z0LWJmYkF",
-      "topic": "ChatGPT",
-      "title": "OpenAI könnte 2027 die nächste IPO-Welle an der Wall Street anführen",
-      "source": "aktien.news",
-      "feed": "Google News ChatGPT",
-      "date": "2026-12-30T06:04:38.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZ01EYi1vWUdPbjRXMFdBQWlRWU95M3d1VFQtXzk5cFJlVkU3ZFFfanF1XzByY1VkYXUzLXhMUVVMTVNpQncxRklEWGJDbk16VVlYSTE3bFVXY0Z0LWJmYkFVTW5VSzA4RXF6dGxfRkdkSXlQS1Ftd2Y0NGZpOExqVDlQczVtcE5udVFEbVJ1WEczdkU3TGc0?oc=5",
-      "image": ""
-    },
-    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMieEFVX3lxTE1lcDJHdHhZOG44eUpFMWR0NW5YcVMzbl8xbzNGdUFtYW9MTTBlVnRoM3NER1BKd3dRejFiQUx6ZFRBVnRqeUs1Q0xMWi1zNDAxMzh2R05BY0Z1MUhqUzNSbWt",
       "topic": "ChatGPT",
       "title": "OpenAI Foundation erreicht Förderzusagen in Höhe von 1 Milliarde Dollar früher als geplant - FT",
@@ -5301,6 +5320,17 @@
       "date": "2026-12-30T05:05:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1lcDJHdHhZOG44eUpFMWR0NW5YcVMzbl8xbzNGdUFtYW9MTTBlVnRoM3NER1BKd3dRejFiQUx6ZFRBVnRqeUs1Q0xMWi1zNDAxMzh2R05BY0Z1MUhqUzNSbWtnM3NqTm9MUFo2VF9VajFKdjhkU09DWQ?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnRaX1hrQW5RSlU4M3Z1SnBOZFRqbmlJbFVhdV9GeFROQWp5Y3duWG16Xzk2dWVmZ2hhbUxwWktNd3o0X0hOME1Zb2pDZ2RucDJ2ODJhQTY5ajRVclRFZTg",
+      "topic": "ChatGPT",
+      "title": "Oracle Aktie: 16 Milliarden für OpenAI-Chips",
+      "source": "Finanztrends",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T04:08:06.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMnRaX1hrQW5RSlU4M3Z1SnBOZFRqbmlJbFVhdV9GeFROQWp5Y3duWG16Xzk2dWVmZ2hhbUxwWktNd3o0X0hOME1Zb2pDZ2RucDJ2ODJhQTY5ajRVclRFZTg1TlRQNTEtTTFQeWlHSkExd3lRV1ptT2ZKZW9FMjZUdWFYeTU?oc=5",
       "image": ""
     }
   ]
