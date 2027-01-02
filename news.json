@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2027-01-02T00:34:52.764Z",
-  "checkedAt": "2027-01-02T00:34:52.764Z",
+  "generatedAt": "2027-01-02T01:24:04.665Z",
+  "checkedAt": "2027-01-02T01:24:04.665Z",
   "maxPerTopic": 30,
-  "totalArticles": 422,
+  "totalArticles": 423,
   "topics": [
     "Schlagzeilen",
     "Lokales",
@@ -29,8 +29,8 @@
         {
           "name": "Tagesschau",
           "ok": true,
-          "entries": 48,
-          "accepted": 46
+          "entries": 52,
+          "accepted": 50
         },
         {
           "name": "Deutschlandfunk",
@@ -53,8 +53,8 @@
         {
           "name": "FAZ",
           "ok": true,
-          "entries": 165,
-          "accepted": 165
+          "entries": 164,
+          "accepted": 164
         },
         {
           "name": "DER SPIEGEL",
@@ -121,7 +121,7 @@
           "name": "Wiesbaden",
           "ok": true,
           "entries": 100,
-          "accepted": 89
+          "accepted": 88
         }
       ]
     },
@@ -146,7 +146,7 @@
           "name": "n-tv Politik",
           "ok": true,
           "entries": 30,
-          "accepted": 16
+          "accepted": 15
         },
         {
           "name": "NIUS",
@@ -406,13 +406,13 @@
           "name": "Google News Kochen",
           "ok": true,
           "entries": 97,
-          "accepted": 71
+          "accepted": 70
         }
       ]
     },
     {
       "topic": "Brot backen",
-      "count": 25,
+      "count": 26,
       "failed": 0,
       "feeds": [
         {
@@ -431,7 +431,7 @@
           "name": "Google News Brot backen",
           "ok": true,
           "entries": 38,
-          "accepted": 10
+          "accepted": 11
         }
       ]
     },
@@ -506,7 +506,7 @@
     {
       "topic": "Smart Home",
       "count": 30,
-      "failed": 0,
+      "failed": 1,
       "feeds": [
         {
           "name": "heise online",
@@ -528,9 +528,8 @@
         },
         {
           "name": "SmarthomeAssistent",
-          "ok": true,
-          "entries": 20,
-          "accepted": 12
+          "ok": false,
+          "error": "fetch failed"
         },
         {
           "name": "Google News Smart Home",
@@ -554,7 +553,7 @@
         {
           "name": "Google News Android Auto",
           "ok": true,
-          "entries": 39,
+          "entries": 41,
           "accepted": 28
         }
       ]
@@ -605,10 +604,76 @@
       "title": "Was Alkoholverzicht dem Körper bringt",
       "source": "ZDFheute",
       "feed": "ZDFheute",
-      "date": "2027-01-02T00:34:32.000Z",
+      "date": "2027-01-02T01:23:32.000Z",
       "summary": "Was Alkoholverzicht dem Körper bringt",
       "url": "https://zdfheute-stories-scroll.zdf.de/gesundheit-alkohol-verzicht-vorteile/index.html",
       "image": "https://www.zdfheute.de/assets/scroll-alkohol-verzicht-100~384x216?cb=1797867736942"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599690/usa-greifen-iran-an-donald-trump-bestaetigt-angriffe-mehrere-explosionen.html",
+      "topic": "Schlagzeilen",
+      "title": "USA greifen Iran an: Donald Trump bestätigt Angriffe – mehrere Explosionen",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2027-01-02T01:20:31.000Z",
+      "summary": "Die USA und Israel haben mit einer neuen Angriffswelle gegen den Iran begonnen. In Israel heulen Sirenen.",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599690/usa-greifen-iran-an-donald-trump-bestaetigt-angriffe-mehrere-explosionen.html",
+      "image": "https://images.t-online.de/2027/01/8e3xX76Cc8e0/0x49:2048x1152/fit-in/1200x0/flugabwehr-ueber-tel-aviv-der-iran-reagierte-mit-vergeltungsschlaegen-auf-die-neuen-angriffe-der-usa-und-israels.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog Nahost: USA und Israel greifen Iran an",
+      "source": "FAZ",
+      "feed": "FAZ",
+      "date": "2027-01-02T01:15:05.000Z",
+      "summary": "Trump: Haben Iran mit Raketen und Drohnenangriffen getroffen +++ Iran: Vergeltungsangriffe mit Raketen begonnen +++ Israelische Armee meldet Angriffe aus Iran +++ Iranische Staatsmedien melden erste Tote, Explosionen in mehreren Städten +++ alle Entwicklungen ",
+      "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html",
+      "image": "https://media0.faz.net/image/826fcf931544/w6000h3375x0y469/202701/4c9bbdf0-a4cf-4410-8a11-4a7f4153f709/die-iranische-hauptstadt.webp"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+      "topic": "Schlagzeilen",
+      "title": "Liveblog: ++ Israel meldet Raketen aus Iran ++",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2027-01-02T01:11:45.000Z",
+      "summary": "Das israelische Militär meldet Raketen, die aus Iran in Richtung Israel abgefeuert wurden. US-Medien berichten, dass bei den Angriffen auf Iran der oberste Führer Modschtaba Chamenei das Ziel gewesen sein soll.",
+      "url": "https://www.tagesschau.de/newsticker/liveblog-iran-106.html",
+      "image": "https://images.tagesschau.de/image/24fdf3e8-fb55-4598-9155-a1d11c5b0360/AAABotPaTM8/AAABnSSvrFg/16x9-big/israel-1448.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-grossbritannien-botschaft-personal-abzug-usa-angriff-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Großbritannien zieht Botschaftspersonal aus Iran ab",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2027-01-02T01:11:00.000Z",
+      "summary": "Großbritannien hat sein Botschaftspersonal vorübergehend aus Teheran evakuiert. Der britische Premier Burnham hatte Trump offenbar noch vor einer Eskalation gewarnt.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-grossbritannien-botschaft-personal-abzug-usa-angriff-100.html",
+      "image": "https://www.zdfheute.de/assets/teheran-iran-milad-turm-100~384x216?cb=1798839370694"
+    },
+    {
+      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+      "source": "ZDFheute",
+      "feed": "ZDFheute",
+      "date": "2027-01-02T01:08:00.000Z",
+      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599714/usa-und-israel-greifen-iran-teheran-droht-stephen-miller-nennt-gruende.html",
+      "topic": "Schlagzeilen",
+      "title": "USA und Israel greifen Iran: Teheran droht – Stephen Miller nennt Gründe",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2027-01-02T01:06:03.000Z",
+      "summary": "Die USA und Israel haben neue Angriffe auf den Iran gestartet, Teheran reagiert. Trumps Stabschef nennt Gründe für die US-Angriffe. Alle aktuellen Entwicklungen im Newsblog.",
+      "url": "https://www.t-online.de/nachrichten/ausland/internationale-politik/id_101599714/usa-und-israel-greifen-iran-teheran-droht-stephen-miller-nennt-gruende.html",
+      "image": "https://images.t-online.de/2026/06/w-wbdbjEsjgY/110x189:619x348/fit-in/1200x0/mohammed-bagher-ghalibaf-irans-parlamentspraesident-in-einer-sitzung-des-parlaments.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
@@ -616,10 +681,109 @@
       "title": "USA und Israel greifen Iran an - Luftalarm in Israel",
       "source": "ZDFheute",
       "feed": "ZDFheute",
-      "date": "2027-01-02T00:32:00.000Z",
-      "summary": "Die USA und Israel haben nach eigenen Angaben neue Angriffe auf Iran begonnen. Explosionen werden aus Teheran und Maschhad gemeldet. In Israel heulen die Sirenen.",
+      "date": "2027-01-02T01:05:00.000Z",
+      "summary": "Die USA und Israel haben neue Angriffe auf Iran begonnen. Explosionen werden aus Teheran und Maschhad gemeldet. Der iranische Gegenschlag beginnt: In Israel heulen die Sirenen.",
       "url": "https://www.zdfheute.de/politik/ausland/iran-explosion-teheran-maschhad-usa-israel-100.html",
       "image": "https://www.zdfheute.de/assets/teheran-explosionen-104~384x216?cb=1798848922404"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/praesident-trump-usa-haben-erneut-luftangriffe-auf-den-iran-geflogen-auch-israelisches-militaer-best-100.html",
+      "topic": "Schlagzeilen",
+      "title": "Nahost - Präsident Trump: USA haben erneut Luftangriffe auf den Iran geflogen - auch israelisches Militär bestätigt gemeinsame Angriffe",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-02T00:58:32.000Z",
+      "summary": "Bewohner der iranischen Hauptstadt Teheran sind mitten in der Nacht von Explosionen aufgeschreckt worden. Die USA haben laut Präsident Trump den Iran erneut mit Raketen und Drohnen angegriffen. Das israelische Militär ist nach eigenen Angaben an dem Einsatz be",
+      "url": "https://www.deutschlandfunk.de/praesident-trump-usa-haben-erneut-luftangriffe-auf-den-iran-geflogen-auch-israelisches-militaer-best-100.html",
+      "image": "https://bilder.deutschlandfunk.de/df/f5/df/8a/dff5df8a-70e7-48c1-a432-6722ed2f32d2/iran-teheran-angriff-102-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-104.html",
+      "topic": "Schlagzeilen",
+      "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-02T00:58:32.000Z",
+      "summary": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet.",
+      "url": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-104.html",
+      "image": "https://bilder.deutschlandfunk.de/0e/ff/06/cb/0eff06cb-692b-4481-ac1b-33c14b9abba0/ukraine-kiew-120-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Nach US-Angriff - Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-02T00:58:32.000Z",
+      "summary": "Nach dem US-Angriff auf eine Militäreinrichtung in Kuba hat die Regierung in Havanna den defensiven Charakter ihres Drohnenprogramms bekräftigt.",
+      "url": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-102.html",
+      "image": "https://bilder.deutschlandfunk.de/4f/9e/1b/63/4f9e1b63-d4c3-496b-9234-644d7e0ef363/kuba-havanna-drohnen-us-angriff-100-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
+      "topic": "Schlagzeilen",
+      "title": "Unwetter - Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich",
+      "source": "Deutschlandfunk",
+      "feed": "Deutschlandfunk",
+      "date": "2027-01-02T00:58:32.000Z",
+      "summary": "In Baden-Württemberg sorgen Auswirkungen eines Sturmtiefs für Probleme.",
+      "url": "https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
+      "image": "https://bilder.deutschlandfunk.de/dc/ae/35/fe/dcae35fe-40cd-4b91-9446-9dbcd9015129/polizei-blaulicht-102-1920x1920.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.n-tv.de/politik/US-Demokraten-wollen-Amtsenthebung-Donald-Trumps-beantragen-id31694460.html",
+      "topic": "Schlagzeilen",
+      "title": "Wegen neuem Iran-Krieg: US-Demokraten wollen Amtsenthebung Trumps beantragen",
+      "source": "n-tv",
+      "feed": "n-tv",
+      "date": "2027-01-02T00:54:50.000Z",
+      "summary": "Donald Trump lässt den Krieg mit dem Iran wieder aufflammen. In der Nacht fliegen die Raketen quer durch den Nahen Osten. Den US-Demokraten wird das zu viel, zwei von ihnen starten ein Amtsenthebungsverfahren.",
+      "url": "https://www.n-tv.de/politik/US-Demokraten-wollen-Amtsenthebung-Donald-Trumps-beantragen-id31694460.html",
+      "image": "https://www.n-tv.de/img/31694459/1798853802/Img_4_3/250/GettyImages-2308754735.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1709534.html",
+      "topic": "Schlagzeilen",
+      "title": "Israel-Korrespondent Björn Dake aus Tel Aviv",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2027-01-02T00:52:37.000Z",
+      "summary": "Israel-Korrespondent Björn Dake aus Tel Aviv",
+      "url": "https://www.tagesschau.de/video/video-1709534.html",
+      "image": "https://images.tagesschau.de/image/763d1834-9527-4634-8637-45e4cffeaec6/AAABotPiKZw/AAABnSSvrFg/16x9-big/sendungsbild-1850982.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.tagesschau.de/video/video-1709532.html",
+      "topic": "Schlagzeilen",
+      "title": "USA-Korrespondent Michael Heussen zu den Angriffen auf Iran",
+      "source": "Tagesschau",
+      "feed": "Tagesschau",
+      "date": "2027-01-02T00:47:08.000Z",
+      "summary": "USA-Korrespondent Michael Heussen zu den Angriffen auf Iran",
+      "url": "https://www.tagesschau.de/video/video-1709532.html",
+      "image": "https://images.tagesschau.de/image/23d4e845-fc0e-41a5-807f-64956786a93b/AAABotPc2b8/AAABnSSvrFg/16x9-big/sendungsbild-1850980.jpg?width=1920"
+    },
+    {
+      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101599708/trumps-angriffe-auf-den-iran-demokraten-wollen-desaster-stoppen.html",
+      "topic": "Schlagzeilen",
+      "title": "Trumps Angriffe auf den Iran: Demokraten wollen \"Desaster\" stoppen",
+      "source": "t-online",
+      "feed": "t-online",
+      "date": "2027-01-02T00:40:49.000Z",
+      "summary": "Die Trump-Regierung hat erneut den Iran angegriffen. Von den Demokraten gibt es harsche Kritik.",
+      "url": "https://www.t-online.de/nachrichten/ausland/usa/id_101599708/trumps-angriffe-auf-den-iran-demokraten-wollen-desaster-stoppen.html",
+      "image": "https://images.t-online.de/2027/01/uNIEbQlZQf46/0x338:6490x3651/fit-in/1200x0/new-senators-orientation-and-votes-washington-dc-november-9-senator-elect-abdul-el-sayed-d-mi-talks-with-reporters-following-orientation-for-new-senators-at-the-u-s-capitol-in-washington-dc-on-november-9-2026-nathan-posner-anadolu-washington-united-states-editorial-use-only-please-get-in-touch-for-any-other-usage-publicationxnotxinxturxusaxcanxukxjpnxitaxfraxausxespxbelxkorxrsaxhkgxnzl-copyright-x2026xanadoluxnathanxposnerx.jpg"
+    },
+    {
+      "id": "Schlagzeilen:https://www.welt.de/sport/darts/article6b3813365118494813acbf83/darts-wm-luke-littler-uebersteht-echten-haertetest-jetzt-steht-das-traumduell-an.html",
+      "topic": "Schlagzeilen",
+      "title": "Littler übersteht echten Härtetest – jetzt bekommt die WM ihr Traumduell",
+      "source": "WELT",
+      "feed": "WELT",
+      "date": "2027-01-02T00:35:31.000Z",
+      "summary": "Luke Littler wird im Viertelfinale ganz schön getestet, setzt sich aber in einem hochklassigen Spiel gegen Ex-Weltmeister Rob Cross durch. Jetzt bekommt die Darts-WM ihr vorgezogenes Endspiel.",
+      "url": "https://www.welt.de/sport/darts/article6b3813365118494813acbf83/darts-wm-luke-littler-uebersteht-echten-haertetest-jetzt-steht-das-traumduell-an.html",
+      "image": "https://images.welt.de/6b3813365118494813acbf83/5b9ca56c76b487eb83fffb7ef552c9e1-master/ci23x11-w1200/dpa-com-270101-99-713021-jpg"
     },
     {
       "id": "Schlagzeilen:https://www.spiegel.de/ausland/kolumbien-mindestens-29-tote-bei-armeeangriff-auf-bewaffnete-gruppe-a-545fd5bc-bdc7-4387-b0c1-25b7df4ca5d0#ref=rss",
@@ -642,50 +806,6 @@
       "summary": "Der neue Spritpreisdeckel ist noch gar nicht in Kraft, aber schon jetzt ist offenbar klar: Für günstiges Benzin und Diesel wird er nicht sorgen. Das räumen die Fraktionsvize von Union und SPD in einem Interview ein. Es gleicht einem Sinneswandel.",
       "url": "https://www.n-tv.de/wirtschaft/Schwarz-Rot-raeumt-ein-Spritpreisdeckel-wird-nichts-bringen-id31694199.html",
       "image": "https://www.n-tv.de/img/31694258/1798829195/Img_4_3/250/641858761.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/praesident-trump-usa-haben-erneut-luftangriffe-auf-den-iran-geflogen-auch-israelisches-militaer-best-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Nahost - Präsident Trump: USA haben erneut Luftangriffe auf den Iran geflogen - auch israelisches Militär bestätigt gemeinsame Angriffe",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-02T00:10:47.000Z",
-      "summary": "Bewohner der iranischen Hauptstadt Teheran sind mitten in der Nacht von Explosionen aufgeschreckt worden. Die USA haben laut Präsident Trump den Iran erneut mit Raketen und Drohnen angegriffen. Das israelische Militär ist nach eigenen Angaben an dem Einsatz be",
-      "url": "https://www.deutschlandfunk.de/praesident-trump-usa-haben-erneut-luftangriffe-auf-den-iran-geflogen-auch-israelisches-militaer-best-100.html",
-      "image": "https://bilder.deutschlandfunk.de/df/f5/df/8a/dff5df8a-70e7-48c1-a432-6722ed2f32d2/iran-teheran-angriff-102-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-104.html",
-      "topic": "Schlagzeilen",
-      "title": "Russlands Krieg - Neujahrs-Waffenruhe in der Ukraine endet - Luftalarm ausgerufen",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-02T00:10:47.000Z",
-      "summary": "Die zweitägige Waffenruhe zwischen Russland und der Ukraine ist offiziell beendet.",
-      "url": "https://www.deutschlandfunk.de/neujahrs-waffenruhe-in-der-ukraine-endet-luftalarm-ausgerufen-104.html",
-      "image": "https://bilder.deutschlandfunk.de/0e/ff/06/cb/0eff06cb-692b-4481-ac1b-33c14b9abba0/ukraine-kiew-120-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Nach US-Angriff - Kuba: Drohnen ausschließlich für Verteidigungszwecke - China soll Kuba beim Drohnenbau geholfen haben",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-02T00:10:47.000Z",
-      "summary": "Nach dem US-Angriff auf eine Militäreinrichtung in Kuba hat die Regierung in Havanna den defensiven Charakter ihres Drohnenprogramms bekräftigt.",
-      "url": "https://www.deutschlandfunk.de/kuba-drohnen-ausschliesslich-fuer-verteidigungszwecke-china-soll-kuba-beim-drohnenbau-geholfen-haben-102.html",
-      "image": "https://bilder.deutschlandfunk.de/4f/9e/1b/63/4f9e1b63-d4c3-496b-9234-644d7e0ef363/kuba-havanna-drohnen-us-angriff-100-1920x1920.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
-      "topic": "Schlagzeilen",
-      "title": "Unwetter - Sturmtief sorgt für Probleme in Baden-Württemberg, Schweiz und Frankreich",
-      "source": "Deutschlandfunk",
-      "feed": "Deutschlandfunk",
-      "date": "2027-01-02T00:10:47.000Z",
-      "summary": "In Baden-Württemberg sorgen Auswirkungen eines Sturmtiefs für Probleme.",
-      "url": "https://www.deutschlandfunk.de/sturmtief-sorgt-fuer-probleme-in-baden-wuerttemberg-schweiz-und-frankreich-102.html",
-      "image": "https://bilder.deutschlandfunk.de/dc/ae/35/fe/dcae35fe-40cd-4b91-9446-9dbcd9015129/polizei-blaulicht-102-1920x1920.jpg"
     },
     {
       "id": "Schlagzeilen:https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html",
@@ -754,17 +874,6 @@
       "image": "https://www.n-tv.de/img/31694401/1798845004/Img_4_3/250/epi_1128808671_ACTIONPRESS%20FOTO%20ONLINE_action%20ddp%206.76273063.jpg_Soldaten%20der%20ukraini.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html",
-      "topic": "Schlagzeilen",
-      "title": "Liveblog Nahost: USA und Israel greifen Iran an",
-      "source": "FAZ",
-      "feed": "FAZ",
-      "date": "2027-01-01T23:31:11.000Z",
-      "summary": "Trump: Haben Iran mit Raketen und Drohnenangriffen getroffen +++ Iran: Vergeltungsangriffe mit Raketen begonnen +++ Israelische Armee meldet Angriffe aus Iran +++ Iranische Staatsmedien melden Explosionen in mehreren Städten +++ alle Entwicklungen im Liveblog",
-      "url": "https://www.faz.net/aktuell/politik/ausland/liveticker-nahost-usa-und-israel-greifen-iran-an-faz-200583539.html",
-      "image": "https://media0.faz.net/image/826fcf931544/w6000h3375x0y469/202701/4c9bbdf0-a4cf-4410-8a11-4a7f4153f709/die-iranische-hauptstadt.webp"
-    },
-    {
       "id": "Schlagzeilen:https://www.t-online.de/nachrichten/ausland/usa/id_101597104/usa-news-bericht-usa-bereiten-zweiten-angriff-auf-kuba-vor.html",
       "topic": "Schlagzeilen",
       "title": "USA-News | Bericht: USA bereiten zweiten Angriff auf Kuba vor",
@@ -787,28 +896,6 @@
       "image": "https://media0.faz.net/image/cbc59926b871/w6048h3402x0y205/e5882f10-112a-47df-ac9c-4a08b7c19962-20261021_13-43_FR58698_TUM-Hyperloop_-Felix-Kaspar-Rosic-_FAZ-Job-201605434.jpg/in-ottobrunn-bei-muenchen.webp"
     },
     {
-      "id": "Schlagzeilen:https://www.zdf.de/video/portraits/laura---die-welt-der-laura-dahlmeier-movie-100/laura-die-welt-der-laura-dahlmeier-100",
-      "topic": "Schlagzeilen",
-      "title": "Laura - Die Welt der Laura Dahlmeier",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2027-01-01T23:00:00.000Z",
-      "summary": "Laura Dahlmeier wollte nie nur Siegerin sein. Die erfolgreiche Biathletin, Olympiasiegerin und Weltmeisterin wollte frei sein und ihr Leben selbst bestimmen.",
-      "url": "https://www.zdf.de/video/portraits/laura---die-welt-der-laura-dahlmeier-movie-100/laura-die-welt-der-laura-dahlmeier-100",
-      "image": "https://www.zdfheute.de/assets/sportstudio-doku-laura-hero-100~384x216?cb=1795508770945"
-    },
-    {
-      "id": "Schlagzeilen:https://www.welt.de/politik/ausland/article6b382d535a25007e0a37461c/iran-krieg-usa-und-israel-greifen-iran-an-ziel-sei-terrorregime-in-teheran.html",
-      "topic": "Schlagzeilen",
-      "title": "USA und Israel greifen Iran an – Ziel sei „Terrorregime“ in Teheran",
-      "source": "WELT",
-      "feed": "WELT",
-      "date": "2027-01-01T22:59:35.000Z",
-      "summary": "In Teheran und weiteren Städten im Iran kam es zu Explosionen. US-Präsident Trump verkündete einen Angriff mit Raketen, Kampfflugzeugen und Drohnen. Alle Entwicklungen im WELT-Liveticker.",
-      "url": "https://www.welt.de/politik/ausland/article6b382d535a25007e0a37461c/iran-krieg-usa-und-israel-greifen-iran-an-ziel-sei-terrorregime-in-teheran.html",
-      "image": "https://images.welt.de/6b382d535a25007e0a37461c/0fe303308a4f74a1bb3466ad0c4bbc00-master/ci23x11-w1200/1798847550713-afp-e3te3f6-jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.n-tv.de/sport/Luke-Littler-macht-Traum-Halbfinale-bei-der-Darts-WM-perfekt-id31694357.html",
       "topic": "Schlagzeilen",
       "title": "Sieg im Weltmeister-Duell: Luke Littler macht Traum-Halbfinale bei der Darts-WM perfekt",
@@ -818,28 +905,6 @@
       "summary": "Luke Littler übersteht auch bei der Darts-WM 2027 einen harten Test von Rob Cross. Gegen den Weltmeister von 2018 gewinnt der Titelverteidiger mit 5:3 - und fordert im Halbfinale seinen größten Konkurrenten.",
       "url": "https://www.n-tv.de/sport/Luke-Littler-macht-Traum-Halbfinale-bei-der-Darts-WM-perfekt-id31694357.html",
       "image": "https://www.n-tv.de/img/31694407/1798845984/Img_4_3/250/image.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.n-tv.de/politik/Explosionen-in-Teheran-Maschhad-und-Isfahan-id31694424.html",
-      "topic": "Schlagzeilen",
-      "title": "USA und Israel greifen an: Explosionen in Teheran, Maschhad und Isfahan",
-      "source": "n-tv",
-      "feed": "n-tv",
-      "date": "2027-01-01T22:53:02.000Z",
-      "summary": "Am Abend kommen Trump und sein nationales Sicherheitsteam zusammen. Sie beraten wohl über neue Angriffe auf den Iran. Kurz darauf kommt es drei iranischen Grtoßstädten zu Explosionen.",
-      "url": "https://www.n-tv.de/politik/Explosionen-in-Teheran-Maschhad-und-Isfahan-id31694424.html",
-      "image": "https://www.n-tv.de/img/31694427/1798847881/Img_4_3/250/epi_1128298937_DPA%20BF_5arkqttede-v1-ax-ms6144.jpeg_Abendstimmung%20in%20Teh.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "topic": "Schlagzeilen",
-      "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-      "source": "ZDFheute",
-      "feed": "ZDFheute",
-      "date": "2027-01-01T22:51:00.000Z",
-      "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
-      "url": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-      "image": "https://www.zdfheute.de/assets/handelsschiffe-strasse-von-hormus-100~384x216?cb=1797617871248"
     },
     {
       "id": "Schlagzeilen:https://www.spiegel.de/sport/darts-wm-2027-luke-littler-siegt-gegen-rob-cross-und-ist-erneut-im-halbfinale-a-d38b7877-23d9-4555-8005-c113ae2bacbd#ref=rss",
@@ -853,61 +918,6 @@
       "image": "https://cdn.prod.www.spiegel.de/images/690aaa09-b65c-45d6-a1e2-4bb116db65fe_w520_r2.08_fpx51_fpy36.jpg"
     },
     {
-      "id": "Schlagzeilen:https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5#ref=rss",
-      "topic": "Schlagzeilen",
-      "title": "Kuba: USA bereiten sich wohl auf möglichen zweiten Militärschlag gegen Kuba vor",
-      "source": "DER SPIEGEL",
-      "feed": "DER SPIEGEL",
-      "date": "2027-01-01T22:37:00.000Z",
-      "summary": "Laut »Wall Street Journal« bringen die USA derzeit offensive Militärausrüstung gegen Kuba in Stellung. Der Inselstaat soll der US-Regierung zufolge nun weitreichendere Forderungen erfüllen.",
-      "url": "https://www.spiegel.de/ausland/kuba-usa-bereiten-offenbar-weiteren-militaerschlag-gegen-inselstaat-vor-a-2846db2f-532c-438e-af30-f5108e5538a5#ref=rss",
-      "image": "https://cdn.prod.www.spiegel.de/images/8bc1dd59-9fc2-440c-9991-b681fcb3751c_w520_r2.08_fpx66.67_fpy50.jpg"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/video-1709522.html",
-      "topic": "Schlagzeilen",
-      "title": "Lettische Stadt Liepāja wird eine von zwei Kulturhauptstädten 2027",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2027-01-01T22:36:42.000Z",
-      "summary": "Lettische Stadt Liepāja wird eine von zwei Kulturhauptstädten 2027",
-      "url": "https://www.tagesschau.de/tagesthemen/video-1709522.html",
-      "image": "https://images.tagesschau.de/image/6cadaec1-d553-4d65-b2d5-23cafbea5f2c/AAABotNl3pk/AAABnSSvrFg/16x9-big/sendungsbild-1850974.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/video-1709524.html",
-      "topic": "Schlagzeilen",
-      "title": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2027-01-01T22:34:48.000Z",
-      "summary": "Sturmtief \"Eric\" fegt mit heftigen Windböen über Teile Englands und Frankreichs hinweg",
-      "url": "https://www.tagesschau.de/tagesthemen/video-1709524.html",
-      "image": "https://images.tagesschau.de/image/8cc185d6-1dc6-42e2-aafa-ccbe6264498b/AAABotNkEYU/AAABnSSvrFg/16x9-big/sendungsbild-1850972.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.tagesschau.de/tagesthemen/video-1709520.html",
-      "topic": "Schlagzeilen",
-      "title": "Etwa 20 Tote nach israelischen Angriffen im Gazastreifen",
-      "source": "Tagesschau",
-      "feed": "Tagesschau",
-      "date": "2027-01-01T22:32:40.000Z",
-      "summary": "Etwa 20 Tote nach israelischen Angriffen im Gazastreifen",
-      "url": "https://www.tagesschau.de/tagesthemen/video-1709520.html",
-      "image": "https://images.tagesschau.de/image/18da6135-e933-4f3c-8571-11256bece0f7/AAABotNiIPw/AAABnSSvrFg/16x9-big/sendungsbild-1850968.jpg?width=1920"
-    },
-    {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599672/schlug-scholz-warnung-vor-bidens-gesundheit-aus-.html",
-      "topic": "Schlagzeilen",
-      "title": "Schlug Scholz Warnung vor Bidens Gesundheit aus?",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2027-01-01T22:06:33.000Z",
-      "summary": "Öffentlich stellte sich Olaf Scholz hinter Joe Biden. Intern lag ihm laut \"Spiegel\" eine klare Warnung vor. Die Folgen für Deutschland waren offenbar erheblich.",
-      "url": "https://www.t-online.de/nachrichten/deutschland/innenpolitik/id_101599672/schlug-scholz-warnung-vor-bidens-gesundheit-aus-.html",
-      "image": "https://images.t-online.de/2027/01/XwaUHlGAOMqN/588x224:2224x1251/fit-in/1200x0/der-ehemalige-us-praesident-joe-biden-und-der-damalige-bundeskanzler-olaf-scholz-bei-einem-treffen-in-berlin-im-jahr-2024-archivbild.jpg"
-    },
-    {
       "id": "Schlagzeilen:https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-geheimdienste-kuba-hat-drohnenkapazitaeten-ausgebaut-faz-19444916.html",
       "topic": "Schlagzeilen",
       "title": "USA unter Trump: US-Geheimdienste: Kuba hat Drohnenkapazitäten ausgebaut",
@@ -917,17 +927,6 @@
       "summary": "Liveticker zur US-Politik unter Donald Trump / Trump dampft Militärübung mit Südkorea ein / Jetzt lesen im Liveticker der FAZ",
       "url": "https://www.faz.net/aktuell/politik/usa-unter-trump/liveticker-usa-unter-trump-us-geheimdienste-kuba-hat-drohnenkapazitaeten-ausgebaut-faz-19444916.html",
       "image": "https://media0.faz.net/image/d13ac697f7ea/w6144h3456x0y640/202701/63fd815e-4952-4cf8-b8f9-6528e7917486/die-kubanische-seite-zeigt.webp"
-    },
-    {
-      "id": "Schlagzeilen:https://www.t-online.de/nachrichten/deutschland/id_101582170/uwe-schneidewind-so-blickt-wuppertals-ex-ob-auf-seine-amtszeit-zurueck.html",
-      "topic": "Schlagzeilen",
-      "title": "Uwe Schneidewind: So blickt Wuppertals Ex-OB auf seine Amtszeit zurück",
-      "source": "t-online",
-      "feed": "t-online",
-      "date": "2027-01-01T16:38:26.000Z",
-      "summary": "Ein Wissenschaftler wird ohne politische Vorerfahrung Oberbürgermeister, doch das Machtstreben in der Politik desillusioniert ihn. Uwe Schneidewind berichtet, wie es ihm ergangen ist.",
-      "url": "https://www.t-online.de/nachrichten/deutschland/id_101582170/uwe-schneidewind-so-blickt-wuppertals-ex-ob-auf-seine-amtszeit-zurueck.html",
-      "image": "https://images.t-online.de/2026/12/cHzaMiReS9Vp/0x218:6000x3375/fit-in/1200x0/12-012026-duesseldorf-20-jahre-nach-seinem-tod-wuerdigen-die-johannes-rau-forschungsgemeinschaft-die-nordrhein-westfaelische-akademie-der-wissenschaften-und-der-kuenste-und-die-johannes-rau-gesellschaft-das-wirken-johannes-raus-mit-der-veranstaltung-nordrhein-westfalen-im-wandel-wissenschaft-als-motor-damals-und-heute-strukturwandel-forschung-und-das-erbe-johannes-raus-hier-prof-dr-uwe-schneidewind-wuppertaler-oberbuergermeister-a-d-duesseldorf-nordrhein-westfaelische-akademie-der-wissenschaften-und.jpg"
     },
     {
       "id": "Lokales:https://www.merkurist.de/wiesbaden/blaulicht/wiesbadener-verkauft-illegale-boeller-polizei-stoppt-gewerbe-art-29948",
@@ -3790,6 +3789,17 @@
       "image": ""
     },
     {
+      "id": "Brot backen:https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGJDZTZ2anFITGh4RUlUZF9XWmtsaHRLRG11RWZiTUpsalBMYTZ6Z0pfQVdOZ3RTRl9vUzFxX1FTa2xrM3hEUEZhdFFOY05KX2l1TnBhUlRmU0JobVF",
+      "topic": "Brot backen",
+      "title": "Amazon: KRUSTENZAUBER Gusseisen Topf Brot Backen im XXL-Set inkl. Brotbackzubehör",
+      "source": "n-tv.de",
+      "feed": "Google News Brot backen",
+      "date": "2026-12-08T17:46:35.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSGJDZTZ2anFITGh4RUlUZF9XWmtsaHRLRG11RWZiTUpsalBMYTZ6Z0pfQVdOZ3RTRl9vUzFxX1FTa2xrM3hEUEZhdFFOY05KX2l1TnBhUlRmU0JobVFub3NTLTF5bko1RmNWYmdRbG1FUDNOYmhoUnl3VXJtUGRsdVZhMy1YWmswQk03OFF3UEI1cWpXLS1nMjFQZ25XNmFBZXQ1d0dLSXI1TGxiaXVJS1BVMmk1a3c5R0VSUU5jVjcwUHlHY3dZU0p3?oc=5",
+      "image": ""
+    },
+    {
       "id": "Brot backen:https://news.google.com/rss/articles/CBMihwJBVV95cUxNWE84WF9jQmFrX2g1YktQZUE3Rmg0emZNemVYTHZTWmxaelF1YXdsc3ZRa2ZTRkgwRTZqTzRtMUI5dy12WkVQMElPTkdpeVR6UE9FSmFHYl9CYlN6ZlN",
       "topic": "Brot backen",
       "title": "Ansturm in Norderstedt: Sauerteigbrot schon nach zweieinhalb Stunden ausverkauft",
@@ -4037,6 +4047,17 @@
       "image": ""
     },
     {
+      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMigAFBVV95cUxPa1ZDM01jeHdNU0VpaXpXS1ZtZUtOeVFMY1c5Q25mVUtWQVZfaDlMTE9lNC1jTmZqMzFicFlKdnFhSVN4RWpmRVJsUkFJRnJzMjdVWElrdVRYbDhVYVY",
+      "topic": "Gastro/Kita",
+      "title": "Küchenhilfe GV – (w/m/d) – Kantine – Defence-Bereich",
+      "source": "Hogapage",
+      "feed": "Gastro Fachmedien",
+      "date": "2026-12-30T23:36:09.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa1ZDM01jeHdNU0VpaXpXS1ZtZUtOeVFMY1c5Q25mVUtWQVZfaDlMTE9lNC1jTmZqMzFicFlKdnFhSVN4RWpmRVJsUkFJRnJzMjdVWElrdVRYbDhVYVY0bUxzNHdZWGlSR2E4MnkzMC1tOWRZMTlGRFZ2MmtxTUhLcA?oc=5",
+      "image": ""
+    },
+    {
       "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMie0FVX3lxTE14bk5MMTFmeGJGZlIwYWZmMW82R2ZvbEtLNU9Relg4NHRRb0FSRVVRWG1WUUpBdHhhMWV2NGFFOFlPdUhNbVc2Wkg1T1hQcnBtXy1ISmdNUE9CeHQ2Z0F",
       "topic": "Gastro/Kita",
       "title": "Küchenleitung",
@@ -4229,7 +4250,7 @@
       "title": "Vorfall in Winzenheimer Kita: Kinder mit roten Flecken: Kita-Essen war nicht schuld",
       "source": "Rhein-Zeitung",
       "feed": "Kita Verpflegung",
-      "date": "2026-12-20T11:00:00.000Z",
+      "date": "2026-12-20T08:00:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdEw0ZjRPaVpMd0RaOWlScGNaNlE5VDBUb2JyR1ZtUVhXeGFfNWtUY05nbW5OYzBzVWxOSWZ5cE1ScWZzeHo2clBhcmU3R1dBaW5OcnM4TWF3UFNwMUxhVVZsUjF6TVdlQWllbm5id1NiNkZ6czZOazRBV0JTX0g3SUM5V3Jhb29yaWdudlZ4ekJaeFB5WFpsWFhOcm94eFR2TS1kR0FUOVc2UVFZUVJDSDAzWjd0cXh3ZGxUMzdKMEhMZHdna0pvMXFOWQ?oc=5",
       "image": ""
@@ -4301,17 +4322,6 @@
       "image": ""
     },
     {
-      "id": "Gastro/Kita:https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmN6bFVuSWtnc19hbnBsb1lqOG94NGp5cUtOb1E1NGVfYVlaTXFsVWZNbXlDQ0M5NW9zTEk0UnVVU191bzd5UFJWX3lMbk9qZ1Rwczc0YlhMUkx6ZGN",
-      "topic": "Gastro/Kita",
-      "title": "Prävention: DANK fordert verbindliche Regeln für Werbung, Kita-Essen und Kennzeichnung",
-      "source": "food-monitor",
-      "feed": "Kita Verpflegung",
-      "date": "2026-12-17T08:00:00.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYmN6bFVuSWtnc19hbnBsb1lqOG94NGp5cUtOb1E1NGVfYVlaTXFsVWZNbXlDQ0M5NW9zTEk0UnVVU191bzd5UFJWX3lMbk9qZ1Rwczc0YlhMUkx6ZGN1b3E3NE5EVUlsclRPejJUZ3JrQ0dFcEI3dlVhWDgyZmNrS3hVY2VWVGJVM3dOekZmXzJXRFBydUpHMEtrWHhRaHh2RTA4R3dtcnNYR09TU2pUMWktTEJUczJPUV9hME9fNDA?oc=5",
-      "image": ""
-    },
-    {
       "id": "Smart Home:https://www.smarthomeassistent.de/echo-show-5-openhab-techo5/",
       "topic": "Smart Home",
       "title": "Echo Show 5 ohne Alexa | Open-Source-Projekt macht ihn zum Bedienfeld für openHAB",
@@ -4320,7 +4330,8 @@
       "date": "2027-01-01T18:46:47.000Z",
       "summary": "Der Echo Show 5 bedient jetzt openHAB, ohne Alexa und ohne Home Assistant. Möglich macht das techo5-openhab, ein Hobbyprojekt von Patrik, das seit dem 1. Januar im Forum von openHAB zu finden ist. Nach dem Umbau reagiert das kleine Display auf gesprochene Wüns",
       "url": "https://www.smarthomeassistent.de/echo-show-5-openhab-techo5/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2027/01/bedienfeld-von-techo5-openhab-auf-dem-echo-show-5-mit-uhrzei-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2027/01/bedienfeld-von-techo5-openhab-auf-dem-echo-show-5-mit-uhrzei-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/akkudoktor-eos-0-5-mqtt-home-assistant/",
@@ -4331,7 +4342,8 @@
       "date": "2027-01-01T18:01:57.000Z",
       "summary": "Der Fahrplan für Hausakku und E-Auto kommt jetzt auch per MQTT in Home Assistant an. Möglich macht das Version 0.5 von Akkudoktor EOS, einer kostenlosen Open-Source-Software, die Andreas Schmitz alias Akkudoktor ins Leben gerufen hat. Sie berechnet aus Solarpr",
       "url": "https://www.smarthomeassistent.de/akkudoktor-eos-0-5-mqtt-home-assistant/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2027/01/suche-nach-akkudoktor-in-home-assistant-mit-dem-rot-markiert-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2027/01/suche-nach-akkudoktor-in-home-assistant-mit-dem-rot-markiert-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/tibber-home-assistant-energie-auswertung/",
@@ -4342,7 +4354,8 @@
       "date": "2027-01-01T17:34:29.000Z",
       "summary": "Stromkosten mit Tibber lassen sich in Home Assistant jetzt genauer nachrechnen. Die kostenlose Integration Energie-Auswertung versteht ab Version 0.9.0 auch dynamische Stromtarife. Daniel Neudörfer hat sein Projekt am 30. Dezember 2026 um diese Funktion erweit",
       "url": "https://www.smarthomeassistent.de/tibber-home-assistant-energie-auswertung/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2027/01/dashboard-der-energie-auswertung-in-home-assistant-mit-koste-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2027/01/dashboard-der-energie-auswertung-in-home-assistant-mit-koste-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/octopus-energy-home-assistant-zaehlerstand-melden/",
@@ -4353,7 +4366,8 @@
       "date": "2027-01-01T16:20:13.000Z",
       "summary": "Kunden von Octopus Energy können das Ablesen ihres Stromzählers jetzt Home Assistant überlassen. Die kostenlose Integration Octopus Germany reicht den Zählerstand selbstständig beim Anbieter ein. Entwickelt hat sie Xander2980, und seit dem 1. Januar steht Vers",
       "url": "https://www.smarthomeassistent.de/octopus-energy-home-assistant-zaehlerstand-melden/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2027/01/geraeteseite-octopus-strom-in-home-assistant-mit-strompreis-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2027/01/geraeteseite-octopus-strom-in-home-assistant-mit-strompreis-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.mobiflip.de/home-assistant-zwei-projekte-machen-elektroautos-smarter/",
@@ -4375,7 +4389,8 @@
       "date": "2027-01-01T08:40:08.000Z",
       "summary": "Dein Dashboard in Home Assistant kann jetzt Radio spielen. Die neue Karte steckt in Version 1.6.5 von HA Style Hub, einer kostenlosen Erweiterung, die jayjojayson auf GitHub entwickelt. Das Update ist am 31. Dezember erschienen. Für die Desktop-Ansicht des Pro",
       "url": "https://www.smarthomeassistent.de/ha-style-hub-1-6-5-radio-karte-home-assistant/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/dashboard-in-home-assistant-mit-zweispaltiger-seitenleiste-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/dashboard-in-home-assistant-mit-zweispaltiger-seitenleiste-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2gzejYyVEZQMkxOaEI0RV96S3JUSFZrandpZ1hkSlA4VVZlZGZjU3hGbnBNUjN2ZmFHdmhFSEoxb18xTnZ1VHJibEZPbkdad0JIX0NWdmJsUXozRl9a",
@@ -4419,18 +4434,19 @@
       "date": "2026-12-31T13:51:53.000Z",
       "summary": "Home Assistant kann dem Viessmann-Speicher Vitocharge VX3 jetzt eine Ladeleistung in Watt vorgeben. So lässt sich der Akku aus dem Stromnetz laden oder seine Ladung halten, und zwar ohne Abo beim Hersteller. Möglich macht das die kostenlose Software Open3e in ",
       "url": "https://www.smarthomeassistent.de/vitocharge-vx3-home-assistant-netzladen-open3e/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/frau-mit-tablet-neben-wallbox-und-wandhaengendem-viessmann-ge-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/frau-mit-tablet-neben-wallbox-und-wandhaengendem-viessmann-ge-300x169.jpg.webp",
+      "cached": true
     },
     {
-      "id": "Smart Home:https://www.smarthomeassistent.de/home-assistant-os-19-0-sd-karte-emmc/",
+      "id": "Smart Home:https://news.google.com/rss/articles/CBMie0FVX3lxTFBUUWNab05wT2Q2OUVYaDRSc0RKYzN6aHRNd3BuWmpzSTNma2JGdF9OYTdwNzBSZHRsWXlRQW1tbVpvSkd5NXBZWldMcUcxaW52YkFXbGtFWVNkTVQ0UTZa",
       "topic": "Smart Home",
       "title": "Home Assistant OS 19.0 | Update soll die SD-Karte in deinem Server schonen",
       "source": "SmarthomeAssistent",
-      "feed": "SmarthomeAssistent",
+      "feed": "Google News Smart Home",
       "date": "2026-12-31T11:54:45.000Z",
-      "summary": "Home Assistant OS 19.0 ist fertig. Die neue Hauptversion erschien am 30. Dezember und soll SD-Karten und eMMC-Speicher schonen, also die Speicher, auf denen das System bei kleinen Servern wie dem Home Assistant Green liegt. Außerdem fallen die Update-Pakete kl",
-      "url": "https://www.smarthomeassistent.de/home-assistant-os-19-0-sd-karte-emmc/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/home-assistant-logo-mit-schriftzug-auf-blauem-grund-umgeben-300x169.jpg.webp"
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBUUWNab05wT2Q2OUVYaDRSc0RKYzN6aHRNd3BuWmpzSTNma2JGdF9OYTdwNzBSZHRsWXlRQW1tbVpvSkd5NXBZWldMcUcxaW52YkFXbGtFWVNkTVQ0UTZaRjd2XzlXZnNRMmN4N3BKUnpJMEdISmNiYzBOVQ?oc=5",
+      "image": ""
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/mitsubishi-split-klima-home-assistant-split-power-control/",
@@ -4441,7 +4457,8 @@
       "date": "2026-12-31T11:15:31.000Z",
       "summary": "Mitsubishi-Klimaanlagen sollen mit Home Assistant jetzt gleichmäßiger heizen. Die kostenlose Integration Split Power Control regelt dafür die Heizleistung von Split-Geräten der Marke Mitsubishi Electric. Entwickelt hat sie andygeedot, weil die eigene MSZ-LN25 ",
       "url": "https://www.smarthomeassistent.de/mitsubishi-split-klima-home-assistant-split-power-control/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/illustration-mit-dem-schriftzug-split-power-control-eine-lae-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/illustration-mit-dem-schriftzug-split-power-control-eine-lae-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMifkFVX3lxTE1nZWNKVmUwdTNNMlRoajZTM0tqeXdqaDVsVTVCaWMwcmcwM2lJbkU1Smh2b0VCQlFtVXJtSVF3ZngxTi1GRm1Jel9ZRkZmUmdIckxNaks2Zlg5LWJnQk9x",
@@ -4463,7 +4480,8 @@
       "date": "2026-12-31T07:37:30.000Z",
       "summary": "Das Energie-Dashboard von Home Assistant rechnet künftig auch Fernwärme und Grundgebühren mit. Beides steckt in der ersten Beta von Home Assistant 2027.1, die seit dem 30. Dezember zum Testen bereitsteht. Die stabile Version soll am 6. Januar folgen. Als endgü",
       "url": "https://www.smarthomeassistent.de/home-assistant-2027-1-beta-fernwaerme-grundpreis/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/energie-dashboard-von-home-assistant-mit-diagrammen-und-kost-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/energie-dashboard-von-home-assistant-mit-diagrammen-und-kost-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/rct-power-insolvent-frist-portal-home-assistant/",
@@ -4474,7 +4492,8 @@
       "date": "2026-12-31T07:13:20.000Z",
       "summary": "Besitzer von Geräten der insolventen Marke RCT Power haben nicht mehr viel Zeit. Offene Ansprüche gegen den Hersteller, etwa aus einem Garantiefall, sollten bis zum 27. Januar 2027 beim Insolvenzverwalter liegen. Das reguläre Verfahren läuft seit dem 1. Dezemb",
       "url": "https://www.smarthomeassistent.de/rct-power-insolvent-frist-portal-home-assistant/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/weisser-stromspeicher-mit-logo-von-rct-power-in-einem-technik-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/weisser-stromspeicher-mit-logo-von-rct-power-in-einem-technik-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://www.smarthomeassistent.de/anker-solarbank-home-assistant-power-dock/",
@@ -4485,7 +4504,8 @@
       "date": "2026-12-31T07:09:06.000Z",
       "summary": "Die Anker Solarbank 2 und 3 lassen sich jetzt lokal in Home Assistant einbinden. Voraussetzung ist ein Power Dock, das mehrere Speicher zu einem System verbindet. Die nötige Unterstützung bringt die Anker Power App 3.27.1 mit, die im deutschen App Store bereit",
       "url": "https://www.smarthomeassistent.de/anker-solarbank-home-assistant-power-dock/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/anker-solix-solarbank-3-pro-neben-dem-anker-solix-power-dock-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/anker-solix-solarbank-3-pro-neben-dem-anker-solix-power-dock-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeHBMd1hIdklFbUx5RFVlYzhUY3BBSV9pTVo1V1h3cmZQdXBzVk5XRzBuMmtucWhxOWp6aUNSOHpZMEtmNV9IX05fcWpSVTBhNks3NnFsZTFSLVZPTzdt",
@@ -4540,7 +4560,8 @@
       "date": "2026-12-30T19:38:52.000Z",
       "summary": "Welches Tineco Reinigungsmittel gehört in den Tank? Tineco verlangt in seinen Anleitungen die eigene Reinigungslösung, dosiert wird eine Verschlusskappe je voller Tankfüllung. In unserem SmarthomeAssistent-Test vom Oktober 2021 lief der Tineco FLOOR ONE S3 zwa",
       "url": "https://www.smarthomeassistent.de/tineco-reinigungsmittel/",
-      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/tineco-reinigungsmittel-titelbild-20261229-1322-300x169.jpg.webp"
+      "image": "https://www.smarthomeassistent.de/wp-content/uploads/2026/12/tineco-reinigungsmittel-titelbild-20261229-1322-300x169.jpg.webp",
+      "cached": true
     },
     {
       "id": "Smart Home:https://news.google.com/rss/articles/CBMikwFBVV95cUxPMGhwRVl4QnpWdzhQMG13U2pZc0VFX3R5S0FSdGZHX05zMi1IRWhTbFpEX2llU0FFSlFNWUhSWEp5MzR4Nnh4QnBPRFZSRjVvbW5kcmZxMkFNYlp2UnBS",
@@ -5005,17 +5026,6 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiowFBVV95cUxPT3NzMGdjREhBUkc2MHhRRUxvTnJ2dy0zUmNpejItakMwcGJ4X1FWZ1hPVkkxX0syd3phemh2STd3RDJWbUFxLXE0Nk9LLWlQdEUtVlVva1hlaFJ1NjVFUzV",
-      "topic": "ChatGPT",
-      "title": "Oracle-Aktie: Wall Street blickt nach Kursdebakel 2026 auf OpenAI-Abhängigkeit",
-      "source": "aktien.news",
-      "feed": "Google News ChatGPT",
-      "date": "2027-01-01T11:30:41.000Z",
-      "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPT3NzMGdjREhBUkc2MHhRRUxvTnJ2dy0zUmNpejItakMwcGJ4X1FWZ1hPVkkxX0syd3phemh2STd3RDJWbUFxLXE0Nk9LLWlQdEUtVlVva1hlaFJ1NjVFUzVOaWM3b3UzZzgyQS14d0NsZG81dUxKeHZaOEFKLW1YYVRLbUtQY0RDMXVaR0VFRFZPYUdVdnkyZUN1THlSWDktZDNz?oc=5",
-      "image": ""
-    },
-    {
       "id": "ChatGPT:https://news.google.com/rss/articles/CBMiowFBVV95cUxOVlJwZEFZT1BXMHFhbGxlNW5LVTBjbmpWQzBFOXpvdUlVcWFyM0NzRmlhLUgzSmEyT3pEZnhiRXcybVE0eG1YenBFQVhzSlB1WnFhWmYzNjF0T3VvT0pQS2N",
       "topic": "ChatGPT",
       "title": "Skydive für Windows startet mit regionalen Grenzen für ChatGPT Pro",
@@ -5258,14 +5268,14 @@
       "image": ""
     },
     {
-      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaThDOHN0d3VBQWhrenVhYjFvUjVmcHp3SE1pMG5fMjZrS1lGZDlUX0haQ1d2eXBaaEhaWWVWSU04Z0Y0NXFGVm5sMHhGWlVCUktMVFhfbWxWNU9LZHYweHJ",
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWEFBRkpGT1VZSk9BSHR1b3VPVFZvNEdBejVKMFVPN0FQVzVkZWxyOU9JRVl6aUh1ZEhVYW5NYVBnMEstZ1ZEOTl5eDFSN0FWRnhqTHgydFJKd2dBNGM5SGp",
       "topic": "ChatGPT",
       "title": "Milliardenkampf um KI: Warum Anthropic für Microsoft und OpenAI zur Gefahr werden könnte",
       "source": "Business Insider Deutschland",
       "feed": "Google News ChatGPT",
       "date": "2026-12-30T19:00:00.000Z",
       "summary": "",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaThDOHN0d3VBQWhrenVhYjFvUjVmcHp3SE1pMG5fMjZrS1lGZDlUX0haQ1d2eXBaaEhaWWVWSU04Z0Y0NXFGVm5sMHhGWlVCUktMVFhfbWxWNU9LZHYweHJ5ZWZTRHFIN0drcVVWbWhmRlZSb2xvRlloN2xpSjB5Zjc0TS13Q3N1ZHVCZHRSX084NTZ4WnE2bTlFaWZwSm9XQ3ZDTjR6UE04ZnJ0NHZaZllNdFdibTlpdXk1SmNrbkU?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWEFBRkpGT1VZSk9BSHR1b3VPVFZvNEdBejVKMFVPN0FQVzVkZWxyOU9JRVl6aUh1ZEhVYW5NYVBnMEstZ1ZEOTl5eDFSN0FWRnhqTHgydFJKd2dBNGM5SGpIbC1TanZMSmFWR1N0R2FWLVBoZVBwdXAwSGFUSWRCbkJ3OUtqU2I0alZnZ3FWYzdGc0JIYm9ndDc5c0dUWi1kOVNCZU5Bak1EbjgzcXRoQnVILWdpODJPZ3o0Y0JRU0U?oc=5",
       "image": ""
     },
     {
@@ -5277,6 +5287,17 @@
       "date": "2026-12-30T15:16:00.000Z",
       "summary": "",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JaVZkelVKLTFBWDJYdmJLRjlBMXJmNFQ2OU1ac1JMMDVrdjBmSE1qZnhfYzNUNmxwY1BieUpvUEp1Sk1XZ0NBX2h4dlVlSDFSN1FN?oc=5",
+      "image": ""
+    },
+    {
+      "id": "ChatGPT:https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eXpVM05qeGl6Sks2aG55Z1hfVzBTc0tEbXNXWENTcTgwODIzS3hMXzlMb1VXRGlXWDhyT2plSUd1T1dieTFvVGhkeFBwVkVncjJJ?oc=5",
+      "topic": "ChatGPT",
+      "title": "Eigene iPhone-Apps in 5 Minuten erstellen ohne App Store: OpenAI revolutioniert die App-Entwicklung für jedermann",
+      "source": "36Kr",
+      "feed": "Google News ChatGPT",
+      "date": "2026-12-30T14:45:00.000Z",
+      "summary": "",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eXpVM05qeGl6Sks2aG55Z1hfVzBTc0tEbXNXWENTcTgwODIzS3hMXzlMb1VXRGlXWDhyT2plSUd1T1dieTFvVGhkeFBwVkVncjJJ?oc=5",
       "image": ""
     }
   ]
